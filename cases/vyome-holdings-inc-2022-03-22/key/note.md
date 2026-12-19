@@ -1,0 +1,5 @@
+​
+
+On March 17, 2022, ReShape Lifesciences Inc. filed a Current Report on Form 8-K (the “Original Report”) and issued a press release announcing certain preliminary results for the year ended December 31, 2021. The sole purpose of this amendment is to correct the time of the conference call and webcast referred to in the press release. A copy of the corrected press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K and is hereby incorporated herein reference.
+
+The information furnished herewith pursuant to Item 2.02 of this Current Report and in Exhibit 99.1 hereto is being “furnished” in accordance with General Instruction B.2 of Form 8-K and shall not be deemed “filed” for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the “Exchange Act”), or otherwise subject to the liabilities of that section, nor shall it be deemed to be incorporated by reference in any filing under the Securities Act of 1933, as amended, or the Exchange Act, whether made before or after the date hereof, regardless of any general incorporation language in such filing.

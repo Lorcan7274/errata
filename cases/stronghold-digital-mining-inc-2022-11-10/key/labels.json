@@ -1,0 +1,787 @@
+{
+  "entries": [
+    {
+      "start": 15418,
+      "end": 15421,
+      "old": "135",
+      "new": null,
+      "context": "| Avg. power output (MW) | 135 - 140 |",
+      "checkable": false
+    },
+    {
+      "start": 15424,
+      "end": 15427,
+      "old": "140",
+      "new": null,
+      "context": "| Avg. power output (MW) | 135 - 140 |",
+      "checkable": false
+    },
+    {
+      "start": 15466,
+      "end": 15469,
+      "old": "3.0",
+      "new": null,
+      "context": "| Avg. hash rate capacity (EH/s) | ~3.0 |",
+      "checkable": false
+    },
+    {
+      "start": 15525,
+      "end": 15528,
+      "old": "90%",
+      "new": null,
+      "context": "| Avg. miner uptime, without miner curtailment (%) | 90% |",
+      "checkable": false
+    },
+    {
+      "start": 15595,
+      "end": 15598,
+      "old": "2.4",
+      "new": null,
+      "context": "| Avg. hash rate, with miners curtailed to sell power (EH/s) | ~2.4 |",
+      "checkable": false
+    },
+    {
+      "start": 17198,
+      "end": 17202,
+      "old": "423%",
+      "new": "541%",
+      "context": "Operating expenses in the third quarter of 2022 increased 423% to $52.1 million compared to $10.0 million in the same quarter a year ago due to several factors.",
+      "checkable": false
+    },
+    {
+      "start": 17206,
+      "end": 17211,
+      "old": "$52.1",
+      "new": "$63.9",
+      "context": "Operating expenses in the third quarter of 2022 increased 423% to $52.1 million compared to $10.0 million in the same quarter a year ago due to several factors.",
+      "checkable": false
+    },
+    {
+      "start": 17349,
+      "end": 17354,
+      "old": "$16.6",
+      "new": "$16.7",
+      "context": "Operations and maintenance expense increased by $16.6 million as a result of the November 2021 Panther",
+      "checkable": true
+    },
+    {
+      "start": 17738,
+      "end": 17742,
+      "old": "$8.2",
+      "new": "$7.9",
+      "context": "General and administrative costs increased by $8.2 million due to legal and professional fees, insurance costs, and compensation as the Company continues to organize and scale operations.",
+      "checkable": true
+    },
+    {
+      "start": 18125,
+      "end": 18132,
+      "old": "($49.6)",
+      "new": "($75.2)",
+      "context": "Net loss for the third quarter of 2022 was ($49.6) million compared to a net loss of ($6.3) million for the same quarter a year ago.",
+      "checkable": true
+    },
+    {
+      "start": 23698,
+      "end": 23705,
+      "old": "856,156",
+      "new": "58,735",
+      "context": "| Due from related party | 856,156 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 23908,
+      "end": 23918,
+      "old": "65,374,894",
+      "new": "64,577,473",
+      "context": "| Total current assets | 65,374,894 | 54,655,430 |",
+      "checkable": true
+    },
+    {
+      "start": 24023,
+      "end": 24034,
+      "old": "194,479,685",
+      "new": "182,869,685",
+      "context": "| PROPERTY, PLANT AND EQUIPMENT, NET | 194,479,685 | 166,657,155 |",
+      "checkable": true
+    },
+    {
+      "start": 24177,
+      "end": 24189,
+      "old": "$286,549,740",
+      "new": "$274,142,319",
+      "context": "| TOTAL ASSETS | $286,549,740 | $354,621,269 |",
+      "checkable": true
+    },
+    {
+      "start": 24457,
+      "end": 24467,
+      "old": "33,963,438",
+      "new": "28,491,137",
+      "context": "| Accounts payable | 33,963,438 | 28,650,659 |",
+      "checkable": true
+    },
+    {
+      "start": 24558,
+      "end": 24567,
+      "old": "7,197,121",
+      "new": "7,385,258",
+      "context": "| Accrued liabilities | 7,197,121 | 5,053,957 |",
+      "checkable": true
+    },
+    {
+      "start": 24612,
+      "end": 24623,
+      "old": "133,978,456",
+      "new": "128,694,292",
+      "context": "| Total current liabilities | 133,978,456 | 92,351,136 |",
+      "checkable": true
+    },
+    {
+      "start": 25063,
+      "end": 25074,
+      "old": "147,766,055",
+      "new": "142,481,891",
+      "context": "| Total liabilities | 147,766,055 | 112,733,430 |",
+      "checkable": true
+    },
+    {
+      "start": 25567,
+      "end": 25577,
+      "old": "$5,000,000",
+      "new": null,
+      "context": "| Non-controlling Series A redeemable and convertible preferred stock, $0.0001 par value, aggregate liquidation value $5,000,000 . 1,152,000 and 1,152,000 issued and outstanding, respectively | 34,751,437 | 37,670,161 |",
+      "checkable": false
+    },
+    {
+      "start": 25643,
+      "end": 25653,
+      "old": "34,751,437",
+      "new": "34,140,047",
+      "context": "| Non-controlling Series A redeemable and convertible preferred stock, $0.0001 par value, aggregate liquidation value $5,000,000 . 1,152,000 and 1,152,000 issued and outstanding, respectively | 34,751,437 | 37,670,161 |",
+      "checkable": true
+    },
+    {
+      "start": 25873,
+      "end": 25882,
+      "old": "9,679,162",
+      "new": null,
+      "context": "| Warrants issued and outstanding | 9,679,162 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 25885,
+      "end": 25886,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Warrants issued and outstanding | 9,679,162 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 25914,
+      "end": 25927,
+      "old": "(186,345,343)",
+      "new": "(211,325,844)",
+      "context": "| Accumulated deficits | (186,345,343) | (338,709,688) |",
+      "checkable": true
+    },
+    {
+      "start": 25977,
+      "end": 25988,
+      "old": "251,262,594",
+      "new": "279,410,390",
+      "context": "| Additional paid-in capital | 251,262,594 | 241,872,747 |",
+      "checkable": true
+    },
+    {
+      "start": 26048,
+      "end": 26059,
+      "old": "109,350,157",
+      "new": "102,226,900",
+      "context": "| Total stockholders\u2019 equity / (deficit) | 109,350,157 | (59,164,778) |",
+      "checkable": true
+    },
+    {
+      "start": 26141,
+      "end": 26152,
+      "old": "138,783,685",
+      "new": "131,660,428",
+      "context": "| Total mezzanine equity and stockholders' equity / (deficit) | 138,783,685 | 241,887,839 |",
+      "checkable": true
+    },
+    {
+      "start": 26253,
+      "end": 26265,
+      "old": "$286,549,740",
+      "new": "$274,142,319",
+      "context": "| TOTAL LIABILITIES, REDEEMABLE COMMON STOCK AND STOCKHOLDERS' EQUITY / (DEFICIT) | $286,549,740 | $354,621,269 |",
+      "checkable": true
+    },
+    {
+      "start": 27234,
+      "end": 27244,
+      "old": "19,410,875",
+      "new": "19,528,088",
+      "context": "| Operations and maintenance | 19,410,875 | 2,835,315 | 47,331,964 | 6,040,173 |",
+      "checkable": true
+    },
+    {
+      "start": 27259,
+      "end": 27269,
+      "old": "47,331,964",
+      "new": "47,449,177",
+      "context": "| Operations and maintenance | 19,410,875 | 2,835,315 | 47,331,964 | 6,040,173 |",
+      "checkable": true
+    },
+    {
+      "start": 27315,
+      "end": 27325,
+      "old": "11,712,544",
+      "new": "11,334,212",
+      "context": "| General and administrative | 11,712,544 | 3,469,830 | 33,226,623 | 6,377,677 |",
+      "checkable": true
+    },
+    {
+      "start": 27340,
+      "end": 27350,
+      "old": "33,226,623",
+      "new": "32,848,291",
+      "context": "| General and administrative | 11,712,544 | 3,469,830 | 33,226,623 | 6,377,677 |",
+      "checkable": true
+    },
+    {
+      "start": 27539,
+      "end": 27540,
+      "old": "\u2014",
+      "new": "11,610,000",
+      "context": "| Impairments on miner assets | \u2014 | \u2014 | 4,990,000 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 27547,
+      "end": 27556,
+      "old": "4,990,000",
+      "new": "16,600,000",
+      "context": "| Impairments on miner assets | \u2014 | \u2014 | 4,990,000 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 27764,
+      "end": 27774,
+      "old": "52,117,507",
+      "new": "63,928,328",
+      "context": "| Total operating expenses | 52,117,507 | 9,965,745 | 168,736,913 | 21,709,533 |",
+      "checkable": true
+    },
+    {
+      "start": 27789,
+      "end": 27800,
+      "old": "168,736,913",
+      "new": "190,329,582",
+      "context": "| Total operating expenses | 52,117,507 | 9,965,745 | 168,736,913 | 21,709,533 |",
+      "checkable": true
+    },
+    {
+      "start": 27839,
+      "end": 27851,
+      "old": "(27,368,736)",
+      "new": "(39,179,557)",
+      "context": "| NET OPERATING LOSS | (27,368,736) | (3,946,032) | (86,109,634) | (7,803,218) |",
+      "checkable": true
+    },
+    {
+      "start": 27868,
+      "end": 27880,
+      "old": "(86,109,634)",
+      "new": "(107,702,303)",
+      "context": "| NET OPERATING LOSS | (27,368,736) | (3,946,032) | (86,109,634) | (7,803,218) |",
+      "checkable": true
+    },
+    {
+      "start": 27957,
+      "end": 27968,
+      "old": "(2,530,568)",
+      "new": "(3,393,067)",
+      "context": "| Interest expense | (2,530,568) | (2,460,668) | (9,950,803) | (2,594,751) |",
+      "checkable": true
+    },
+    {
+      "start": 27985,
+      "end": 27996,
+      "old": "(9,950,803)",
+      "new": "(10,813,302)",
+      "context": "| Interest expense | (2,530,568) | (2,460,668) | (9,950,803) | (2,594,751) |",
+      "checkable": true
+    },
+    {
+      "start": 28045,
+      "end": 28057,
+      "old": "(15,316,510)",
+      "new": "(28,697,021)",
+      "context": "| Loss on debt extinguishment | (15,316,510) | \u2014 | (15,316,510) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 28064,
+      "end": 28076,
+      "old": "(15,316,510)",
+      "new": "(28,697,021)",
+      "context": "| Loss on debt extinguishment | (15,316,510) | \u2014 | (15,316,510) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 28430,
+      "end": 28439,
+      "old": "(461,940)",
+      "new": null,
+      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 28442,
+      "end": 28443,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 28446,
+      "end": 28457,
+      "old": "(2,231,540)",
+      "new": null,
+      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 28460,
+      "end": 28461,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 28506,
+      "end": 28507,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 28510,
+      "end": 28511,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 28514,
+      "end": 28525,
+      "old": "(8,012,248)",
+      "new": null,
+      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 28528,
+      "end": 28529,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 28830,
+      "end": 28842,
+      "old": "(22,259,743)",
+      "new": "(36,040,813)",
+      "context": "| Total other income / (expense) | (22,259,743) | (2,333,997) | (36,063,835) | (1,958,776) |",
+      "checkable": true
+    },
+    {
+      "start": 28859,
+      "end": 28871,
+      "old": "(36,063,835)",
+      "new": "(40,063,057)",
+      "context": "| Total other income / (expense) | (22,259,743) | (2,333,997) | (36,063,835) | (1,958,776) |",
+      "checkable": true
+    },
+    {
+      "start": 28901,
+      "end": 28913,
+      "old": "(49,628,479)",
+      "new": "(75,220,370)",
+      "context": "| NET LOSS | (49,628,479) | (6,280,029) | (122,173,469) | (9,761,994) |",
+      "checkable": true
+    },
+    {
+      "start": 28930,
+      "end": 28943,
+      "old": "(122,173,469)",
+      "new": "(147,765,360)",
+      "context": "| NET LOSS | (49,628,479) | (6,280,029) | (122,173,469) | (9,761,994) |",
+      "checkable": true
+    },
+    {
+      "start": 29013,
+      "end": 29025,
+      "old": "(29,030,179)",
+      "new": "(44,000,155)",
+      "context": "| NET LOSS attributable to noncontrolling interest | (29,030,179) | (4,328,460) | (71,465,371) | (6,730,940) |",
+      "checkable": true
+    },
+    {
+      "start": 29042,
+      "end": 29054,
+      "old": "(71,465,371)",
+      "new": "(86,435,347)",
+      "context": "| NET LOSS attributable to noncontrolling interest | (29,030,179) | (4,328,460) | (71,465,371) | (6,730,940) |",
+      "checkable": true
+    },
+    {
+      "start": 29131,
+      "end": 29144,
+      "old": "$(20,598,300)",
+      "new": "$(31,220,215)",
+      "context": "| NET LOSS attributable to Stronghold Digital Mining, Inc | $(20,598,300) | $(1,951,569) | $(50,708,098) | $(3,031,054) |",
+      "checkable": true
+    },
+    {
+      "start": 29162,
+      "end": 29175,
+      "old": "$(50,708,098)",
+      "new": "$(61,330,013)",
+      "context": "| NET LOSS attributable to Stronghold Digital Mining, Inc | $(20,598,300) | $(1,951,569) | $(50,708,098) | $(3,031,054) |",
+      "checkable": true
+    },
+    {
+      "start": 29258,
+      "end": 29261,
+      "old": "(1)",
+      "new": null,
+      "context": "| NET LOSS per share attributable to Class A common shareholders (1) |  |  |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 29286,
+      "end": 29293,
+      "old": "$(0.85)",
+      "new": "$(1.27)",
+      "context": "| Basic | $(0.85) | $(6.05) | $(2.35) | $(17.05) |",
+      "checkable": true
+    },
+    {
+      "start": 29306,
+      "end": 29313,
+      "old": "$(2.35)",
+      "new": "$(2.82)",
+      "context": "| Basic | $(0.85) | $(6.05) | $(2.35) | $(17.05) |",
+      "checkable": true
+    },
+    {
+      "start": 29339,
+      "end": 29346,
+      "old": "$(0.85)",
+      "new": "$(1.27)",
+      "context": "| Diluted | $(0.85) | $(6.05) | $(2.35) | $(17.05) |",
+      "checkable": true
+    },
+    {
+      "start": 29359,
+      "end": 29366,
+      "old": "$(2.35)",
+      "new": "$(2.82)",
+      "context": "| Diluted | $(0.85) | $(6.05) | $(2.35) | $(17.05) |",
+      "checkable": true
+    },
+    {
+      "start": 29443,
+      "end": 29446,
+      "old": "(1)",
+      "new": null,
+      "context": "| Weighted average number of Class A common shares outstanding (1) |  |  |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 29471,
+      "end": 29481,
+      "old": "24,098,289",
+      "new": "24,631,626",
+      "context": "| Basic | 24,098,289 | 322,342 | 21,592,286 | 173,532 |",
+      "checkable": true
+    },
+    {
+      "start": 29494,
+      "end": 29504,
+      "old": "21,592,286",
+      "new": "21,772,057",
+      "context": "| Basic | 24,098,289 | 322,342 | 21,592,286 | 173,532 |",
+      "checkable": true
+    },
+    {
+      "start": 29529,
+      "end": 29539,
+      "old": "24,098,289",
+      "new": "24,631,626",
+      "context": "| Diluted | 24,098,289 | 322,342 | 21,592,286 | 173,532 |",
+      "checkable": true
+    },
+    {
+      "start": 29552,
+      "end": 29562,
+      "old": "21,592,286",
+      "new": "21,772,057",
+      "context": "| Diluted | 24,098,289 | 322,342 | 21,592,286 | 173,532 |",
+      "checkable": true
+    },
+    {
+      "start": 29862,
+      "end": 29876,
+      "old": "$(122,173,469)",
+      "new": "$(147,765,360)",
+      "context": "| Net loss | $(122,173,469) | $(9,761,994) |",
+      "checkable": true
+    },
+    {
+      "start": 30256,
+      "end": 30265,
+      "old": "2,681,038",
+      "new": "2,681,039",
+      "context": "| Amortization of debt issuance costs | 2,681,038 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 30268,
+      "end": 30269,
+      "old": "\u2014",
+      "new": "643,025",
+      "context": "| Amortization of debt issuance costs | 2,681,038 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 30301,
+      "end": 30310,
+      "old": "9,073,124",
+      "new": "9,123,124",
+      "context": "| Stock-based compensation | 9,073,124 | 269,932 |",
+      "checkable": true
+    },
+    {
+      "start": 30313,
+      "end": 30320,
+      "old": "269,932",
+      "new": null,
+      "context": "| Stock-based compensation | 9,073,124 | 269,932 |",
+      "checkable": false
+    },
+    {
+      "start": 30409,
+      "end": 30418,
+      "old": "4,990,000",
+      "new": "16,600,000",
+      "context": "| Impairment on miner assets | 4,990,000 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 30890,
+      "end": 30900,
+      "old": "46,209,821",
+      "new": "46,209,822",
+      "context": "| Net proceeds from sales of digital currencies | 46,209,821 | 434,529 |",
+      "checkable": true
+    },
+    {
+      "start": 30963,
+      "end": 30970,
+      "old": "375,246",
+      "new": "466,286",
+      "context": "| Impairments on digital currencies | 8,176,868 | 375,246 |",
+      "checkable": true
+    },
+    {
+      "start": 31050,
+      "end": 31059,
+      "old": "(710,720)",
+      "new": "(242,489)",
+      "context": "| Accounts receivable | 1,336,817 | (710,720) |",
+      "checkable": true
+    },
+    {
+      "start": 31084,
+      "end": 31093,
+      "old": "5,321,522",
+      "new": "5,321,521",
+      "context": "| Prepaid insurance | 5,321,522 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 31096,
+      "end": 31097,
+      "old": "\u2014",
+      "new": "(278,538)",
+      "context": "| Prepaid insurance | 5,321,522 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 31127,
+      "end": 31136,
+      "old": "(856,156)",
+      "new": "(58,735)",
+      "context": "| Due from related party | (856,156) | 302,973 |",
+      "checkable": true
+    },
+    {
+      "start": 31172,
+      "end": 31178,
+      "old": "77,071",
+      "new": "29,291",
+      "context": "| Inventory | 55,538 | 77,071 |",
+      "checkable": true
+    },
+    {
+      "start": 31218,
+      "end": 31227,
+      "old": "(134,790)",
+      "new": "(3,713,832)",
+      "context": "| Other current assets | (866,298) | (134,790) |",
+      "checkable": true
+    },
+    {
+      "start": 31297,
+      "end": 31306,
+      "old": "5,312,778",
+      "new": "4,878,600",
+      "context": "| Accounts payable | 5,312,778 | 5,550,196 |",
+      "checkable": true
+    },
+    {
+      "start": 31309,
+      "end": 31318,
+      "old": "5,550,196",
+      "new": "21,141,055",
+      "context": "| Accounts payable | 5,312,778 | 5,550,196 |",
+      "checkable": true
+    },
+    {
+      "start": 31348,
+      "end": 31355,
+      "old": "781,486",
+      "new": "781,485",
+      "context": "| Due to related parties | 781,486 | 319,071 |",
+      "checkable": true
+    },
+    {
+      "start": 31358,
+      "end": 31365,
+      "old": "319,071",
+      "new": "37,280",
+      "context": "| Due to related parties | 781,486 | 319,071 |",
+      "checkable": true
+    },
+    {
+      "start": 31425,
+      "end": 31434,
+      "old": "(596,046)",
+      "new": "(407,909)",
+      "context": "| Accrued liabilities, excluding sales tax liabilities | (596,046) | 58,866 |",
+      "checkable": true
+    },
+    {
+      "start": 31437,
+      "end": 31443,
+      "old": "58,866",
+      "new": "3,832,362",
+      "context": "| Accrued liabilities, excluding sales tax liabilities | (596,046) | 58,866 |",
+      "checkable": true
+    },
+    {
+      "start": 31482,
+      "end": 31489,
+      "old": "147,841",
+      "new": "147,836",
+      "context": "| Contract liabilities | (55,742) | 147,841 |",
+      "checkable": true
+    },
+    {
+      "start": 31555,
+      "end": 31566,
+      "old": "(5,049,958)",
+      "new": "12,456,227",
+      "context": "| NET CASH FLOWS USED IN OPERATING ACTIVITIES | (14,656,547) | (5,049,958) |",
+      "checkable": true
+    },
+    {
+      "start": 31715,
+      "end": 31727,
+      "old": "(12,738,793)",
+      "new": "(34,735,332)",
+      "context": "| Purchases of property, plant and equipment | (68,052,422) | (12,738,793) |",
+      "checkable": true
+    },
+    {
+      "start": 31871,
+      "end": 31883,
+      "old": "(78,688,465)",
+      "new": "(85,624,852)",
+      "context": "| Equipment purchase deposits - net of future commitments | (13,656,428) | (78,688,465) |",
+      "checkable": true
+    },
+    {
+      "start": 31949,
+      "end": 31961,
+      "old": "(91,457,176)",
+      "new": "(120,390,103)",
+      "context": "| NET CASH FLOWS USED IN INVESTING ACTIVITIES | (67,864,070) | (91,457,176) |",
+      "checkable": true
+    },
+    {
+      "start": 32058,
+      "end": 32067,
+      "old": "(188,168)",
+      "new": "(7,811,150)",
+      "context": "| Payments on long-term debt | (34,490,545) | (188,168) |",
+      "checkable": true
+    },
+    {
+      "start": 32251,
+      "end": 32261,
+      "old": "39,100,000",
+      "new": null,
+      "context": "| Proceeds from promissory note | \u2014 | 39,100,000 |",
+      "checkable": false
+    },
+    {
+      "start": 32595,
+      "end": 32606,
+      "old": "132,643,570",
+      "new": "149,065,099",
+      "context": "| NET CASH FLOWS PROVIDED BY FINANCING ACTIVITIES | 67,454,013 | 132,643,570 |",
+      "checkable": true
+    },
+    {
+      "start": 32681,
+      "end": 32691,
+      "old": "36,136,436",
+      "new": "41,131,223",
+      "context": "| NET (DECREASE) INCREASE IN CASH AND CASH EQUIVALENTS | (15,066,604) | 36,136,436 |",
+      "checkable": true
+    },
+    {
+      "start": 32829,
+      "end": 32840,
+      "old": "$36,439,623",
+      "new": "$41,434,410",
+      "context": "| CASH AND CASH EQUIVALENTS - END OF PERIOD | $16,723,511 | $36,439,623 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 534,
+  "share_changed": 0.1816,
+  "review_reasons": [
+    "18% of numeric tokens changed",
+    "note mentions numbers in neither the diff nor the revision: 8",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

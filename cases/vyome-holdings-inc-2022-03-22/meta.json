@@ -1,0 +1,42 @@
+{
+  "case_id": "vyome-holdings-inc-2022-03-22",
+  "company": "Vyome Holdings, Inc",
+  "tickers": [
+    "HIND"
+  ],
+  "cik": 1427570,
+  "report_date": "2022-03-17",
+  "original": {
+    "adsh": "0001558370-22-003810",
+    "filed": "2022-03-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1427570/000155837022003810/0001558370-22-003810.txt",
+    "exhibit": "EX-99.1",
+    "filename": "rsls-20220317xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1427570/000155837022003810/rsls-20220317xex99d1.htm",
+    "sha256": "74043174893b534ab35877346e72eeb73f5fbd820deab8689901c8c736f71e10"
+  },
+  "amendment": {
+    "adsh": "0001558370-22-004025",
+    "filed": "2022-03-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1427570/000155837022004025/0001558370-22-004025.txt",
+    "exhibit": "EX-99.1",
+    "filename": "rsls-20220317xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1427570/000155837022004025/rsls-20220317xex99d1.htm",
+    "sha256": "25a2c5705b6fc8c3812b9c934cf50d3547e618eac61c839791cc01d8d802e8f7",
+    "main_filename": "rsls-20220317x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-22-005238",
+    "form": "10-K",
+    "period": "2021-12-31",
+    "filed": "2022-04-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1427570/000155837022005238/0001558370-22-005238.txt",
+    "filename": "rsls-20211231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1427570/000155837022005238/rsls-20211231x10k.htm",
+    "sha256": "7c7b0fa89b3601b2cc61333b210af435603b7e7ff28402d8515680845b83ffa4",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "hyperfine-inc-2023-03-22",
+  "company": "Hyperfine, Inc.",
+  "tickers": [
+    "HYPR"
+  ],
+  "cik": 1833769,
+  "report_date": "2023-03-21",
+  "original": {
+    "adsh": "0000950170-23-008944",
+    "filed": "2023-03-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1833769/000095017023008944/0000950170-23-008944.txt",
+    "exhibit": "EX-99.1",
+    "filename": "hypr-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1833769/000095017023008944/hypr-ex99_1.htm",
+    "sha256": "87fff878d81428e7dfc1ff9c35a531f180a92d8084874a339e49792f1befebf4"
+  },
+  "amendment": {
+    "adsh": "0000950170-23-009062",
+    "filed": "2023-03-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1833769/000095017023009062/0000950170-23-009062.txt",
+    "exhibit": "EX-99.1",
+    "filename": "hypr-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1833769/000095017023009062/hypr-ex99_1.htm",
+    "sha256": "b261a30edff957538483d951d9e00a357f6500c7d3fe8b701b3eeb16f22bd5dd",
+    "main_filename": "hypr-20230321.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-23-009159",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-03-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1833769/000095017023009159/0000950170-23-009159.txt",
+    "filename": "hypr-20221231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1833769/000095017023009159/hypr-20221231.htm",
+    "sha256": "d38a2011eafa08c04f5e53683a0310f50f028c3f7a8bf2644cb0c0955f3640f7",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "start": 10180,
+      "end": 10184,
+      "old": "5.5%",
+      "new": "0.7%",
+      "context": "owned by the Company during the same period in the prior year, our organic revenue growth would have been 5.5% in the current quarter.",
+      "checkable": true
+    },
+    {
+      "start": 40265,
+      "end": 40271,
+      "old": "58,797",
+      "new": "69,621",
+      "context": "| Pre-acquisition revenue effect for recent acquisitions (a) | \u2014 | 58,797 |",
+      "checkable": false
+    },
+    {
+      "start": 40290,
+      "end": 40298,
+      "old": "$224,726",
+      "new": "$235,550",
+      "context": "|  | $237,110 | $224,726 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 1219,
+  "share_changed": 0.0025,
+  "review_reasons": []
+}

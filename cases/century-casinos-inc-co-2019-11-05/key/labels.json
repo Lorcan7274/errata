@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 3822,
+      "end": 3827,
+      "old": "$58.1",
+      "new": "$56.0",
+      "context": "On a pro-forma basis giving effect to the Acquisition as if it had occurred on October 1, 2018, the Company\u2019s last twelve months (\u201cLTM\u201d) net operating revenue and Adjusted EBITDA with the acquired properties were $415.3 million and $58.1 million, respectively.",
+      "checkable": true
+    },
+    {
+      "start": 26309,
+      "end": 26314,
+      "old": "$58.1",
+      "new": "$56.0",
+      "context": "| LTM Results | $26.3 | $52.6 | $2.1 | $81.0 | $(25.0) | $58.1 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 659,
+  "share_changed": 0.003,
+  "review_reasons": []
+}

@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "start": 259,
+      "end": 260,
+      "old": "7",
+      "new": null,
+      "context": "SAN FRANCISCO - NOVEMBER 7, 2019 - The Gap Inc.",
+      "checkable": false
+    },
+    {
+      "start": 3183,
+      "end": 3188,
+      "old": "$0.50",
+      "new": "$0.34",
+      "context": "The company expects diluted earnings per share for the third quarter of fiscal year 2019 to be approximately $0.50 to $0.52 and adjusted diluted earnings per share to be approximately $0.34 to $0.36.",
+      "checkable": false
+    },
+    {
+      "start": 3192,
+      "end": 3197,
+      "old": "$0.52",
+      "new": "$0.36",
+      "context": "The company expects diluted earnings per share for the third quarter of fiscal year 2019 to be approximately $0.50 to $0.52 and adjusted diluted earnings per share to be approximately $0.34 to $0.36.",
+      "checkable": false
+    },
+    {
+      "start": 3258,
+      "end": 3263,
+      "old": "$0.34",
+      "new": "$0.50",
+      "context": "The company expects diluted earnings per share for the third quarter of fiscal year 2019 to be approximately $0.50 to $0.52 and adjusted diluted earnings per share to be approximately $0.34 to $0.36.",
+      "checkable": true
+    },
+    {
+      "start": 3267,
+      "end": 3272,
+      "old": "$0.36",
+      "new": "$0.52",
+      "context": "The company expects diluted earnings per share for the third quarter of fiscal year 2019 to be approximately $0.50 to $0.52 and adjusted diluted earnings per share to be approximately $0.34 to $0.36.",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 51,
+  "share_changed": 0.098,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

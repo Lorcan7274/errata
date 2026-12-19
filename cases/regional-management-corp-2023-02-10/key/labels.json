@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 33630,
+      "end": 33636,
+      "old": "$1,278",
+      "new": "$(1,278)",
+      "context": "| Provision for credit losses (2) | $60,786 | $1,278 | $62,064 |",
+      "checkable": false
+    },
+    {
+      "start": 33639,
+      "end": 33646,
+      "old": "$62,064",
+      "new": "$59,508",
+      "context": "| Provision for credit losses (2) | $60,786 | $1,278 | $62,064 |",
+      "checkable": false
+    },
+    {
+      "start": 33677,
+      "end": 33683,
+      "old": "$(807)",
+      "new": "$807",
+      "context": "| Income taxes | $(1,159) | $(807) | $(1,966) |",
+      "checkable": false
+    },
+    {
+      "start": 33686,
+      "end": 33694,
+      "old": "$(1,966)",
+      "new": "$(352)",
+      "context": "| Income taxes | $(1,159) | $(807) | $(1,966) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 994,
+  "share_changed": 0.004,
+  "review_reasons": []
+}

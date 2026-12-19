@@ -1,0 +1,40 @@
+{
+  "case_id": "e2open-parent-holdings-inc-2022-07-12",
+  "company": "E2open Parent Holdings, Inc.",
+  "tickers": [],
+  "cik": 1800347,
+  "report_date": "2022-07-11",
+  "original": {
+    "adsh": "0000950170-22-012600",
+    "filed": "2022-07-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1800347/000095017022012600/0000950170-22-012600.txt",
+    "exhibit": "EX-99.1",
+    "filename": "etwo-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1800347/000095017022012600/etwo-ex99_1.htm",
+    "sha256": "6a4f78f2248a990b582c8a287281e535b553651d2191e7422d4f48c531335a35"
+  },
+  "amendment": {
+    "adsh": "0000950170-22-012642",
+    "filed": "2022-07-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1800347/000095017022012642/0000950170-22-012642.txt",
+    "exhibit": "EX-99.1",
+    "filename": "etwo-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1800347/000095017022012642/etwo-ex99_1.htm",
+    "sha256": "19baecfd5eaf5ff82ba2c969c28a70cd01d220bcd0012ea5518360f804ae4a4a",
+    "main_filename": "etwo-20220711.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-22-012609",
+    "form": "10-Q",
+    "period": "2022-05-31",
+    "filed": "2022-07-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1800347/000095017022012609/0000950170-22-012609.txt",
+    "filename": "etwo-20220531.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1800347/000095017022012609/etwo-20220531.htm",
+    "sha256": "c360ab7ab825dcde81d53d0b7447f7b1a1f6d45b24e72deb30fca9aa47041bb8",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

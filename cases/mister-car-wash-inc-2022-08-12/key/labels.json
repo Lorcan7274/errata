@@ -1,0 +1,57 @@
+{
+  "entries": [
+    {
+      "start": 2315,
+      "end": 2319,
+      "old": "9.5%",
+      "new": "13.1%",
+      "context": "Adjusted net income(1) decreased 9.5% to $37.2 million in the second quarter of 2022 from $41.4 million in the second quarter of 2021.",
+      "checkable": false
+    },
+    {
+      "start": 2372,
+      "end": 2377,
+      "old": "$41.4",
+      "new": "$32.9",
+      "context": "Adjusted net income(1) decreased 9.5% to $37.2 million in the second quarter of 2022 from $41.4 million in the second quarter of 2021.",
+      "checkable": false
+    },
+    {
+      "start": 2474,
+      "end": 2479,
+      "old": "$0.14",
+      "new": null,
+      "context": "Adjusted net income per share(1) decreased to $0.11 from $0.14 for the same respective periods.",
+      "checkable": false
+    },
+    {
+      "start": 28994,
+      "end": 28999,
+      "old": "(360)",
+      "new": "$(8,551)",
+      "context": "| Income tax impact of stock award exercises | (2,254) | (360) | (5,958) | (8,911) |",
+      "checkable": false
+    },
+    {
+      "start": 29149,
+      "end": 29156,
+      "old": "$41,070",
+      "new": "$32,879",
+      "context": "| Adjusted Net Income | $37,174 | $41,070 | $74,935 | $59,276 |",
+      "checkable": false
+    },
+    {
+      "start": 29229,
+      "end": 29234,
+      "old": "$0.14",
+      "new": "$0.11",
+      "context": "| Diluted Adjusted Net Income per Share | $0.11 | $0.14 | $0.23 | $0.21 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 465,
+  "share_changed": 0.0129,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

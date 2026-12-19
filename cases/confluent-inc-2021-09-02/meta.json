@@ -1,0 +1,40 @@
+{
+  "case_id": "confluent-inc-2021-09-02",
+  "company": "Confluent, Inc.",
+  "tickers": [],
+  "cik": 1699838,
+  "report_date": "2021-08-05",
+  "original": {
+    "adsh": "0000950170-21-000947",
+    "filed": "2021-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1699838/000095017021000947/0000950170-21-000947.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cflt-20210805ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1699838/000095017021000947/cflt-20210805ex99_1.htm",
+    "sha256": "ef359435b0593e630bd7e91bd51c340806335d7f925a65114ead5b0a41a206fd"
+  },
+  "amendment": {
+    "adsh": "0000950170-21-001629",
+    "filed": "2021-09-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1699838/000095017021001629/0000950170-21-001629.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cflt-20210805ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1699838/000095017021001629/cflt-20210805ex99_1.htm",
+    "sha256": "ab43e904a3b5fb5c8074a55205cb3df1fe5bf8dd92cc8fc1b7f75d4519a6fb0d",
+    "main_filename": "cflt-20210805.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-21-000956",
+    "form": "10-Q",
+    "period": "2021-06-30",
+    "filed": "2021-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1699838/000095017021000956/0000950170-21-000956.txt",
+    "filename": "cflt-20210630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1699838/000095017021000956/cflt-20210630.htm",
+    "sha256": "317dfa6e540df80f403b2715936f2d716f56dd24924ce3e11bcfe6093946673a",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "meridianlink-inc-2021-09-08",
+  "company": "MeridianLink, Inc.",
+  "tickers": [],
+  "cik": 1834494,
+  "report_date": "2021-09-07",
+  "original": {
+    "adsh": "0001834494-21-000004",
+    "filed": "2021-09-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1834494/000183449421000004/0001834494-21-000004.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-q22021earningsr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1834494/000183449421000004/exhibit991-q22021earningsr.htm",
+    "sha256": "a2ec69ed5ddebec2cbef6fbec352e55fddb1bc4cc6d9247513bd59e101fa93c5"
+  },
+  "amendment": {
+    "adsh": "0001834494-21-000009",
+    "filed": "2021-09-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1834494/000183449421000009/0001834494-21-000009.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-correctedq22021.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1834494/000183449421000009/exhibit991-correctedq22021.htm",
+    "sha256": "270080d4503ade168ce76904faf8fd8f4f7ddf46985ce75b9c81d175afb1a085",
+    "main_filename": "mlnk-20210907.htm"
+  },
+  "evidence": {
+    "adsh": "0001193125-21-266680",
+    "form": "10-Q",
+    "period": "2021-06-30",
+    "filed": "2021-09-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1834494/000119312521266680/0001193125-21-266680.txt",
+    "filename": "d118616d10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1834494/000119312521266680/d118616d10q.htm",
+    "sha256": "1d8fcec61be80a18ff86d65b9007ff0fe0e490cc3c6d21c461f4f4f07eec9fce",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

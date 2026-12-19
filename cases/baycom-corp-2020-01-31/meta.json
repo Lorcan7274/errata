@@ -1,0 +1,42 @@
+{
+  "case_id": "baycom-corp-2020-01-31",
+  "company": "BayCom Corp",
+  "tickers": [
+    "BCML"
+  ],
+  "cik": 1730984,
+  "report_date": "2020-01-28",
+  "original": {
+    "adsh": "0001104659-20-007703",
+    "filed": "2020-01-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730984/000110465920007703/0001104659-20-007703.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm205779d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1730984/000110465920007703/tm205779d1_ex99-1.htm",
+    "sha256": "da1a5974ec54b9353766925c7e83af68033344698eb9fc2aa2737dbfded3887f"
+  },
+  "amendment": {
+    "adsh": "0001104659-20-008872",
+    "filed": "2020-01-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730984/000110465920008872/0001104659-20-008872.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm206199d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1730984/000110465920008872/tm206199d1_ex99-1.htm",
+    "sha256": "ed8f004326b8dcbc7e3f244ed5250a93576f57b739110bf27566d9efaf243c3f",
+    "main_filename": "tm206199d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001104659-20-033745",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-03-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730984/000110465920033745/0001104659-20-033745.txt",
+    "filename": "tm205355-1_10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1730984/000110465920033745/tm205355-1_10k.htm",
+    "sha256": "b1778b754c120e7733abe8934b9889b0f47a7dfbba3be047f1a78219cfe65434",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

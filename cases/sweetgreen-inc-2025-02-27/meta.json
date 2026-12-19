@@ -1,0 +1,42 @@
+{
+  "case_id": "sweetgreen-inc-2025-02-27",
+  "company": "Sweetgreen, Inc.",
+  "tickers": [
+    "SG"
+  ],
+  "cik": 1477815,
+  "report_date": "2025-02-26",
+  "original": {
+    "adsh": "0001628280-25-008132",
+    "filed": "2025-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828025008132/0001628280-25-008132.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q424sweetgreenearningsrele.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828025008132/q424sweetgreenearningsrele.htm",
+    "sha256": "2741ba0efae38eae4f960fc9be0215d1bf56fa2132227acedfd710b171b7f427"
+  },
+  "amendment": {
+    "adsh": "0001628280-25-008361",
+    "filed": "2025-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828025008361/0001628280-25-008361.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q424sweetgreenearningsrele.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828025008361/q424sweetgreenearningsrele.htm",
+    "sha256": "f75a3401093919b0170c3ba6ecfedd3628e310d3c732ac254133e1a78b0ef0d5",
+    "main_filename": "sg-20250226.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-25-008367",
+    "form": "10-K",
+    "period": "2024-12-29",
+    "filed": "2025-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828025008367/0001628280-25-008367.txt",
+    "filename": "sg-20241229.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1477815/000162828025008367/sg-20241229.htm",
+    "sha256": "9053b836f80e6983a379e8eabf8ed72ff655f0b997300a14db27909c750c2af1",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

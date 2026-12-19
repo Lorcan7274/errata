@@ -1,0 +1,42 @@
+{
+  "case_id": "fortinet-inc-2024-08-07",
+  "company": "Fortinet, Inc.",
+  "tickers": [
+    "FTNT"
+  ],
+  "cik": 1262039,
+  "report_date": "2024-08-06",
+  "original": {
+    "adsh": "0001262039-24-000032",
+    "filed": "2024-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203924000032/0001262039-24-000032.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ftntq2-2024ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203924000032/ftntq2-2024ex991.htm",
+    "sha256": "d02fae1f9f6bfd2e4a4c4c75cbed22a2284e2688e1419e0314b2095827fea14c"
+  },
+  "amendment": {
+    "adsh": "0001262039-24-000034",
+    "filed": "2024-08-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203924000034/0001262039-24-000034.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ftntq2-2024ex991corrected.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203924000034/ftntq2-2024ex991corrected.htm",
+    "sha256": "013b063602b61269e21127fa8811f22dbd6bc651c38a982c09c3f0109cc971ad",
+    "main_filename": "ftnt-20240806.htm"
+  },
+  "evidence": {
+    "adsh": "0001262039-24-000037",
+    "form": "10-Q",
+    "period": "2024-06-30",
+    "filed": "2024-08-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203924000037/0001262039-24-000037.txt",
+    "filename": "ftnt-20240630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1262039/000126203924000037/ftnt-20240630.htm",
+    "sha256": "b51b79977cd008172f7130cd9202deb3c08a3596d40f460a1611478fcba2f72f",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

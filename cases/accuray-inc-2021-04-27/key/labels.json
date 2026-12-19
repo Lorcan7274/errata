@@ -1,0 +1,137 @@
+{
+  "entries": [
+    {
+      "start": 649,
+      "end": 655,
+      "old": "$610.8",
+      "new": null,
+      "context": "| \u2022 | Gross orders of $87.4 million, ending backlog of $610.8 million, an increase of 7 percent from March 31, 2020 |",
+      "checkable": false
+    },
+    {
+      "start": 680,
+      "end": 681,
+      "old": "7",
+      "new": "16",
+      "context": "| \u2022 | Gross orders of $87.4 million, ending backlog of $610.8 million, an increase of 7 percent from March 31, 2020 |",
+      "checkable": true
+    },
+    {
+      "start": 842,
+      "end": 846,
+      "old": "$8.0",
+      "new": "$8.7",
+      "context": "| \u2022 | GAAP operating income of $4.4 million and GAAP net loss of $0.4 million compared to GAAP operating income of $8.0 million and GAAP net income of $2.6 million in the prior year third quarter |",
+      "checkable": true
+    },
+    {
+      "start": 878,
+      "end": 882,
+      "old": "$2.6",
+      "new": null,
+      "context": "| \u2022 | GAAP operating income of $4.4 million and GAAP net loss of $0.4 million compared to GAAP operating income of $8.0 million and GAAP net income of $2.6 million in the prior year third quarter |",
+      "checkable": false
+    },
+    {
+      "start": 955,
+      "end": 958,
+      "old": "510",
+      "new": null,
+      "context": "| \u2022 | Received 510(k) FDA clearance for ClearRT\u2122 Helical kVCT Imaging for the Radixact\u00ae System |",
+      "checkable": false
+    },
+    {
+      "start": 1430,
+      "end": 1433,
+      "old": "510",
+      "new": null,
+      "context": "\u201cOur second quarter performance continues to reflect the positive momentum our business is making despite the headwinds created by the COVID-19 environment, said Josh Levine, President and CEO of Accuray. \u201cHighlights from our second quarter performance include the beginning of system revenue conversion related to the Type A radiotherapy licenses in China as well as receiving 510(k) FDA clearance of our ClearRT Helical kVCT Imaging platform for the Radixact System.",
+      "checkable": false
+    },
+    {
+      "start": 3423,
+      "end": 3427,
+      "old": "$8.8",
+      "new": "$8.7",
+      "context": "Adjusted EBITDA for the third fiscal quarter 2021 was $8.8 million compared to $11.3 million in the same prior fiscal year period.",
+      "checkable": true
+    },
+    {
+      "start": 5556,
+      "end": 5561,
+      "old": "$22.9",
+      "new": "$31.3",
+      "context": "Adjusted EBITDA for the nine months ended March 31, 2021 was $22.9 million, compared to $17.4 million in the prior fiscal year period, which excludes the non-cash, special gain related to the Company\u2019s capital contribution to the China joint venture recorded in the prior fiscal year second quarter.",
+      "checkable": false
+    },
+    {
+      "start": 17204,
+      "end": 17209,
+      "old": "1,663",
+      "new": "1,577",
+      "context": "| Depreciation and amortization | 1,663 | 1,869 | 3,313 | 5,566 |",
+      "checkable": false
+    },
+    {
+      "start": 17220,
+      "end": 17225,
+      "old": "3,313",
+      "new": "4,890",
+      "context": "| Depreciation and amortization | 1,663 | 1,869 | 3,313 | 5,566 |",
+      "checkable": false
+    },
+    {
+      "start": 17265,
+      "end": 17270,
+      "old": "2,364",
+      "new": "2,489",
+      "context": "| Stock-based compensation | 2,364 | 2,016 | 4,608 | 5,865 |",
+      "checkable": true
+    },
+    {
+      "start": 17281,
+      "end": 17286,
+      "old": "4,608",
+      "new": "7,097",
+      "context": "| Stock-based compensation | 2,364 | 2,016 | 4,608 | 5,865 |",
+      "checkable": true
+    },
+    {
+      "start": 17323,
+      "end": 17328,
+      "old": "4,430",
+      "new": "4,320",
+      "context": "| Interest expense, net | 4,430 | 4,513 | 8,823 | 13,396 |",
+      "checkable": false
+    },
+    {
+      "start": 17339,
+      "end": 17344,
+      "old": "8,823",
+      "new": "13,143",
+      "context": "| Interest expense, net | 4,430 | 4,513 | 8,823 | 13,396 |",
+      "checkable": false
+    },
+    {
+      "start": 17532,
+      "end": 17538,
+      "old": "$8,788",
+      "new": "$8,717",
+      "context": "| Adjusted EBITDA | $8,788 | $11,308 | $22,877 | $17,442 |",
+      "checkable": false
+    },
+    {
+      "start": 17551,
+      "end": 17558,
+      "old": "$22,877",
+      "new": "$31,263",
+      "context": "| Adjusted EBITDA | $8,788 | $11,308 | $22,877 | $17,442 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 261,
+  "share_changed": 0.0613,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

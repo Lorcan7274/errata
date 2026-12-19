@@ -1,0 +1,1010 @@
+{
+  "entries": [
+    {
+      "start": 1065,
+      "end": 1071,
+      "old": "$275.1",
+      "new": "$263.2",
+      "context": "\u2022Net service revenue of $275.1 million, declined 0.4% from Q4\u201921",
+      "checkable": false
+    },
+    {
+      "start": 1090,
+      "end": 1094,
+      "old": "0.4%",
+      "new": "4.7%",
+      "context": "\u2022Net service revenue of $275.1 million, declined 0.4% from Q4\u201921",
+      "checkable": true
+    },
+    {
+      "start": 1122,
+      "end": 1126,
+      "old": "$8.2",
+      "new": "$(94.7)",
+      "context": "\u2022Net income of $8.2 million, declined 72.5% from Q4\u201921",
+      "checkable": true
+    },
+    {
+      "start": 1145,
+      "end": 1150,
+      "old": "72.5%",
+      "new": "417.8%",
+      "context": "\u2022Net income of $8.2 million, declined 72.5% from Q4\u201921",
+      "checkable": false
+    },
+    {
+      "start": 1183,
+      "end": 1188,
+      "old": "$40.3",
+      "new": "$30.3",
+      "context": "\u2022Adjusted EBITDA of $40.3 million, down 17.8% from Q4\u201921",
+      "checkable": false
+    },
+    {
+      "start": 1203,
+      "end": 1208,
+      "old": "17.8%",
+      "new": "38.2%",
+      "context": "\u2022Adjusted EBITDA of $40.3 million, down 17.8% from Q4\u201921",
+      "checkable": false
+    },
+    {
+      "start": 1252,
+      "end": 1257,
+      "old": "$0.15",
+      "new": "$(1.91)",
+      "context": "\u2022Earnings per diluted share of $0.15",
+      "checkable": false
+    },
+    {
+      "start": 1299,
+      "end": 1304,
+      "old": "$0.32",
+      "new": "$0.17",
+      "context": "\u2022Adjusted earnings per diluted share of $0.32",
+      "checkable": false
+    },
+    {
+      "start": 2151,
+      "end": 2157,
+      "old": "$220.5",
+      "new": "$215.8",
+      "context": "| Home health net service revenue |  | $220.5 |  |  | $224.0 |  | (1.6)% |",
+      "checkable": false
+    },
+    {
+      "start": 2178,
+      "end": 2184,
+      "old": "(1.6)%",
+      "new": "(3.7)%",
+      "context": "| Home health net service revenue |  | $220.5 |  |  | $224.0 |  | (1.6)% |",
+      "checkable": true
+    },
+    {
+      "start": 2219,
+      "end": 2223,
+      "old": "54.6",
+      "new": "47.4",
+      "context": "| Hospice net service revenue | 54.6 |  |  | 52.1 |  |  | 4.8% |",
+      "checkable": false
+    },
+    {
+      "start": 2245,
+      "end": 2249,
+      "old": "4.8%",
+      "new": "(9.0)%",
+      "context": "| Hospice net service revenue | 54.6 |  |  | 52.1 |  |  | 4.8% |",
+      "checkable": true
+    },
+    {
+      "start": 2285,
+      "end": 2291,
+      "old": "$275.1",
+      "new": "$263.2",
+      "context": "| Total net service revenue |  | $275.1 |  |  | $276.1 |  | (0.4)% |",
+      "checkable": false
+    },
+    {
+      "start": 2312,
+      "end": 2318,
+      "old": "(0.4)%",
+      "new": "(4.7)%",
+      "context": "| Total net service revenue |  | $275.1 |  |  | $276.1 |  | (0.4)% |",
+      "checkable": true
+    },
+    {
+      "start": 2392,
+      "end": 2397,
+      "old": "48.5%",
+      "new": "50.6%",
+      "context": "| Cost of services | 48.5% |  | $(133.3) | 46.5% |  | $(128.5) | 3.7% |",
+      "checkable": true
+    },
+    {
+      "start": 2460,
+      "end": 2465,
+      "old": "51.5%",
+      "new": "49.4%",
+      "context": "| Gross margin | 51.5% |  | 141.8 | 53.5% |  | 147.6 | (3.9)% |",
+      "checkable": false
+    },
+    {
+      "start": 2471,
+      "end": 2476,
+      "old": "141.8",
+      "new": "$129.9",
+      "context": "| Gross margin | 51.5% |  | 141.8 | 53.5% |  | 147.6 | (3.9)% |",
+      "checkable": false
+    },
+    {
+      "start": 2498,
+      "end": 2504,
+      "old": "(3.9)%",
+      "new": null,
+      "context": "| Gross margin | 51.5% |  | 141.8 | 53.5% |  | 147.6 | (3.9)% |",
+      "checkable": false
+    },
+    {
+      "start": 2545,
+      "end": 2550,
+      "old": "37.0%",
+      "new": "38.0%",
+      "context": "| Administrative & general expenses | 37.0% |  | (101.9) | 35.6% |  | (98.2) | 3.8% |",
+      "checkable": true
+    },
+    {
+      "start": 2556,
+      "end": 2563,
+      "old": "(101.9)",
+      "new": "(100.0)",
+      "context": "| Administrative & general expenses | 37.0% |  | (101.9) | 35.6% |  | (98.2) | 3.8% |",
+      "checkable": true
+    },
+    {
+      "start": 2586,
+      "end": 2590,
+      "old": "3.8%",
+      "new": "1.8%",
+      "context": "| Administrative & general expenses | 37.0% |  | (101.9) | 35.6% |  | (98.2) | 3.8% |",
+      "checkable": true
+    },
+    {
+      "start": 2616,
+      "end": 2621,
+      "old": "85.5%",
+      "new": "130.1%",
+      "context": "| Operating expenses | 85.5% |  | $(235.2) | 82.1% |  | $(226.7) | 3.7% |",
+      "checkable": false
+    },
+    {
+      "start": 2627,
+      "end": 2635,
+      "old": "$(235.2)",
+      "new": "$(342.3)",
+      "context": "| Operating expenses | 85.5% |  | $(235.2) | 82.1% |  | $(226.7) | 3.7% |",
+      "checkable": false
+    },
+    {
+      "start": 2660,
+      "end": 2664,
+      "old": "3.7%",
+      "new": "51.0%",
+      "context": "| Operating expenses | 85.5% |  | $(235.2) | 82.1% |  | $(226.7) | 3.7% |",
+      "checkable": true
+    },
+    {
+      "start": 2764,
+      "end": 2769,
+      "old": "$40.3",
+      "new": "$30.3",
+      "context": "| Adjusted EBITDA |  | $40.3 |  |  | $49.0 |  | (17.8)% |",
+      "checkable": false
+    },
+    {
+      "start": 2789,
+      "end": 2796,
+      "old": "(17.8)%",
+      "new": "(38.2)%",
+      "context": "| Adjusted EBITDA |  | $40.3 |  |  | $49.0 |  | (17.8)% |",
+      "checkable": false
+    },
+    {
+      "start": 2832,
+      "end": 2837,
+      "old": "14.6%",
+      "new": "11.5%",
+      "context": "| Adjusted EBITDA margin |  |  | 14.6% |  |  | 17.7% |  |",
+      "checkable": false
+    },
+    {
+      "start": 2877,
+      "end": 2882,
+      "old": "$0.32",
+      "new": "$0.17",
+      "context": "| Adjusted EPS |  | $0.32 |  |  | $0.59 |  | (45.8)% |",
+      "checkable": false
+    },
+    {
+      "start": 2902,
+      "end": 2909,
+      "old": "(45.8)%",
+      "new": "(71.2)%",
+      "context": "| Adjusted EPS |  | $0.32 |  |  | $0.59 |  | (45.8)% |",
+      "checkable": false
+    },
+    {
+      "start": 3070,
+      "end": 3073,
+      "old": "$11",
+      "new": null,
+      "context": "The continued shift to more non-episodic patients in home health and the resumption of sequestration combined to decrease consolidated revenue approximately $11 million.",
+      "checkable": false
+    },
+    {
+      "start": 3958,
+      "end": 3964,
+      "old": "$220.5",
+      "new": "$215.8",
+      "context": "| Net service revenue |  | $220.5 |  | $224.0 | (1.6)% |",
+      "checkable": false
+    },
+    {
+      "start": 3979,
+      "end": 3985,
+      "old": "(1.6)%",
+      "new": "(3.7)%",
+      "context": "| Net service revenue |  | $220.5 |  | $224.0 | (1.6)% |",
+      "checkable": true
+    },
+    {
+      "start": 4055,
+      "end": 4060,
+      "old": "50.6%",
+      "new": "49.5%",
+      "context": "| Gross margin | 50.6% |  | 52.5% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 4103,
+      "end": 4108,
+      "old": "$51.9",
+      "new": "$47.2",
+      "context": "| Adjusted EBITDA |  | $51.9 |  | $59.6 | (12.9)% |",
+      "checkable": true
+    },
+    {
+      "start": 4122,
+      "end": 4129,
+      "old": "(12.9)%",
+      "new": "(20.8)%",
+      "context": "| Adjusted EBITDA |  | $51.9 |  | $59.6 | (12.9)% |",
+      "checkable": true
+    },
+    {
+      "start": 4157,
+      "end": 4162,
+      "old": "23.5%",
+      "new": "21.9%",
+      "context": "| % Adj. EBITDA margin | 23.5% |  | 26.6% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 4897,
+      "end": 4903,
+      "old": "$3,007",
+      "new": "$2,958",
+      "context": "| Revenue per episode |  | $3,007 |  | $3,010 | (0.1)% |",
+      "checkable": false
+    },
+    {
+      "start": 4918,
+      "end": 4924,
+      "old": "(0.1)%",
+      "new": "(1.7)%",
+      "context": "| Revenue per episode |  | $3,007 |  | $3,010 | (0.1)% |",
+      "checkable": true
+    },
+    {
+      "start": 6020,
+      "end": 6025,
+      "old": "$54.6",
+      "new": "$47.4",
+      "context": "| Net service revenue |  | $54.6 |  | $52.1 | 4.8% |",
+      "checkable": false
+    },
+    {
+      "start": 6039,
+      "end": 6043,
+      "old": "4.8%",
+      "new": "(9.0)%",
+      "context": "| Net service revenue |  | $54.6 |  | $52.1 | 4.8% |",
+      "checkable": true
+    },
+    {
+      "start": 6112,
+      "end": 6117,
+      "old": "55.5%",
+      "new": "48.7%",
+      "context": "| Gross margin | 55.5% |  | 57.6% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 6160,
+      "end": 6165,
+      "old": "$12.8",
+      "new": "$5.6",
+      "context": "| Adjusted EBITDA |  | $12.8 |  | $15.2 | (15.8)% |",
+      "checkable": true
+    },
+    {
+      "start": 6179,
+      "end": 6186,
+      "old": "(15.8)%",
+      "new": "(63.2)%",
+      "context": "| Adjusted EBITDA |  | $12.8 |  | $15.2 | (15.8)% |",
+      "checkable": true
+    },
+    {
+      "start": 6214,
+      "end": 6219,
+      "old": "23.4%",
+      "new": "11.8%",
+      "context": "| % Adj. EBITDA margin | 23.4% |  | 29.2% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 6602,
+      "end": 6606,
+      "old": "$165",
+      "new": "$144",
+      "context": "| Revenue per day |  | $165 |  | $156 | 5.8% |",
+      "checkable": false
+    },
+    {
+      "start": 6619,
+      "end": 6623,
+      "old": "5.8%",
+      "new": "(7.7)%",
+      "context": "| Revenue per day |  | $165 |  | $156 | 5.8% |",
+      "checkable": true
+    },
+    {
+      "start": 6696,
+      "end": 6700,
+      "old": "5.8%",
+      "new": "7.7%",
+      "context": "Revenue per day increased 5.8% year over year primarily due to an increase in Medicare reimbursement rates and improved collections experience related to Medicaid in hospice partially offset by the resumption of sequestration.",
+      "checkable": true
+    },
+    {
+      "start": 11495,
+      "end": 11501,
+      "old": "$275.1",
+      "new": "$263.2",
+      "context": "| Net service revenue | $275.1 | $276.1 | $1,083.1 | $1,106.6 |",
+      "checkable": false
+    },
+    {
+      "start": 11513,
+      "end": 11521,
+      "old": "$1,083.1",
+      "new": "$1,071.1",
+      "context": "| Net service revenue | $275.1 | $276.1 | $1,083.1 | $1,106.6 |",
+      "checkable": true
+    },
+    {
+      "start": 11646,
+      "end": 11651,
+      "old": "141.8",
+      "new": "129.9",
+      "context": "| Gross margin | 141.8 | 147.6 | 557.5 | 592.7 |",
+      "checkable": false
+    },
+    {
+      "start": 11662,
+      "end": 11667,
+      "old": "557.5",
+      "new": "545.5",
+      "context": "| Gross margin | 141.8 | 147.6 | 557.5 | 592.7 |",
+      "checkable": true
+    },
+    {
+      "start": 11718,
+      "end": 11723,
+      "old": "106.5",
+      "new": "104.6",
+      "context": "| General and administrative expenses | 106.5 | 103.1 | 416.9 | 412.9 |",
+      "checkable": false
+    },
+    {
+      "start": 11734,
+      "end": 11739,
+      "old": "416.9",
+      "new": "414.9",
+      "context": "| General and administrative expenses | 106.5 | 103.1 | 416.9 | 412.9 |",
+      "checkable": true
+    },
+    {
+      "start": 11831,
+      "end": 11835,
+      "old": "27.0",
+      "new": "(92.0)",
+      "context": "| Operating income | 27.0 | 35.5 | 107.6 | 142.9 |",
+      "checkable": false
+    },
+    {
+      "start": 11845,
+      "end": 11850,
+      "old": "107.6",
+      "new": "(11.4)",
+      "context": "| Operating income | 27.0 | 35.5 | 107.6 | 142.9 |",
+      "checkable": true
+    },
+    {
+      "start": 12139,
+      "end": 12143,
+      "old": "19.2",
+      "new": "(99.8)",
+      "context": "| Income before income taxes and noncontrolling interests | 19.2 | 38.7 | 93.5 | 148.0 |",
+      "checkable": false
+    },
+    {
+      "start": 12153,
+      "end": 12157,
+      "old": "93.5",
+      "new": "(25.5)",
+      "context": "| Income before income taxes and noncontrolling interests | 19.2 | 38.7 | 93.5 | 148.0 |",
+      "checkable": true
+    },
+    {
+      "start": 12191,
+      "end": 12195,
+      "old": "11.0",
+      "new": "(5.1)",
+      "context": "| Income tax expense | 11.0 | 8.9 | 28.9 | 35.1 |",
+      "checkable": true
+    },
+    {
+      "start": 12204,
+      "end": 12208,
+      "old": "28.9",
+      "new": "12.8",
+      "context": "| Income tax expense | 11.0 | 8.9 | 28.9 | 35.1 |",
+      "checkable": true
+    },
+    {
+      "start": 12233,
+      "end": 12236,
+      "old": "8.2",
+      "new": "(94.7)",
+      "context": "| Net income | 8.2 | 29.8 | 64.6 | 112.9 |",
+      "checkable": true
+    },
+    {
+      "start": 12246,
+      "end": 12250,
+      "old": "64.6",
+      "new": "(38.3)",
+      "context": "| Net income | 8.2 | 29.8 | 64.6 | 112.9 |",
+      "checkable": true
+    },
+    {
+      "start": 12392,
+      "end": 12396,
+      "old": "$7.7",
+      "new": "$(95.2)",
+      "context": "| Net income attributable to Enhabit, Inc. | $7.7 | $29.3 | $62.5 | $111.1 |",
+      "checkable": false
+    },
+    {
+      "start": 12407,
+      "end": 12412,
+      "old": "$62.5",
+      "new": "$(40.4)",
+      "context": "| Net income attributable to Enhabit, Inc. | $7.7 | $29.3 | $62.5 | $111.1 |",
+      "checkable": true
+    },
+    {
+      "start": 12494,
+      "end": 12498,
+      "old": "49.6",
+      "new": "49.7",
+      "context": "| Basic | 49.6 | 49.6 | 49.6 | 49.6 |",
+      "checkable": true
+    },
+    {
+      "start": 12508,
+      "end": 12512,
+      "old": "49.6",
+      "new": "49.7",
+      "context": "| Basic | 49.6 | 49.6 | 49.6 | 49.6 |",
+      "checkable": true
+    },
+    {
+      "start": 12684,
+      "end": 12689,
+      "old": "$0.15",
+      "new": "$(1.92)",
+      "context": "| Basic earnings per share attributable to Enhabit, Inc. common stockholders | $0.15 | $0.59 | $1.26 | $2.24 |",
+      "checkable": false
+    },
+    {
+      "start": 12700,
+      "end": 12705,
+      "old": "$1.26",
+      "new": "$(0.81)",
+      "context": "| Basic earnings per share attributable to Enhabit, Inc. common stockholders | $0.15 | $0.59 | $1.26 | $2.24 |",
+      "checkable": true
+    },
+    {
+      "start": 12797,
+      "end": 12802,
+      "old": "$0.15",
+      "new": "$(1.91)",
+      "context": "| Diluted earnings per share attributable to Enhabit, Inc. common stockholders | $0.15 | $0.59 | $1.26 | $2.24 |",
+      "checkable": false
+    },
+    {
+      "start": 12813,
+      "end": 12818,
+      "old": "$1.26",
+      "new": "$(0.81)",
+      "context": "| Diluted earnings per share attributable to Enhabit, Inc. common stockholders | $0.15 | $0.59 | $1.26 | $2.24 |",
+      "checkable": true
+    },
+    {
+      "start": 13155,
+      "end": 13160,
+      "old": "161.6",
+      "new": "149.6",
+      "context": "| Accounts receivable | 161.6 | 164.5 |",
+      "checkable": true
+    },
+    {
+      "start": 13197,
+      "end": 13200,
+      "old": "9.2",
+      "new": "11.4",
+      "context": "| Income tax receivable | 9.2 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 13291,
+      "end": 13296,
+      "old": "221.6",
+      "new": "211.8",
+      "context": "| Total current assets | 221.6 | 178.8 |",
+      "checkable": true
+    },
+    {
+      "start": 13420,
+      "end": 13427,
+      "old": "1,253.8",
+      "new": "1,144.8",
+      "context": "| Goodwill | 1,253.8 | 1,189.0 |",
+      "checkable": true
+    },
+    {
+      "start": 13540,
+      "end": 13548,
+      "old": "$1,645.6",
+      "new": "$1,526.8",
+      "context": "| Total assets | $1,645.6 | $1,720.0 |",
+      "checkable": true
+    },
+    {
+      "start": 13800,
+      "end": 13804,
+      "old": "37.4",
+      "new": "35.5",
+      "context": "| Accrued payroll | 37.4 | 66.4 |",
+      "checkable": true
+    },
+    {
+      "start": 14029,
+      "end": 14034,
+      "old": "134.8",
+      "new": "132.9",
+      "context": "| Total current liabilities | 134.8 | 136.5 |",
+      "checkable": true
+    },
+    {
+      "start": 14194,
+      "end": 14198,
+      "old": "42.5",
+      "new": "28.6",
+      "context": "| Deferred income tax liabilities | 42.5 | 63.2 |",
+      "checkable": true
+    },
+    {
+      "start": 14255,
+      "end": 14260,
+      "old": "767.3",
+      "new": "751.5",
+      "context": "|  | 767.3 | 236.7 |",
+      "checkable": true
+    },
+    {
+      "start": 14351,
+      "end": 14354,
+      "old": "5.3",
+      "new": "5.2",
+      "context": "| Redeemable noncontrolling interests | 5.3 | 5.0 |",
+      "checkable": true
+    },
+    {
+      "start": 14435,
+      "end": 14440,
+      "old": "844.6",
+      "new": "741.7",
+      "context": "| Enhabit, Inc. stockholders\u2019 equity: | 844.6 | 1,470.0 |",
+      "checkable": true
+    },
+    {
+      "start": 14526,
+      "end": 14531,
+      "old": "873.0",
+      "new": "770.1",
+      "context": "| Total stockholders\u2019 equity | 873.0 | 1,478.3 |",
+      "checkable": true
+    },
+    {
+      "start": 14591,
+      "end": 14599,
+      "old": "$1,645.6",
+      "new": "$1,526.8",
+      "context": "| Total liabilities and stockholders\u2019 equity | $1,645.6 | $1,720.0 |",
+      "checkable": true
+    },
+    {
+      "start": 14870,
+      "end": 14875,
+      "old": "$64.6",
+      "new": "$(38.3)",
+      "context": "| Net income | $64.6 | $112.9 |",
+      "checkable": true
+    },
+    {
+      "start": 15052,
+      "end": 15056,
+      "old": "33.6",
+      "new": "0.6",
+      "context": "| Depreciation and amortization and amortization of debt related costs | 33.6 | 36.9 |",
+      "checkable": true
+    },
+    {
+      "start": 15059,
+      "end": 15063,
+      "old": "36.9",
+      "new": null,
+      "context": "| Depreciation and amortization and amortization of debt related costs | 33.6 | 36.9 |",
+      "checkable": false
+    },
+    {
+      "start": 15259,
+      "end": 15262,
+      "old": "9.7",
+      "new": "(4.3)",
+      "context": "| Deferred tax expense | 9.7 | 8.6 |",
+      "checkable": true
+    },
+    {
+      "start": 15390,
+      "end": 15393,
+      "old": "9.5",
+      "new": "21.6",
+      "context": "| Accounts receivable | 9.5 | (24.8) |",
+      "checkable": true
+    },
+    {
+      "start": 15443,
+      "end": 15449,
+      "old": "(25.3)",
+      "new": "(27.5)",
+      "context": "| Prepaid expenses and other assets | (25.3) | (0.1) |",
+      "checkable": true
+    },
+    {
+      "start": 15515,
+      "end": 15521,
+      "old": "(29.0)",
+      "new": "(31.0)",
+      "context": "| Accrued payroll | (29.0) | (7.7) |",
+      "checkable": true
+    },
+    {
+      "start": 16937,
+      "end": 16942,
+      "old": "$0.15",
+      "new": "$(1.91)",
+      "context": "| Earnings per share, as reported | $0.15 | $0.59 | $1.26 | $2.24 |",
+      "checkable": false
+    },
+    {
+      "start": 16953,
+      "end": 16958,
+      "old": "$1.26",
+      "new": "$(0.81)",
+      "context": "| Earnings per share, as reported | $0.15 | $0.59 | $1.26 | $2.24 |",
+      "checkable": true
+    },
+    {
+      "start": 17170,
+      "end": 17175,
+      "old": "$0.32",
+      "new": "$0.17",
+      "context": "| Adjusted earnings per share* | $0.32 | $0.59 | $1.52 | $2.36 |",
+      "checkable": false
+    },
+    {
+      "start": 17186,
+      "end": 17191,
+      "old": "$1.52",
+      "new": "$1.36",
+      "context": "| Adjusted earnings per share* | $0.32 | $0.59 | $1.52 | $2.36 |",
+      "checkable": false
+    },
+    {
+      "start": 17606,
+      "end": 17611,
+      "old": "$40.3",
+      "new": "$30.3",
+      "context": "| Adjusted EBITDA* | $40.3 | $\u2014 | $\u2014 | $40.3 |",
+      "checkable": false
+    },
+    {
+      "start": 17624,
+      "end": 17629,
+      "old": "$40.3",
+      "new": null,
+      "context": "| Adjusted EBITDA* | $40.3 | $\u2014 | $\u2014 | $40.3 |",
+      "checkable": false
+    },
+    {
+      "start": 17913,
+      "end": 17917,
+      "old": "18.7",
+      "new": null,
+      "context": "| Income before income tax expense | 18.7 | 2.5 | \u2014 | 21.2 |",
+      "checkable": false
+    },
+    {
+      "start": 17930,
+      "end": 17934,
+      "old": "21.2",
+      "new": "11.2",
+      "context": "| Income before income tax expense | 18.7 | 2.5 | \u2014 | 21.2 |",
+      "checkable": true
+    },
+    {
+      "start": 17974,
+      "end": 17980,
+      "old": "(11.0)",
+      "new": "5.1",
+      "context": "| Provision for income tax expense | (11.0) | (0.6) | 6.2 | (5.4) |",
+      "checkable": true
+    },
+    {
+      "start": 17997,
+      "end": 18002,
+      "old": "(5.4)",
+      "new": "(3.0)",
+      "context": "| Provision for income tax expense | (11.0) | (0.6) | 6.2 | (5.4) |",
+      "checkable": true
+    },
+    {
+      "start": 18044,
+      "end": 18048,
+      "old": "$7.7",
+      "new": null,
+      "context": "| Net income attributable to Enhabit | $7.7 | $1.9 | $6.2 | $15.8 |",
+      "checkable": false
+    },
+    {
+      "start": 18065,
+      "end": 18070,
+      "old": "$15.8",
+      "new": "$8.2",
+      "context": "| Net income attributable to Enhabit | $7.7 | $1.9 | $6.2 | $15.8 |",
+      "checkable": false
+    },
+    {
+      "start": 18106,
+      "end": 18111,
+      "old": "$0.15",
+      "new": null,
+      "context": "| Diluted earnings per share** | $0.15 | $0.05 | $0.12 | $0.32 |",
+      "checkable": false
+    },
+    {
+      "start": 18130,
+      "end": 18135,
+      "old": "$0.32",
+      "new": "$0.17",
+      "context": "| Diluted earnings per share** | $0.15 | $0.05 | $0.12 | $0.32 |",
+      "checkable": false
+    },
+    {
+      "start": 19879,
+      "end": 19885,
+      "old": "$159.3",
+      "new": "$149.3",
+      "context": "| Adjusted EBITDA* | $159.3 | $\u2014 | $\u2014 | $159.3 |",
+      "checkable": true
+    },
+    {
+      "start": 19898,
+      "end": 19904,
+      "old": "$159.3",
+      "new": null,
+      "context": "| Adjusted EBITDA* | $159.3 | $\u2014 | $\u2014 | $159.3 |",
+      "checkable": false
+    },
+    {
+      "start": 20346,
+      "end": 20350,
+      "old": "91.4",
+      "new": null,
+      "context": "| Income before income tax expense | 91.4 | 9.5 | \u2014 | 100.9 |",
+      "checkable": false
+    },
+    {
+      "start": 20363,
+      "end": 20368,
+      "old": "100.9",
+      "new": "90.9",
+      "context": "| Income before income tax expense | 91.4 | 9.5 | \u2014 | 100.9 |",
+      "checkable": false
+    },
+    {
+      "start": 20408,
+      "end": 20414,
+      "old": "(28.9)",
+      "new": null,
+      "context": "| Provision for income tax expense | (28.9) | (2.4) | 6.2 | (25.1) |",
+      "checkable": false
+    },
+    {
+      "start": 20431,
+      "end": 20437,
+      "old": "(25.1)",
+      "new": "(22.7)",
+      "context": "| Provision for income tax expense | (28.9) | (2.4) | 6.2 | (25.1) |",
+      "checkable": false
+    },
+    {
+      "start": 20479,
+      "end": 20484,
+      "old": "$62.5",
+      "new": null,
+      "context": "| Net income attributable to Enhabit | $62.5 | $7.1 | $6.2 | $75.8 |",
+      "checkable": false
+    },
+    {
+      "start": 20501,
+      "end": 20506,
+      "old": "$75.8",
+      "new": "$68.2",
+      "context": "| Net income attributable to Enhabit | $62.5 | $7.1 | $6.2 | $75.8 |",
+      "checkable": false
+    },
+    {
+      "start": 20542,
+      "end": 20547,
+      "old": "$1.26",
+      "new": null,
+      "context": "| Diluted earnings per share** | $1.26 | $0.14 | $0.12 | $1.52 |",
+      "checkable": false
+    },
+    {
+      "start": 20566,
+      "end": 20571,
+      "old": "$1.52",
+      "new": "$1.36",
+      "context": "| Diluted earnings per share** | $1.26 | $0.14 | $0.12 | $1.52 |",
+      "checkable": false
+    },
+    {
+      "start": 22390,
+      "end": 22394,
+      "old": "$8.2",
+      "new": "$(94.7)",
+      "context": "| Net Income | $8.2 | $29.8 | $64.6 | $112.9 |",
+      "checkable": true
+    },
+    {
+      "start": 22405,
+      "end": 22410,
+      "old": "$64.6",
+      "new": "$(38.3)",
+      "context": "| Net Income | $8.2 | $29.8 | $64.6 | $112.9 |",
+      "checkable": true
+    },
+    {
+      "start": 22445,
+      "end": 22449,
+      "old": "11.0",
+      "new": "(5.1)",
+      "context": "| Income tax expense | 11.0 | 8.9 | 28.9 | 35.1 |",
+      "checkable": true
+    },
+    {
+      "start": 22458,
+      "end": 22462,
+      "old": "28.9",
+      "new": "12.8",
+      "context": "| Income tax expense | 11.0 | 8.9 | 28.9 | 35.1 |",
+      "checkable": true
+    },
+    {
+      "start": 23119,
+      "end": 23124,
+      "old": "$40.3",
+      "new": "$30.3",
+      "context": "| Adjusted EBITDA | $40.3 | $49.0 | $159.3 | $197.2 |",
+      "checkable": false
+    },
+    {
+      "start": 23135,
+      "end": 23141,
+      "old": "$159.3",
+      "new": "$149.3",
+      "context": "| Adjusted EBITDA | $40.3 | $49.0 | $159.3 | $197.2 |",
+      "checkable": true
+    },
+    {
+      "start": 23947,
+      "end": 23952,
+      "old": "(1.2)",
+      "new": "(3.3)",
+      "context": "| Current portion of income tax expense | (1.2) | 1.1 | 19.2 | 26.5 |",
+      "checkable": true
+    },
+    {
+      "start": 23961,
+      "end": 23965,
+      "old": "19.2",
+      "new": "17.1",
+      "context": "| Current portion of income tax expense | (1.2) | 1.1 | 19.2 | 26.5 |",
+      "checkable": true
+    },
+    {
+      "start": 24012,
+      "end": 24016,
+      "old": "27.1",
+      "new": "19.2",
+      "context": "| Change in assets and liabilities | 27.1 | 21.7 | 37.1 | 32.8 |",
+      "checkable": true
+    },
+    {
+      "start": 24026,
+      "end": 24030,
+      "old": "37.1",
+      "new": "29.2",
+      "context": "| Change in assets and liabilities | 27.1 | 21.7 | 37.1 | 32.8 |",
+      "checkable": true
+    },
+    {
+      "start": 24230,
+      "end": 24235,
+      "old": "$40.3",
+      "new": "$30.3",
+      "context": "| Adjusted EBITDA | $40.3 | $49.0 | $159.3 | $197.2 |",
+      "checkable": false
+    },
+    {
+      "start": 24246,
+      "end": 24252,
+      "old": "$159.3",
+      "new": "$149.3",
+      "context": "| Adjusted EBITDA | $40.3 | $49.0 | $159.3 | $197.2 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 660,
+  "share_changed": 0.1894,
+  "review_reasons": [
+    "19% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

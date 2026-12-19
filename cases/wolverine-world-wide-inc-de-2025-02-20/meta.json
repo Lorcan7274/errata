@@ -1,0 +1,42 @@
+{
+  "case_id": "wolverine-world-wide-inc-de-2025-02-20",
+  "company": "WOLVERINE WORLD WIDE INC /DE/",
+  "tickers": [
+    "WWW"
+  ],
+  "cik": 110471,
+  "report_date": "2025-02-19",
+  "original": {
+    "adsh": "0000110471-25-000043",
+    "filed": "2025-02-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/110471/000011047125000043/0000110471-25-000043.txt",
+    "exhibit": "EX-99.1",
+    "filename": "earningsrelease2024-q4.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/110471/000011047125000043/earningsrelease2024-q4.htm",
+    "sha256": "c4977f09dc140b63a7058be2c80bb3a1c1af4d57ba883318b474a0a3c60c3a42"
+  },
+  "amendment": {
+    "adsh": "0001104659-25-015732",
+    "filed": "2025-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/110471/000110465925015732/0001104659-25-015732.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm257239d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/110471/000110465925015732/tm257239d1_ex99-1.htm",
+    "sha256": "f89b38dc6bb3ba97ba0b2152b39b3d1ebb9fa61f0269ed7b22f1e1812e5fa599",
+    "main_filename": "tm257239d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000110471-25-000046",
+    "form": "10-K",
+    "period": "2024-12-28",
+    "filed": "2025-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/110471/000011047125000046/0000110471-25-000046.txt",
+    "filename": "www-20241228.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/110471/000011047125000046/www-20241228.htm",
+    "sha256": "725990385a1d963997816096b3ee162fcbdd4a1ed34c2aabaeb82985bf0017ce",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

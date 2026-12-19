@@ -1,0 +1,42 @@
+{
+  "case_id": "guaranty-bancshares-inc-tx-2020-01-21",
+  "company": "GUARANTY BANCSHARES INC /TX/",
+  "tickers": [],
+  "cik": 1058867,
+  "report_date": "2020-01-21",
+  "original": {
+    "adsh": "0001564590-20-001396",
+    "filed": "2020-01-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1058867/000156459020001396/0001564590-20-001396.txt",
+    "exhibit": "EX-99.1",
+    "filename": "gnty-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1058867/000156459020001396/gnty-ex991_6.htm",
+    "sha256": "4e60cd2a1a715d1ee0e9e9dae0b002bb0dd634b161045d47f86dd7ee4722f28c"
+  },
+  "amendment": {
+    "adsh": "0001564590-20-001443",
+    "filed": "2020-01-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1058867/000156459020001443/0001564590-20-001443.txt",
+    "exhibit": "EX-99.1",
+    "filename": "gnty-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1058867/000156459020001443/gnty-ex991_6.htm",
+    "sha256": "111c5e48b03ad3f9cea566abe1b9dc03f7cdb305a8541a2a2caa14009cda0eec",
+    "main_filename": "gnty-8ka_20200121.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-20-010657",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-03-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1058867/000156459020010657/0001564590-20-010657.txt",
+    "filename": "gnty-10k_20191231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1058867/000156459020010657/gnty-10k_20191231.htm",
+    "sha256": "44fe93aa45c82b483fb2367fbf09b4104a8d6676871f32c5ea6e3d94834c1a44",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

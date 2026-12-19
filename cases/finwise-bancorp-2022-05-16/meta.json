@@ -1,0 +1,42 @@
+{
+  "case_id": "finwise-bancorp-2022-05-16",
+  "company": "Finwise Bancorp",
+  "tickers": [
+    "FINW"
+  ],
+  "cik": 1856365,
+  "report_date": "2022-04-28",
+  "original": {
+    "adsh": "0001140361-22-016584",
+    "filed": "2022-04-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1856365/000114036122016584/0001140361-22-016584.txt",
+    "exhibit": "EX-99.1",
+    "filename": "brhc10036852_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1856365/000114036122016584/brhc10036852_ex99-1.htm",
+    "sha256": "998a28c947903bee7f61eb591e2493cc4e8ff001aaae99199e41ab9ffb1b1316"
+  },
+  "amendment": {
+    "adsh": "0001140361-22-019404",
+    "filed": "2022-05-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1856365/000114036122019404/0001140361-22-019404.txt",
+    "exhibit": "EX-99.1",
+    "filename": "brhc10037744_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1856365/000114036122019404/brhc10037744_ex99-1.htm",
+    "sha256": "e3ba6071add27c79f900fe3da1ecd99e03bcd485c13fce9e079a9aacd4e40ebb",
+    "main_filename": "brhc10037744_form8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001140361-22-019413",
+    "form": "10-Q",
+    "period": "2022-03-31",
+    "filed": "2022-05-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1856365/000114036122019413/0001140361-22-019413.txt",
+    "filename": "form10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1856365/000114036122019413/form10q.htm",
+    "sha256": "3cff6bd2752a0b68cd344420738d9202a28f25223825904f44e6e9c19de2d096",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

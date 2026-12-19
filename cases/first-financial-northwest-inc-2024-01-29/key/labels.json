@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 31802,
+      "end": 31809,
+      "old": "228,752",
+      "new": "284,471",
+      "context": "| Permanent owner occupied | 228,752 | 19.2 | 260,970 | 22.1 | 232,869 | 19.7 |",
+      "checkable": true
+    },
+    {
+      "start": 31812,
+      "end": 31816,
+      "old": "19.2",
+      "new": "23.9",
+      "context": "| Permanent owner occupied | 228,752 | 19.2 | 260,970 | 22.1 | 232,869 | 19.7 |",
+      "checkable": false
+    },
+    {
+      "start": 31886,
+      "end": 31893,
+      "old": "284,471",
+      "new": "228,752",
+      "context": "| Permanent non-owner occupied | 284,471 | 23.9 | 232,238 | 19.6 | 241,311 | 20.4 |",
+      "checkable": true
+    },
+    {
+      "start": 31896,
+      "end": 31900,
+      "old": "23.9",
+      "new": "19.2",
+      "context": "| Permanent non-owner occupied | 284,471 | 23.9 | 232,238 | 19.6 | 241,311 | 20.4 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1691,
+  "share_changed": 0.0024,
+  "review_reasons": []
+}

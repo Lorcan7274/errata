@@ -1,0 +1,46 @@
+{
+  "case_id": "bio-rad-laboratories-inc-2019-08-27",
+  "company": "BIO-RAD LABORATORIES, INC.",
+  "tickers": [
+    "BIO",
+    "BIO-B"
+  ],
+  "cik": 12208,
+  "report_date": "2019-08-01",
+  "original": {
+    "adsh": "0000012208-19-000049",
+    "filed": "2019-08-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/12208/000001220819000049/0000012208-19-000049.txt",
+    "exhibit": "EX-99.1",
+    "filename": "bio-8k812019xex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/12208/000001220819000049/bio-8k812019xex991.htm",
+    "sha256": "c580fa923354213c6d091e57fde7b774787cde68ba7bda5b05f5a12388d02318"
+  },
+  "amendment": {
+    "adsh": "0001193125-19-230948",
+    "filed": "2019-08-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/12208/000119312519230948/0001193125-19-230948.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d795419dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/12208/000119312519230948/d795419dex991.htm",
+    "sha256": "d2acf94069d1b17037978b5e9ad2caa54329053b3ef74d9151b27706782fd6d9",
+    "main_filename": "d795419d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000012208-19-000054",
+    "form": "10-Q",
+    "period": "2019-06-30",
+    "filed": "2019-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/12208/000001220819000054/0000012208-19-000054.txt",
+    "filename": "a10q63019.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/12208/000001220819000054/a10q63019.htm",
+    "sha256": "cc0cd63db86ebf821dd7714701b4b0f2403933a06b334cf03a3db5dbeee792b3",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "16% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

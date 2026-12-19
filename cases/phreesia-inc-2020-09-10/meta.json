@@ -1,0 +1,44 @@
+{
+  "case_id": "phreesia-inc-2020-09-10",
+  "company": "Phreesia, Inc.",
+  "tickers": [
+    "PHR"
+  ],
+  "cik": 1412408,
+  "report_date": "2020-09-08",
+  "original": {
+    "adsh": "0001412408-20-000043",
+    "filed": "2020-09-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240820000043/0001412408-20-000043.txt",
+    "exhibit": "EX-99.1",
+    "filename": "phr-ex991q2fy21.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240820000043/phr-ex991q2fy21.htm",
+    "sha256": "05231b09e9c95a6edbf8e33ecf5d84ef3bba283c4b91bf52b950e139eadfb475"
+  },
+  "amendment": {
+    "adsh": "0001412408-20-000052",
+    "filed": "2020-09-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240820000052/0001412408-20-000052.txt",
+    "exhibit": "EX-99.1",
+    "filename": "phr-ex991q2fy21amendme.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240820000052/phr-ex991q2fy21amendme.htm",
+    "sha256": "82f0f54b6e2e79a53a9b637deebc01cc6064a9c54d349c5c3fa6a0718f061771",
+    "main_filename": "phr8-k9920.htm"
+  },
+  "evidence": {
+    "adsh": "0001412408-20-000049",
+    "form": "10-Q",
+    "period": "2020-07-31",
+    "filed": "2020-09-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240820000049/0001412408-20-000049.txt",
+    "filename": "phr-20200731.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240820000049/phr-20200731.htm",
+    "sha256": "921d5a781a48e337ee14925695d17f41c3fb13b9ca93ecf52de52612328e41c6",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

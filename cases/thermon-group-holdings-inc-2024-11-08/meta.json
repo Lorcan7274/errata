@@ -1,0 +1,40 @@
+{
+  "case_id": "thermon-group-holdings-inc-2024-11-08",
+  "company": "Thermon Group Holdings, Inc.",
+  "tickers": [],
+  "cik": 1489096,
+  "report_date": "2024-11-07",
+  "original": {
+    "adsh": "0001489096-24-000196",
+    "filed": "2024-11-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909624000196/0001489096-24-000196.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pressreleaseq2fy25.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909624000196/pressreleaseq2fy25.htm",
+    "sha256": "8a4c8f6aeeb271e4be08d1ae35246d1ac4fffbaeb75726dda7ee8b9327fc5ce2"
+  },
+  "amendment": {
+    "adsh": "0001489096-24-000208",
+    "filed": "2024-11-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909624000208/0001489096-24-000208.txt",
+    "exhibit": "EX-99.1",
+    "filename": "thr_2qfy25pressreleasefina.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909624000208/thr_2qfy25pressreleasefina.htm",
+    "sha256": "93bc9d9d580eb55c82b730d15472173af44d79b0ed7be6d58d252badc8a90a2d",
+    "main_filename": "thr-20241107.htm"
+  },
+  "evidence": {
+    "adsh": "0001489096-24-000201",
+    "form": "10-Q",
+    "period": "2024-09-30",
+    "filed": "2024-11-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909624000201/0001489096-24-000201.txt",
+    "filename": "thr-20240930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1489096/000148909624000201/thr-20240930.htm",
+    "sha256": "3692703b4d74bd3b4ee3c6114a1a2e4aafb28f96c2640d8382e36e7a24d30eb0",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

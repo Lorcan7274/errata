@@ -1,0 +1,43 @@
+{
+  "case_id": "kkr-real-estate-finance-trust-inc-2019-02-21",
+  "company": "KKR Real Estate Finance Trust Inc.",
+  "tickers": [
+    "KREF",
+    "KREF-PA"
+  ],
+  "cik": 1631596,
+  "report_date": "2019-02-20",
+  "original": {
+    "adsh": "0001631596-19-000004",
+    "filed": "2019-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1631596/000163159619000004/0001631596-19-000004.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a201812-exhibit99x1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1631596/000163159619000004/a201812-exhibit99x1.htm",
+    "sha256": "70d56ab86528a910eb06261c87446a1ff118a7464184541a355a18b853c23daa"
+  },
+  "amendment": {
+    "adsh": "0001140361-19-003578",
+    "filed": "2019-02-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1631596/000114036119003578/0001140361-19-003578.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1631596/000114036119003578/ex99_1.htm",
+    "sha256": "503cd82d71f6b63467a7a084c59b596dac3663d766d35faec61117599744635a",
+    "main_filename": "form8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001631596-19-000005",
+    "form": "10-K",
+    "period": "2018-12-31",
+    "filed": "2019-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1631596/000163159619000005/0001631596-19-000005.txt",
+    "filename": "a201812-kref10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1631596/000163159619000005/a201812-kref10k.htm",
+    "sha256": "1bca6ab044e22020ab1993b0850829505d04aa0bc0c3212ab069a339f4034a9a",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

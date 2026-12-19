@@ -1,0 +1,42 @@
+{
+  "case_id": "blend-labs-inc-2024-03-15",
+  "company": "Blend Labs, Inc.",
+  "tickers": [
+    "BLND"
+  ],
+  "cik": 1855747,
+  "report_date": "2024-03-14",
+  "original": {
+    "adsh": "0001855747-24-000014",
+    "filed": "2024-03-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855747/000185574724000014/0001855747-24-000014.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991_q42023xpressrel.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1855747/000185574724000014/exhibit991_q42023xpressrel.htm",
+    "sha256": "1cdc2192a581a7b4662571d95215f80d43ea38833d66fd9727cbfc74097edf33"
+  },
+  "amendment": {
+    "adsh": "0001855747-24-000024",
+    "filed": "2024-03-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855747/000185574724000024/0001855747-24-000024.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991_q42023xpressrel.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1855747/000185574724000024/exhibit991_q42023xpressrel.htm",
+    "sha256": "814c2083cf2fe5f7326de17043729e46ca55cfea9162aab09ca9876dad146ad8",
+    "main_filename": "blnd-20240314.htm"
+  },
+  "evidence": {
+    "adsh": "0001855747-24-000015",
+    "form": "10-K",
+    "period": "2023-12-31",
+    "filed": "2024-03-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855747/000185574724000015/0001855747-24-000015.txt",
+    "filename": "blnd-20231231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1855747/000185574724000015/blnd-20231231.htm",
+    "sha256": "8320e127581f44180c4f49793995abfcd7a5ee3fbaa7b9e1b95a39d00ec52e06",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

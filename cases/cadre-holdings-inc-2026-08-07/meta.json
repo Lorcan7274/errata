@@ -1,0 +1,42 @@
+{
+  "case_id": "cadre-holdings-inc-2026-08-07",
+  "company": "Cadre Holdings, Inc.",
+  "tickers": [
+    "CDRE"
+  ],
+  "cik": 1860543,
+  "report_date": "2026-08-05",
+  "original": {
+    "adsh": "0001104659-26-091143",
+    "filed": "2026-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1860543/000110465926091143/0001104659-26-091143.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cdre-20260805xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1860543/000110465926091143/cdre-20260805xex99d1.htm",
+    "sha256": "d2cf98edd36f6681b40db85c1eff403fa11086892bfe92183ca7391c156b177e"
+  },
+  "amendment": {
+    "adsh": "0001104659-26-092721",
+    "filed": "2026-08-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1860543/000110465926092721/0001104659-26-092721.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cdre-20260805xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1860543/000110465926092721/cdre-20260805xex99d1.htm",
+    "sha256": "484cda67b33a44339ba7565359681b518a387b9f3e6a1c6b59dae3f4ff261f1a",
+    "main_filename": "cdre-20260805x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001104659-26-091151",
+    "form": "10-Q",
+    "period": "2026-06-30",
+    "filed": "2026-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1860543/000110465926091151/0001104659-26-091151.txt",
+    "filename": "cdre-20260630x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1860543/000110465926091151/cdre-20260630x10q.htm",
+    "sha256": "e73496b18ed41f0faed9995f7c00cf2d47b57617ec2dea08ca4f03d06fd19fc6",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,87 @@
+{
+  "entries": [
+    {
+      "start": 18178,
+      "end": 18187,
+      "old": "$(23,674)",
+      "new": "$23,674",
+      "context": "| Financial income (expense), net (GAAP) | $(23,674) | $56,101 | $(5,449) |",
+      "checkable": true
+    },
+    {
+      "start": 18230,
+      "end": 18235,
+      "old": "(731)",
+      "new": "731",
+      "context": "| Notes due 2025 | (731) | 730 | 728 |",
+      "checkable": true
+    },
+    {
+      "start": 18272,
+      "end": 18279,
+      "old": "(2,161)",
+      "new": "2,161",
+      "context": "| Non cash interest | (2,161) | 1,955 | 1,609 |",
+      "checkable": false
+    },
+    {
+      "start": 18387,
+      "end": 18392,
+      "old": "2,519",
+      "new": "(2,519)",
+      "context": "| Currency fluctuation related to lease standard | 2,519 | 749 | (1,792) |",
+      "checkable": false
+    },
+    {
+      "start": 18458,
+      "end": 18467,
+      "old": "$(24,047)",
+      "new": "$24,047",
+      "context": "| Financial income (expense), net (Non-GAAP) | $(24,047) | $59,365 | $(4,904) |",
+      "checkable": false
+    },
+    {
+      "start": 18515,
+      "end": 18519,
+      "old": "$125",
+      "new": "$(125)",
+      "context": "| Other income (GAAP) | $125 | $186 | $\u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 18637,
+      "end": 18641,
+      "old": "$125",
+      "new": "$(125)",
+      "context": "| Other income (Non-GAAP) | $125 | $\u2014 | $\u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 18694,
+      "end": 18701,
+      "old": "$29,325",
+      "new": "$(29,325)",
+      "context": "| Income tax benefit (expense) (GAAP) | $29,325 | $(30,295) | $(12,292) |",
+      "checkable": true
+    },
+    {
+      "start": 18754,
+      "end": 18759,
+      "old": "3,901",
+      "new": "(3,901)",
+      "context": "| Income tax adjustment | 3,901 | (7,186) | (1,201) |",
+      "checkable": false
+    },
+    {
+      "start": 18826,
+      "end": 18833,
+      "old": "$33,226",
+      "new": "$(33,226)",
+      "context": "| Income tax benefit (expense) (Non-GAAP) | $33,226 | $(37,481) | $(13,493) |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 504,
+  "share_changed": 0.0198,
+  "review_reasons": []
+}

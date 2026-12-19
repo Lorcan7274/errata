@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "start": 3961,
+      "end": 3966,
+      "old": "$52.8",
+      "new": "$57.1",
+      "context": "Pro forma net loss for the fourth quarter was $11.4 million compared to net income of $52.8 million also inclusive of the partial release of the Company\u2019s deferred tax valuation allowance.",
+      "checkable": false
+    },
+    {
+      "start": 21510,
+      "end": 21516,
+      "old": "$1,840",
+      "new": "$2,643",
+      "context": "| Net income tax payments during the period | $1,840 | $1,577 |",
+      "checkable": true
+    },
+    {
+      "start": 22338,
+      "end": 22344,
+      "old": "52,807",
+      "new": "57,072",
+      "context": "| Net income (loss) | (11,402) | 52,807 | (18,129) | 32,690 |",
+      "checkable": false
+    },
+    {
+      "start": 25226,
+      "end": 25233,
+      "old": "$52,807",
+      "new": "$57,072",
+      "context": "| Pro forma net income (loss) | $(11,402) | $52,807 | $(18,129) | $32,690 |",
+      "checkable": false
+    },
+    {
+      "start": 25329,
+      "end": 25335,
+      "old": "11,140",
+      "new": "6,875",
+      "context": "| Depreciation and amortization | 7,649 | 11,140 | 31,154 | 27,865 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 413,
+  "share_changed": 0.0121,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 11.1"
+  ]
+}

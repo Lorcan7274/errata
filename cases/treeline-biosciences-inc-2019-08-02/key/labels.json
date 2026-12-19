@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 5990,
+      "end": 5993,
+      "old": "$26",
+      "new": "$30",
+      "context": "* GAAP operating expenses of $26 million to $27 million.",
+      "checkable": true
+    },
+    {
+      "start": 6005,
+      "end": 6008,
+      "old": "$27",
+      "new": "$31",
+      "context": "* GAAP operating expenses of $26 million to $27 million.",
+      "checkable": false
+    },
+    {
+      "start": 6051,
+      "end": 6054,
+      "old": "$30",
+      "new": "$26",
+      "context": "* Non-GAAP operating expenses of $30 million to $31 million excluding stock-based compensation, and depreciation and amortization expenses of approximately",
+      "checkable": true
+    },
+    {
+      "start": 6066,
+      "end": 6069,
+      "old": "$31",
+      "new": "$27",
+      "context": "* Non-GAAP operating expenses of $30 million to $31 million excluding stock-based compensation, and depreciation and amortization expenses of approximately",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 373,
+  "share_changed": 0.0107,
+  "review_reasons": []
+}

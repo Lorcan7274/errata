@@ -1,0 +1,42 @@
+{
+  "case_id": "cryoport-inc-2020-05-08",
+  "company": "Cryoport, Inc.",
+  "tickers": [
+    "CYRX"
+  ],
+  "cik": 1124524,
+  "report_date": "2020-05-07",
+  "original": {
+    "adsh": "0001104659-20-058118",
+    "filed": "2020-05-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1124524/000110465920058118/0001104659-20-058118.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2018678d2_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1124524/000110465920058118/tm2018678d2_ex99-1.htm",
+    "sha256": "6f96f1321dddf279243016e6cc6212bd3b8611aed1804008e909974770253337"
+  },
+  "amendment": {
+    "adsh": "0001104659-20-058776",
+    "filed": "2020-05-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1124524/000110465920058776/0001104659-20-058776.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2019135d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1124524/000110465920058776/tm2019135d1_ex99-1.htm",
+    "sha256": "7ae973fe63a012e19f1012e6f4c0ea6d1e2361151eceffae886e03610644adb0",
+    "main_filename": "tm2019135d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001104659-20-058798",
+    "form": "10-Q",
+    "period": "2020-03-31",
+    "filed": "2020-05-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1124524/000110465920058798/0001104659-20-058798.txt",
+    "filename": "tm2014606-1_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1124524/000110465920058798/tm2014606-1_10q.htm",
+    "sha256": "d54a0952e4ad7da3097def1d2661364c272cb7f90d61587209c719bd8ee762ce",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

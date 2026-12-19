@@ -1,0 +1,44 @@
+{
+  "case_id": "commerce-bancshares-inc-mo-2020-07-31",
+  "company": "COMMERCE BANCSHARES INC /MO/",
+  "tickers": [
+    "CBSH"
+  ],
+  "cik": 22356,
+  "report_date": "2020-07-21",
+  "original": {
+    "adsh": "0000022356-20-000036",
+    "filed": "2020-07-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/22356/000002235620000036/0000022356-20-000036.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cbsh06302020ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/22356/000002235620000036/cbsh06302020ex991.htm",
+    "sha256": "04ed39aa3afaaa2eab2d08bbeb3416ca16319ec9f7513cb71a1a08a96ffcd717"
+  },
+  "amendment": {
+    "adsh": "0000022356-20-000041",
+    "filed": "2020-07-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/22356/000002235620000041/0000022356-20-000041.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cbsh06302020ex9918ka.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/22356/000002235620000041/cbsh06302020ex9918ka.htm",
+    "sha256": "34527c1722638be285edc03f425ff9d99cc271239e8d4f1243dee10ea5f728c2",
+    "main_filename": "cbsh-20200721.htm"
+  },
+  "evidence": {
+    "adsh": "0000022356-20-000046",
+    "form": "10-Q",
+    "period": "2020-06-30",
+    "filed": "2020-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/22356/000002235620000046/0000022356-20-000046.txt",
+    "filename": "cbsh-20200630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/22356/000002235620000046/cbsh-20200630.htm",
+    "sha256": "9668679d8ca36722f3c5cdee539062b15b5ae235b403272f3de5bae7bbdff086",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

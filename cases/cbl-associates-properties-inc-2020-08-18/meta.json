@@ -1,0 +1,44 @@
+{
+  "case_id": "cbl-associates-properties-inc-2020-08-18",
+  "company": "CBL & ASSOCIATES PROPERTIES INC",
+  "tickers": [
+    "CBL"
+  ],
+  "cik": 910612,
+  "report_date": "2020-08-06",
+  "original": {
+    "adsh": "0001564590-20-037874",
+    "filed": "2020-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/910612/000156459020037874/0001564590-20-037874.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cbl-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/910612/000156459020037874/cbl-ex991_6.htm",
+    "sha256": "ad6282dfc8f112e83ca6677c90b28f3f95d8c7ead08ef60f4e2f363d3c0c53d9"
+  },
+  "amendment": {
+    "adsh": "0001564590-20-040477",
+    "filed": "2020-08-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/910612/000156459020040477/0001564590-20-040477.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cbl-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/910612/000156459020040477/cbl-ex991_6.htm",
+    "sha256": "cf2bcc2d77dc35fe9635699a5e56b33a819d12866f267d471e1612bda15aca29",
+    "main_filename": "cbl-8ka_20200806.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-20-040444",
+    "form": "10-Q",
+    "period": "2020-06-30",
+    "filed": "2020-08-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/910612/000156459020040444/0001564590-20-040444.txt",
+    "filename": "cbl-20200630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/910612/000156459020040444/cbl-20200630.htm",
+    "sha256": "66b4aa21f2b42acaeb0a903d45050fcc8cd9c41554f12861a54dadb5c07629b2",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

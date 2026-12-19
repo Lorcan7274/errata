@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "start": 29249,
+      "end": 29258,
+      "old": "1,196,881",
+      "new": "1,095,645",
+      "context": "| Less: Cash (including restricted cash) | 1,196,881 | 581,760 | 31,011 |",
+      "checkable": false
+    },
+    {
+      "start": 29293,
+      "end": 29303,
+      "old": "($783,302)",
+      "new": "($682,066)",
+      "context": "| Net Debt | ($783,302) | $1,164,880 | $1,792,138 |",
+      "checkable": false
+    },
+    {
+      "start": 29364,
+      "end": 29374,
+      "old": "$2,563,713",
+      "new": "$2,664,949",
+      "context": "| Total Market Capitalization | $2,563,713 | $4,193,020 | $4,849,316 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 3293,
+  "share_changed": 0.0009,
+  "review_reasons": []
+}

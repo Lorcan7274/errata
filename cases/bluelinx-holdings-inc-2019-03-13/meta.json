@@ -1,0 +1,44 @@
+{
+  "case_id": "bluelinx-holdings-inc-2019-03-13",
+  "company": "BlueLinx Holdings Inc.",
+  "tickers": [
+    "BXC"
+  ],
+  "cik": 1301787,
+  "report_date": "2019-03-13",
+  "original": {
+    "adsh": "0001301787-19-000007",
+    "filed": "2019-03-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1301787/000130178719000007/0001301787-19-000007.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q42018earnings991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1301787/000130178719000007/q42018earnings991.htm",
+    "sha256": "a0df86a427b17e9e7f26249eaf3242d954d4c42b26423b80baa6b2cc89e2408a"
+  },
+  "amendment": {
+    "adsh": "0001301787-19-000012",
+    "filed": "2019-03-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1301787/000130178719000012/0001301787-19-000012.txt",
+    "exhibit": "EX-99.1",
+    "filename": "revisedq42018earnings991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1301787/000130178719000012/revisedq42018earnings991.htm",
+    "sha256": "a02f520c6575f1cebd22f00e086499afc835af9f1bee788da8b15f8f7c5c098e",
+    "main_filename": "q42018earnings8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001301787-19-000013",
+    "form": "10-K",
+    "period": "2018-12-29",
+    "filed": "2019-03-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1301787/000130178719000013/0001301787-19-000013.txt",
+    "filename": "bxc1229201810-k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1301787/000130178719000013/bxc1229201810-k.htm",
+    "sha256": "151b826ec461f5797bc343223b8b46262c9cd611e794a7774add9e852d96dd9e",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 11.1"
+  ]
+}

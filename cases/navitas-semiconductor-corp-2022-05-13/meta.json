@@ -1,0 +1,42 @@
+{
+  "case_id": "navitas-semiconductor-corp-2022-05-13",
+  "company": "Navitas Semiconductor Corp",
+  "tickers": [
+    "NVTS"
+  ],
+  "cik": 1821769,
+  "report_date": "2022-05-12",
+  "original": {
+    "adsh": "0001628280-22-014090",
+    "filed": "2022-05-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821769/000162828022014090/0001628280-22-014090.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-navitassemicond.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1821769/000162828022014090/exhibit991-navitassemicond.htm",
+    "sha256": "d1a75827c9e3c386fa2327c6d59101c6bd1913b4acb3a09f9a2f3c04c561bb55"
+  },
+  "amendment": {
+    "adsh": "0001628280-22-014236",
+    "filed": "2022-05-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821769/000162828022014236/0001628280-22-014236.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-navitassemicond.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1821769/000162828022014236/exhibit991-navitassemicond.htm",
+    "sha256": "0ae41a8b6dcdffc7ac736c103021df86a6a5b2e25b45f53bcbb1b0a3e407be36",
+    "main_filename": "i-20220512.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-22-014541",
+    "form": "10-Q",
+    "period": "2022-03-31",
+    "filed": "2022-05-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821769/000162828022014541/0001628280-22-014541.txt",
+    "filename": "nvts-20220331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1821769/000162828022014541/nvts-20220331.htm",
+    "sha256": "e6af4f4fb89dcc09f409ea513424fb3857985e773372790c169a1fec105ab674",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

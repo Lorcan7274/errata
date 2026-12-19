@@ -1,0 +1,42 @@
+{
+  "case_id": "regional-management-corp-2023-02-10",
+  "company": "Regional Management Corp.",
+  "tickers": [
+    "RM"
+  ],
+  "cik": 1519401,
+  "report_date": "2023-02-02",
+  "original": {
+    "adsh": "0001564590-23-001614",
+    "filed": "2023-02-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1519401/000156459023001614/0001564590-23-001614.txt",
+    "exhibit": "EX-99.1",
+    "filename": "rm-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1519401/000156459023001614/rm-ex991_6.htm",
+    "sha256": "0628d4ba4b96515491a60bcb1d106a5f0ceee4fc508e56c3db006a347719e5b5"
+  },
+  "amendment": {
+    "adsh": "0001564590-23-001731",
+    "filed": "2023-02-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1519401/000156459023001731/0001564590-23-001731.txt",
+    "exhibit": "EX-99.1",
+    "filename": "rm-ex991_7.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1519401/000156459023001731/rm-ex991_7.htm",
+    "sha256": "a661432b3eb7f8221722e69c217bc80cd1208493d23f8737bbd62b25a79b43f5",
+    "main_filename": "rm-8ka_20230202.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-23-002442",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-02-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1519401/000156459023002442/0001564590-23-002442.txt",
+    "filename": "rm-10k_20221231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1519401/000156459023002442/rm-10k_20221231.htm",
+    "sha256": "6a941cda3ede4300a850b8471b35e95fe669749612a72902addfba473d1373af",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "start": 55750,
+      "end": 55758,
+      "old": "$171,054",
+      "new": "$174,671",
+      "context": "| Rental revenue | $167,775 | $171,996 | $171,054 | $172,826 | $170,683 |",
+      "checkable": false
+    },
+    {
+      "start": 55896,
+      "end": 55903,
+      "old": "177,594",
+      "new": "181,211",
+      "context": "| Total revenue | 173,871 | 178,314 | 177,594 | 179,243 | 176,528 |",
+      "checkable": false
+    },
+    {
+      "start": 56592,
+      "end": 56600,
+      "old": "$128,028",
+      "new": "$131,645",
+      "context": "| Net operating income | $124,216 | $130,700 | $128,028 | $131,667 | $128,998 |",
+      "checkable": false
+    },
+    {
+      "start": 56673,
+      "end": 56678,
+      "old": "72.1%",
+      "new": "72.6%",
+      "context": "| Net operating income margin | 71.4% | 73.3% | 72.1% | 73.5% | 73.1% |",
+      "checkable": false
+    },
+    {
+      "start": 56908,
+      "end": 56914,
+      "old": "$15.48",
+      "new": "$15.81",
+      "context": "| Average annualized rental revenue per occupied square foot | $15.80 | $15.96 | $15.48 | $15.57 | $15.43 |",
+      "checkable": false
+    },
+    {
+      "start": 57308,
+      "end": 57316,
+      "old": "$171,054",
+      "new": "$174,671",
+      "context": "| Same store portfolio | $167,775 | $171,996 | $171,054 | $172,826 | $170,683 |",
+      "checkable": false
+    },
+    {
+      "start": 57388,
+      "end": 57394,
+      "old": "30,779",
+      "new": "27,162",
+      "context": "| Non-same store portfolio | 12,607 | 26,697 | 30,779 | 26,485 | 23,446 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 1953,
+  "share_changed": 0.0036,
+  "review_reasons": []
+}

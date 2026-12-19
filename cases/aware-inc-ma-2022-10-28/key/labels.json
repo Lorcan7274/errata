@@ -1,0 +1,498 @@
+{
+  "entries": [
+    {
+      "start": 10669,
+      "end": 10675,
+      "old": "$2,018",
+      "new": "$814",
+      "context": "| Software licenses | $2,018 | $1,723 | $4,646 | $4,090 |",
+      "checkable": true
+    },
+    {
+      "start": 10678,
+      "end": 10684,
+      "old": "$1,723",
+      "new": "$2,197",
+      "context": "| Software licenses | $2,018 | $1,723 | $4,646 | $4,090 |",
+      "checkable": true
+    },
+    {
+      "start": 10687,
+      "end": 10693,
+      "old": "$4,646",
+      "new": "$5,459",
+      "context": "| Software licenses | $2,018 | $1,723 | $4,646 | $4,090 |",
+      "checkable": true
+    },
+    {
+      "start": 10696,
+      "end": 10702,
+      "old": "$4,090",
+      "new": "$6,287",
+      "context": "| Software licenses | $2,018 | $1,723 | $4,646 | $4,090 |",
+      "checkable": true
+    },
+    {
+      "start": 10730,
+      "end": 10735,
+      "old": "1,819",
+      "new": "1,786",
+      "context": "| Software maintenance | 1,819 | 1,769 | 3,481 | 3,305 |",
+      "checkable": true
+    },
+    {
+      "start": 10738,
+      "end": 10743,
+      "old": "1,769",
+      "new": "1,526",
+      "context": "| Software maintenance | 1,819 | 1,769 | 3,481 | 3,305 |",
+      "checkable": true
+    },
+    {
+      "start": 10746,
+      "end": 10751,
+      "old": "3,481",
+      "new": "5,267",
+      "context": "| Software maintenance | 1,819 | 1,769 | 3,481 | 3,305 |",
+      "checkable": true
+    },
+    {
+      "start": 10754,
+      "end": 10759,
+      "old": "3,305",
+      "new": "4,831",
+      "context": "| Software maintenance | 1,819 | 1,769 | 3,481 | 3,305 |",
+      "checkable": true
+    },
+    {
+      "start": 10785,
+      "end": 10788,
+      "old": "401",
+      "new": "415",
+      "context": "| Services and other | 401 | 772 | 803 | 1,287 |",
+      "checkable": true
+    },
+    {
+      "start": 10791,
+      "end": 10794,
+      "old": "772",
+      "new": "452",
+      "context": "| Services and other | 401 | 772 | 803 | 1,287 |",
+      "checkable": true
+    },
+    {
+      "start": 10797,
+      "end": 10800,
+      "old": "803",
+      "new": "1,219",
+      "context": "| Services and other | 401 | 772 | 803 | 1,287 |",
+      "checkable": true
+    },
+    {
+      "start": 10803,
+      "end": 10808,
+      "old": "1,287",
+      "new": "1,739",
+      "context": "| Services and other | 401 | 772 | 803 | 1,287 |",
+      "checkable": true
+    },
+    {
+      "start": 10829,
+      "end": 10834,
+      "old": "4,238",
+      "new": "3,015",
+      "context": "| Total revenue | 4,238 | 4,264 | 8,930 | 8,682 |",
+      "checkable": true
+    },
+    {
+      "start": 10837,
+      "end": 10842,
+      "old": "4,264",
+      "new": "4,175",
+      "context": "| Total revenue | 4,238 | 4,264 | 8,930 | 8,682 |",
+      "checkable": true
+    },
+    {
+      "start": 10845,
+      "end": 10850,
+      "old": "8,930",
+      "new": "11,945",
+      "context": "| Total revenue | 4,238 | 4,264 | 8,930 | 8,682 |",
+      "checkable": true
+    },
+    {
+      "start": 10853,
+      "end": 10858,
+      "old": "8,682",
+      "new": "12,857",
+      "context": "| Total revenue | 4,238 | 4,264 | 8,930 | 8,682 |",
+      "checkable": true
+    },
+    {
+      "start": 10915,
+      "end": 10918,
+      "old": "324",
+      "new": "282",
+      "context": "| Cost of sales | 324 | 309 | 638 | 692 |",
+      "checkable": true
+    },
+    {
+      "start": 10921,
+      "end": 10924,
+      "old": "309",
+      "new": "243",
+      "context": "| Cost of sales | 324 | 309 | 638 | 692 |",
+      "checkable": true
+    },
+    {
+      "start": 10927,
+      "end": 10930,
+      "old": "638",
+      "new": "920",
+      "context": "| Cost of sales | 324 | 309 | 638 | 692 |",
+      "checkable": true
+    },
+    {
+      "start": 10933,
+      "end": 10936,
+      "old": "692",
+      "new": "933",
+      "context": "| Cost of sales | 324 | 309 | 638 | 692 |",
+      "checkable": true
+    },
+    {
+      "start": 10968,
+      "end": 10973,
+      "old": "2,229",
+      "new": "2,279",
+      "context": "| Research and development | 2,229 | 2,364 | 4,653 | 4,760 |",
+      "checkable": true
+    },
+    {
+      "start": 10976,
+      "end": 10981,
+      "old": "2,364",
+      "new": "2,307",
+      "context": "| Research and development | 2,229 | 2,364 | 4,653 | 4,760 |",
+      "checkable": true
+    },
+    {
+      "start": 10984,
+      "end": 10989,
+      "old": "4,653",
+      "new": "6,932",
+      "context": "| Research and development | 2,229 | 2,364 | 4,653 | 4,760 |",
+      "checkable": true
+    },
+    {
+      "start": 10992,
+      "end": 10997,
+      "old": "4,760",
+      "new": "7,067",
+      "context": "| Research and development | 2,229 | 2,364 | 4,653 | 4,760 |",
+      "checkable": true
+    },
+    {
+      "start": 11026,
+      "end": 11031,
+      "old": "1,412",
+      "new": "1,874",
+      "context": "| Selling and marketing | 1,412 | 1,500 | 3,193 | 3,152 |",
+      "checkable": true
+    },
+    {
+      "start": 11034,
+      "end": 11039,
+      "old": "1,500",
+      "new": "1,631",
+      "context": "| Selling and marketing | 1,412 | 1,500 | 3,193 | 3,152 |",
+      "checkable": true
+    },
+    {
+      "start": 11042,
+      "end": 11047,
+      "old": "3,193",
+      "new": "5,067",
+      "context": "| Selling and marketing | 1,412 | 1,500 | 3,193 | 3,152 |",
+      "checkable": true
+    },
+    {
+      "start": 11050,
+      "end": 11055,
+      "old": "3,152",
+      "new": "4,785",
+      "context": "| Selling and marketing | 1,412 | 1,500 | 3,193 | 3,152 |",
+      "checkable": true
+    },
+    {
+      "start": 11089,
+      "end": 11094,
+      "old": "1,626",
+      "new": "1,808",
+      "context": "| General and administrative | 1,626 | 1,634 | 3,086 | 3,070 |",
+      "checkable": true
+    },
+    {
+      "start": 11097,
+      "end": 11102,
+      "old": "1,634",
+      "new": "1,574",
+      "context": "| General and administrative | 1,626 | 1,634 | 3,086 | 3,070 |",
+      "checkable": true
+    },
+    {
+      "start": 11105,
+      "end": 11110,
+      "old": "3,086",
+      "new": "4,895",
+      "context": "| General and administrative | 1,626 | 1,634 | 3,086 | 3,070 |",
+      "checkable": true
+    },
+    {
+      "start": 11113,
+      "end": 11118,
+      "old": "3,070",
+      "new": null,
+      "context": "| General and administrative | 1,626 | 1,634 | 3,086 | 3,070 |",
+      "checkable": false
+    },
+    {
+      "start": 11150,
+      "end": 11155,
+      "old": "5,591",
+      "new": "571",
+      "context": "| Total costs and expenses | 5,591 | 5,807 | 11,570 | 11,674 |",
+      "checkable": true
+    },
+    {
+      "start": 11158,
+      "end": 11163,
+      "old": "5,807",
+      "new": "5,755",
+      "context": "| Total costs and expenses | 5,591 | 5,807 | 11,570 | 11,674 |",
+      "checkable": true
+    },
+    {
+      "start": 11166,
+      "end": 11172,
+      "old": "11,570",
+      "new": "12,142",
+      "context": "| Total costs and expenses | 5,591 | 5,807 | 11,570 | 11,674 |",
+      "checkable": true
+    },
+    {
+      "start": 11175,
+      "end": 11181,
+      "old": "11,674",
+      "new": "17,429",
+      "context": "| Total costs and expenses | 5,591 | 5,807 | 11,570 | 11,674 |",
+      "checkable": true
+    },
+    {
+      "start": 11203,
+      "end": 11210,
+      "old": "(1,353)",
+      "new": "2,444",
+      "context": "| Operating loss | (1,353) | (1,543) | (2,640) | (2,992) |",
+      "checkable": true
+    },
+    {
+      "start": 11213,
+      "end": 11220,
+      "old": "(1,543)",
+      "new": "(1,580)",
+      "context": "| Operating loss | (1,353) | (1,543) | (2,640) | (2,992) |",
+      "checkable": true
+    },
+    {
+      "start": 11223,
+      "end": 11230,
+      "old": "(2,640)",
+      "new": "(197)",
+      "context": "| Operating loss | (1,353) | (1,543) | (2,640) | (2,992) |",
+      "checkable": true
+    },
+    {
+      "start": 11233,
+      "end": 11240,
+      "old": "(2,992)",
+      "new": "(4,572)",
+      "context": "| Operating loss | (1,353) | (1,543) | (2,640) | (2,992) |",
+      "checkable": true
+    },
+    {
+      "start": 11263,
+      "end": 11265,
+      "old": "64",
+      "new": "155",
+      "context": "| Interest income | 64 | 1 | 73 | 2 |",
+      "checkable": true
+    },
+    {
+      "start": 11272,
+      "end": 11274,
+      "old": "73",
+      "new": "228",
+      "context": "| Interest income | 64 | 1 | 73 | 2 |",
+      "checkable": true
+    },
+    {
+      "start": 11277,
+      "end": 11278,
+      "old": "2",
+      "new": "3",
+      "context": "| Interest income | 64 | 1 | 73 | 2 |",
+      "checkable": true
+    },
+    {
+      "start": 11294,
+      "end": 11302,
+      "old": "$(1,289)",
+      "new": "$2,599",
+      "context": "| Net loss | $(1,289) | $(1,542) | $(2,567) | $(2,990) |",
+      "checkable": true
+    },
+    {
+      "start": 11305,
+      "end": 11313,
+      "old": "$(1,542)",
+      "new": "$(1,579)",
+      "context": "| Net loss | $(1,289) | $(1,542) | $(2,567) | $(2,990) |",
+      "checkable": true
+    },
+    {
+      "start": 11316,
+      "end": 11324,
+      "old": "$(2,567)",
+      "new": "$31",
+      "context": "| Net loss | $(1,289) | $(1,542) | $(2,567) | $(2,990) |",
+      "checkable": true
+    },
+    {
+      "start": 11327,
+      "end": 11335,
+      "old": "$(2,990)",
+      "new": "$(4,569)",
+      "context": "| Net loss | $(1,289) | $(1,542) | $(2,567) | $(2,990) |",
+      "checkable": true
+    },
+    {
+      "start": 11369,
+      "end": 11376,
+      "old": "$(0.06)",
+      "new": "$0.12",
+      "context": "| Net loss per share \u2013 basic | $(0.06) | $(0.07) | $(0.12) | $(0.14) |",
+      "checkable": true
+    },
+    {
+      "start": 11389,
+      "end": 11396,
+      "old": "$(0.12)",
+      "new": "$0.00",
+      "context": "| Net loss per share \u2013 basic | $(0.06) | $(0.07) | $(0.12) | $(0.14) |",
+      "checkable": true
+    },
+    {
+      "start": 11399,
+      "end": 11406,
+      "old": "$(0.14)",
+      "new": "$(0.21)",
+      "context": "| Net loss per share \u2013 basic | $(0.06) | $(0.07) | $(0.12) | $(0.14) |",
+      "checkable": true
+    },
+    {
+      "start": 11442,
+      "end": 11449,
+      "old": "$(0.06)",
+      "new": "$0.12",
+      "context": "| Net loss per share \u2013 diluted | $(0.06) | $(0.07) | $(0.12) | $0.14 |",
+      "checkable": true
+    },
+    {
+      "start": 11462,
+      "end": 11469,
+      "old": "$(0.12)",
+      "new": "$0.00",
+      "context": "| Net loss per share \u2013 diluted | $(0.06) | $(0.07) | $(0.12) | $0.14 |",
+      "checkable": true
+    },
+    {
+      "start": 11472,
+      "end": 11477,
+      "old": "$0.14",
+      "new": "$(0.21)",
+      "context": "| Net loss per share \u2013 diluted | $(0.06) | $(0.07) | $(0.12) | $0.14 |",
+      "checkable": true
+    },
+    {
+      "start": 11516,
+      "end": 11522,
+      "old": "21,655",
+      "new": "21,725",
+      "context": "| Weighted-average shares \u2013 basic | 21,655 | 21,497 | 21,649 | 21,495 |",
+      "checkable": true
+    },
+    {
+      "start": 11525,
+      "end": 11531,
+      "old": "21,497",
+      "new": "21,532",
+      "context": "| Weighted-average shares \u2013 basic | 21,655 | 21,497 | 21,649 | 21,495 |",
+      "checkable": true
+    },
+    {
+      "start": 11534,
+      "end": 11540,
+      "old": "21,649",
+      "new": "21,674",
+      "context": "| Weighted-average shares \u2013 basic | 21,655 | 21,497 | 21,649 | 21,495 |",
+      "checkable": true
+    },
+    {
+      "start": 11543,
+      "end": 11549,
+      "old": "21,495",
+      "new": "21,508",
+      "context": "| Weighted-average shares \u2013 basic | 21,655 | 21,497 | 21,649 | 21,495 |",
+      "checkable": true
+    },
+    {
+      "start": 11590,
+      "end": 11596,
+      "old": "21,655",
+      "new": "21,798",
+      "context": "| Weighted-average shares \u2013 diluted | 21,655 | 21,497 | 21,649 | 21,495 |",
+      "checkable": true
+    },
+    {
+      "start": 11599,
+      "end": 11605,
+      "old": "21,497",
+      "new": "21,532",
+      "context": "| Weighted-average shares \u2013 diluted | 21,655 | 21,497 | 21,649 | 21,495 |",
+      "checkable": true
+    },
+    {
+      "start": 11608,
+      "end": 11614,
+      "old": "21,649",
+      "new": "21,733",
+      "context": "| Weighted-average shares \u2013 diluted | 21,655 | 21,497 | 21,649 | 21,495 |",
+      "checkable": true
+    },
+    {
+      "start": 11617,
+      "end": 11623,
+      "old": "21,495",
+      "new": null,
+      "context": "| Weighted-average shares \u2013 diluted | 21,655 | 21,497 | 21,649 | 21,495 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 200,
+  "share_changed": 0.305,
+  "review_reasons": [
+    "30% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

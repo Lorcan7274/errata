@@ -1,0 +1,42 @@
+{
+  "case_id": "pennantpark-investment-corp-2024-11-26",
+  "company": "PENNANTPARK INVESTMENT CORP",
+  "tickers": [
+    "PNNT"
+  ],
+  "cik": 1383414,
+  "report_date": "2024-11-25",
+  "original": {
+    "adsh": "0001171843-24-006558",
+    "filed": "2024-11-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1383414/000117184324006558/0001171843-24-006558.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1383414/000117184324006558/exh_991.htm",
+    "sha256": "46e1ea250905d92c7dbb4f91b1aaa4701da072bc2537efb27ae53655bbf393f2"
+  },
+  "amendment": {
+    "adsh": "0001171843-24-006575",
+    "filed": "2024-11-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1383414/000117184324006575/0001171843-24-006575.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1383414/000117184324006575/exh_991.htm",
+    "sha256": "448e23b41a3e2161b58f6e58df26b92d365ad31abaa40c500f9162ea55823390",
+    "main_filename": "f8ka_112524.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-24-130670",
+    "form": "10-K",
+    "period": "2024-09-30",
+    "filed": "2024-11-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1383414/000095017024130670/0000950170-24-130670.txt",
+    "filename": "pnnt-20240930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1383414/000095017024130670/pnnt-20240930.htm",
+    "sha256": "2c1ad7b487df10381d5aa96cf4568a34d074f317817bb9c42f8497fceb4d4938",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

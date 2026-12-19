@@ -1,0 +1,42 @@
+{
+  "case_id": "spruce-power-holding-corp-2025-05-15",
+  "company": "SPRUCE POWER HOLDING CORP",
+  "tickers": [
+    "SPRU"
+  ],
+  "cik": 1772720,
+  "report_date": "2025-05-14",
+  "original": {
+    "adsh": "0001628280-25-025583",
+    "filed": "2025-05-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828025025583/0001628280-25-025583.txt",
+    "exhibit": "EX-99.1",
+    "filename": "spruearningsrelease-3312025.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828025025583/spruearningsrelease-3312025.htm",
+    "sha256": "6f0187e482158b55b6ddeb3ab8f52bcf26ea217796554d43ad37449f791c4bd6"
+  },
+  "amendment": {
+    "adsh": "0001628280-25-025996",
+    "filed": "2025-05-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828025025996/0001628280-25-025996.txt",
+    "exhibit": "EX-99.1",
+    "filename": "spruearningsrelease-3312025.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828025025996/spruearningsrelease-3312025.htm",
+    "sha256": "a0d881ad5ff28a88894c3e6971428a2a4d5962d8ee5909cec149f680664e93ee",
+    "main_filename": "spru-20250514.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-25-025590",
+    "form": "10-Q",
+    "period": "2025-03-31",
+    "filed": "2025-05-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828025025590/0001628280-25-025590.txt",
+    "filename": "spru-20250331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1772720/000162828025025590/spru-20250331.htm",
+    "sha256": "7fbe69178717fe7270f314d64413384a142f670b04846cabc6cd5cb6e7b16edf",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "start": 24718,
+      "end": 24722,
+      "old": "6.1%",
+      "new": "2.1%",
+      "context": "| Acquisition and integration costs and related fair value adjustments | 6.1% |  | 48.8 | 3.7 | 0.68 | 0.3% |  | 2.0 | 0.4 | 0.03 |",
+      "checkable": true
+    },
+    {
+      "start": 25001,
+      "end": 25005,
+      "old": "0.4%",
+      "new": "0.3%",
+      "context": "| Regulatory compliance costs | 0.4% |  | 2.6 | 0.6 | 0.03 | 0.4% |  | 2.8 | 0.7 | 0.03 |",
+      "checkable": true
+    },
+    {
+      "start": 25350,
+      "end": 25356,
+      "old": "(1.6)%",
+      "new": "(1.4)%",
+      "context": "| COVID-19 related costs and benefits, net | (1.6)% |  | (11.5) | (0.7) | (0.16) | (0.1)% |  | (0.5) | (0.1) | (0.01) |",
+      "checkable": true
+    },
+    {
+      "start": 25520,
+      "end": 25525,
+      "old": "22.7%",
+      "new": "18.8%",
+      "context": "| Adjusted Earnings | 22.7% |  | $132.7 | $21.1 | $1.67 | 16.5% |  | $98.8 | $20.0 | $1.17 |",
+      "checkable": true
+    },
+    {
+      "start": 26138,
+      "end": 26142,
+      "old": "2.1%",
+      "new": "0.9%",
+      "context": "| Acquisition and integration costs and related fair value adjustments | 2.1% |  | 62.7 | 6.9 | 0.84 | \u2014 | % | (0.6) | 1.8 | (0.04) |",
+      "checkable": true
+    },
+    {
+      "start": 27131,
+      "end": 27136,
+      "old": "20.6%",
+      "new": "19.4%",
+      "context": "| Adjusted Earnings | 20.6% |  | $522.8 | $101.1 | $6.31 | 18.8% |  | $463.5 | $91.8 | $5.53 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 614,
+  "share_changed": 0.0098,
+  "review_reasons": []
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "ncr-atleos-corp-2024-03-26",
+  "company": "NCR Atleos Corp",
+  "tickers": [
+    "NATL"
+  ],
+  "cik": 1974138,
+  "report_date": "2024-02-14",
+  "original": {
+    "adsh": "0001974138-24-000006",
+    "filed": "2024-02-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1974138/000197413824000006/0001974138-24-000006.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex-991ncratleosq42023earni.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1974138/000197413824000006/ex-991ncratleosq42023earni.htm",
+    "sha256": "7bbc5799b3f7aebee0d07f8ffef86034f988e64b506269e531c45dffd40933f6"
+  },
+  "amendment": {
+    "adsh": "0001974138-24-000021",
+    "filed": "2024-03-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1974138/000197413824000021/0001974138-24-000021.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex-991ncratleosq42023earni.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1974138/000197413824000021/ex-991ncratleosq42023earni.htm",
+    "sha256": "546bd3e9777f2165f691971e7d9a6d0220770c74c173489a243f47ee138427c9",
+    "main_filename": "natl-20240214.htm"
+  },
+  "evidence": {
+    "adsh": "0001974138-24-000022",
+    "form": "10-K",
+    "period": "2023-12-31",
+    "filed": "2024-03-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1974138/000197413824000022/0001974138-24-000022.txt",
+    "filename": "ncr-20231231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1974138/000197413824000022/ncr-20231231.htm",
+    "sha256": "bcd45dc778338a77937a308551953e387befdddba882ddb3dd0dca30bb72368a",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

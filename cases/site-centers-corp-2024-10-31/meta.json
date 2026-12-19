@@ -1,0 +1,42 @@
+{
+  "case_id": "site-centers-corp-2024-10-31",
+  "company": "SITE Centers Corp.",
+  "tickers": [
+    "SITC"
+  ],
+  "cik": 894315,
+  "report_date": "2024-10-30",
+  "original": {
+    "adsh": "0000950170-24-118596",
+    "filed": "2024-10-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/894315/000095017024118596/0000950170-24-118596.txt",
+    "exhibit": "EX-99.1",
+    "filename": "sitc-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/894315/000095017024118596/sitc-ex99_1.htm",
+    "sha256": "54eb5ae8828203150ddb09f850fcd280e1f2b3aa4876af38b13e54f6743e9eed"
+  },
+  "amendment": {
+    "adsh": "0000950170-24-119282",
+    "filed": "2024-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/894315/000095017024119282/0000950170-24-119282.txt",
+    "exhibit": "EX-99.1",
+    "filename": "sitc-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/894315/000095017024119282/sitc-ex99_1.htm",
+    "sha256": "4164da90865e4e65a31c0219af048cc27e2b88a2f2982fead681ea6c3f7f18ac",
+    "main_filename": "sitc-20241030.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-24-118598",
+    "form": "10-Q",
+    "period": "2024-09-30",
+    "filed": "2024-10-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/894315/000095017024118598/0000950170-24-118598.txt",
+    "filename": "sitc-20240930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/894315/000095017024118598/sitc-20240930.htm",
+    "sha256": "56b5f7779e598cca9522806abd8d83e913f491bfe5d0cfe9dcd0c1bf40b54aba",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

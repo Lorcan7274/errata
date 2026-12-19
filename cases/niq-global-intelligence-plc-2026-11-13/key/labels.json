@@ -1,0 +1,1081 @@
+{
+  "entries": [
+    {
+      "start": 6710,
+      "end": 6713,
+      "old": "(1)",
+      "new": "1)",
+      "context": "| Reported revenue (1) | $1,119.1 | $1,052.6 | 6.3% | $3,316.0 | $3,059.3 | 8.4% |",
+      "checkable": true
+    },
+    {
+      "start": 7243,
+      "end": 7246,
+      "old": "(1)",
+      "new": "1)",
+      "context": "| Adjusted EBITDA (1) | $263.6 | $223.7 | 17.8% | $750.3 | $627.3 | 19.6% |",
+      "checkable": true
+    },
+    {
+      "start": 8610,
+      "end": 8613,
+      "old": "(1)",
+      "new": "1)",
+      "context": "| Reported revenue (1) |  |  |  |  |  |  |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 8986,
+      "end": 8989,
+      "old": "(1)",
+      "new": "1)",
+      "context": "| Reported revenue (1) |  |  |  |  |  |  |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 9293,
+      "end": 9296,
+      "old": "(1)",
+      "new": "1)",
+      "context": "| Adjusted EBITDA (1) |  |  |  |  |  |  |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 9700,
+      "end": 9703,
+      "old": "(1)",
+      "new": "1)",
+      "context": "| Adjusted EBITDA margin (1) |  |  |  |  |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 27300,
+      "end": 27301,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 27304,
+      "end": 27305,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 30209,
+      "end": 30210,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Ordinary shares; $0.00001 nominal value per share, 1,500,000,000 ordinary shares authorized, 295,334,151 and 295,000,000 ordinary shares issued and outstanding as of September 30, 2026 and December 31, 2025, respectively | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 30213,
+      "end": 30214,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Ordinary shares; $0.00001 nominal value per share, 1,500,000,000 ordinary shares authorized, 295,334,151 and 295,000,000 ordinary shares issued and outstanding as of September 30, 2026 and December 31, 2025, respectively | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 30347,
+      "end": 30348,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Preferred shares; $0.00001 nominal value per share, 150,000,000 preferred shares authorized, no shares issued and outstanding | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 30351,
+      "end": 30352,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Preferred shares; $0.00001 nominal value per share, 150,000,000 preferred shares authorized, no shares issued and outstanding | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 30480,
+      "end": 30481,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Euro deferred shares; \u20ac1.00 nominal value per share, 25,000 Euro deferred shares authorized and issued, none outstanding | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 30484,
+      "end": 30485,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Euro deferred shares; \u20ac1.00 nominal value per share, 25,000 Euro deferred shares authorized and issued, none outstanding | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 31569,
+      "end": 31570,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Remeasurement of warrant to fair value | \u2014 | 5.1 | \u2014 | 39.7 |",
+      "checkable": false
+    },
+    {
+      "start": 31579,
+      "end": 31580,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Remeasurement of warrant to fair value | \u2014 | 5.1 | \u2014 | 39.7 |",
+      "checkable": false
+    },
+    {
+      "start": 31626,
+      "end": 31627,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 31630,
+      "end": 31631,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 31854,
+      "end": 31855,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on deconsolidation of subsidiaries and related adjustments | \u2014 | \u2014 | \u2014 | (5.2) |",
+      "checkable": false
+    },
+    {
+      "start": 31858,
+      "end": 31859,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on deconsolidation of subsidiaries and related adjustments | \u2014 | \u2014 | \u2014 | (5.2) |",
+      "checkable": false
+    },
+    {
+      "start": 31862,
+      "end": 31863,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on deconsolidation of subsidiaries and related adjustments | \u2014 | \u2014 | \u2014 | (5.2) |",
+      "checkable": false
+    },
+    {
+      "start": 31941,
+      "end": 31942,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Write-off of unamortized debt discount and debt issuance costs | \u2014 | 24.7 | \u2014 | 35.0 |",
+      "checkable": false
+    },
+    {
+      "start": 31952,
+      "end": 31953,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Write-off of unamortized debt discount and debt issuance costs | \u2014 | 24.7 | \u2014 | 35.0 |",
+      "checkable": false
+    },
+    {
+      "start": 31996,
+      "end": 31997,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on disposal of business | \u2014 | \u2014 | \u2014 | (4.9) |",
+      "checkable": false
+    },
+    {
+      "start": 32000,
+      "end": 32001,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on disposal of business | \u2014 | \u2014 | \u2014 | (4.9) |",
+      "checkable": false
+    },
+    {
+      "start": 32004,
+      "end": 32005,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on disposal of business | \u2014 | \u2014 | \u2014 | (4.9) |",
+      "checkable": false
+    },
+    {
+      "start": 32839,
+      "end": 32840,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Payment for asset acquisition | \u2014 | \u2014 | \u2014 | (11.3) |",
+      "checkable": false
+    },
+    {
+      "start": 32843,
+      "end": 32844,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Payment for asset acquisition | \u2014 | \u2014 | \u2014 | (11.3) |",
+      "checkable": false
+    },
+    {
+      "start": 32847,
+      "end": 32848,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Payment for asset acquisition | \u2014 | \u2014 | \u2014 | (11.3) |",
+      "checkable": false
+    },
+    {
+      "start": 32917,
+      "end": 32918,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Proceeds from sale of business, net of cash disposed | \u2014 | \u2014 | \u2014 | 67.7 |",
+      "checkable": false
+    },
+    {
+      "start": 32921,
+      "end": 32922,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Proceeds from sale of business, net of cash disposed | \u2014 | \u2014 | \u2014 | 67.7 |",
+      "checkable": false
+    },
+    {
+      "start": 32925,
+      "end": 32926,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Proceeds from sale of business, net of cash disposed | \u2014 | \u2014 | \u2014 | 67.7 |",
+      "checkable": false
+    },
+    {
+      "start": 33137,
+      "end": 33138,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Other investing activities, net | 0.1 | 5.8 | 5.6 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 33474,
+      "end": 33475,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Debt issuance costs paid | \u2014 | (13.5) | \u2014 | (16.0) |",
+      "checkable": false
+    },
+    {
+      "start": 33487,
+      "end": 33488,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Debt issuance costs paid | \u2014 | (13.5) | \u2014 | (16.0) |",
+      "checkable": false
+    },
+    {
+      "start": 33589,
+      "end": 33590,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Proceeds from initial public offering, net of underwriters discounts and commissions | \u2014 | 1,005.4 | \u2014 | 1,005.4 |",
+      "checkable": false
+    },
+    {
+      "start": 33603,
+      "end": 33604,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Proceeds from initial public offering, net of underwriters discounts and commissions | \u2014 | 1,005.4 | \u2014 | 1,005.4 |",
+      "checkable": false
+    },
+    {
+      "start": 33656,
+      "end": 33657,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Payment of deferred offering costs | \u2014 | (6.2) | \u2014 | (8.4) |",
+      "checkable": false
+    },
+    {
+      "start": 33668,
+      "end": 33669,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Payment of deferred offering costs | \u2014 | (6.2) | \u2014 | (8.4) |",
+      "checkable": false
+    },
+    {
+      "start": 33726,
+      "end": 33727,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Payment of deferred consideration | (9.4) | \u2014 | (9.4) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 33738,
+      "end": 33739,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Payment of deferred consideration | (9.4) | \u2014 | (9.4) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 42817,
+      "end": 42820,
+      "old": "(1)",
+      "new": "1)",
+      "context": "| 2026 Program costs and other non-cash compensation expense (1) | 5.8 | \u2014 | 86.3 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 42829,
+      "end": 42830,
+      "old": "\u2014",
+      "new": null,
+      "context": "| 2026 Program costs and other non-cash compensation expense (1) | 5.8 | \u2014 | 86.3 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 42840,
+      "end": 42841,
+      "old": "\u2014",
+      "new": null,
+      "context": "| 2026 Program costs and other non-cash compensation expense (1) | 5.8 | \u2014 | 86.3 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 42875,
+      "end": 42878,
+      "old": "(2)",
+      "new": "2)",
+      "context": "| Transformation Program costs (2) | 1.6 | 19.3 | 28.8 | 37.4 |",
+      "checkable": true
+    },
+    {
+      "start": 42932,
+      "end": 42935,
+      "old": "(3)",
+      "new": "3)",
+      "context": "| GfK integration costs (3) | 1.1 | 12.4 | (0.5) | 29.0 |",
+      "checkable": true
+    },
+    {
+      "start": 43011,
+      "end": 43014,
+      "old": "(4)",
+      "new": "4)",
+      "context": "| Acquisitions and transaction related costs (4) | 0.7 | 8.0 | 9.9 | 16.3 |",
+      "checkable": true
+    },
+    {
+      "start": 43076,
+      "end": 43079,
+      "old": "(5)",
+      "new": null,
+      "context": "| Impairment of long-lived assets (5) | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 43082,
+      "end": 43083,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets (5) | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 43086,
+      "end": 43087,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets (5) | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 43147,
+      "end": 43150,
+      "old": "(6)",
+      "new": "6)",
+      "context": "| Foreign currency exchange loss (gain), net (6) | 6.8 | 18.9 | 0.5 | (70.5) |",
+      "checkable": true
+    },
+    {
+      "start": 43207,
+      "end": 43210,
+      "old": "(7)",
+      "new": "7)",
+      "context": "| Nonoperating items, net (7) | (20.5) | 33.1 | (13.6) | 78.0 |",
+      "checkable": true
+    },
+    {
+      "start": 43280,
+      "end": 43283,
+      "old": "(8)",
+      "new": "8)",
+      "context": "| Share-based compensation expense (8) | 7.3 | 50.5 | 18.0 | 53.3 |",
+      "checkable": true
+    },
+    {
+      "start": 43342,
+      "end": 43345,
+      "old": "(9)",
+      "new": "9)",
+      "context": "| Other operating items, net (9) | (0.5) | 0.8 | (5.1) | (3.6) |",
+      "checkable": true
+    },
+    {
+      "start": 43624,
+      "end": 43626,
+      "old": "(1",
+      "new": "(1)",
+      "context": "(1)Includes (i) 2026 Program restructuring expenses for employee separation costs as well as additional costs to streamline the organization through accelerated technology investment incurred to improve efficiency, customer satisfaction, product innovation and productivity and (ii) non-cash share-based compensation expense of $9.5 million for the nine months ended September 30, 2026 arising from award modifications resulting from Ms.",
+      "checkable": true
+    },
+    {
+      "start": 44137,
+      "end": 44139,
+      "old": "(2",
+      "new": "(2)",
+      "context": "(2)Transformation Program costs include costs associated with accelerated technology investment, including consultancy, legal and advisory fees incurred to evaluate and improve organizational efficiencies and operations as well as employee separation costs.",
+      "checkable": true
+    },
+    {
+      "start": 44396,
+      "end": 44398,
+      "old": "(3",
+      "new": "(3)",
+      "context": "(3)GfK integration costs include costs for consulting fees and integration associated with the GfK Combination as well as employee separation costs.",
+      "checkable": true
+    },
+    {
+      "start": 44546,
+      "end": 44548,
+      "old": "(4",
+      "new": "(4)",
+      "context": "(4)Acquisitions and transaction related costs represent costs incurred in connection with planned and completed acquisitions, including due diligence, transaction, integration and legal related costs.",
+      "checkable": true
+    },
+    {
+      "start": 44838,
+      "end": 44840,
+      "old": "(5",
+      "new": "(5)",
+      "context": "(5)Impairment of long-lived assets represents impairment charges for operating lease right-of-use assets, property, plant and equipment and definite-lived intangible assets.",
+      "checkable": true
+    },
+    {
+      "start": 45013,
+      "end": 45015,
+      "old": "(6",
+      "new": "(6)",
+      "context": "(6)Foreign currency exchange loss (gain), net primarily reflects the translation movements on foreign currency denominated term loans as well as the impact of foreign exchange hedges.",
+      "checkable": true
+    },
+    {
+      "start": 45198,
+      "end": 45200,
+      "old": "(7",
+      "new": "(7)",
+      "context": "(7)Nonoperating items, net consists of adjustments primarily related to net periodic pension benefit, other than service cost, remeasurement of warrant to fair value, write-off of unamortized debt discount and debt issuance costs, settlement of tax indemnification, factoring fees, gain on sale of subsidiaries, recovery of previously written-off royalty receivables from deconsolidated subsidiaries, deconsolidation of subsidiaries, bargain purchase gain and other.",
+      "checkable": true
+    },
+    {
+      "start": 46253,
+      "end": 46254,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on sale of subsidiaries | (5.8) | \u2014 | (5.8) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 46265,
+      "end": 46266,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on sale of subsidiaries | (5.8) | \u2014 | (5.8) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 46370,
+      "end": 46371,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Recovery of previously written-off royalty receivables from deconsolidated subsidiaries | (11.9) | \u2014 | (11.9) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 46383,
+      "end": 46384,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Recovery of previously written-off royalty receivables from deconsolidated subsidiaries | (11.9) | \u2014 | (11.9) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 46423,
+      "end": 46424,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Deconsolidation of subsidiaries | \u2014 | \u2014 | \u2014 | (5.2) |",
+      "checkable": false
+    },
+    {
+      "start": 46427,
+      "end": 46428,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Deconsolidation of subsidiaries | \u2014 | \u2014 | \u2014 | (5.2) |",
+      "checkable": false
+    },
+    {
+      "start": 46431,
+      "end": 46432,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Deconsolidation of subsidiaries | \u2014 | \u2014 | \u2014 | (5.2) |",
+      "checkable": false
+    },
+    {
+      "start": 46477,
+      "end": 46478,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Bargain purchase gain | (6.0) | \u2014 | (6.0) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 46489,
+      "end": 46490,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Bargain purchase gain | (6.0) | \u2014 | (6.0) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 46626,
+      "end": 46627,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Remeasurement of warrant to fair value | \u2014 | 5.1 | \u2014 | 39.7 |",
+      "checkable": false
+    },
+    {
+      "start": 46636,
+      "end": 46637,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Remeasurement of warrant to fair value | \u2014 | 5.1 | \u2014 | 39.7 |",
+      "checkable": false
+    },
+    {
+      "start": 46714,
+      "end": 46715,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Write-off of unamortized debt discount and debt issuance costs | \u2014 | 24.7 | \u2014 | 35.0 |",
+      "checkable": false
+    },
+    {
+      "start": 46725,
+      "end": 46726,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Write-off of unamortized debt discount and debt issuance costs | \u2014 | 24.7 | \u2014 | 35.0 |",
+      "checkable": false
+    },
+    {
+      "start": 46774,
+      "end": 46775,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Settlement of tax indemnification | \u2014 | 1.0 | 2.8 | 5.4 |",
+      "checkable": false
+    },
+    {
+      "start": 46876,
+      "end": 46878,
+      "old": "(8",
+      "new": "(8)",
+      "context": "(8)Share-based compensation expense consists of non-cash expense.",
+      "checkable": true
+    },
+    {
+      "start": 46943,
+      "end": 46945,
+      "old": "(9",
+      "new": "(9)",
+      "context": "(9)Other operating items, net primarily consists of gain/loss on sale of long-lived assets.",
+      "checkable": true
+    },
+    {
+      "start": 48267,
+      "end": 48270,
+      "old": "(1)",
+      "new": "1)",
+      "context": "| 2026 Program costs and other non-cash compensation expense (1) | (5.8) | \u2014 | (86.3) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 48281,
+      "end": 48282,
+      "old": "\u2014",
+      "new": null,
+      "context": "| 2026 Program costs and other non-cash compensation expense (1) | (5.8) | \u2014 | (86.3) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 48294,
+      "end": 48295,
+      "old": "\u2014",
+      "new": null,
+      "context": "| 2026 Program costs and other non-cash compensation expense (1) | (5.8) | \u2014 | (86.3) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 48329,
+      "end": 48332,
+      "old": "(2)",
+      "new": "2)",
+      "context": "| Transformation program costs (2) | (1.6) | (19.3) | (28.8) | (37.4) |",
+      "checkable": true
+    },
+    {
+      "start": 48394,
+      "end": 48397,
+      "old": "(3)",
+      "new": "3)",
+      "context": "| GfK integration costs (3) | (1.1) | (12.4) | 0.5 | (29.0) |",
+      "checkable": true
+    },
+    {
+      "start": 48477,
+      "end": 48480,
+      "old": "(4)",
+      "new": "4)",
+      "context": "| Acquisitions and transaction-related costs (4) | (0.7) | (8.0) | (9.9) | (16.3) |",
+      "checkable": true
+    },
+    {
+      "start": 48621,
+      "end": 48624,
+      "old": "(5)",
+      "new": "5)",
+      "context": "| Nonoperating items, net (5) | 20.5 | (33.1) | 13.6 | (78.0) |",
+      "checkable": true
+    },
+    {
+      "start": 48767,
+      "end": 48768,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets | \u2014 | \u2014 | (0.3) | (1.1) |",
+      "checkable": false
+    },
+    {
+      "start": 48771,
+      "end": 48772,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets | \u2014 | \u2014 | (0.3) | (1.1) |",
+      "checkable": false
+    },
+    {
+      "start": 48900,
+      "end": 48903,
+      "old": "(6)",
+      "new": "6)",
+      "context": "| Other operating items, net (6) | 0.5 | (0.8) | 5.1 | 3.6 |",
+      "checkable": true
+    },
+    {
+      "start": 49040,
+      "end": 49042,
+      "old": "(1",
+      "new": "(1)",
+      "context": "(1)Includes (i) 2026 Program restructuring expenses for employee separation costs as well as additional costs to streamline the organization through accelerated technology investment incurred to improve efficiency, customer satisfaction, product innovation and productivity and (ii) non-cash share-based compensation expense of $9.5 million during the nine months ended September 30, 2026 arising from award modifications resulting from Ms.",
+      "checkable": true
+    },
+    {
+      "start": 49556,
+      "end": 49558,
+      "old": "(2",
+      "new": "(2)",
+      "context": "(2)Transformation program costs include costs associated with accelerated technology investment, including consultancy, legal and advisory fees incurred to evaluate and improve organizational efficiencies and operations as well as employee separation costs.",
+      "checkable": true
+    },
+    {
+      "start": 49815,
+      "end": 49817,
+      "old": "(3",
+      "new": "(3)",
+      "context": "(3)GfK integration costs include costs for consulting fees and integration associated with the GfK Combination as well as employee separation costs.",
+      "checkable": true
+    },
+    {
+      "start": 49965,
+      "end": 49967,
+      "old": "(4",
+      "new": "(4)",
+      "context": "(4)Acquisitions and transaction related costs represent costs incurred in connection with planned and completed acquisitions, including due diligence, transaction, integration and legal related costs.",
+      "checkable": true
+    },
+    {
+      "start": 50266,
+      "end": 50268,
+      "old": "(5",
+      "new": "(5)",
+      "context": "(5)Consists of adjustments related to: (i) net periodic pension benefit, other than service cost, (ii) factoring fees, (iii) write-off of unamortized debt discount and debt issuance costs, (iv) gain on sale of subsidiaries, (v) deconsolidation of subsidiaries, (vi) settlement of tax indemnification, (vii) remeasurement of warrant to fair value, (viii) bargain purchase gain, and (ix) other nonoperating income and expenses.",
+      "checkable": true
+    },
+    {
+      "start": 50693,
+      "end": 50695,
+      "old": "(6",
+      "new": "(6)",
+      "context": "(6)Consists primarily of adjustments related to gain/loss on sale of long-lived assets.",
+      "checkable": true
+    },
+    {
+      "start": 54700,
+      "end": 54703,
+      "old": "(1)",
+      "new": "1)",
+      "context": "| 2026 Program cost and other non-cash compensation expense (1) | 5.8 | \u2014 | 86.3 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 54712,
+      "end": 54713,
+      "old": "\u2014",
+      "new": null,
+      "context": "| 2026 Program cost and other non-cash compensation expense (1) | 5.8 | \u2014 | 86.3 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 54723,
+      "end": 54724,
+      "old": "\u2014",
+      "new": null,
+      "context": "| 2026 Program cost and other non-cash compensation expense (1) | 5.8 | \u2014 | 86.3 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 54758,
+      "end": 54761,
+      "old": "(2)",
+      "new": "2)",
+      "context": "| Transformation Program costs (2) | 1.6 | 19.3 | 28.8 | 37.4 |",
+      "checkable": true
+    },
+    {
+      "start": 54835,
+      "end": 54838,
+      "old": "(3)",
+      "new": "3)",
+      "context": "| Amortization of certain intangible assets (3) | 57.8 | 72.5 | 199.7 | 209.7 |",
+      "checkable": true
+    },
+    {
+      "start": 54895,
+      "end": 54898,
+      "old": "(4)",
+      "new": "4)",
+      "context": "| GfK integration costs (4) | 1.1 | 12.4 | (0.5) | 29.0 |",
+      "checkable": true
+    },
+    {
+      "start": 54974,
+      "end": 54977,
+      "old": "(5)",
+      "new": "5)",
+      "context": "| Acquisitions and transaction related costs (5) | 0.7 | 8.0 | 9.9 | 16.3 |",
+      "checkable": true
+    },
+    {
+      "start": 55039,
+      "end": 55042,
+      "old": "(6)",
+      "new": null,
+      "context": "| Impairment of long-lived assets (6) | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 55045,
+      "end": 55046,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets (6) | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 55049,
+      "end": 55050,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairment of long-lived assets (6) | \u2014 | \u2014 | 0.3 | 1.1 |",
+      "checkable": false
+    },
+    {
+      "start": 55110,
+      "end": 55113,
+      "old": "(7)",
+      "new": "7)",
+      "context": "| Foreign currency exchange loss (gain), net (7) | 6.8 | 18.9 | 0.5 | (70.5) |",
+      "checkable": true
+    },
+    {
+      "start": 55170,
+      "end": 55173,
+      "old": "(8)",
+      "new": "8)",
+      "context": "| Nonoperating items, net (8) | (23.5) | 30.3 | (21.7) | 69.4 |",
+      "checkable": true
+    },
+    {
+      "start": 55243,
+      "end": 55246,
+      "old": "(9)",
+      "new": "9)",
+      "context": "| Share-based compensation expense (9) | 7.3 | 50.5 | 18.0 | 53.3 |",
+      "checkable": true
+    },
+    {
+      "start": 55305,
+      "end": 55309,
+      "old": "(10)",
+      "new": "10)",
+      "context": "| Other operating items, net (10) | (0.5) | 0.8 | (5.1) | (3.6) |",
+      "checkable": true
+    },
+    {
+      "start": 55470,
+      "end": 55474,
+      "old": "(11)",
+      "new": "11)",
+      "context": "| Tax effect of above adjustments (11) | (5.1) | (4.9) | (21.5) | (18.0) |",
+      "checkable": true
+    },
+    {
+      "start": 56221,
+      "end": 56223,
+      "old": "(1",
+      "new": "(1)",
+      "context": "(1)Includes (i) 2026 Program restructuring expenses for employee separation costs as well as additional costs to streamline the organization through accelerated technology investment incurred to improve efficiency, customer satisfaction, product innovation and productivity and (ii) non-cash share-based compensation expense of $9.5 million arising from award modifications resulting from Ms.",
+      "checkable": true
+    },
+    {
+      "start": 56689,
+      "end": 56691,
+      "old": "(2",
+      "new": "(2)",
+      "context": "(2)Transformation Program costs include costs associated with accelerated technology investing, including consultancy, legal and advisory fees incurred to evaluate and improve organizational efficiencies and operations as well as employee separation costs.",
+      "checkable": true
+    },
+    {
+      "start": 56947,
+      "end": 56949,
+      "old": "(3",
+      "new": "(3)",
+      "context": "(3)Amortization of certain intangible assets consists of amortization costs of intangible assets which were recorded as part of purchase accounting.",
+      "checkable": true
+    },
+    {
+      "start": 57699,
+      "end": 57701,
+      "old": "(4",
+      "new": "(4)",
+      "context": "(4)GfK integration costs include costs for consulting fees and integration costs associated with the GfK Combination as well as employee separation costs.",
+      "checkable": true
+    },
+    {
+      "start": 57855,
+      "end": 57857,
+      "old": "(5",
+      "new": "(5)",
+      "context": "(5)Acquisitions and transaction related costs represent costs incurred in connection with planned and completed acquisitions, including due diligence, transaction, integration and legal related costs.",
+      "checkable": true
+    },
+    {
+      "start": 58147,
+      "end": 58149,
+      "old": "(6",
+      "new": "(6)",
+      "context": "(6)Impairment of long-lived assets represents impairment charges for operating lease right-of-use assets, property, plant and equipment and definite-lived intangible assets.",
+      "checkable": true
+    },
+    {
+      "start": 58322,
+      "end": 58324,
+      "old": "(7",
+      "new": "(7)",
+      "context": "(7)Foreign currency exchange loss (gain), net reflects the translation movements on foreign currency denominated term loans as well as the impact of foreign exchange hedges.",
+      "checkable": true
+    },
+    {
+      "start": 58506,
+      "end": 58508,
+      "old": "(8",
+      "new": "(8)",
+      "context": "(8)Nonoperating items, net consists of adjustments primarily related to net periodic pension benefit, other than service cost, remeasurement of warrant to fair value, write-off of unamortized debt discount and debt issuance costs, settlement of tax indemnification, bargain purchase gain, gain on sale of subsidiaries, recovery of previously written-off royalty receivables from deconsolidated subsidiaries, deconsolidation of subsidiaries and other.",
+      "checkable": true
+    },
+    {
+      "start": 59536,
+      "end": 59537,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on sale of subsidiaries | (5.8) | \u2014 | (5.8) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 59548,
+      "end": 59549,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Gain on sale of subsidiaries | (5.8) | \u2014 | (5.8) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 59653,
+      "end": 59654,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Recovery of previously written-off royalty receivables from deconsolidated subsidiaries | (11.9) | \u2014 | (11.9) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 59666,
+      "end": 59667,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Recovery of previously written-off royalty receivables from deconsolidated subsidiaries | (11.9) | \u2014 | (11.9) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 59706,
+      "end": 59707,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Deconsolidation of subsidiaries | \u2014 | \u2014 | \u2014 | (5.2) |",
+      "checkable": false
+    },
+    {
+      "start": 59710,
+      "end": 59711,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Deconsolidation of subsidiaries | \u2014 | \u2014 | \u2014 | (5.2) |",
+      "checkable": false
+    },
+    {
+      "start": 59714,
+      "end": 59715,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Deconsolidation of subsidiaries | \u2014 | \u2014 | \u2014 | (5.2) |",
+      "checkable": false
+    },
+    {
+      "start": 59760,
+      "end": 59761,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Bargain purchase gain | (6.0) | \u2014 | (6.0) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 59772,
+      "end": 59773,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Bargain purchase gain | (6.0) | \u2014 | (6.0) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 59909,
+      "end": 59910,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Remeasurement of warrant to fair value | \u2014 | 5.1 | \u2014 | 39.7 |",
+      "checkable": false
+    },
+    {
+      "start": 59919,
+      "end": 59920,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Remeasurement of warrant to fair value | \u2014 | 5.1 | \u2014 | 39.7 |",
+      "checkable": false
+    },
+    {
+      "start": 59997,
+      "end": 59998,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Write-off of unamortized debt discount and debt issuance costs | \u2014 | 24.7 | \u2014 | 35.0 |",
+      "checkable": false
+    },
+    {
+      "start": 60008,
+      "end": 60009,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Write-off of unamortized debt discount and debt issuance costs | \u2014 | 24.7 | \u2014 | 35.0 |",
+      "checkable": false
+    },
+    {
+      "start": 60057,
+      "end": 60058,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Settlement of tax indemnification | \u2014 | 1.0 | 2.8 | 5.4 |",
+      "checkable": false
+    },
+    {
+      "start": 60116,
+      "end": 60118,
+      "old": "(9",
+      "new": "(9)",
+      "context": "(9)Share-based compensation expense consists of non-cash expense.",
+      "checkable": true
+    },
+    {
+      "start": 60183,
+      "end": 60186,
+      "old": "(10",
+      "new": "(10)",
+      "context": "(10)Other operating items, net primarily consists of gain/loss on sale of long-lived assets.",
+      "checkable": true
+    },
+    {
+      "start": 60622,
+      "end": 60625,
+      "old": "(11",
+      "new": "(11)",
+      "context": "(11)Income tax adjustments include the tax effect of the non-GAAP adjustments, calculated using the appropriate statutory tax rate for each adjustment.",
+      "checkable": true
+    },
+    {
+      "start": 63073,
+      "end": 63074,
+      "old": "\u2014",
+      "new": null,
+      "context": "| EMEA revenue | 491.2 | 484.6 | 1.4% | \u2014 | % | 1.5% | 2.9% |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 1098,
+  "share_changed": 0.122,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

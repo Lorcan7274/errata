@@ -1,0 +1,44 @@
+{
+  "case_id": "adaptimmune-therapeutics-plc-2019-02-27",
+  "company": "Adaptimmune Therapeutics PLC",
+  "tickers": [
+    "ADAPY"
+  ],
+  "cik": 1621227,
+  "report_date": "2019-02-27",
+  "original": {
+    "adsh": "0001104659-19-010927",
+    "filed": "2019-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1621227/000110465919010927/0001104659-19-010927.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a19-5477_1ex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1621227/000110465919010927/a19-5477_1ex99d1.htm",
+    "sha256": "d6283bd23223815ea7841367a08583a9ce2c5dfdd5d2db5bf38d7f867c6b2db9"
+  },
+  "amendment": {
+    "adsh": "0001104659-19-011164",
+    "filed": "2019-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1621227/000110465919011164/0001104659-19-011164.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a19-5477_2ex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1621227/000110465919011164/a19-5477_2ex99d1.htm",
+    "sha256": "cf27469cdd51d539b1e9a4fc137d7a87a5f0b2edd7011fe0ab40055516bcc2a3",
+    "main_filename": "a19-5477_28ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-19-001209",
+    "form": "10-K",
+    "period": "2018-12-31",
+    "filed": "2019-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1621227/000155837019001209/0001558370-19-001209.txt",
+    "filename": "adap-20181231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1621227/000155837019001209/adap-20181231x10k.htm",
+    "sha256": "494126bea5879fb81dc0bf84e95a5c718b969578b8d5be43cb65f3b511725460",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

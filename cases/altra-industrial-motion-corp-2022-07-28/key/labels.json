@@ -1,0 +1,169 @@
+{
+  "entries": [
+    {
+      "start": 5572,
+      "end": 5577,
+      "old": "$2.52",
+      "new": "$2.33",
+      "context": "| GAAP Diluted EPS | $2.52 | $2.61 | $2.50 | $2.59 | $2.54 | $2.64 |",
+      "checkable": false
+    },
+    {
+      "start": 5580,
+      "end": 5585,
+      "old": "$2.61",
+      "new": "$2.42",
+      "context": "| GAAP Diluted EPS | $2.52 | $2.61 | $2.50 | $2.59 | $2.54 | $2.64 |",
+      "checkable": false
+    },
+    {
+      "start": 5588,
+      "end": 5593,
+      "old": "$2.50",
+      "new": "$2.31",
+      "context": "| GAAP Diluted EPS | $2.52 | $2.61 | $2.50 | $2.59 | $2.54 | $2.64 |",
+      "checkable": false
+    },
+    {
+      "start": 5596,
+      "end": 5601,
+      "old": "$2.59",
+      "new": "$2.40",
+      "context": "| GAAP Diluted EPS | $2.52 | $2.61 | $2.50 | $2.59 | $2.54 | $2.64 |",
+      "checkable": true
+    },
+    {
+      "start": 16882,
+      "end": 16888,
+      "old": "$164.6",
+      "new": "$152.1",
+      "context": "| Net income and diluted earnings per share | $164.6-$170.3 | $2.52 - $2.61 |",
+      "checkable": false
+    },
+    {
+      "start": 16889,
+      "end": 16895,
+      "old": "$170.3",
+      "new": "$157.8",
+      "context": "| Net income and diluted earnings per share | $164.6-$170.3 | $2.52 - $2.61 |",
+      "checkable": false
+    },
+    {
+      "start": 16898,
+      "end": 16903,
+      "old": "$2.52",
+      "new": "$2.33",
+      "context": "| Net income and diluted earnings per share | $164.6-$170.3 | $2.52 - $2.61 |",
+      "checkable": false
+    },
+    {
+      "start": 16906,
+      "end": 16911,
+      "old": "$2.61",
+      "new": "$2.42",
+      "context": "| Net income and diluted earnings per share | $164.6-$170.3 | $2.52 - $2.61 |",
+      "checkable": false
+    },
+    {
+      "start": 17039,
+      "end": 17045,
+      "old": "$163.4",
+      "new": "$150.9",
+      "context": "| Pro Forma Net Income and Diluted Earnings Per Share | $163.4-$169.1 | $2.50 - $2.59 |",
+      "checkable": false
+    },
+    {
+      "start": 17046,
+      "end": 17052,
+      "old": "$169.1",
+      "new": "$156.6",
+      "context": "| Pro Forma Net Income and Diluted Earnings Per Share | $163.4-$169.1 | $2.50 - $2.59 |",
+      "checkable": false
+    },
+    {
+      "start": 17055,
+      "end": 17060,
+      "old": "$2.50",
+      "new": "$2.31",
+      "context": "| Pro Forma Net Income and Diluted Earnings Per Share | $163.4-$169.1 | $2.50 - $2.59 |",
+      "checkable": false
+    },
+    {
+      "start": 17063,
+      "end": 17068,
+      "old": "$2.59",
+      "new": "$2.40",
+      "context": "| Pro Forma Net Income and Diluted Earnings Per Share | $163.4-$169.1 | $2.50 - $2.59 |",
+      "checkable": true
+    },
+    {
+      "start": 17419,
+      "end": 17422,
+      "old": "(1)",
+      "new": null,
+      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |",
+      "checkable": false
+    },
+    {
+      "start": 17423,
+      "end": 17426,
+      "old": "(2)",
+      "new": null,
+      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |",
+      "checkable": false
+    },
+    {
+      "start": 17429,
+      "end": 17435,
+      "old": "(15.3)",
+      "new": null,
+      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |",
+      "checkable": false
+    },
+    {
+      "start": 17438,
+      "end": 17444,
+      "old": "(16.5)",
+      "new": null,
+      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |",
+      "checkable": false
+    },
+    {
+      "start": 18058,
+      "end": 18064,
+      "old": "$164.6",
+      "new": "$152.1",
+      "context": "| Net income | $164.6 - $170.3 |",
+      "checkable": false
+    },
+    {
+      "start": 18067,
+      "end": 18073,
+      "old": "$170.3",
+      "new": "$157.8",
+      "context": "| Net income | $164.6 - $170.3 |",
+      "checkable": false
+    },
+    {
+      "start": 18172,
+      "end": 18176,
+      "old": "49.1",
+      "new": "61.6",
+      "context": "| Tax expense | 49.1 - 48.0 |",
+      "checkable": false
+    },
+    {
+      "start": 18179,
+      "end": 18183,
+      "old": "48.0",
+      "new": "60.5",
+      "context": "| Tax expense | 49.1 - 48.0 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 1191,
+  "share_changed": 0.0168,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

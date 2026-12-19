@@ -1,0 +1,17 @@
+{
+  "entries": [
+    {
+      "start": 3658,
+      "end": 3661,
+      "old": "110",
+      "new": "130",
+      "context": "\u2022Total system shop openings are expected to be at least 150, of which at least 110 shops will be company-operated.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 50,
+  "share_changed": 0.02,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 8"
+  ]
+}

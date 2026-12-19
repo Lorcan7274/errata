@@ -1,0 +1,42 @@
+{
+  "case_id": "bank-of-the-james-financial-group-inc-2025-08-05",
+  "company": "BANK OF THE JAMES FINANCIAL GROUP INC",
+  "tickers": [
+    "BOTJ"
+  ],
+  "cik": 1275101,
+  "report_date": "2025-08-04",
+  "original": {
+    "adsh": "0001562762-25-000191",
+    "filed": "2025-08-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1275101/000156276225000191/0001562762-25-000191.txt",
+    "exhibit": "EX-99.1",
+    "filename": "botj-20250804xex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1275101/000156276225000191/botj-20250804xex99_1.htm",
+    "sha256": "aaa7dc34670f18aa6d8fa2d5e9b076a867762e20bdb7b75aa61b5878ec630eb2"
+  },
+  "amendment": {
+    "adsh": "0001562762-25-000195",
+    "filed": "2025-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1275101/000156276225000195/0001562762-25-000195.txt",
+    "exhibit": "EX-99.1",
+    "filename": "botj-20250804xex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1275101/000156276225000195/botj-20250804xex99_1.htm",
+    "sha256": "68bcd6b5cac47016e23fa55abbec547d6379eaafc6b7ff4533d1c3734eef6b89",
+    "main_filename": "botj-20250804x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001562762-25-000212",
+    "form": "10-Q",
+    "period": "2025-06-30",
+    "filed": "2025-08-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1275101/000156276225000212/0001562762-25-000212.txt",
+    "filename": "botj-20250630x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1275101/000156276225000212/botj-20250630x10q.htm",
+    "sha256": "dbc4f8356a61aeb8968312b96ac661d9d4576e7a12b8bca324b430b8c04bc5d3",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

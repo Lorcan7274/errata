@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 40982,
+      "end": 40988,
+      "old": "$150.0",
+      "new": "$193.1",
+      "context": "Contracted backlog from foreign operations was $150.0 million and $70.5 million as of December 31, 2025 and December 31, 2024, respectively.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 602,
+  "share_changed": 0.0017,
+  "review_reasons": []
+}

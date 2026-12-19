@@ -1,0 +1,41 @@
+{
+  "entries": [
+    {
+      "start": 27546,
+      "end": 27553,
+      "old": "$79,893",
+      "new": "$125,985",
+      "context": "| Net income (loss) | $44,320 | $67,717 | $(25,539) | $2,055 | $79,893 | $178,180 |",
+      "checkable": false
+    },
+    {
+      "start": 28384,
+      "end": 28392,
+      "old": "$429,436",
+      "new": "$513,086",
+      "context": "| Modified EBITDA (4) | $184,540 | $176,080 | $167,162 | $159,321 | $429,436 | $551,678 |",
+      "checkable": false
+    },
+    {
+      "start": 28601,
+      "end": 28609,
+      "old": "$383,344",
+      "new": "$466,994",
+      "context": "| Adjusted EBITDA (4) | $160,774 | $153,755 | $143,396 | $136,996 | $383,344 | $508,470 |",
+      "checkable": false
+    },
+    {
+      "start": 28834,
+      "end": 28842,
+      "old": "$260,136",
+      "new": "$343,786",
+      "context": "| Adjusted EBITDA minus CAPEX (4) | $118,740 | $127,403 | $76,355 | $81,654 | $260,136 | $373,636 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 541,
+  "share_changed": 0.0074,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 126, 260.1, 343.8, 383.3, 429.4, 467, 513.1, 79.9"
+  ]
+}

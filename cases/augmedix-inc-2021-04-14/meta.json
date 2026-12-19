@@ -1,0 +1,40 @@
+{
+  "case_id": "augmedix-inc-2021-04-14",
+  "company": "Augmedix, Inc.",
+  "tickers": [],
+  "cik": 1769804,
+  "report_date": "2021-04-13",
+  "original": {
+    "adsh": "0001213900-21-021345",
+    "filed": "2021-04-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769804/000121390021021345/0001213900-21-021345.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ea139396ex99-1_augmedix.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1769804/000121390021021345/ea139396ex99-1_augmedix.htm",
+    "sha256": "19be24f3b9884e02d87a8d528fb490cce8b2bfa5d1f1adabbe2303012ff0d2a3"
+  },
+  "amendment": {
+    "adsh": "0001213900-21-021543",
+    "filed": "2021-04-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769804/000121390021021543/0001213900-21-021543.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ea139502ex99-1_augmedix.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1769804/000121390021021543/ea139502ex99-1_augmedix.htm",
+    "sha256": "ef31e8fc5f316e18f5da0e89a7bcae9a4aab941c5c876a46f12144102e8b628d",
+    "main_filename": "ea139502-f8ka1_augmedix.htm"
+  },
+  "evidence": {
+    "adsh": "0001213900-21-026707",
+    "form": "10-Q",
+    "period": "2021-03-31",
+    "filed": "2021-05-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769804/000121390021026707/0001213900-21-026707.txt",
+    "filename": "augx-20210331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1769804/000121390021026707/augx-20210331.htm",
+    "sha256": "52bacdef02439e89abddfae0e09ebf0badff8553d58c379b947eeec52bce809f",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

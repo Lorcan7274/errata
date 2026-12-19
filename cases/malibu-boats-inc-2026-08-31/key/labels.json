@@ -1,0 +1,185 @@
+{
+  "entries": [
+    {
+      "start": 793,
+      "end": 798,
+      "old": "72.7%",
+      "new": "59.7%",
+      "context": "\u2022Adjusted EBITDA increased 72.7% to $33.9 million",
+      "checkable": false
+    },
+    {
+      "start": 802,
+      "end": 807,
+      "old": "$33.9",
+      "new": "$31.4",
+      "context": "\u2022Adjusted EBITDA increased 72.7% to $33.9 million",
+      "checkable": false
+    },
+    {
+      "start": 858,
+      "end": 864,
+      "old": "119.0%",
+      "new": "95.2%",
+      "context": "\u2022Adjusted net income per share increased 119.0% to $0.92 per share on a weighted average share count of 19.7 million shares of Class A Common Stock",
+      "checkable": false
+    },
+    {
+      "start": 868,
+      "end": 873,
+      "old": "$0.92",
+      "new": "$0.82",
+      "context": "\u2022Adjusted net income per share increased 119.0% to $0.92 per share on a weighted average share count of 19.7 million shares of Class A Common Stock",
+      "checkable": false
+    },
+    {
+      "start": 4520,
+      "end": 4527,
+      "old": "$33,946",
+      "new": "$31,393",
+      "context": "| Adjusted EBITDA | $33,946 | $19,657 | $73,936 | $74,770 |",
+      "checkable": false
+    },
+    {
+      "start": 4587,
+      "end": 4592,
+      "old": "11.5%",
+      "new": "10.6%",
+      "context": "| Adjusted EBITDA Margin | 11.5% | 9.5% | 8.1% | 9.3% |",
+      "checkable": true
+    },
+    {
+      "start": 11489,
+      "end": 11494,
+      "old": "72.7%",
+      "new": "59.7%",
+      "context": "Adjusted EBITDA for the three months ended June 30, 2026 increased 72.7% to $33.9 million from $19.7 million, while Adjusted EBITDA margin increased to 11.5% from 9.5% for the three months ended June 30, 2025.",
+      "checkable": false
+    },
+    {
+      "start": 11498,
+      "end": 11503,
+      "old": "$33.9",
+      "new": "$31.4",
+      "context": "Adjusted EBITDA for the three months ended June 30, 2026 increased 72.7% to $33.9 million from $19.7 million, while Adjusted EBITDA margin increased to 11.5% from 9.5% for the three months ended June 30, 2025.",
+      "checkable": false
+    },
+    {
+      "start": 11574,
+      "end": 11579,
+      "old": "11.5%",
+      "new": "10.6%",
+      "context": "Adjusted EBITDA for the three months ended June 30, 2026 increased 72.7% to $33.9 million from $19.7 million, while Adjusted EBITDA margin increased to 11.5% from 9.5% for the three months ended June 30, 2025.",
+      "checkable": true
+    },
+    {
+      "start": 23959,
+      "end": 23963,
+      "old": "99.1",
+      "new": null,
+      "context": "Exhibit 99.1",
+      "checkable": false
+    },
+    {
+      "start": 28025,
+      "end": 28029,
+      "old": "99.1",
+      "new": null,
+      "context": "Exhibit 99.1",
+      "checkable": false
+    },
+    {
+      "start": 41896,
+      "end": 41901,
+      "old": "6,698",
+      "new": "4,145",
+      "context": "| Acquisition and integration related expenses 3 | 6,698 | \u2014 | 14,773 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 42224,
+      "end": 42231,
+      "old": "$33,946",
+      "new": "$31,393",
+      "context": "| Adjusted EBITDA | $33,946 | $19,657 | $73,936 | $74,770 |",
+      "checkable": false
+    },
+    {
+      "start": 42403,
+      "end": 42408,
+      "old": "11.5%",
+      "new": "10.6%",
+      "context": "| Adjusted EBITDA Margin 8 | 11.5% | 9.5% | 8.1% | 9.3% |",
+      "checkable": true
+    },
+    {
+      "start": 45401,
+      "end": 45406,
+      "old": "6,698",
+      "new": "4,145",
+      "context": "| Acquisition and integration related expenses 4 | 6,698 | \u2014 | 14,773 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 45652,
+      "end": 45658,
+      "old": "23,236",
+      "new": "20,683",
+      "context": "| Adjusted income before taxes | 23,236 | 11,082 | 38,053 | 40,933 |",
+      "checkable": false
+    },
+    {
+      "start": 45752,
+      "end": 45757,
+      "old": "5,275",
+      "new": "4,695",
+      "context": "| Income tax expense on adjusted income before income taxes 8 | 5,275 | 2,715 | 8,638 | 10,029 |",
+      "checkable": false
+    },
+    {
+      "start": 45809,
+      "end": 45816,
+      "old": "$17,961",
+      "new": "$15,988",
+      "context": "| Adjusted net income | $17,961 | $8,367 | $29,415 | $30,904 |",
+      "checkable": false
+    },
+    {
+      "start": 46483,
+      "end": 46487,
+      "old": "0.34",
+      "new": "0.21",
+      "context": "| Acquisition and integration related expenses 4 | 0.34 | \u2014 | 0.77 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 46721,
+      "end": 46725,
+      "old": "1.19",
+      "new": "1.06",
+      "context": "| Adjusted income before taxes | 1.19 | 0.56 | 1.97 | 2.09 |",
+      "checkable": false
+    },
+    {
+      "start": 46813,
+      "end": 46817,
+      "old": "0.27",
+      "new": "0.24",
+      "context": "| Income tax expense on adjusted income before income taxes 8 | 0.27 | 0.14 | 0.45 | 0.51 |",
+      "checkable": true
+    },
+    {
+      "start": 46865,
+      "end": 46870,
+      "old": "$0.92",
+      "new": "$0.82",
+      "context": "| Adjusted net income | $0.92 | $0.42 | $1.52 | $1.58 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 746,
+  "share_changed": 0.0295,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

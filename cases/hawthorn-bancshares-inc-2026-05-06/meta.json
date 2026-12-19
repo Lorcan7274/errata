@@ -1,0 +1,45 @@
+{
+  "case_id": "hawthorn-bancshares-inc-2026-05-06",
+  "company": "HAWTHORN BANCSHARES, INC.",
+  "tickers": [
+    "HWBK"
+  ],
+  "cik": 893847,
+  "report_date": "2026-04-29",
+  "original": {
+    "adsh": "0000893847-26-000056",
+    "filed": "2026-04-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/893847/000089384726000056/0000893847-26-000056.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q12026earnings-ex991326.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/893847/000089384726000056/q12026earnings-ex991326.htm",
+    "sha256": "b4ad6630d2ebcd41a00c4578f7895efd92e307f16dfa1e88f2a4d8c7cbea05bc"
+  },
+  "amendment": {
+    "adsh": "0000893847-26-000061",
+    "filed": "2026-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/893847/000089384726000061/0000893847-26-000061.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q12026earnings-ex991326res.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/893847/000089384726000061/q12026earnings-ex991326res.htm",
+    "sha256": "e68fc3a01aac60297c95ccc1288b09961bc5b5e96b4c9618cf0d47bfec3ced09",
+    "main_filename": "hwbk-20260429.htm"
+  },
+  "evidence": {
+    "adsh": "0000893847-26-000063",
+    "form": "10-Q",
+    "period": "2026-03-31",
+    "filed": "2026-05-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/893847/000089384726000063/0000893847-26-000063.txt",
+    "filename": "hwbk-20260331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/893847/000089384726000063/hwbk-20260331.htm",
+    "sha256": "0c5fc16471ca2aec68dfd86d9dfb5e31f90f0904dd2d4d06c0af6bba1943f8a2",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "23% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

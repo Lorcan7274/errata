@@ -1,0 +1,40 @@
+{
+  "case_id": "charles-colvard-ltd-2019-05-10",
+  "company": "CHARLES & COLVARD LTD",
+  "tickers": [],
+  "cik": 1015155,
+  "report_date": "2019-05-09",
+  "original": {
+    "adsh": "0001144204-19-024883",
+    "filed": "2019-05-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1015155/000114420419024883/0001144204-19-024883.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tv521139_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1015155/000114420419024883/tv521139_ex99-1.htm",
+    "sha256": "ccc4671a516675643318fdfb978e92385f09210ec9c15b6a73a862435ee6e8b4"
+  },
+  "amendment": {
+    "adsh": "0001144204-19-025024",
+    "filed": "2019-05-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1015155/000114420419025024/0001144204-19-025024.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tv521255_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1015155/000114420419025024/tv521255_ex99-1.htm",
+    "sha256": "9194e78effc7e18a27b75794fb28e9af7c4eb4c83155c5d700e41639295b22fd",
+    "main_filename": "tv521255_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001140361-19-008873",
+    "form": "10-Q",
+    "period": "2019-03-31",
+    "filed": "2019-05-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1015155/000114036119008873/0001140361-19-008873.txt",
+    "filename": "form10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1015155/000114036119008873/form10q.htm",
+    "sha256": "cef9a0a814ff4e262b4364b9a31ff96f8a8324b6858161d798621fab7686d99a",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

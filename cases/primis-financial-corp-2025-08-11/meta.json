@@ -1,0 +1,46 @@
+{
+  "case_id": "primis-financial-corp-2025-08-11",
+  "company": "Primis Financial Corp.",
+  "tickers": [
+    "FRST"
+  ],
+  "cik": 1325670,
+  "report_date": "2025-07-24",
+  "original": {
+    "adsh": "0001104659-25-070420",
+    "filed": "2025-07-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1325670/000110465925070420/0001104659-25-070420.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2521614d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1325670/000110465925070420/tm2521614d1_ex99-1.htm",
+    "sha256": "6aa7065d65e63f37b4d0ef39c7da65f80e48a00800ab97ba5ddef45f9935944e"
+  },
+  "amendment": {
+    "adsh": "0001104659-25-076231",
+    "filed": "2025-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1325670/000110465925076231/0001104659-25-076231.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2523167d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1325670/000110465925076231/tm2523167d1_ex99-1.htm",
+    "sha256": "fcb347482128e1d128b0d5e41b5d778ed60b6528b56eae2ddc4f40b8c186a651",
+    "main_filename": "tm2523167d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-25-011083",
+    "form": "10-Q",
+    "period": "2025-06-30",
+    "filed": "2025-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1325670/000155837025011083/0001558370-25-011083.txt",
+    "filename": "frst-20250630x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1325670/000155837025011083/frst-20250630x10q.htm",
+    "sha256": "318a1817f1430b7f1aee7929a8ed1eac54efadbee8e78d117405149d73903fd0",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "33% of numeric tokens changed",
+    "note mentions numbers in neither the diff nor the revision: 30.7, 38, 57, 6.4, 7.7",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

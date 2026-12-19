@@ -1,0 +1,44 @@
+{
+  "case_id": "finward-bancorp-2024-07-30",
+  "company": "Finward Bancorp",
+  "tickers": [
+    "FNWD"
+  ],
+  "cik": 919864,
+  "report_date": "2024-07-24",
+  "original": {
+    "adsh": "0001437749-24-023345",
+    "filed": "2024-07-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/919864/000143774924023345/0001437749-24-023345.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex_700039.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/919864/000143774924023345/ex_700039.htm",
+    "sha256": "56ffca0f9ae04abcb79dce26e475f48b8e6da317d9b16d2e9d1071fbc4554494"
+  },
+  "amendment": {
+    "adsh": "0001437749-24-023837",
+    "filed": "2024-07-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/919864/000143774924023837/0001437749-24-023837.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex_704002.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/919864/000143774924023837/ex_704002.htm",
+    "sha256": "c8f6ffba359a6b01d746614d39d097fde15e52d4add8001b75084d1b565631fb",
+    "main_filename": "fnwd20240726_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001437749-24-026776",
+    "form": "10-Q",
+    "period": "2024-06-30",
+    "filed": "2024-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/919864/000143774924026776/0001437749-24-026776.txt",
+    "filename": "fnwd20240630_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/919864/000143774924026776/fnwd20240630_10q.htm",
+    "sha256": "13524640414e50309accf8ba0a86ddaff219fbb87d6a5e77f7d54d5f5a6a6d3c",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,3 @@
+On April 28, 2022, FinWise Bancorp issued an earnings press release announcing its financial results for the first quarter ended March 31, 2022. A copy of the earnings
+press release was furnished with a Current Report on Form 8-K on April 28, 2022 (the “Original 8-K”). This Amendment No. 1 on Form 8-K/A is being furnished to amend Items 2.02 and 9.01 of the Original 8-K, solely for the purpose of correcting
+certain errors related to the accounting for certain deferred loan acquisition costs when the guaranteed portions of SBA 7(a) loans were sold for the year ended December 31, 2021 and the quarter ended March 31, 2022, as described below.

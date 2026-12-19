@@ -1,0 +1,44 @@
+{
+  "case_id": "dutch-bros-inc-2023-01-12",
+  "company": "Dutch Bros Inc.",
+  "tickers": [
+    "BROS"
+  ],
+  "cik": 1866581,
+  "report_date": "2023-01-09",
+  "original": {
+    "adsh": "0001866581-23-000013",
+    "filed": "2023-01-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658123000013/0001866581-23-000013.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a2022-q4_ex991prelim.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658123000013/a2022-q4_ex991prelim.htm",
+    "sha256": "0b46f6edb2ff73d46bf28ada5fe5d4757fc718bba9677db63cedb6d9cd617e22"
+  },
+  "amendment": {
+    "adsh": "0001866581-23-000016",
+    "filed": "2023-01-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658123000016/0001866581-23-000016.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a2022-q4_ex991prelimamended.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658123000016/a2022-q4_ex991prelimamended.htm",
+    "sha256": "e7c01787fe1c6cb0dab2e272229d7d87246017a25ef82bf3db54acee4b370f05",
+    "main_filename": "bros-20230109.htm"
+  },
+  "evidence": {
+    "adsh": "0001866581-23-000038",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658123000038/0001866581-23-000038.txt",
+    "filename": "bros-20221231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1866581/000186658123000038/bros-20221231.htm",
+    "sha256": "58241cc68b1a474533167fe259724406780632444fb8275ea022082fe2b10d54",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 8"
+  ]
+}

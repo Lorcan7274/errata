@@ -1,0 +1,201 @@
+{
+  "entries": [
+    {
+      "start": 13523,
+      "end": 13529,
+      "old": "10,155",
+      "new": "6,755",
+      "context": "| Bank debt and loans | 10,155 | 499 |",
+      "checkable": false
+    },
+    {
+      "start": 13548,
+      "end": 13553,
+      "old": "4,815",
+      "new": "8,215",
+      "context": "| Notes | 4,815 | 2,096 |",
+      "checkable": false
+    },
+    {
+      "start": 24600,
+      "end": 24607,
+      "old": "$(1.92)",
+      "new": null,
+      "context": "| Basic (loss) income per share from continuing operations | $(1.92) | $(0.17) | $(13.47) | $1.04 |",
+      "checkable": false
+    },
+    {
+      "start": 24610,
+      "end": 24617,
+      "old": "$(0.17)",
+      "new": null,
+      "context": "| Basic (loss) income per share from continuing operations | $(1.92) | $(0.17) | $(13.47) | $1.04 |",
+      "checkable": false
+    },
+    {
+      "start": 24620,
+      "end": 24628,
+      "old": "$(13.47)",
+      "new": null,
+      "context": "| Basic (loss) income per share from continuing operations | $(1.92) | $(0.17) | $(13.47) | $1.04 |",
+      "checkable": false
+    },
+    {
+      "start": 24631,
+      "end": 24636,
+      "old": "$1.04",
+      "new": null,
+      "context": "| Basic (loss) income per share from continuing operations | $(1.92) | $(0.17) | $(13.47) | $1.04 |",
+      "checkable": false
+    },
+    {
+      "start": 24693,
+      "end": 24697,
+      "old": "0.01",
+      "new": null,
+      "context": "| Basic loss per share from discontinued operations | 0.01 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 24700,
+      "end": 24701,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Basic loss per share from discontinued operations | 0.01 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 24704,
+      "end": 24705,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Basic loss per share from discontinued operations | 0.01 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 24708,
+      "end": 24709,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Basic loss per share from discontinued operations | 0.01 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 24746,
+      "end": 24753,
+      "old": "$(1.91)",
+      "new": "$(2.67)",
+      "context": "| Basic (loss) income per share | $(1.91) | $(0.17) | $(13.50) | $1.04 |",
+      "checkable": false
+    },
+    {
+      "start": 24848,
+      "end": 24855,
+      "old": "$(1.92)",
+      "new": "$(2.67)",
+      "context": "| Diluted (loss) income per share from continuing operations | $(1.92) | $(0.17) | $(13.47) | $1.03 |",
+      "checkable": false
+    },
+    {
+      "start": 24868,
+      "end": 24876,
+      "old": "$(13.47)",
+      "new": null,
+      "context": "| Diluted (loss) income per share from continuing operations | $(1.92) | $(0.17) | $(13.47) | $1.03 |",
+      "checkable": false
+    },
+    {
+      "start": 24879,
+      "end": 24884,
+      "old": "$1.03",
+      "new": null,
+      "context": "| Diluted (loss) income per share from continuing operations | $(1.92) | $(0.17) | $(13.47) | $1.03 |",
+      "checkable": false
+    },
+    {
+      "start": 24943,
+      "end": 24947,
+      "old": "0.01",
+      "new": null,
+      "context": "| Diluted loss per share from discontinued operations | 0.01 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 24950,
+      "end": 24951,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Diluted loss per share from discontinued operations | 0.01 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 24954,
+      "end": 24955,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Diluted loss per share from discontinued operations | 0.01 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 24958,
+      "end": 24959,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Diluted loss per share from discontinued operations | 0.01 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 24998,
+      "end": 25005,
+      "old": "$(1.91)",
+      "new": null,
+      "context": "| Diluted (loss) income per share | $(1.91) | $(0.17) | $(13.50) | $1.03 |",
+      "checkable": false
+    },
+    {
+      "start": 25008,
+      "end": 25015,
+      "old": "$(0.17)",
+      "new": null,
+      "context": "| Diluted (loss) income per share | $(1.91) | $(0.17) | $(13.50) | $1.03 |",
+      "checkable": false
+    },
+    {
+      "start": 25083,
+      "end": 25085,
+      "old": "26",
+      "new": "208",
+      "context": "| Weighted average basic shares outstanding | 26 | \u2014 | 130 | 78 |",
+      "checkable": true
+    },
+    {
+      "start": 25088,
+      "end": 25089,
+      "old": "\u2014",
+      "new": "78",
+      "context": "| Weighted average basic shares outstanding | 26 | \u2014 | 130 | 78 |",
+      "checkable": true
+    },
+    {
+      "start": 25151,
+      "end": 25153,
+      "old": "26",
+      "new": "208",
+      "context": "| Weighted average diluted shares outstanding | 26 | \u2014 | 130 | 79 |",
+      "checkable": true
+    },
+    {
+      "start": 25156,
+      "end": 25157,
+      "old": "\u2014",
+      "new": "78",
+      "context": "| Weighted average diluted shares outstanding | 26 | \u2014 | 130 | 79 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 642,
+  "share_changed": 0.0374,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

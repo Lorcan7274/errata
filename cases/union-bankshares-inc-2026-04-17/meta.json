@@ -1,0 +1,42 @@
+{
+  "case_id": "union-bankshares-inc-2026-04-17",
+  "company": "UNION BANKSHARES INC",
+  "tickers": [
+    "UNB"
+  ],
+  "cik": 706863,
+  "report_date": "2026-04-15",
+  "original": {
+    "adsh": "0000706863-26-000038",
+    "filed": "2026-04-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/706863/000070686326000038/0000706863-26-000038.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit9911stqtr2026earnin.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/706863/000070686326000038/exhibit9911stqtr2026earnin.htm",
+    "sha256": "e0371bc407a45f9529f7eb8d14724e030e24842fb2cf005937efc624dd3e1a68"
+  },
+  "amendment": {
+    "adsh": "0000706863-26-000040",
+    "filed": "2026-04-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/706863/000070686326000040/0000706863-26-000040.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-corrected1stqtr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/706863/000070686326000040/exhibit991-corrected1stqtr.htm",
+    "sha256": "44c21aef93f70b5ead324b7bf73337aa3ddb7c60f4c5d33b91b3c36e6951a274",
+    "main_filename": "unb-20260415.htm"
+  },
+  "evidence": {
+    "adsh": "0000706863-26-000045",
+    "form": "10-Q",
+    "period": "2026-03-31",
+    "filed": "2026-05-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/706863/000070686326000045/0000706863-26-000045.txt",
+    "filename": "unb-20260331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/706863/000070686326000045/unb-20260331.htm",
+    "sha256": "2f0f12567e84922858df8dc8d4f1805358ad758555ef6d65325fb01f51cc913a",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

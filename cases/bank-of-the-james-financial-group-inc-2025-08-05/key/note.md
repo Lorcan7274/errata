@@ -1,0 +1,1 @@
+On Monday, August 4, 2025, Bank of the James Financial Group, Inc. (the “Company”) issued a press release announcing financial results for the three and six months ended June 30, 2025 (the “Press Release”). A corrected version of this Press Release is attached hereto as Exhibit 99.1.

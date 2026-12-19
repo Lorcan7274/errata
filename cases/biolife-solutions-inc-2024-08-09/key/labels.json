@@ -1,0 +1,399 @@
+{
+  "entries": [
+    {
+      "start": 16513,
+      "end": 16519,
+      "old": "10,893",
+      "new": "10,894",
+      "context": "| General and administrative | 10,893 | 13,540 | 22,603 | 26,755 |",
+      "checkable": true
+    },
+    {
+      "start": 16531,
+      "end": 16537,
+      "old": "22,603",
+      "new": "22,604",
+      "context": "| General and administrative | 10,893 | 13,540 | 22,603 | 26,755 |",
+      "checkable": true
+    },
+    {
+      "start": 16836,
+      "end": 16842,
+      "old": "31,122",
+      "new": "31,123",
+      "context": "| Total operating expenses | 31,122 | 39,865 | 62,062 | 77,679 |",
+      "checkable": true
+    },
+    {
+      "start": 16854,
+      "end": 16860,
+      "old": "62,062",
+      "new": "62,063",
+      "context": "| Total operating expenses | 31,122 | 39,865 | 62,062 | 77,679 |",
+      "checkable": true
+    },
+    {
+      "start": 16891,
+      "end": 16898,
+      "old": "(2,794)",
+      "new": "(2,795)",
+      "context": "| Operating loss | (2,794) | (10,628) | (6,955) | (19,260) |",
+      "checkable": true
+    },
+    {
+      "start": 16912,
+      "end": 16919,
+      "old": "(6,955)",
+      "new": "(6,956)",
+      "context": "| Operating loss | (2,794) | (10,628) | (6,955) | (19,260) |",
+      "checkable": true
+    },
+    {
+      "start": 17327,
+      "end": 17334,
+      "old": "(7,145)",
+      "new": "(7,146)",
+      "context": "| Loss before income tax expense | (7,145) | (5,516) | (11,236) | (14,145) |",
+      "checkable": true
+    },
+    {
+      "start": 17347,
+      "end": 17355,
+      "old": "(11,236)",
+      "new": "(11,237)",
+      "context": "| Loss before income tax expense | (7,145) | (5,516) | (11,236) | (14,145) |",
+      "checkable": true
+    },
+    {
+      "start": 17457,
+      "end": 17465,
+      "old": "$(7,145)",
+      "new": "$(7,146)",
+      "context": "| Net loss from continuing operations | $(7,145) | $(5,518) | $(11,357) | $(14,239) |",
+      "checkable": true
+    },
+    {
+      "start": 17479,
+      "end": 17488,
+      "old": "$(11,357)",
+      "new": "$(11,358)",
+      "context": "| Net loss from continuing operations | $(7,145) | $(5,518) | $(11,357) | $(14,239) |",
+      "checkable": true
+    },
+    {
+      "start": 17582,
+      "end": 17590,
+      "old": "(15,630)",
+      "new": "(13,573)",
+      "context": "| Loss from discontinued operations | (15,630) | (4,678) | (21,629) | (9,671) |",
+      "checkable": true
+    },
+    {
+      "start": 17603,
+      "end": 17611,
+      "old": "(21,629)",
+      "new": "(19,572)",
+      "context": "| Loss from discontinued operations | (15,630) | (4,678) | (21,629) | (9,671) |",
+      "checkable": true
+    },
+    {
+      "start": 17859,
+      "end": 17868,
+      "old": "$(15,630)",
+      "new": "$(13,573)",
+      "context": "| Loss from discontinued operations | $(15,630) | $(4,681) | $(21,639) | $(9,674) |",
+      "checkable": true
+    },
+    {
+      "start": 17882,
+      "end": 17891,
+      "old": "$(21,639)",
+      "new": "$(19,582)",
+      "context": "| Loss from discontinued operations | $(15,630) | $(4,681) | $(21,639) | $(9,674) |",
+      "checkable": true
+    },
+    {
+      "start": 17918,
+      "end": 17927,
+      "old": "$(22,775)",
+      "new": "$(20,719)",
+      "context": "| Net loss | $(22,775) | $(10,199) | $(32,996) | $(23,913) |",
+      "checkable": true
+    },
+    {
+      "start": 17942,
+      "end": 17951,
+      "old": "$(32,996)",
+      "new": "$(30,940)",
+      "context": "| Net loss | $(22,775) | $(10,199) | $(32,996) | $(23,913) |",
+      "checkable": true
+    },
+    {
+      "start": 18074,
+      "end": 18082,
+      "old": "$(7,145)",
+      "new": "$(7,146)",
+      "context": "| Basic and Diluted | $(7,145) | $(5,518) | $(11,357) | $(14,239) |",
+      "checkable": true
+    },
+    {
+      "start": 18096,
+      "end": 18105,
+      "old": "$(11,357)",
+      "new": "$(11,358)",
+      "context": "| Basic and Diluted | $(7,145) | $(5,518) | $(11,357) | $(14,239) |",
+      "checkable": true
+    },
+    {
+      "start": 18230,
+      "end": 18239,
+      "old": "$(15,630)",
+      "new": "$(13,573)",
+      "context": "| Basic and Diluted | $(15,630) | $(4,681) | $(21,639) | $(9,674) |",
+      "checkable": true
+    },
+    {
+      "start": 18253,
+      "end": 18262,
+      "old": "$(21,639)",
+      "new": "$(19,582)",
+      "context": "| Basic and Diluted | $(15,630) | $(4,681) | $(21,639) | $(9,674) |",
+      "checkable": true
+    },
+    {
+      "start": 18554,
+      "end": 18561,
+      "old": "$(0.34)",
+      "new": "$(0.30)",
+      "context": "| Basic and Diluted | $(0.34) | $(0.11) | $(0.47) | $(0.22) |",
+      "checkable": true
+    },
+    {
+      "start": 18574,
+      "end": 18581,
+      "old": "$(0.47)",
+      "new": "$(0.43)",
+      "context": "| Basic and Diluted | $(0.34) | $(0.11) | $(0.47) | $(0.22) |",
+      "checkable": true
+    },
+    {
+      "start": 18678,
+      "end": 18687,
+      "old": "$(22,775)",
+      "new": "$(20,719)",
+      "context": "| Basic and Diluted | $(22,775) | $(10,199) | $(32,996) | $(23,913) |",
+      "checkable": true
+    },
+    {
+      "start": 18702,
+      "end": 18711,
+      "old": "$(32,996)",
+      "new": "$(30,940)",
+      "context": "| Basic and Diluted | $(22,775) | $(10,199) | $(32,996) | $(23,913) |",
+      "checkable": true
+    },
+    {
+      "start": 18820,
+      "end": 18827,
+      "old": "$(0.50)",
+      "new": "$(0.45)",
+      "context": "| Basic and Diluted | $(0.50) | $(0.23) | $(0.72) | $(0.55) |",
+      "checkable": true
+    },
+    {
+      "start": 18840,
+      "end": 18847,
+      "old": "$(0.72)",
+      "new": "$(0.68)",
+      "context": "| Basic and Diluted | $(0.50) | $(0.23) | $(0.72) | $(0.55) |",
+      "checkable": true
+    },
+    {
+      "start": 19439,
+      "end": 19448,
+      "old": "$(22,775)",
+      "new": "$(20,719)",
+      "context": "| Net loss | $(22,775) | $(10,199) | $(32,996) | $(23,913) |",
+      "checkable": true
+    },
+    {
+      "start": 19463,
+      "end": 19472,
+      "old": "$(32,996)",
+      "new": "$(30,940)",
+      "context": "| Net loss | $(22,775) | $(10,199) | $(32,996) | $(23,913) |",
+      "checkable": true
+    },
+    {
+      "start": 19565,
+      "end": 19574,
+      "old": "$(22,764)",
+      "new": "$(20,708)",
+      "context": "| Comprehensive loss | $(22,764) | $(10,164) | $(33,206) | $(23,733) |",
+      "checkable": true
+    },
+    {
+      "start": 19589,
+      "end": 19598,
+      "old": "$(33,206)",
+      "new": "$(31,150)",
+      "context": "| Comprehensive loss | $(22,764) | $(10,164) | $(33,206) | $(23,733) |",
+      "checkable": true
+    },
+    {
+      "start": 20291,
+      "end": 20300,
+      "old": "(347,913)",
+      "new": "(345,857)",
+      "context": "| Accumulated deficit (1) | (347,913) | (314,917) |",
+      "checkable": true
+    },
+    {
+      "start": 23334,
+      "end": 23341,
+      "old": "$31,122",
+      "new": "$31,123",
+      "context": "| OPERATING EXPENSES FROM CONTINUING OPERATIONS | $31,122 | $39,865 | $62,062 | $77,679 |",
+      "checkable": true
+    },
+    {
+      "start": 23354,
+      "end": 23361,
+      "old": "$62,062",
+      "new": "$62,063",
+      "context": "| OPERATING EXPENSES FROM CONTINUING OPERATIONS | $31,122 | $39,865 | $62,062 | $77,679 |",
+      "checkable": true
+    },
+    {
+      "start": 23908,
+      "end": 23915,
+      "old": "$16,949",
+      "new": "$16,950",
+      "context": "| ADJUSTED OPERATING EXPENSES FROM CONTINUING OPERATIONS | $16,949 | $19,002 | $34,247 | $38,639 |",
+      "checkable": false
+    },
+    {
+      "start": 23928,
+      "end": 23935,
+      "old": "$34,247",
+      "new": "$34,248",
+      "context": "| ADJUSTED OPERATING EXPENSES FROM CONTINUING OPERATIONS | $16,949 | $19,002 | $34,247 | $38,639 |",
+      "checkable": false
+    },
+    {
+      "start": 24332,
+      "end": 24340,
+      "old": "$(2,794)",
+      "new": "$(2,795)",
+      "context": "| OPERATING LOSS FROM CONTINUING OPERATIONS | $(2,794) | $(10,628) | $(6,955) | $(19,260) |",
+      "checkable": true
+    },
+    {
+      "start": 24355,
+      "end": 24363,
+      "old": "$(6,955)",
+      "new": "$(6,956)",
+      "context": "| OPERATING LOSS FROM CONTINUING OPERATIONS | $(2,794) | $(10,628) | $(6,955) | $(19,260) |",
+      "checkable": true
+    },
+    {
+      "start": 24853,
+      "end": 24861,
+      "old": "$(2,056)",
+      "new": "$(2,057)",
+      "context": "| ADJUSTED OPERATING LOSS FROM CONTINUING OPERATIONS | $(2,056) | $(5,793) | $(5,141) | $(11,446) |",
+      "checkable": false
+    },
+    {
+      "start": 24875,
+      "end": 24883,
+      "old": "$(5,141)",
+      "new": "$(5,142)",
+      "context": "| ADJUSTED OPERATING LOSS FROM CONTINUING OPERATIONS | $(2,056) | $(5,793) | $(5,141) | $(11,446) |",
+      "checkable": false
+    },
+    {
+      "start": 25383,
+      "end": 25391,
+      "old": "$(7,145)",
+      "new": "$(7,146)",
+      "context": "| NET LOSS FROM CONTINUING OPERATIONS | $(7,145) | $(5,518) | $(11,357) | $(14,239) |",
+      "checkable": true
+    },
+    {
+      "start": 25405,
+      "end": 25414,
+      "old": "$(11,357)",
+      "new": "$(11,358)",
+      "context": "| NET LOSS FROM CONTINUING OPERATIONS | $(7,145) | $(5,518) | $(11,357) | $(14,239) |",
+      "checkable": true
+    },
+    {
+      "start": 26081,
+      "end": 26089,
+      "old": "$(2,333)",
+      "new": "$(2,334)",
+      "context": "| ADJUSTED NET LOSS FROM CONTINUING OPERATIONS | $(2,333) | $(5,796) | $(5,348) | $(11,446) |",
+      "checkable": false
+    },
+    {
+      "start": 26103,
+      "end": 26111,
+      "old": "$(5,348)",
+      "new": "$(5,349)",
+      "context": "| ADJUSTED NET LOSS FROM CONTINUING OPERATIONS | $(2,333) | $(5,796) | $(5,348) | $(11,446) |",
+      "checkable": false
+    },
+    {
+      "start": 26609,
+      "end": 26617,
+      "old": "$(7,145)",
+      "new": "$(7,146)",
+      "context": "| NET LOSS FROM CONTINUING OPERATIONS | $(7,145) | $(5,518) | $(11,357) | $(14,239) |",
+      "checkable": true
+    },
+    {
+      "start": 26631,
+      "end": 26640,
+      "old": "$(11,357)",
+      "new": "$(11,358)",
+      "context": "| NET LOSS FROM CONTINUING OPERATIONS | $(7,145) | $(5,518) | $(11,357) | $(14,239) |",
+      "checkable": true
+    },
+    {
+      "start": 26981,
+      "end": 26989,
+      "old": "$(4,547)",
+      "new": "$(4,548)",
+      "context": "| EBITDA | $(4,547) | $(2,341) | $(6,305) | $(6,250) |",
+      "checkable": false
+    },
+    {
+      "start": 27003,
+      "end": 27011,
+      "old": "$(6,305)",
+      "new": "$(6,306)",
+      "context": "| EBITDA | $(4,547) | $(2,341) | $(6,305) | $(6,250) |",
+      "checkable": false
+    },
+    {
+      "start": 27611,
+      "end": 27617,
+      "old": "$4,816",
+      "new": "$4,815",
+      "context": "| ADJUSTED EBITDA FROM CONTINUING OPERATIONS | $4,816 | $1,705 | $8,458 | $5,358 |",
+      "checkable": false
+    },
+    {
+      "start": 27629,
+      "end": 27635,
+      "old": "$8,458",
+      "new": "$8,457",
+      "context": "| ADJUSTED EBITDA FROM CONTINUING OPERATIONS | $4,816 | $1,705 | $8,458 | $5,358 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 535,
+  "share_changed": 0.0916,
+  "review_reasons": []
+}

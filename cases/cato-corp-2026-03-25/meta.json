@@ -1,0 +1,42 @@
+{
+  "case_id": "cato-corp-2026-03-25",
+  "company": "CATO CORP",
+  "tickers": [
+    "CATO"
+  ],
+  "cik": 18255,
+  "report_date": "2026-03-19",
+  "original": {
+    "adsh": "0001562762-26-000036",
+    "filed": "2026-03-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/18255/000156276226000036/0001562762-26-000036.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/18255/000156276226000036/exhibit991.htm",
+    "sha256": "bcf7efb76d1544b8cdb4dff975fa391db3d5dbccdbd7ca7515ca316fe91b9f6e"
+  },
+  "amendment": {
+    "adsh": "0001562762-26-000039",
+    "filed": "2026-03-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/18255/000156276226000039/0001562762-26-000039.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/18255/000156276226000039/exhibit991.htm",
+    "sha256": "c14a76d76775ab36753f6086dcb011cd2accff622ffcd1413d818d4d8b18c913",
+    "main_filename": "cato8kaq4_2025.htm"
+  },
+  "evidence": {
+    "adsh": "0001562762-26-000041",
+    "form": "10-K",
+    "period": "2026-01-31",
+    "filed": "2026-03-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/18255/000156276226000041/0001562762-26-000041.txt",
+    "filename": "cato-20260131.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/18255/000156276226000041/cato-20260131.htm",
+    "sha256": "9f5f630b1e1d9f9429b5a5e2ce8c3581e2186a12f53b993064f9f29e98d6df4d",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

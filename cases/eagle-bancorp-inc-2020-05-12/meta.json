@@ -1,0 +1,45 @@
+{
+  "case_id": "eagle-bancorp-inc-2020-05-12",
+  "company": "EAGLE BANCORP INC",
+  "tickers": [
+    "EGBN"
+  ],
+  "cik": 1050441,
+  "report_date": "2020-04-22",
+  "original": {
+    "adsh": "0001171843-20-002774",
+    "filed": "2020-04-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1050441/000117184320002774/0001171843-20-002774.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1050441/000117184320002774/exh_991.htm",
+    "sha256": "3c3cffea9c0daf28b150a10e7deb31d6cc3dd36980315a27188b91aa13bea4e4"
+  },
+  "amendment": {
+    "adsh": "0001104659-20-059943",
+    "filed": "2020-05-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1050441/000110465920059943/0001104659-20-059943.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2015765d3_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1050441/000110465920059943/tm2015765d3_ex99-1.htm",
+    "sha256": "d041750c3638b6ce664b64464cdfd111ac9daf3aacd3ccc928126395f5a2c51f",
+    "main_filename": "tm2015765-3_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001104659-20-059663",
+    "form": "10-Q",
+    "period": "2020-03-31",
+    "filed": "2020-05-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1050441/000110465920059663/0001104659-20-059663.txt",
+    "filename": "egbn-20200331x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1050441/000110465920059663/egbn-20200331x10q.htm",
+    "sha256": "5ed31e9b3c5a3252b1cebb97402066135ed7076cca1eb92bede78aedec8b19c2",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 112.2, 705, 90.3",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

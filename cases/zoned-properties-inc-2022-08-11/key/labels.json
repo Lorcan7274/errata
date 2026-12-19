@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 2364,
+      "end": 2372,
+      "old": "$445,479",
+      "new": "$550,064",
+      "context": "| \u00b7 | Revenues were $498,652 for the second quarter ended June 30, 2022, compared to $445,479 for the second quarter ended June 30, 2021, a decrease of 9.3%. |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 33,
+  "share_changed": 0.0303,
+  "review_reasons": []
+}

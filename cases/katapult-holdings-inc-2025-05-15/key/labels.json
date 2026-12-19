@@ -1,0 +1,57 @@
+{
+  "entries": [
+    {
+      "start": 2905,
+      "end": 2909,
+      "old": "99.1",
+      "new": null,
+      "context": "Ex. 99.1",
+      "checkable": false
+    },
+    {
+      "start": 5820,
+      "end": 5824,
+      "old": "99.1",
+      "new": null,
+      "context": "Ex. 99.1",
+      "checkable": false
+    },
+    {
+      "start": 8502,
+      "end": 8506,
+      "old": "99.1",
+      "new": null,
+      "context": "Ex. 99.1",
+      "checkable": false
+    },
+    {
+      "start": 12084,
+      "end": 12088,
+      "old": "99.1",
+      "new": null,
+      "context": "Ex. 99.1",
+      "checkable": false
+    },
+    {
+      "start": 15870,
+      "end": 15874,
+      "old": "99.1",
+      "new": null,
+      "context": "Ex. 99.1",
+      "checkable": false
+    },
+    {
+      "start": 28183,
+      "end": 28188,
+      "old": "$64.2",
+      "new": "$75.2",
+      "context": "| FY 2024 | $55.6 | $55.3 | $51.2 | $64.2 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 288,
+  "share_changed": 0.0208,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "pure-cycle-corp-2021-01-05",
+  "company": "PURE CYCLE CORP",
+  "tickers": [
+    "PCYO"
+  ],
+  "cik": 276720,
+  "report_date": "2021-01-04",
+  "original": {
+    "adsh": "0001140361-21-000055",
+    "filed": "2021-01-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/276720/000114036121000055/0001140361-21-000055.txt",
+    "exhibit": "EX-99.1",
+    "filename": "brhc10018552_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/276720/000114036121000055/brhc10018552_ex99-1.htm",
+    "sha256": "06c069f9e15bba2ae2143fb4d23d6051b90d77b697657c6d4a0ba86b22b8ffe9"
+  },
+  "amendment": {
+    "adsh": "0001140361-21-000228",
+    "filed": "2021-01-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/276720/000114036121000228/0001140361-21-000228.txt",
+    "exhibit": "EX-99.1",
+    "filename": "brhc10018660_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/276720/000114036121000228/brhc10018660_ex99-1.htm",
+    "sha256": "336dc000933fa7357e8ba0bc13622774f52712e30be7b16dd8c53c31c83c6dd7",
+    "main_filename": "brhc10018660_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001140361-21-000183",
+    "form": "10-Q",
+    "period": "2020-11-30",
+    "filed": "2021-01-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/276720/000114036121000183/0001140361-21-000183.txt",
+    "filename": "brhc10018555_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/276720/000114036121000183/brhc10018555_10q.htm",
+    "sha256": "0c848bc5fd9dfcc45187f49466a50dbc65feecb832017eb563d2c8646dbee0aa",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "astronova-inc-2025-04-17",
+  "company": "AstroNova, Inc.",
+  "tickers": [],
+  "cik": 8146,
+  "report_date": "2025-04-14",
+  "original": {
+    "adsh": "0001193125-25-079632",
+    "filed": "2025-04-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/8146/000119312525079632/0001193125-25-079632.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d864895dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/8146/000119312525079632/d864895dex991.htm",
+    "sha256": "b56cd46fa4369a955af145111768070237d084541bf72f386fa94a5a13dffe40"
+  },
+  "amendment": {
+    "adsh": "0001193125-25-084294",
+    "filed": "2025-04-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/8146/000119312525084294/0001193125-25-084294.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d221299dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/8146/000119312525084294/d221299dex991.htm",
+    "sha256": "8a05561b6056da7e181677ccdef78ad406f39627d01920ce8caf5bd3e0acaa80",
+    "main_filename": "d221299d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-25-054163",
+    "form": "10-K",
+    "period": "2025-01-31",
+    "filed": "2025-04-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/8146/000095017025054163/0000950170-25-054163.txt",
+    "filename": "alot-20250131.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/8146/000095017025054163/alot-20250131.htm",
+    "sha256": "79b0a960e2319e4994a7fe3d9ddb31a2cf270b46fc0284c2868547c7c1ea7052",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 77000",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

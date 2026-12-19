@@ -1,0 +1,1 @@
+Hilton Grand Vacations Inc. (the “Company”) is filing this Current Report on Form 8-K/A to correct a typographical error in the Company's initial press release (the “Original Press Release”) furnished by the Company with its Current Report on Form 8-K, filed with the Securities and Exchange Commission on August 1, 2019 (the “Original Furnished 8-K”).

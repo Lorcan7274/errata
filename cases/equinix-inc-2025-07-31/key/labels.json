@@ -1,0 +1,113 @@
+{
+  "entries": [
+    {
+      "start": 35103,
+      "end": 35110,
+      "old": "(2,854)",
+      "new": "(2,404)",
+      "context": "| Net cash used in investing activities | (2,854) | (1,461) |",
+      "checkable": true
+    },
+    {
+      "start": 35827,
+      "end": 35830,
+      "old": "158",
+      "new": null,
+      "context": "| Net increase (decrease) in cash, cash equivalents, and restricted cash | 158 | (100) |",
+      "checkable": false
+    },
+    {
+      "start": 35833,
+      "end": 35838,
+      "old": "(100)",
+      "new": null,
+      "context": "| Net increase (decrease) in cash, cash equivalents, and restricted cash | 158 | (100) |",
+      "checkable": false
+    },
+    {
+      "start": 35911,
+      "end": 35916,
+      "old": "3,082",
+      "new": null,
+      "context": "| Cash, cash equivalents and restricted cash at beginning of period | 3,082 | 2,096 |",
+      "checkable": false
+    },
+    {
+      "start": 35919,
+      "end": 35924,
+      "old": "2,096",
+      "new": null,
+      "context": "| Cash, cash equivalents and restricted cash at beginning of period | 3,082 | 2,096 |",
+      "checkable": false
+    },
+    {
+      "start": 35991,
+      "end": 35997,
+      "old": "$3,240",
+      "new": null,
+      "context": "| Cash, cash equivalents and restricted cash at end of period | $3,240 | $1,996 |",
+      "checkable": false
+    },
+    {
+      "start": 36000,
+      "end": 36006,
+      "old": "$1,996",
+      "new": null,
+      "context": "| Cash, cash equivalents and restricted cash at end of period | $3,240 | $1,996 |",
+      "checkable": false
+    },
+    {
+      "start": 36167,
+      "end": 36175,
+      "old": "$(1,057)",
+      "new": "$(607)",
+      "context": "| Free cash flow (negative free cash flow) (1) |  | $(1,057) | $85 |",
+      "checkable": false
+    },
+    {
+      "start": 36254,
+      "end": 36260,
+      "old": "$(776)",
+      "new": "$(326)",
+      "context": "| Adjusted free cash flow (adjusted negative free cash flow) (2) |  | $(776) | $210 |",
+      "checkable": false
+    },
+    {
+      "start": 36662,
+      "end": 36669,
+      "old": "(2,854)",
+      "new": "(2,404)",
+      "context": "|  | Net cash used in investing activities as presented above | (2,854) | (1,461) |",
+      "checkable": true
+    },
+    {
+      "start": 36799,
+      "end": 36807,
+      "old": "$(1,057)",
+      "new": "$(607)",
+      "context": "|  | Free cash flow (negative free cash flow) | $(1,057) | $85 |",
+      "checkable": false
+    },
+    {
+      "start": 37142,
+      "end": 37150,
+      "old": "$(1,057)",
+      "new": "$(607)",
+      "context": "|  | Free cash flow (negative free cash flow) as defined above | $(1,057) | $85 |",
+      "checkable": false
+    },
+    {
+      "start": 37273,
+      "end": 37279,
+      "old": "$(776)",
+      "new": "$(326)",
+      "context": "|  | Adjusted free cash flow (adjusted negative free cash flow) | $(776) | $210 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 1142,
+  "share_changed": 0.0114,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

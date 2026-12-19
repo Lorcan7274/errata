@@ -1,0 +1,40 @@
+{
+  "case_id": "penns-woods-bancorp-inc-2019-07-23",
+  "company": "PENNS WOODS BANCORP INC",
+  "tickers": [],
+  "cik": 716605,
+  "report_date": "2019-07-23",
+  "original": {
+    "adsh": "0000716605-19-000016",
+    "filed": "2019-07-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/716605/000071660519000016/0000716605-19-000016.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991-2q19.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/716605/000071660519000016/ex991-2q19.htm",
+    "sha256": "d9c659005642daf674a5e42d1a2fa34976c92cf5dba9c1afc6591768d3a5cfcc"
+  },
+  "amendment": {
+    "adsh": "0000716605-19-000018",
+    "filed": "2019-07-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/716605/000071660519000018/0000716605-19-000018.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991-2q19.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/716605/000071660519000018/ex991-2q19.htm",
+    "sha256": "64192b9b5012b547949039df7cde25025896d1d68a5941c6aef64f77d34ff816",
+    "main_filename": "a20192q19-8xka.htm"
+  },
+  "evidence": {
+    "adsh": "0000716605-19-000020",
+    "form": "10-Q",
+    "period": "2019-06-30",
+    "filed": "2019-08-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/716605/000071660519000020/0000716605-19-000020.txt",
+    "filename": "a20192q19-10xq.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/716605/000071660519000020/a20192q19-10xq.htm",
+    "sha256": "5add06966e5ec77492a5669dcbdaac5194dedb17d3341848620b3b6b8a884d29",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

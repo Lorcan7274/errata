@@ -1,0 +1,44 @@
+{
+  "case_id": "accuray-inc-2021-04-27",
+  "company": "ACCURAY INC",
+  "tickers": [
+    "ARAY"
+  ],
+  "cik": 1138723,
+  "report_date": "2021-04-27",
+  "original": {
+    "adsh": "0001564590-21-020884",
+    "filed": "2021-04-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1138723/000156459021020884/0001564590-21-020884.txt",
+    "exhibit": "EX-99.1",
+    "filename": "aray-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1138723/000156459021020884/aray-ex991_6.htm",
+    "sha256": "badb46914e0df5cb40e4749b3a9a524b340c53ffaf77996ae83663a241b12e9a"
+  },
+  "amendment": {
+    "adsh": "0001564590-21-020975",
+    "filed": "2021-04-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1138723/000156459021020975/0001564590-21-020975.txt",
+    "exhibit": "EX-99.1",
+    "filename": "aray-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1138723/000156459021020975/aray-ex991_6.htm",
+    "sha256": "0322308e0b710c9f4d59cd49beff460bac63a0720272259a76a44ad78f9b81a4",
+    "main_filename": "aray-8ka_20210427.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-21-022527",
+    "form": "10-Q",
+    "period": "2021-03-31",
+    "filed": "2021-04-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1138723/000156459021022527/0001564590-21-022527.txt",
+    "filename": "aray-10q_20210331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1138723/000156459021022527/aray-10q_20210331.htm",
+    "sha256": "b146cc9de3d83bd1c5f3d92af236bacaf7d11119b785b01b64c5ad47e278e4e4",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

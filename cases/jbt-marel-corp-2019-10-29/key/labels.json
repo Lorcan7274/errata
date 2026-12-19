@@ -1,0 +1,65 @@
+{
+  "entries": [
+    {
+      "start": 11548,
+      "end": 11554,
+      "old": "$127.0",
+      "new": null,
+      "context": "| Income from continuing operations as reported | 33.5 | 26.4 | 87.2 | 61.5 | $127.0 to $132.0 |",
+      "checkable": false
+    },
+    {
+      "start": 11618,
+      "end": 11622,
+      "old": "39.0",
+      "new": "34.0",
+      "context": "| Income tax provision | 8.7 | 6.8 | 23.5 | 12.1 | 39.0 to 40.0 |",
+      "checkable": true
+    },
+    {
+      "start": 11626,
+      "end": 11630,
+      "old": "40.0",
+      "new": "35.0",
+      "context": "| Income tax provision | 8.7 | 6.8 | 23.5 | 12.1 | 39.0 to 40.0 |",
+      "checkable": false
+    },
+    {
+      "start": 11685,
+      "end": 11689,
+      "old": "23.0",
+      "new": "21.0",
+      "context": "| Interest expense, net | 5.9 | 3.4 | 13.4 | 10.5 | 23.0 to 24.0 |",
+      "checkable": true
+    },
+    {
+      "start": 11693,
+      "end": 11697,
+      "old": "24.0",
+      "new": "22.0",
+      "context": "| Interest expense, net | 5.9 | 3.4 | 13.4 | 10.5 | 23.0 to 24.0 |",
+      "checkable": true
+    },
+    {
+      "start": 11762,
+      "end": 11766,
+      "old": "69.0",
+      "new": "65.0",
+      "context": "| Depreciation and amortization | 17.2 | 15.3 | 47.5 | 43.1 | 69.0 to 70.0 |",
+      "checkable": false
+    },
+    {
+      "start": 11770,
+      "end": 11774,
+      "old": "70.0",
+      "new": "66.0",
+      "context": "| Depreciation and amortization | 17.2 | 15.3 | 47.5 | 43.1 | 69.0 to 70.0 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 803,
+  "share_changed": 0.0087,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

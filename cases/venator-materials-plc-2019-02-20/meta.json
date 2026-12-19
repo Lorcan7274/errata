@@ -1,0 +1,42 @@
+{
+  "case_id": "venator-materials-plc-2019-02-20",
+  "company": "Venator Materials PLC",
+  "tickers": [],
+  "cik": 1705682,
+  "report_date": "2019-02-20",
+  "original": {
+    "adsh": "0001104659-19-009392",
+    "filed": "2019-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1705682/000110465919009392/0001104659-19-009392.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a19-5028_1ex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1705682/000110465919009392/a19-5028_1ex99d1.htm",
+    "sha256": "5b2683366ee7b2020bccef7ae3aa7549c0e8e3469560f40e148375d1ec4e56b7"
+  },
+  "amendment": {
+    "adsh": "0001104659-19-009590",
+    "filed": "2019-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1705682/000110465919009590/0001104659-19-009590.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a19-5028_1ex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1705682/000110465919009590/a19-5028_1ex99d1.htm",
+    "sha256": "8f09bf877752b0708d0119feff09b657b4b172de795ad6d9f5cc7c5c7d48d8c5",
+    "main_filename": "a19-5028_18ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001705682-19-000005",
+    "form": "10-K",
+    "period": "2018-12-31",
+    "filed": "2019-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1705682/000170568219000005/0001705682-19-000005.txt",
+    "filename": "vntr-123118x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1705682/000170568219000005/vntr-123118x10k.htm",
+    "sha256": "b702f54f6759795fc32b2722737f1966662b7b5b4590d6410425525bc6de1236",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

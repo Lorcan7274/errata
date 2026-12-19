@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 2167,
+      "end": 2172,
+      "old": "$0.21",
+      "new": "$0.19",
+      "context": "| \u2022 | Non-GAAP net income for the second quarter of 2019 was $12.4 million , or a $0.21 diluted net income per share, compared to $7.8 million and $0.12 diluted net loss per share in the same period of the prior year. |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 829,
+  "share_changed": 0.0012,
+  "review_reasons": []
+}

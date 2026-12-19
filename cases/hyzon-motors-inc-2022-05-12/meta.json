@@ -1,0 +1,40 @@
+{
+  "case_id": "hyzon-motors-inc-2022-05-12",
+  "company": "Hyzon Motors Inc.",
+  "tickers": [],
+  "cik": 1716583,
+  "report_date": "2022-05-06",
+  "original": {
+    "adsh": "0001716583-22-000019",
+    "filed": "2022-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1716583/000171658322000019/0001716583-22-000019.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q1_2022xexhibit991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1716583/000171658322000019/q1_2022xexhibit991.htm",
+    "sha256": "bf53c798d9d61551d3bd7723e7b28f22297f6f2b184877f57bbdb0b3d88c5c78"
+  },
+  "amendment": {
+    "adsh": "0001716583-22-000035",
+    "filed": "2022-05-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1716583/000171658322000035/0001716583-22-000035.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q1_2022xexhibit991a.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1716583/000171658322000035/q1_2022xexhibit991a.htm",
+    "sha256": "f2cf03cf42e20ee8254f02030a05221770cfde2803baefe05a64c480cfaf4968",
+    "main_filename": "hyzn-20220506.htm"
+  },
+  "evidence": {
+    "adsh": "0001716583-22-000038",
+    "form": "10-Q",
+    "period": "2022-03-31",
+    "filed": "2022-05-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1716583/000171658322000038/0001716583-22-000038.txt",
+    "filename": "hyzn-20220331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1716583/000171658322000038/hyzn-20220331.htm",
+    "sha256": "d73de272069c3400e743cc4fd135b2cc5624480b371a61bd92f8f7ab11f21d38",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

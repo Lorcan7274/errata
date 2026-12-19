@@ -1,0 +1,42 @@
+{
+  "case_id": "evans-bancorp-inc-2020-02-18",
+  "company": "EVANS BANCORP INC",
+  "tickers": [],
+  "cik": 842518,
+  "report_date": "2020-01-31",
+  "original": {
+    "adsh": "0000842518-20-000002",
+    "filed": "2020-01-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/842518/000084251820000002/0000842518-20-000002.txt",
+    "exhibit": "EX-99.1",
+    "filename": "evbn-20200131xex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/842518/000084251820000002/evbn-20200131xex99_1.htm",
+    "sha256": "58fb2113731ec375c05ce8eff3d6ca87e8d8686c7b6175f5c301532f1e77f95d"
+  },
+  "amendment": {
+    "adsh": "0000842518-20-000005",
+    "filed": "2020-02-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/842518/000084251820000005/0000842518-20-000005.txt",
+    "exhibit": "EX-99.1",
+    "filename": "evbn-20200131xex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/842518/000084251820000005/evbn-20200131xex99_1.htm",
+    "sha256": "4c6211d770648e9fbd76b0f8af3b40f52dc644323d92b57ee1249cc345808c9c",
+    "main_filename": "evbn-20200131x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000842518-20-000010",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-03-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/842518/000084251820000010/0000842518-20-000010.txt",
+    "filename": "evbn-20191231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/842518/000084251820000010/evbn-20191231x10k.htm",
+    "sha256": "154716567c9449b2957e74763bc027b43ec8126bbfd8f505231b19113808a3b2",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

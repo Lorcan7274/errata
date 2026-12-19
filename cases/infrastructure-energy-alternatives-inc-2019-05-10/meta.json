@@ -1,0 +1,40 @@
+{
+  "case_id": "infrastructure-energy-alternatives-inc-2019-05-10",
+  "company": "Infrastructure & Energy Alternatives, Inc.",
+  "tickers": [],
+  "cik": 1652362,
+  "report_date": "2019-05-10",
+  "original": {
+    "adsh": "0001652362-19-000086",
+    "filed": "2019-05-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652362/000165236219000086/0001652362-19-000086.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pressreleaseq12019.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1652362/000165236219000086/pressreleaseq12019.htm",
+    "sha256": "31b5bf0c8d844da744e9a9c83a4eb57496a262bc6e91ab7f31e382cb8c45270b"
+  },
+  "amendment": {
+    "adsh": "0001652362-19-000089",
+    "filed": "2019-05-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652362/000165236219000089/0001652362-19-000089.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pressreleaseq120191.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1652362/000165236219000089/pressreleaseq120191.htm",
+    "sha256": "1dab629949a9ef6168e5331e361a9389e810d46c85b4b8acb6cf55deb438a94b",
+    "main_filename": "a8-kaearningsreleaseq12019.htm"
+  },
+  "evidence": {
+    "adsh": "0001652362-19-000093",
+    "form": "10-Q",
+    "period": "2019-03-31",
+    "filed": "2019-05-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652362/000165236219000093/0001652362-19-000093.txt",
+    "filename": "a1stqtr10q3-31x2019.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1652362/000165236219000093/a1stqtr10q3-31x2019.htm",
+    "sha256": "82a588b095a2f2469f7f5a5188cf9f9ef95679d67c3c6fc0d9ecea2ab7f41bf8",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

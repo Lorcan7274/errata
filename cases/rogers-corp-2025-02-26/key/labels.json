@@ -1,0 +1,153 @@
+{
+  "entries": [
+    {
+      "start": 1699,
+      "end": 1705,
+      "old": "(2.6%)",
+      "new": "(6.6%)",
+      "context": "| Operating Margin | (2.6%) | 6.9% | 14.9% | 3.9% | 9.4% |",
+      "checkable": true
+    },
+    {
+      "start": 1723,
+      "end": 1727,
+      "old": "3.9%",
+      "new": "3.0%",
+      "context": "| Operating Margin | (2.6%) | 6.9% | 14.9% | 3.9% | 9.4% |",
+      "checkable": true
+    },
+    {
+      "start": 3751,
+      "end": 3755,
+      "old": "$2.9",
+      "new": "$4.8",
+      "context": "Selling, general and administrative (SG&A) expenses decreased by $2.9 million from the prior quarter to $42.2 million.",
+      "checkable": true
+    },
+    {
+      "start": 3790,
+      "end": 3795,
+      "old": "$42.2",
+      "new": "$49.9",
+      "context": "Selling, general and administrative (SG&A) expenses decreased by $2.9 million from the prior quarter to $42.2 million.",
+      "checkable": false
+    },
+    {
+      "start": 3858,
+      "end": 3862,
+      "old": "$7.7",
+      "new": null,
+      "context": "The decrease in SG&A expenses was primarily due to a $7.7 million gain in connection with the dissolution of a joint venture, partially offset by higher factory start-up costs.",
+      "checkable": false
+    },
+    {
+      "start": 4008,
+      "end": 4014,
+      "old": "(2.6)%",
+      "new": "(6.6)%",
+      "context": "GAAP operating margin of (2.6)% decreased from 6.9% in the prior quarter, primarily due to higher restructuring charges and lower gross margin.",
+      "checkable": true
+    },
+    {
+      "start": 12070,
+      "end": 12074,
+      "old": "42.2",
+      "new": "49.9",
+      "context": "| Selling, general and administrative expenses | 42.2 | 51.8 | 185.7 | 202.3 |",
+      "checkable": false
+    },
+    {
+      "start": 12084,
+      "end": 12089,
+      "old": "185.7",
+      "new": "193.4",
+      "context": "| Selling, general and administrative expenses | 42.2 | 51.8 | 185.7 | 202.3 |",
+      "checkable": true
+    },
+    {
+      "start": 12326,
+      "end": 12331,
+      "old": "(5.0)",
+      "new": "(12.7)",
+      "context": "| Operating income | (5.0) | 30.5 | 32.6 | 85.3 |",
+      "checkable": true
+    },
+    {
+      "start": 12341,
+      "end": 12345,
+      "old": "32.6",
+      "new": "24.9",
+      "context": "| Operating income | (5.0) | 30.5 | 32.6 | 85.3 |",
+      "checkable": true
+    },
+    {
+      "start": 12462,
+      "end": 12465,
+      "old": "1.9",
+      "new": "9.6",
+      "context": "| Other income (expense), net | 1.9 | (0.7) | 1.1 | (0.7) |",
+      "checkable": true
+    },
+    {
+      "start": 12476,
+      "end": 12479,
+      "old": "1.1",
+      "new": "8.8",
+      "context": "| Other income (expense), net | 1.9 | (0.7) | 1.1 | (0.7) |",
+      "checkable": true
+    },
+    {
+      "start": 19808,
+      "end": 19814,
+      "old": "(2.6)%",
+      "new": "(6.6)%",
+      "context": "| GAAP Operating Margin | (2.6)% |  | 6.9% |  | 3.9% |  | 14.9% |  | 9.4% |  |",
+      "checkable": true
+    },
+    {
+      "start": 19830,
+      "end": 19834,
+      "old": "3.9%",
+      "new": "3.0%",
+      "context": "| GAAP Operating Margin | (2.6)% |  | 6.9% |  | 3.9% |  | 14.9% |  | 9.4% |  |",
+      "checkable": true
+    },
+    {
+      "start": 19980,
+      "end": 19986,
+      "old": "(3.9)%",
+      "new": "0.1%",
+      "context": "| Acquisition & Related Integration Costs | (3.9)% |  | \u2014 | % | (0.9)% |  | \u2014 | % | \u2014 | % |",
+      "checkable": true
+    },
+    {
+      "start": 20000,
+      "end": 20006,
+      "old": "(0.9)%",
+      "new": "\u2014",
+      "context": "| Acquisition & Related Integration Costs | (3.9)% |  | \u2014 | % | (0.9)% |  | \u2014 | % | \u2014 | % |",
+      "checkable": true
+    },
+    {
+      "start": 20851,
+      "end": 20855,
+      "old": "7.3%",
+      "new": "11.3%",
+      "context": "| Total Adjustments | 7.3% |  | 4.8% |  | 4.2% |  | (8.7)% |  | 1.8% |  |",
+      "checkable": true
+    },
+    {
+      "start": 20871,
+      "end": 20875,
+      "old": "4.2%",
+      "new": "5.1%",
+      "context": "| Total Adjustments | 7.3% |  | 4.8% |  | 4.2% |  | (8.7)% |  | 1.8% |  |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 617,
+  "share_changed": 0.0292,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

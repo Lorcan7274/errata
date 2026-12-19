@@ -1,0 +1,42 @@
+{
+  "case_id": "invitation-homes-inc-2020-08-04",
+  "company": "Invitation Homes Inc.",
+  "tickers": [
+    "INVH"
+  ],
+  "cik": 1687229,
+  "report_date": "2020-08-03",
+  "original": {
+    "adsh": "0001687229-20-000018",
+    "filed": "2020-08-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1687229/000168722920000018/0001687229-20-000018.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q22020supplemental.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1687229/000168722920000018/q22020supplemental.htm",
+    "sha256": "afc3b1c88f1014d98b0e43b3a9ab9261c599b102bccd32bf43e03b0e1fc7566b"
+  },
+  "amendment": {
+    "adsh": "0001687229-20-000020",
+    "filed": "2020-08-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1687229/000168722920000020/0001687229-20-000020.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q22020supplemental.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1687229/000168722920000020/q22020supplemental.htm",
+    "sha256": "ff3eb10f5083a1067991cf485c0b5d23186195cffc5561606f6986dac241c8b3",
+    "main_filename": "a080320-q2earningsrele.htm"
+  },
+  "evidence": {
+    "adsh": "0001687229-20-000023",
+    "form": "10-Q",
+    "period": "2020-06-30",
+    "filed": "2020-08-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1687229/000168722920000023/0001687229-20-000023.txt",
+    "filename": "a06302020ihinc10qdocum.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1687229/000168722920000023/a06302020ihinc10qdocum.htm",
+    "sha256": "57dd6f3b1011ce9cf863e2cde67147c12ea3967a971235a207885688781b0a55",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

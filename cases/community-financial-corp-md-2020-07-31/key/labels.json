@@ -1,0 +1,129 @@
+{
+  "entries": [
+    {
+      "start": 1304,
+      "end": 1309,
+      "old": "0.69%",
+      "new": "0.65%",
+      "context": "The Company\u2019s ROAA and ROACE were 0.69% and 7.27% for the six months ended June 30, 2020 compared to 0.84% and 8.99% in six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 1314,
+      "end": 1319,
+      "old": "7.27%",
+      "new": "6.64%",
+      "context": "The Company\u2019s ROAA and ROACE were 0.69% and 7.27% for the six months ended June 30, 2020 compared to 0.84% and 8.99% in six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 1371,
+      "end": 1376,
+      "old": "0.84%",
+      "new": "0.88%",
+      "context": "The Company\u2019s ROAA and ROACE were 0.69% and 7.27% for the six months ended June 30, 2020 compared to 0.84% and 8.99% in six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 1381,
+      "end": 1386,
+      "old": "8.99%",
+      "new": "9.41%",
+      "context": "The Company\u2019s ROAA and ROACE were 0.69% and 7.27% for the six months ended June 30, 2020 compared to 0.84% and 8.99% in six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 31066,
+      "end": 31074,
+      "old": "$1,511.6",
+      "new": "$1,510.8",
+      "context": "Retail deposits continue to be the most significant source of funds totaling $1,659.4 million or 95.2% of funding at June 30, 2020 compared to $1,511.6 million or 97.0% of funding at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 36995,
+      "end": 37000,
+      "old": "0.76%",
+      "new": "7.27%",
+      "context": "The Company\u2019s ROAA and ROACE were 0.69% and 0.76% for the three months ended June 30, 2020 compared to 0.84% and 8.99% for the three months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 37911,
+      "end": 37916,
+      "old": "0.71%",
+      "new": "0.65%",
+      "context": "The Company\u2019s ROAA and ROACE were 0.71% and 0.82% for the six months ended June 30, 2020 compared to 0.95% and 1.11% for the six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 37921,
+      "end": 37926,
+      "old": "0.82%",
+      "new": "6.64%",
+      "context": "The Company\u2019s ROAA and ROACE were 0.71% and 0.82% for the six months ended June 30, 2020 compared to 0.95% and 1.11% for the six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 37978,
+      "end": 37983,
+      "old": "0.95%",
+      "new": "0.88%",
+      "context": "The Company\u2019s ROAA and ROACE were 0.71% and 0.82% for the six months ended June 30, 2020 compared to 0.95% and 1.11% for the six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 37988,
+      "end": 37993,
+      "old": "1.11%",
+      "new": "9.41%",
+      "context": "The Company\u2019s ROAA and ROACE were 0.71% and 0.82% for the six months ended June 30, 2020 compared to 0.95% and 1.11% for the six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 72025,
+      "end": 72028,
+      "old": "(1)",
+      "new": "1",
+      "context": "(1) Portfolio loans include all loan portfolios except the U.S.",
+      "checkable": true
+    },
+    {
+      "start": 72172,
+      "end": 72175,
+      "old": "(2)",
+      "new": "2",
+      "context": "(2) Delinquency excludes Purchase Credit Impaired (\"PCI\") loans.",
+      "checkable": true
+    },
+    {
+      "start": 72237,
+      "end": 72240,
+      "old": "(3)",
+      "new": "3",
+      "context": "(3) As of July 22, 2020 there were $7.2 million relating to seven loans that were reported as delinquent as of June 30, 2020 with approved COVID-19 loan deferrals not yet completed.",
+      "checkable": true
+    },
+    {
+      "start": 72419,
+      "end": 72422,
+      "old": "(4)",
+      "new": "4",
+      "context": "(4) Non-accrual loans include all loans that are 90 days or more delinquent and loans that are non-accrual due to the operating results or cash flows of a customer.",
+      "checkable": true
+    },
+    {
+      "start": 101139,
+      "end": 101144,
+      "old": "0.89%",
+      "new": null,
+      "context": "| Allowance+ Non-PCI FV Mark to gross portfolio loans | 1.15% | 1.08% |  | 0.83% | 0.89% | 0.89% |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 2963,
+  "share_changed": 0.0051,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

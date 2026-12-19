@@ -1,0 +1,44 @@
+{
+  "case_id": "katapult-holdings-inc-2025-05-15",
+  "company": "Katapult Holdings, Inc.",
+  "tickers": [
+    "KPLT"
+  ],
+  "cik": 1785424,
+  "report_date": "2025-05-15",
+  "original": {
+    "adsh": "0001628280-25-025669",
+    "filed": "2025-05-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1785424/000162828025025669/0001628280-25-025669.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q12025earningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1785424/000162828025025669/q12025earningsrelease.htm",
+    "sha256": "659d7cf1d2fbf715097b29af7f4ebe7a0581a8b31cb33edd950325d28ebf312a"
+  },
+  "amendment": {
+    "adsh": "0001628280-25-026019",
+    "filed": "2025-05-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1785424/000162828025026019/0001628280-25-026019.txt",
+    "exhibit": "EX-99.1",
+    "filename": "correctedq12025earningsrel.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1785424/000162828025026019/correctedq12025earningsrel.htm",
+    "sha256": "9d6a2a0f0740a293bf3f60c06759f965c3049de07c551fb5af2cb1d8ca069016",
+    "main_filename": "kplt-20250515.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-25-026057",
+    "form": "10-Q",
+    "period": "2025-03-31",
+    "filed": "2025-05-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1785424/000162828025026057/0001628280-25-026057.txt",
+    "filename": "kplt-20250331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1785424/000162828025026057/kplt-20250331.htm",
+    "sha256": "ab3e96ef88fd10e2c83aa842fbf9739b97c7615eab3fa4f7278b7a2bde7cb5f0",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

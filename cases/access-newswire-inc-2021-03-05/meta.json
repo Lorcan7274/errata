@@ -1,0 +1,42 @@
+{
+  "case_id": "access-newswire-inc-2021-03-05",
+  "company": "ACCESS Newswire Inc.",
+  "tickers": [
+    "ACCS"
+  ],
+  "cik": 843006,
+  "report_date": "2021-03-04",
+  "original": {
+    "adsh": "0001654954-21-002359",
+    "filed": "2021-03-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/843006/000165495421002359/0001654954-21-002359.txt",
+    "exhibit": "EX-99.1",
+    "filename": "isdr_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/843006/000165495421002359/isdr_ex991.htm",
+    "sha256": "d013b87a7a956971c7ebe124185ef2dc696b53ec21811379c1426f6ec902143f"
+  },
+  "amendment": {
+    "adsh": "0001654954-21-002406",
+    "filed": "2021-03-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/843006/000165495421002406/0001654954-21-002406.txt",
+    "exhibit": "EX-99.1",
+    "filename": "isdr_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/843006/000165495421002406/isdr_ex991.htm",
+    "sha256": "b3c75c000d50add699f0c62eba835a3f1fc1428c40b9637cfd096f9734a09f25",
+    "main_filename": "isdr_8k.htm"
+  },
+  "evidence": {
+    "adsh": "0001654954-21-002389",
+    "form": "10-K",
+    "period": "2020-12-31",
+    "filed": "2021-03-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/843006/000165495421002389/0001654954-21-002389.txt",
+    "filename": "isdr_10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/843006/000165495421002389/isdr_10k.htm",
+    "sha256": "fbfebfce6343a7ccd1dd09d131f78504dbcc3a7a0b4c02e8a10f10f3e427f2b0",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

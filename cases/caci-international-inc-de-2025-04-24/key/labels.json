@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "start": 24865,
+      "end": 24875,
+      "old": "$2,473,753",
+      "new": "$2,496,253",
+      "context": "| Contract Awards | $2,473,753 | $3,503,358 | $(1,029,605) | -29.4% |",
+      "checkable": false
+    },
+    {
+      "start": 24891,
+      "end": 24903,
+      "old": "$(1,029,605)",
+      "new": "$(1,007,105)",
+      "context": "| Contract Awards | $2,473,753 | $3,503,358 | $(1,029,605) | -29.4% |",
+      "checkable": false
+    },
+    {
+      "start": 24906,
+      "end": 24912,
+      "old": "-29.4%",
+      "new": "-28.7%",
+      "context": "| Contract Awards | $2,473,753 | $3,503,358 | $(1,029,605) | -29.4% |",
+      "checkable": false
+    },
+    {
+      "start": 25067,
+      "end": 25077,
+      "old": "$6,982,343",
+      "new": "$7,004,843",
+      "context": "| Contract Awards | $6,982,343 | $8,772,272 | $(1,789,929) | -20.4% |",
+      "checkable": false
+    },
+    {
+      "start": 25093,
+      "end": 25105,
+      "old": "$(1,789,929)",
+      "new": "$(1,767,429)",
+      "context": "| Contract Awards | $6,982,343 | $8,772,272 | $(1,789,929) | -20.4% |",
+      "checkable": false
+    },
+    {
+      "start": 25108,
+      "end": 25114,
+      "old": "-20.4%",
+      "new": "-20.1%",
+      "context": "| Contract Awards | $6,982,343 | $8,772,272 | $(1,789,929) | -20.4% |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 614,
+  "share_changed": 0.0098,
+  "review_reasons": []
+}

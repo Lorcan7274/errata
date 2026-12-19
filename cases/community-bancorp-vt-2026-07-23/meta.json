@@ -1,0 +1,45 @@
+{
+  "case_id": "community-bancorp-vt-2026-07-23",
+  "company": "COMMUNITY BANCORP /VT",
+  "tickers": [
+    "CMTV"
+  ],
+  "cik": 718413,
+  "report_date": "2026-07-21",
+  "original": {
+    "adsh": "0001654954-26-006780",
+    "filed": "2026-07-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426006780/0001654954-26-006780.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cmtv_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426006780/cmtv_ex991.htm",
+    "sha256": "3cd65e3cb3b13a301678caba2aa65e303a5ac0f6bf63e258e3f4aa300bfca5ab"
+  },
+  "amendment": {
+    "adsh": "0001654954-26-006815",
+    "filed": "2026-07-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426006815/0001654954-26-006815.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cmtv_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426006815/cmtv_ex991.htm",
+    "sha256": "6156b30756826b87820eef579c5216d8f222e7f3f00543607c8c81ca1b0099da",
+    "main_filename": "cmtv_8k.htm"
+  },
+  "evidence": {
+    "adsh": "0001654954-26-007611",
+    "form": "10-Q",
+    "period": "2026-06-30",
+    "filed": "2026-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426007611/0001654954-26-007611.txt",
+    "filename": "cmtv_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/718413/000165495426007611/cmtv_10q.htm",
+    "sha256": "beee6a4b1e82d5c41ab32e27f4f6735dad2388e8f1ee0741d28c3975d5e355fa",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 2.1",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

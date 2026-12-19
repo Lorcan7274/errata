@@ -1,0 +1,191 @@
+{
+  "entries": [
+    {
+      "start": 3667,
+      "end": 3671,
+      "old": "$8.5",
+      "new": "$9.1",
+      "context": "For the first quarter ended March 31, 2022, the Company reported revenue of $0.4 million, total operating expenses of $27.1 million and net loss attributable to Hyzon of $8.5 million, resulting in basic and diluted loss per share of $0.03.",
+      "checkable": false
+    },
+    {
+      "start": 3730,
+      "end": 3735,
+      "old": "$0.03",
+      "new": "$0.04",
+      "context": "For the first quarter ended March 31, 2022, the Company reported revenue of $0.4 million, total operating expenses of $27.1 million and net loss attributable to Hyzon of $8.5 million, resulting in basic and diluted loss per share of $0.03.",
+      "checkable": true
+    },
+    {
+      "start": 3825,
+      "end": 3829,
+      "old": "$3.3",
+      "new": "$3.2",
+      "context": "Net loss included non-cash gains from a change in fair value of an earnout liability of $3.3 million and private placement warrant liability of $1.5 million.",
+      "checkable": true
+    },
+    {
+      "start": 4902,
+      "end": 4908,
+      "old": "$(3.3)",
+      "new": "$(3.2)",
+      "context": "For the three months ended March 31, 2022, Adjusted EBITDA adjustments are primarily driven by (a) non-cash items from change in fair value of earnout liability of $(3.3) million, private placement warrant liability of $(1.5) million, and equity securities of $(12.5) million for a total of $(17.3) million; (b) stock-based compensation of $2.1 million and (c) regulatory and legal expense of $2.7 million.",
+      "checkable": true
+    },
+    {
+      "start": 12355,
+      "end": 12363,
+      "old": "$155,809",
+      "new": "$156,335",
+      "context": "| Total liabilities | $155,809 | $160,320 |",
+      "checkable": true
+    },
+    {
+      "start": 12717,
+      "end": 12725,
+      "old": "(36,656)",
+      "new": "(37,182)",
+      "context": "| Accumulated deficit | (36,656) | (28,117) |",
+      "checkable": true
+    },
+    {
+      "start": 12841,
+      "end": 12848,
+      "old": "368,847",
+      "new": "368,321",
+      "context": "| Total Hyzon Motors Inc. stockholders\u2019 equity | 368,847 | 375,297 |",
+      "checkable": true
+    },
+    {
+      "start": 12940,
+      "end": 12947,
+      "old": "361,591",
+      "new": "361,065",
+      "context": "| Total Stockholders\u2019 Equity | 361,591 | 369,857 |",
+      "checkable": true
+    },
+    {
+      "start": 14163,
+      "end": 14171,
+      "old": "$(8,539)",
+      "new": "$(9,065)",
+      "context": "| Net loss attributable to Hyzon | $(8,539) | $(8,147) |",
+      "checkable": true
+    },
+    {
+      "start": 14228,
+      "end": 14237,
+      "old": "$(10,496)",
+      "new": "$(11,022)",
+      "context": "| Net loss | $(10,496) | $(8,389) |",
+      "checkable": true
+    },
+    {
+      "start": 14331,
+      "end": 14340,
+      "old": "$(10,242)",
+      "new": "$(10,768)",
+      "context": "| Comprehensive loss | $(10,242) | $(8,418) |",
+      "checkable": true
+    },
+    {
+      "start": 14423,
+      "end": 14426,
+      "old": "141",
+      "new": "(1,816)",
+      "context": "| Less: Comprehensive loss attributable to noncontrolling interest | 141 | (233) |",
+      "checkable": true
+    },
+    {
+      "start": 14482,
+      "end": 14491,
+      "old": "$(10,383)",
+      "new": "$(8,952)",
+      "context": "| Comprehensive loss attributable to Hyzon | $(10,383) | $(8,185) |",
+      "checkable": true
+    },
+    {
+      "start": 14567,
+      "end": 14574,
+      "old": "$(0.03)",
+      "new": "$(0.04)",
+      "context": "| Basic | $(0.03) | $(0.05) |",
+      "checkable": true
+    },
+    {
+      "start": 14599,
+      "end": 14606,
+      "old": "$(0.03)",
+      "new": "$(0.04)",
+      "context": "| Diluted | $(0.03) | $(0.05) |",
+      "checkable": true
+    },
+    {
+      "start": 15028,
+      "end": 15037,
+      "old": "$(10,496)",
+      "new": "$(11,022)",
+      "context": "| Net loss | $(10,496) | $(8,389) |",
+      "checkable": true
+    },
+    {
+      "start": 15109,
+      "end": 15111,
+      "old": "17",
+      "new": "(17)",
+      "context": "| Interest income (expense), net | 17 | (4,588) |",
+      "checkable": true
+    },
+    {
+      "start": 15114,
+      "end": 15121,
+      "old": "(4,588)",
+      "new": "4,588",
+      "context": "| Interest income (expense), net | 17 | (4,588) |",
+      "checkable": true
+    },
+    {
+      "start": 15157,
+      "end": 15158,
+      "old": "\u2014",
+      "new": "526",
+      "context": "| Income tax expense (benefit) | \u2014 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 15222,
+      "end": 15230,
+      "old": "$(9,567)",
+      "new": "$(9,601)",
+      "context": "| EBITDA | $(9,567) | $(12,848) |",
+      "checkable": true
+    },
+    {
+      "start": 15233,
+      "end": 15242,
+      "old": "$(12,848)",
+      "new": "$(3,672)",
+      "context": "| EBITDA | $(9,567) | $(12,848) |",
+      "checkable": true
+    },
+    {
+      "start": 15580,
+      "end": 15589,
+      "old": "$(21,998)",
+      "new": "$(22,032)",
+      "context": "| Adjusted EBITDA | $(21,998) | $(12,558) |",
+      "checkable": true
+    },
+    {
+      "start": 15592,
+      "end": 15601,
+      "old": "$(12,558)",
+      "new": "$(3,382)",
+      "context": "| Adjusted EBITDA | $(21,998) | $(12,558) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 168,
+  "share_changed": 0.1369,
+  "review_reasons": []
+}

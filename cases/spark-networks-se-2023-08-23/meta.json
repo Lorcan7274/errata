@@ -1,0 +1,40 @@
+{
+  "case_id": "spark-networks-se-2023-08-23",
+  "company": "Spark Networks SE",
+  "tickers": [],
+  "cik": 1705338,
+  "report_date": "2023-08-14",
+  "original": {
+    "adsh": "0001628280-23-029356",
+    "filed": "2023-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1705338/000162828023029356/0001628280-23-029356.txt",
+    "exhibit": "EX-99.1",
+    "filename": "earningsrelease-secondquar.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1705338/000162828023029356/earningsrelease-secondquar.htm",
+    "sha256": "a3273115caa943dabf540748c6d42dcdc787adb201c7d157a8e9df31266e4f74"
+  },
+  "amendment": {
+    "adsh": "0001628280-23-030376",
+    "filed": "2023-08-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1705338/000162828023030376/0001628280-23-030376.txt",
+    "exhibit": "EX-99.1",
+    "filename": "earningsrelease-secondquar.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1705338/000162828023030376/earningsrelease-secondquar.htm",
+    "sha256": "ef8af8b25e9efb3a9784605ba152a7a6445ff3ee19a9f0a8ce166fdc2310a51c",
+    "main_filename": "lov-20230814.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-23-029420",
+    "form": "10-Q",
+    "period": "2023-06-30",
+    "filed": "2023-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1705338/000162828023029420/0001628280-23-029420.txt",
+    "filename": "lov-20230630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1705338/000162828023029420/lov-20230630.htm",
+    "sha256": "ab9e31146d274eca3c28e64136306ae7f8c5bf19a16c6154415cf2b15f56a8e3",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

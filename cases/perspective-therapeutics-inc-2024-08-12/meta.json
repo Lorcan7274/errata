@@ -1,0 +1,45 @@
+{
+  "case_id": "perspective-therapeutics-inc-2024-08-12",
+  "company": "Perspective Therapeutics, Inc.",
+  "tickers": [
+    "CATX"
+  ],
+  "cik": 728387,
+  "report_date": "2024-08-12",
+  "original": {
+    "adsh": "0000950170-24-095411",
+    "filed": "2024-08-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/728387/000095017024095411/0000950170-24-095411.txt",
+    "exhibit": "EX-99.1",
+    "filename": "catx-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/728387/000095017024095411/catx-ex99_1.htm",
+    "sha256": "00f6605d8cbe84166fdf6a0048e1b9400b32508af0ef7929245363d8fbc8de8c"
+  },
+  "amendment": {
+    "adsh": "0000950170-24-095547",
+    "filed": "2024-08-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/728387/000095017024095547/0000950170-24-095547.txt",
+    "exhibit": "EX-99.1",
+    "filename": "catx-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/728387/000095017024095547/catx-ex99_1.htm",
+    "sha256": "a10e8e97a0b52b8e45a6d4e04ea292faaebb47b3a406270fab25efa1b94d16ed",
+    "main_filename": "catx-20240812.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-24-096148",
+    "form": "10-Q",
+    "period": "2024-06-30",
+    "filed": "2024-08-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/728387/000095017024096148/0000950170-24-096148.txt",
+    "filename": "catx-20240630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/728387/000095017024096148/catx-20240630.htm",
+    "sha256": "e2921eadd124d1e388c5407dfa4e1960b86ee920886f077ecb88810bf0114d2a",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "34% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

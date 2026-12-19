@@ -1,0 +1,44 @@
+{
+  "case_id": "pagerduty-inc-2024-03-15",
+  "company": "PagerDuty, Inc.",
+  "tickers": [
+    "PD"
+  ],
+  "cik": 1568100,
+  "report_date": "2024-03-14",
+  "original": {
+    "adsh": "0001568100-24-000007",
+    "filed": "2024-03-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810024000007/0001568100-24-000007.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pagerdutyq4fy24earningspre.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810024000007/pagerdutyq4fy24earningspre.htm",
+    "sha256": "ce746b9e1e7ae6abb5e4b9316cc0ff778c389298fd3f019c022d7e1e396fd67a"
+  },
+  "amendment": {
+    "adsh": "0001568100-24-000009",
+    "filed": "2024-03-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810024000009/0001568100-24-000009.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pagerdutyq4fy24earningspre.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810024000009/pagerdutyq4fy24earningspre.htm",
+    "sha256": "a791200dd05530c60d648b925d8b949137441b910ec41397e04b93ed7459ee12",
+    "main_filename": "pd-20240314.htm"
+  },
+  "evidence": {
+    "adsh": "0001568100-24-000013",
+    "form": "10-K",
+    "period": "2024-01-31",
+    "filed": "2024-03-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810024000013/0001568100-24-000013.txt",
+    "filename": "pd-20240131.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810024000013/pd-20240131.htm",
+    "sha256": "0ab923ada694c0d871679bffeac156311765c1dac20014f020bcd0c2bcf9e855",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 2"
+  ]
+}

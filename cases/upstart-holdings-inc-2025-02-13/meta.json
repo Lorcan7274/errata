@@ -1,0 +1,42 @@
+{
+  "case_id": "upstart-holdings-inc-2025-02-13",
+  "company": "Upstart Holdings, Inc.",
+  "tickers": [
+    "UPST"
+  ],
+  "cik": 1647639,
+  "report_date": "2025-02-11",
+  "original": {
+    "adsh": "0001647639-25-000005",
+    "filed": "2025-02-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763925000005/0001647639-25-000005.txt",
+    "exhibit": "EX-99.1",
+    "filename": "upst991prq42024.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763925000005/upst991prq42024.htm",
+    "sha256": "16ab8e8868696aa9cb906285e9aee5f3996e03ad15f5bd8713d094aca839b1ba"
+  },
+  "amendment": {
+    "adsh": "0001647639-25-000009",
+    "filed": "2025-02-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763925000009/0001647639-25-000009.txt",
+    "exhibit": "EX-99.1",
+    "filename": "upst991prq42024.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763925000009/upst991prq42024.htm",
+    "sha256": "54b5b0f7b9eced08c3c5665030bb27c5e6c016d72b06e31c95fcec9a2b3b6149",
+    "main_filename": "upst-20250211.htm"
+  },
+  "evidence": {
+    "adsh": "0001647639-25-000018",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-02-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763925000018/0001647639-25-000018.txt",
+    "filename": "upst-20241231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1647639/000164763925000018/upst-20241231.htm",
+    "sha256": "66c18672a45128bcbd6b08171cf255aca2186898102a5778f21a9646c6938adf",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

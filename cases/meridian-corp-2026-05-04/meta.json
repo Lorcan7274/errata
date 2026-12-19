@@ -1,0 +1,45 @@
+{
+  "case_id": "meridian-corp-2026-05-04",
+  "company": "Meridian Corp",
+  "tickers": [
+    "MRBK"
+  ],
+  "cik": 1750735,
+  "report_date": "2026-04-23",
+  "original": {
+    "adsh": "0001750735-26-000033",
+    "filed": "2026-04-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1750735/000175073526000033/0001750735-26-000033.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q12026-earningsreleasexex9.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1750735/000175073526000033/q12026-earningsreleasexex9.htm",
+    "sha256": "96f8366abbab32907a06fb9a4425865019e6da2656374d4959a2b1bc7323269c"
+  },
+  "amendment": {
+    "adsh": "0001750735-26-000046",
+    "filed": "2026-05-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1750735/000175073526000046/0001750735-26-000046.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q12026-earningsreleasexex9.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1750735/000175073526000046/q12026-earningsreleasexex9.htm",
+    "sha256": "7d4d8b6fbf5eebe604bf55bfb56334395189beb1e257e54420063bdca4dd40ae",
+    "main_filename": "mrbk-20260423.htm"
+  },
+  "evidence": {
+    "adsh": "0001750735-26-000050",
+    "form": "10-Q",
+    "period": "2026-03-31",
+    "filed": "2026-05-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1750735/000175073526000050/0001750735-26-000050.txt",
+    "filename": "mrbk-20260331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1750735/000175073526000050/mrbk-20260331.htm",
+    "sha256": "83c9e962eaadf4a4615c20658e7d23436d399f3749b5bf7407198018fde316da",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 190000, 2.7",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

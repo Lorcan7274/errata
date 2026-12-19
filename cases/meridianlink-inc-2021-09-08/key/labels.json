@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 15113,
+      "end": 15115,
+      "old": "7%",
+      "new": "12%",
+      "context": "| Lending Software Solutions Contribution | 8% | 7% | 10% | 11% |",
+      "checkable": true
+    },
+    {
+      "start": 15250,
+      "end": 15253,
+      "old": "37%",
+      "new": "39%",
+      "context": "| Total % Mortgage Loan Market Contribution | 30% | 37% | 32% | 37% |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 496,
+  "share_changed": 0.004,
+  "review_reasons": []
+}

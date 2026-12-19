@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 27088,
+      "end": 27093,
+      "old": "9,594",
+      "new": "41,591",
+      "context": "| Selling, general, and administrative | 9,594 | 43,993 | 164,442 | 141,042 |",
+      "checkable": false
+    },
+    {
+      "start": 27151,
+      "end": 27157,
+      "old": "41,591",
+      "new": "9,594",
+      "context": "| Technical development | 41,591 | 9,233 | 38,681 | 33,524 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 634,
+  "share_changed": 0.0032,
+  "review_reasons": []
+}

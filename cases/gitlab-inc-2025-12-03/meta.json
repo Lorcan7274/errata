@@ -1,0 +1,42 @@
+{
+  "case_id": "gitlab-inc-2025-12-03",
+  "company": "Gitlab Inc.",
+  "tickers": [
+    "GTLB"
+  ],
+  "cik": 1653482,
+  "report_date": "2025-12-02",
+  "original": {
+    "adsh": "0001628280-25-054758",
+    "filed": "2025-12-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828025054758/0001628280-25-054758.txt",
+    "exhibit": "EX-99.1",
+    "filename": "gitlab-ex99120251031fy26.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828025054758/gitlab-ex99120251031fy26.htm",
+    "sha256": "27d51122b6cf0074c8b9842fffa3f6c3d93068f01a4515bb55c5bbcdb4a12ac3"
+  },
+  "amendment": {
+    "adsh": "0001628280-25-054895",
+    "filed": "2025-12-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828025054895/0001628280-25-054895.txt",
+    "exhibit": "EX-99.1",
+    "filename": "gitlab-ex99120251031fy26am.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828025054895/gitlab-ex99120251031fy26am.htm",
+    "sha256": "035f11d6690298d21ae7f8c99e8f4ebae56f527219f650e663ad90a9b6d31516",
+    "main_filename": "gtlb-20251202.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-25-054840",
+    "form": "10-Q",
+    "period": "2025-10-31",
+    "filed": "2025-12-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828025054840/0001628280-25-054840.txt",
+    "filename": "gtlb-20251031.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828025054840/gtlb-20251031.htm",
+    "sha256": "a790e3c0acb9527fa68accfb935007a5e11bed816983a1f617c388f3a76461a7",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

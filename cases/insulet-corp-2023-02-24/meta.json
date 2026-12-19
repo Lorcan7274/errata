@@ -1,0 +1,42 @@
+{
+  "case_id": "insulet-corp-2023-02-24",
+  "company": "INSULET CORP",
+  "tickers": [
+    "PODD"
+  ],
+  "cik": 1145197,
+  "report_date": "2023-02-23",
+  "original": {
+    "adsh": "0001145197-23-000019",
+    "filed": "2023-02-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519723000019/0001145197-23-000019.txt",
+    "exhibit": "EX-99.1",
+    "filename": "podd202212-31ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519723000019/podd202212-31ex991.htm",
+    "sha256": "4bd0054bafc5020cbcbac032f9f90a556b5f156b93b62e81b51ce57929b2940d"
+  },
+  "amendment": {
+    "adsh": "0001145197-23-000027",
+    "filed": "2023-02-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519723000027/0001145197-23-000027.txt",
+    "exhibit": "EX-99.1",
+    "filename": "podd202212-31ex991_8xkxa2x.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519723000027/podd202212-31ex991_8xkxa2x.htm",
+    "sha256": "65d2ecfd4ff18bf81cf009363e90400b1dbf02ece887239dd4f21e07c084e192",
+    "main_filename": "podd-20230223.htm"
+  },
+  "evidence": {
+    "adsh": "0001145197-23-000020",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-02-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519723000020/0001145197-23-000020.txt",
+    "filename": "podd-20221231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1145197/000114519723000020/podd-20221231.htm",
+    "sha256": "9c63e037c8d226d59af0c9e914f5bd87ab2f3c88665a3c3334a151ce533a06a7",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

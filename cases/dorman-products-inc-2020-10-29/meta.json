@@ -1,0 +1,42 @@
+{
+  "case_id": "dorman-products-inc-2020-10-29",
+  "company": "Dorman Products, Inc.",
+  "tickers": [
+    "DORM"
+  ],
+  "cik": 868780,
+  "report_date": "2020-10-27",
+  "original": {
+    "adsh": "0001564590-20-048399",
+    "filed": "2020-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/868780/000156459020048399/0001564590-20-048399.txt",
+    "exhibit": "EX-99.1",
+    "filename": "dorm-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/868780/000156459020048399/dorm-ex991_6.htm",
+    "sha256": "d76af3921acd1303417acffcedc6232681665f3ce6043edcc8e8763a1bb5e2a6"
+  },
+  "amendment": {
+    "adsh": "0001564590-20-048546",
+    "filed": "2020-10-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/868780/000156459020048546/0001564590-20-048546.txt",
+    "exhibit": "EX-99.1",
+    "filename": "dorm-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/868780/000156459020048546/dorm-ex991_6.htm",
+    "sha256": "1a1a53b7bab0b25b59859a4aa451e84077ab43b1085161d63c5710bd2abf1631",
+    "main_filename": "dorm-8ka_20201027.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-20-048533",
+    "form": "10-Q",
+    "period": "2020-09-26",
+    "filed": "2020-10-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/868780/000156459020048533/0001564590-20-048533.txt",
+    "filename": "dorm-10q_20200926.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/868780/000156459020048533/dorm-10q_20200926.htm",
+    "sha256": "db132633ef07f428eb5936e6f8d7763620448045342b366ddd5952e55b57c0f5",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

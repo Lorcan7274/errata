@@ -1,0 +1,40 @@
+{
+  "case_id": "emcore-corp-2024-08-14",
+  "company": "EMCORE CORP",
+  "tickers": [],
+  "cik": 808326,
+  "report_date": "2024-08-06",
+  "original": {
+    "adsh": "0000808326-24-000026",
+    "filed": "2024-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/808326/000080832624000026/0000808326-24-000026.txt",
+    "exhibit": "EX-99.1",
+    "filename": "emkr-2024630x8kexx991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/808326/000080832624000026/emkr-2024630x8kexx991.htm",
+    "sha256": "753ada6d303f9b4f156dd43eb5d6daf9c7b1a4be00fa97a9a39cef333cd28676"
+  },
+  "amendment": {
+    "adsh": "0001104659-24-089614",
+    "filed": "2024-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/808326/000110465924089614/0001104659-24-089614.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2421662d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/808326/000110465924089614/tm2421662d1_ex99-1.htm",
+    "sha256": "5e3a8b53e1c4ac62280d49bffb6982385f77f5dbf1d889486e00c6f2d7ab3790",
+    "main_filename": "tm2421662d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000808326-24-000030",
+    "form": "10-Q",
+    "period": "2024-06-30",
+    "filed": "2024-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/808326/000080832624000030/0000808326-24-000030.txt",
+    "filename": "emkr-20240630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/808326/000080832624000030/emkr-20240630.htm",
+    "sha256": "2e811a5450a6e08fc6c0dd16ebaa50267cc0647c36d91e64fbd55425055284a9",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

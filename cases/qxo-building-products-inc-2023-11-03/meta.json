@@ -1,0 +1,40 @@
+{
+  "case_id": "qxo-building-products-inc-2023-11-03",
+  "company": "QXO BUILDING PRODUCTS, INC.",
+  "tickers": [],
+  "cik": 1124941,
+  "report_date": "2023-11-02",
+  "original": {
+    "adsh": "0001124941-23-000054",
+    "filed": "2023-11-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1124941/000112494123000054/0001124941-23-000054.txt",
+    "exhibit": "EX-99.1",
+    "filename": "becnq3-23earningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1124941/000112494123000054/becnq3-23earningsrelease.htm",
+    "sha256": "13c8eccc445536dc169c111509a93e0fcbfb0b9fede615f42390bee4b17e3e8b"
+  },
+  "amendment": {
+    "adsh": "0001124941-23-000059",
+    "filed": "2023-11-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1124941/000112494123000059/0001124941-23-000059.txt",
+    "exhibit": "EX-99.1",
+    "filename": "becnq3-23earningsreleasexc.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1124941/000112494123000059/becnq3-23earningsreleasexc.htm",
+    "sha256": "a84fd0a4d65c6d7602b1ed763a5587c0554a7012b88ee8c58ee0414f4822857a",
+    "main_filename": "becn-20231102.htm"
+  },
+  "evidence": {
+    "adsh": "0001124941-23-000061",
+    "form": "10-Q",
+    "period": "2023-09-30",
+    "filed": "2023-11-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1124941/000112494123000061/0001124941-23-000061.txt",
+    "filename": "becn-20230930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1124941/000112494123000061/becn-20230930.htm",
+    "sha256": "e0d2ac3fccbd5b6bfcd44aa9f5550d649054afe356b6a689ec9099b6d0fdb19f",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

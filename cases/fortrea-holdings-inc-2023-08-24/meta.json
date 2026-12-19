@@ -1,0 +1,42 @@
+{
+  "case_id": "fortrea-holdings-inc-2023-08-24",
+  "company": "Fortrea Holdings Inc.",
+  "tickers": [
+    "FTRE"
+  ],
+  "cik": 1965040,
+  "report_date": "2023-08-14",
+  "original": {
+    "adsh": "0001965040-23-000027",
+    "filed": "2023-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1965040/000196504023000027/0001965040-23-000027.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-pressreleasedat.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1965040/000196504023000027/exhibit991-pressreleasedat.htm",
+    "sha256": "78215b0e4e89553bb91a8a537433c14e63b6ff3950b0987574f1334481357176"
+  },
+  "amendment": {
+    "adsh": "0001965040-23-000035",
+    "filed": "2023-08-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1965040/000196504023000035/0001965040-23-000035.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-correctedpressr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1965040/000196504023000035/exhibit991-correctedpressr.htm",
+    "sha256": "d3096c8e1a49b11e630138483742c5655b55be2a1b3c0f9393650fd167263a31",
+    "main_filename": "ftre-20230814.htm"
+  },
+  "evidence": {
+    "adsh": "0001965040-23-000030",
+    "form": "10-Q",
+    "period": "2023-06-30",
+    "filed": "2023-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1965040/000196504023000030/0001965040-23-000030.txt",
+    "filename": "ftre-20230630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1965040/000196504023000030/ftre-20230630.htm",
+    "sha256": "58d729db3ea97109b318bec867ea06e678b9c84e99b8223b9c35dceca1ca92a2",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

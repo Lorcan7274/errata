@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 1241,
+      "end": 1249,
+      "old": "$531,241",
+      "new": "$600,766",
+      "context": "| \u25cf | Adjusted EBITDA of $531,241, compared to $754,375 from the same period in 2023. |",
+      "checkable": false
+    },
+    {
+      "start": 2223,
+      "end": 2233,
+      "old": "$2,382,357",
+      "new": "$2,451,882",
+      "context": "| \u25cf | Adjusted EBITDA was $2,382,357, compared to $2,744,649 from the same period in 2023. |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 336,
+  "share_changed": 0.006,
+  "review_reasons": []
+}

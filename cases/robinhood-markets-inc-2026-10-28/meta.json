@@ -1,0 +1,42 @@
+{
+  "case_id": "robinhood-markets-inc-2026-10-28",
+  "company": "Robinhood Markets, Inc.",
+  "tickers": [
+    "HOOD"
+  ],
+  "cik": 1783879,
+  "report_date": "2026-10-27",
+  "original": {
+    "adsh": "0001783879-26-000164",
+    "filed": "2026-10-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000164/0001783879-26-000164.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q32026robinhoodexhibit991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000164/q32026robinhoodexhibit991.htm",
+    "sha256": "f940a6f6da4d25d57084b3cd857966452e064e4096e2be8d313f806d7e820c5e"
+  },
+  "amendment": {
+    "adsh": "0001783879-26-000170",
+    "filed": "2026-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/0001783879-26-000170.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q32026robinhoodamendedex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/q32026robinhoodamendedex991.htm",
+    "sha256": "e157245237b193937749b4f6e65122fe02afede02d04b40e8d21cd0d3d9b05cf",
+    "main_filename": "hood-20261027.htm"
+  },
+  "evidence": {
+    "adsh": "0001783879-26-000167",
+    "form": "10-Q",
+    "period": "2026-09-30",
+    "filed": "2026-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/0001783879-26-000167.txt",
+    "filename": "hood-20260930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/hood-20260930.htm",
+    "sha256": "b2f4da21efdd728a46dca1a925843c636be9fae606427d43a492f06fcaaf27ec",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

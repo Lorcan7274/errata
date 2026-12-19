@@ -1,0 +1,44 @@
+{
+  "case_id": "funko-inc-2022-11-07",
+  "company": "Funko, Inc.",
+  "tickers": [
+    "FNKO"
+  ],
+  "cik": 1704711,
+  "report_date": "2022-11-03",
+  "original": {
+    "adsh": "0001704711-22-000034",
+    "filed": "2022-11-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1704711/000170471122000034/0001704711-22-000034.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit9913q2022.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1704711/000170471122000034/exhibit9913q2022.htm",
+    "sha256": "4f7de8f5d9472e78dabfb66304b295856cabe5b67f5326d0837a1830bfb1272b"
+  },
+  "amendment": {
+    "adsh": "0001193125-22-279232",
+    "filed": "2022-11-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1704711/000119312522279232/0001193125-22-279232.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d375187dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1704711/000119312522279232/d375187dex991.htm",
+    "sha256": "c49b9b648ec614122b5a4eb243785d9a3a1817a3713df0edef5b5525cae194da",
+    "main_filename": "d375187d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001704711-22-000035",
+    "form": "10-Q",
+    "period": "2022-09-30",
+    "filed": "2022-11-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1704711/000170471122000035/0001704711-22-000035.txt",
+    "filename": "fnko-20220930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1704711/000170471122000035/fnko-20220930.htm",
+    "sha256": "dc0e625ac6c6a78e4e530d47ecb023608221ea2f8dfa4fe96209378175b19c5f",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

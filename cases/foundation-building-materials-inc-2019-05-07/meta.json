@@ -1,0 +1,40 @@
+{
+  "case_id": "foundation-building-materials-inc-2019-05-07",
+  "company": "Foundation Building Materials, Inc.",
+  "tickers": [],
+  "cik": 1688941,
+  "report_date": "2019-05-06",
+  "original": {
+    "adsh": "0001628280-19-005900",
+    "filed": "2019-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1688941/000162828019005900/0001628280-19-005900.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a33119-fbmpressrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1688941/000162828019005900/a33119-fbmpressrelease.htm",
+    "sha256": "8dd182e46590521d2df126d641fbfc5504c3d075acd9c32a33ebec9dfa8944c8"
+  },
+  "amendment": {
+    "adsh": "0001628280-19-005965",
+    "filed": "2019-05-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1688941/000162828019005965/0001628280-19-005965.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a33119-fbmpressreleasexame.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1688941/000162828019005965/a33119-fbmpressreleasexame.htm",
+    "sha256": "97ddbd330264b8fe27cc8f8f63bf371559af1ece0b518136126ae59cd821e312",
+    "main_filename": "a03312019fbm8kcoverpage-a.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-19-006059",
+    "form": "10-Q",
+    "period": "2019-03-31",
+    "filed": "2019-05-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1688941/000162828019006059/0001628280-19-006059.txt",
+    "filename": "fbm-033119x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1688941/000162828019006059/fbm-033119x10q.htm",
+    "sha256": "7c4f594108bf3201640a5dd38ff77bf4f01a62a26bd60be36a5ddea9fed769f9",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

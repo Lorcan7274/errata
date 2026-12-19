@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "start": 31961,
+      "end": 31966,
+      "old": "5,247",
+      "new": "5,290",
+      "context": "| Digital-only subscribers with News (3) | 6,150 | 5,247 | 17.2% | 5,838 | 5.3% |",
+      "checkable": true
+    },
+    {
+      "start": 31969,
+      "end": 31974,
+      "old": "17.2%",
+      "new": "16.3%",
+      "context": "| Digital-only subscribers with News (3) | 6,150 | 5,247 | 17.2% | 5,838 | 5.3% |",
+      "checkable": true
+    },
+    {
+      "start": 31977,
+      "end": 31982,
+      "old": "5,838",
+      "new": "5,880",
+      "context": "| Digital-only subscribers with News (3) | 6,150 | 5,247 | 17.2% | 5,838 | 5.3% |",
+      "checkable": true
+    },
+    {
+      "start": 31985,
+      "end": 31989,
+      "old": "5.3%",
+      "new": "4.6%",
+      "context": "| Digital-only subscribers with News (3) | 6,150 | 5,247 | 17.2% | 5,838 | 5.3% |",
+      "checkable": true
+    },
+    {
+      "start": 32024,
+      "end": 32027,
+      "old": "(4)",
+      "new": "(5)",
+      "context": "| Subscribers with The Athletic (4) | 1,257 | N/A | N/A | N/A | N/A |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 489,
+  "share_changed": 0.0102,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 43000"
+  ]
+}

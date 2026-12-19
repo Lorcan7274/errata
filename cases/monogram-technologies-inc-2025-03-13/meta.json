@@ -1,0 +1,42 @@
+{
+  "case_id": "monogram-technologies-inc-2025-03-13",
+  "company": "Monogram Technologies Inc.",
+  "tickers": [],
+  "cik": 1769759,
+  "report_date": "2025-03-12",
+  "original": {
+    "adsh": "0001104659-25-022972",
+    "filed": "2025-03-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925022972/0001104659-25-022972.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm258898d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925022972/tm258898d1_ex99-1.htm",
+    "sha256": "df4371e0e02d90920ef32221953c83c3503cc10734486eaebb6e7f090615bdd0"
+  },
+  "amendment": {
+    "adsh": "0001104659-25-023066",
+    "filed": "2025-03-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925023066/0001104659-25-023066.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm259052d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1769759/000110465925023066/tm259052d1_ex99-1.htm",
+    "sha256": "a3e803d4a56b34de58c5356143b088609b56ad0220aa851f903578761cafa8ce",
+    "main_filename": "tm259052d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001410578-25-000321",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-03-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769759/000141057825000321/0001410578-25-000321.txt",
+    "filename": "mgrm-20241231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1769759/000141057825000321/mgrm-20241231x10k.htm",
+    "sha256": "537bb003a2448f3ca04707c113ae91dda0f0ff7756332e9ad61f0cd666407843",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

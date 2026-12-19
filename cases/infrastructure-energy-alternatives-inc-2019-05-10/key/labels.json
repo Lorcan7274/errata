@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "start": 2712,
+      "end": 2716,
+      "old": "$100",
+      "new": "$110",
+      "context": "| \u2022 | Reiterating full-year 2019 guidance for $1.0 billion to $1.2 billion of revenues and $90 million to $100 million of Adjusted EBITDA |",
+      "checkable": false
+    },
+    {
+      "start": 15524,
+      "end": 15530,
+      "old": "49,000",
+      "new": "1,400",
+      "context": "| Provision (benefit) for income taxes | 49,000 | 55,100 |",
+      "checkable": false
+    },
+    {
+      "start": 15533,
+      "end": 15539,
+      "old": "55,100",
+      "new": "3,100",
+      "context": "| Provision (benefit) for income taxes | 49,000 | 55,100 |",
+      "checkable": false
+    },
+    {
+      "start": 15576,
+      "end": 15581,
+      "old": "1,400",
+      "new": "49,000",
+      "context": "| Depreciation and amortization | 1,400 | 3,100 |",
+      "checkable": false
+    },
+    {
+      "start": 15584,
+      "end": 15589,
+      "old": "3,100",
+      "new": "55,100",
+      "context": "| Depreciation and amortization | 1,400 | 3,100 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 118,
+  "share_changed": 0.0424,
+  "review_reasons": []
+}

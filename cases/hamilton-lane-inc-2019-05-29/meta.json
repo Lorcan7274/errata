@@ -1,0 +1,42 @@
+{
+  "case_id": "hamilton-lane-inc-2019-05-29",
+  "company": "Hamilton Lane INC",
+  "tickers": [
+    "HLNE"
+  ],
+  "cik": 1433642,
+  "report_date": "2019-05-29",
+  "original": {
+    "adsh": "0001433642-19-000067",
+    "filed": "2019-05-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1433642/000143364219000067/0001433642-19-000067.txt",
+    "exhibit": "EX-99.1",
+    "filename": "combinedex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1433642/000143364219000067/combinedex991.htm",
+    "sha256": "6eb3b9390dc1980164d6d87d7d4bc7b8a25e7bab682cb23b32c500332e645500"
+  },
+  "amendment": {
+    "adsh": "0001433642-19-000069",
+    "filed": "2019-05-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1433642/000143364219000069/0001433642-19-000069.txt",
+    "exhibit": "EX-99.1",
+    "filename": "earningsrelease8kaq42019doc.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1433642/000143364219000069/earningsrelease8kaq42019doc.htm",
+    "sha256": "e30ff4631a268f8643906960ebb560b098ba9e8741a44095c5271171867329f5",
+    "main_filename": "earningsrelease8-kaq42019.htm"
+  },
+  "evidence": {
+    "adsh": "0001433642-19-000071",
+    "form": "10-K",
+    "period": "2019-03-31",
+    "filed": "2019-05-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1433642/000143364219000071/0001433642-19-000071.txt",
+    "filename": "hlne3311910k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1433642/000143364219000071/hlne3311910k.htm",
+    "sha256": "d2eed85fb701d6d03bdb4e89c0d46be623c8699c7e31d6b96ae51b35c5ca1d43",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

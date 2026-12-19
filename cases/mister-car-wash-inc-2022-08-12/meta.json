@@ -1,0 +1,42 @@
+{
+  "case_id": "mister-car-wash-inc-2022-08-12",
+  "company": "Mister Car Wash, Inc.",
+  "tickers": [],
+  "cik": 1853513,
+  "report_date": "2022-08-11",
+  "original": {
+    "adsh": "0000950170-22-016877",
+    "filed": "2022-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853513/000095017022016877/0000950170-22-016877.txt",
+    "exhibit": "EX-99.1",
+    "filename": "mcw-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1853513/000095017022016877/mcw-ex99_1.htm",
+    "sha256": "e4609aa2a79c513a80bfe93d191d81bea2f87d1a436c5c480956016eaf08aee2"
+  },
+  "amendment": {
+    "adsh": "0000950170-22-016999",
+    "filed": "2022-08-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853513/000095017022016999/0000950170-22-016999.txt",
+    "exhibit": "EX-99.1",
+    "filename": "mcw-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1853513/000095017022016999/mcw-ex99_1.htm",
+    "sha256": "c45d1b95d3480679bf7f912b9c1884be3159beade4af4de272442623c6aec4e0",
+    "main_filename": "mcw-20220811.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-22-017006",
+    "form": "10-Q",
+    "period": "2022-06-30",
+    "filed": "2022-08-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853513/000095017022017006/0000950170-22-017006.txt",
+    "filename": "mcw-20220630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1853513/000095017022017006/mcw-20220630.htm",
+    "sha256": "52b161cdcec6c4dad8b5d0f66380c24868e19f8c4144132871b8b9d815d3ef4a",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

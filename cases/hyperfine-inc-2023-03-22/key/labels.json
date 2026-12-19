@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "start": 2782,
+      "end": 2788,
+      "old": "$13.79",
+      "new": "$2.73",
+      "context": "Net loss for the fourth quarter was $13.059 million, equating to a net loss of $0.19 per share, as compared to a net loss of $26.085 million, or a net loss of $13.79 per share, for the same period of the prior year.",
+      "checkable": false
+    },
+    {
+      "start": 13376,
+      "end": 13384,
+      "old": "$(13.79)",
+      "new": "$(2.73)",
+      "context": "| Net loss per common share attributable to common stockholders, basic and diluted | $(0.19) | $(13.79) | $(1.04) | $(17.57) |",
+      "checkable": false
+    },
+    {
+      "start": 13539,
+      "end": 13548,
+      "old": "1,892,208",
+      "new": "9,542,230",
+      "context": "| Weighted-average shares used to compute net loss per share attributable to common stockholders, basic and diluted | 70,588,368 | 1,892,208 | 70,449,191 | 3,690,523 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 317,
+  "share_changed": 0.0095,
+  "review_reasons": []
+}

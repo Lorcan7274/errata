@@ -1,0 +1,40 @@
+{
+  "case_id": "national-storage-affiliates-trust-2024-05-06",
+  "company": "National Storage Affiliates Trust",
+  "tickers": [],
+  "cik": 1618563,
+  "report_date": "2024-05-01",
+  "original": {
+    "adsh": "0001628280-24-019600",
+    "filed": "2024-05-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618563/000162828024019600/0001628280-24-019600.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991-q12024erss.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1618563/000162828024019600/ex991-q12024erss.htm",
+    "sha256": "e1ee2adccdd54cf71ab842bee73509f0933a09582927202e581d4fdfa835cecb"
+  },
+  "amendment": {
+    "adsh": "0001628280-24-020613",
+    "filed": "2024-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618563/000162828024020613/0001628280-24-020613.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991-q12024erss.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1618563/000162828024020613/ex991-q12024erss.htm",
+    "sha256": "4da8317887dc8818448cbb96d1c28dbe9d50015eaf390bfaa612206bd3a3ef55",
+    "main_filename": "nsa-20240501.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-24-019991",
+    "form": "10-Q",
+    "period": "2024-03-31",
+    "filed": "2024-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618563/000162828024019991/0001628280-24-019991.txt",
+    "filename": "nsa-20240331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1618563/000162828024019991/nsa-20240331.htm",
+    "sha256": "7e02d3b015500c52546da95821493a589ee256d5eefb7617ba2383d01825c7e6",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

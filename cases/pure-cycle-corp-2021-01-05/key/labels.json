@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "start": 5042,
+      "end": 5046,
+      "old": "$1.1",
+      "new": "$1.8",
+      "context": "thirty-five water and wastewater taps for $1.1 million.",
+      "checkable": false
+    },
+    {
+      "start": 8727,
+      "end": 8732,
+      "old": "1,374",
+      "new": "7,650",
+      "context": "| Net income before taxes | 1,105 | 1,374 | (269) | (20%) |",
+      "checkable": true
+    },
+    {
+      "start": 8735,
+      "end": 8740,
+      "old": "(269)",
+      "new": "(6,545)",
+      "context": "| Net income before taxes | 1,105 | 1,374 | (269) | (20%) |",
+      "checkable": false
+    },
+    {
+      "start": 8743,
+      "end": 8748,
+      "old": "(20%)",
+      "new": "(86%)",
+      "context": "| Net income before taxes | 1,105 | 1,374 | (269) | (20%) |",
+      "checkable": true
+    },
+    {
+      "start": 8828,
+      "end": 8834,
+      "old": "$(513)",
+      "new": "$5,763",
+      "context": "| Net income | $845 | $(513) | $1,358 | 265% |",
+      "checkable": true
+    },
+    {
+      "start": 8837,
+      "end": 8843,
+      "old": "$1,358",
+      "new": "$(4,918)",
+      "context": "| Net income | $845 | $(513) | $1,358 | 265% |",
+      "checkable": true
+    },
+    {
+      "start": 8846,
+      "end": 8850,
+      "old": "265%",
+      "new": "(85%)",
+      "context": "| Net income | $845 | $(513) | $1,358 | 265% |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 177,
+  "share_changed": 0.0395,
+  "review_reasons": []
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "dover-corp-2022-01-27",
+  "company": "DOVER Corp",
+  "tickers": [
+    "DOV"
+  ],
+  "cik": 29905,
+  "report_date": "2022-01-27",
+  "original": {
+    "adsh": "0000029905-22-000004",
+    "filed": "2022-01-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/29905/000002990522000004/0000029905-22-000004.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a202201278-kexhibit991pr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/29905/000002990522000004/a202201278-kexhibit991pr.htm",
+    "sha256": "0595dce327e83e31b3cdee120fceae3761047b8c26c694059016d12b5f3c51fc"
+  },
+  "amendment": {
+    "adsh": "0000029905-22-000006",
+    "filed": "2022-01-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/29905/000002990522000006/0000029905-22-000006.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a202201278-kexhibit991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/29905/000002990522000006/a202201278-kexhibit991.htm",
+    "sha256": "ab17f195f2961e97538e79bccd31336e000f66d0a5627e8a2f35c2fc66823785",
+    "main_filename": "dov-20220127.htm"
+  },
+  "evidence": {
+    "adsh": "0000029905-22-000009",
+    "form": "10-K",
+    "period": "2021-12-31",
+    "filed": "2022-02-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/29905/000002990522000009/0000029905-22-000009.txt",
+    "filename": "dov-20211231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/29905/000002990522000009/dov-20211231.htm",
+    "sha256": "f59e0bb32416275254fe3635a0ad3c265c5b404526e50f745c2322a3e8907a6e",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

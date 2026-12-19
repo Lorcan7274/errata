@@ -1,0 +1,1 @@
+This Current Report on Form 8-K/A amends the Current Report on Form 8-K filed by FS Bancorp, Inc. on July 25, 2019 regarding its results of operations and financial condition for the quarter ended June 30, 2019.

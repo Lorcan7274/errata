@@ -1,0 +1,44 @@
+{
+  "case_id": "new-york-times-co-2022-05-05",
+  "company": "NEW YORK TIMES CO",
+  "tickers": [
+    "NYT"
+  ],
+  "cik": 71691,
+  "report_date": "2022-05-04",
+  "original": {
+    "adsh": "0000071691-22-000017",
+    "filed": "2022-05-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/71691/000007169122000017/0000071691-22-000017.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pressrelease3272022.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/71691/000007169122000017/pressrelease3272022.htm",
+    "sha256": "7d249d2bc34d1771147ab3dd85f1bab024c37f4570767fd9828ae35c80a104c1"
+  },
+  "amendment": {
+    "adsh": "0000071691-22-000021",
+    "filed": "2022-05-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/71691/000007169122000021/0000071691-22-000021.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pressrelease3272022.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/71691/000007169122000021/pressrelease3272022.htm",
+    "sha256": "548c275417b2fe738c217d727328f7b26ff9a8ebd039ee0fff65e27e4638f098",
+    "main_filename": "nyt-20220504.htm"
+  },
+  "evidence": {
+    "adsh": "0000071691-22-000019",
+    "form": "10-Q",
+    "period": "2022-03-27",
+    "filed": "2022-05-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/71691/000007169122000019/0000071691-22-000019.txt",
+    "filename": "nyt-20220327.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/71691/000007169122000019/nyt-20220327.htm",
+    "sha256": "24d7911620904f4158ff3082c7189358ada2cb8334484b86a0df63fea8a5c19e",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 43000"
+  ]
+}

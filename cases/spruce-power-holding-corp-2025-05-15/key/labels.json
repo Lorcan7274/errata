@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 2442,
+      "end": 2446,
+      "old": "$3.9",
+      "new": "$14.1",
+      "context": "Core operating expenses, which includes both selling, general & administrative expenses (\"SG&A\") of $3.9 million and operations & maintenance expenses (\"O&M\") of $14.1 million, were $18.0 million for the first quarter of 2025, up from $3.1 million, $13.5 million, and $16.6 million for the first quarter of 2024, respectively.",
+      "checkable": true
+    },
+    {
+      "start": 2504,
+      "end": 2509,
+      "old": "$14.1",
+      "new": "$3.9",
+      "context": "Core operating expenses, which includes both selling, general & administrative expenses (\"SG&A\") of $3.9 million and operations & maintenance expenses (\"O&M\") of $14.1 million, were $18.0 million for the first quarter of 2025, up from $3.1 million, $13.5 million, and $16.6 million for the first quarter of 2024, respectively.",
+      "checkable": true
+    },
+    {
+      "start": 2577,
+      "end": 2581,
+      "old": "$3.1",
+      "new": "$13.5",
+      "context": "Core operating expenses, which includes both selling, general & administrative expenses (\"SG&A\") of $3.9 million and operations & maintenance expenses (\"O&M\") of $14.1 million, were $18.0 million for the first quarter of 2025, up from $3.1 million, $13.5 million, and $16.6 million for the first quarter of 2024, respectively.",
+      "checkable": false
+    },
+    {
+      "start": 2591,
+      "end": 2596,
+      "old": "$13.5",
+      "new": "$3.1",
+      "context": "Core operating expenses, which includes both selling, general & administrative expenses (\"SG&A\") of $3.9 million and operations & maintenance expenses (\"O&M\") of $14.1 million, were $18.0 million for the first quarter of 2025, up from $3.1 million, $13.5 million, and $16.6 million for the first quarter of 2024, respectively.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 246,
+  "share_changed": 0.0163,
+  "review_reasons": []
+}

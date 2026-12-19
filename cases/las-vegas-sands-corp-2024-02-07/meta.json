@@ -1,0 +1,42 @@
+{
+  "case_id": "las-vegas-sands-corp-2024-02-07",
+  "company": "LAS VEGAS SANDS CORP",
+  "tickers": [
+    "LVS"
+  ],
+  "cik": 1300514,
+  "report_date": "2024-01-24",
+  "original": {
+    "adsh": "0001300514-24-000008",
+    "filed": "2024-01-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051424000008/0001300514-24-000008.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lvs_ex991x12312023.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051424000008/lvs_ex991x12312023.htm",
+    "sha256": "662ccc8e6d7a0b6d9cb0d71b752b0f5ff460203c78f5e1e9f7c51b0e6743bb0a"
+  },
+  "amendment": {
+    "adsh": "0001300514-24-000047",
+    "filed": "2024-02-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051424000047/0001300514-24-000047.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lvs_ex991x12312023a1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051424000047/lvs_ex991x12312023a1.htm",
+    "sha256": "8a6a7c4ee7a0e9a3099c7fe32b517cb1cfd2d121019a1f903a849482eef21285",
+    "main_filename": "lvs-20240124.htm"
+  },
+  "evidence": {
+    "adsh": "0001300514-24-000048",
+    "form": "10-K",
+    "period": "2023-12-31",
+    "filed": "2024-02-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051424000048/0001300514-24-000048.txt",
+    "filename": "lvs-20231231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051424000048/lvs-20231231.htm",
+    "sha256": "db2199a6d266a83450049189d65eab0814727ea9b5c2f257f374cacc7f112468",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

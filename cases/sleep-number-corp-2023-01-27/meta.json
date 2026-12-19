@@ -1,0 +1,42 @@
+{
+  "case_id": "sleep-number-corp-2023-01-27",
+  "company": "Sleep Number Corp",
+  "tickers": [
+    "SNBRQ"
+  ],
+  "cik": 827187,
+  "report_date": "2023-01-24",
+  "original": {
+    "adsh": "0000827187-23-000005",
+    "filed": "2023-01-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/827187/000082718723000005/0000827187-23-000005.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991012723.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/827187/000082718723000005/ex991012723.htm",
+    "sha256": "ea69b588ed3b93b831cea72209bac58d3362362d67f1b8db305d4ac2b344de79"
+  },
+  "amendment": {
+    "adsh": "0000827187-23-000008",
+    "filed": "2023-01-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/827187/000082718723000008/0000827187-23-000008.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex9910127231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/827187/000082718723000008/ex9910127231.htm",
+    "sha256": "af6fa4354f6691b9c359d2df578d5141eb0808d40440e8ca0fac5d155a5a4157",
+    "main_filename": "a8-k0127231.htm"
+  },
+  "evidence": {
+    "adsh": "0000827187-23-000019",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-02-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/827187/000082718723000019/0000827187-23-000019.txt",
+    "filename": "snbr-20221231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/827187/000082718723000019/snbr-20221231.htm",
+    "sha256": "d575b4a54da06cdc80da68c3edf697a5edf46bb1e9e7dd42c8ece2a6adbf77b0",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

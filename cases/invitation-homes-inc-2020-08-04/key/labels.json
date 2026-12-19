@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "start": 28854,
+      "end": 28861,
+      "old": "$59,549",
+      "new": "$38,833",
+      "context": "| Net income available to common stockholders | $42,784 | $59,549 | $92,638 | $59,549 |",
+      "checkable": true
+    },
+    {
+      "start": 28943,
+      "end": 28946,
+      "old": "215",
+      "new": "109",
+      "context": "| Net income available to participating securities | 119 | 215 | 221 | 215 |",
+      "checkable": true
+    },
+    {
+      "start": 28997,
+      "end": 29000,
+      "old": "810",
+      "new": "463",
+      "context": "| Non-controlling interests | 275 | 810 | 595 | 810 |",
+      "checkable": true
+    },
+    {
+      "start": 29081,
+      "end": 29088,
+      "old": "264,302",
+      "new": "131,782",
+      "context": "| Depreciation and amortization on real estate assets | 135,647 | 264,302 | 269,561 | 264,302 |",
+      "checkable": true
+    },
+    {
+      "start": 29173,
+      "end": 29178,
+      "old": "7,329",
+      "new": "4,076",
+      "context": "| Impairment on depreciated real estate investments | 1,442 | 7,329 | 3,913 | 7,329 |",
+      "checkable": true
+    },
+    {
+      "start": 29282,
+      "end": 29290,
+      "old": "(43,744)",
+      "new": "(26,172)",
+      "context": "| Net gain on sale of previously depreciated investments in real estate | (11,167) | (43,744) | (26,367) | (43,744) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 3326,
+  "share_changed": 0.0018,
+  "review_reasons": []
+}

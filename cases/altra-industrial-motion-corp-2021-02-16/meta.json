@@ -1,0 +1,42 @@
+{
+  "case_id": "altra-industrial-motion-corp-2021-02-16",
+  "company": "Altra Industrial Motion Corp.",
+  "tickers": [],
+  "cik": 1374535,
+  "report_date": "2021-02-12",
+  "original": {
+    "adsh": "0001564590-21-005654",
+    "filed": "2021-02-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1374535/000156459021005654/0001564590-21-005654.txt",
+    "exhibit": "EX-99.1",
+    "filename": "aimc-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1374535/000156459021005654/aimc-ex991_6.htm",
+    "sha256": "4de50e07597d215f2263262db4b1a999ac14de9aedbaaf01df49d2f107606db4"
+  },
+  "amendment": {
+    "adsh": "0001564590-21-005837",
+    "filed": "2021-02-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1374535/000156459021005837/0001564590-21-005837.txt",
+    "exhibit": "EX-99.1",
+    "filename": "aimc-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1374535/000156459021005837/aimc-ex991_6.htm",
+    "sha256": "57f0cd11970fc38dc94e41a345531947d6a07a69c3f9185bf27fc3f6087ee8f6",
+    "main_filename": "aimc-8ka_20210212.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-21-009491",
+    "form": "10-K",
+    "period": "2020-12-31",
+    "filed": "2021-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1374535/000156459021009491/0001564590-21-009491.txt",
+    "filename": "aimc-10k_20201231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1374535/000156459021009491/aimc-10k_20201231.htm",
+    "sha256": "a80087ef995e0cf6a8e56a69d7db8d00a3ede49fa2cae3640fe06a7c903caae3",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

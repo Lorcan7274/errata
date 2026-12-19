@@ -1,0 +1,44 @@
+{
+  "case_id": "alpha-pro-tech-ltd-2020-08-04",
+  "company": "ALPHA PRO TECH LTD",
+  "tickers": [
+    "APT"
+  ],
+  "cik": 884269,
+  "report_date": "2020-08-04",
+  "original": {
+    "adsh": "0001437749-20-016402",
+    "filed": "2020-08-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/884269/000143774920016402/0001437749-20-016402.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex_197001.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/884269/000143774920016402/ex_197001.htm",
+    "sha256": "e09f17c453a264bd82b1ace9f3678794ce92294081fceafc3e62f4874478e45e"
+  },
+  "amendment": {
+    "adsh": "0001437749-20-016465",
+    "filed": "2020-08-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/884269/000143774920016465/0001437749-20-016465.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex_197120.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/884269/000143774920016465/ex_197120.htm",
+    "sha256": "5002a0a99efdb5ab881d74f4ac26888030f2811b003800f46e5f21469ccb45b0",
+    "main_filename": "apt20200804_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001437749-20-016898",
+    "form": "10-Q",
+    "period": "2020-06-30",
+    "filed": "2020-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/884269/000143774920016898/0001437749-20-016898.txt",
+    "filename": "apt20200630_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/884269/000143774920016898/apt20200630_10q.htm",
+    "sha256": "26fd7e33be0063455afcaed3abe8a7646e5ca29997bdaa084b1dcd822c060174",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

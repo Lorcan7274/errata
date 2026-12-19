@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 4743,
+      "end": 4748,
+      "old": "$1.25",
+      "new": "$1.27",
+      "context": "In regard to the outlook for the second quarter, TreeHouse anticipates adjusted earnings per fully diluted share in the $0.25 to $0.35 range and net sales between $1.25 to $1.31 billion.",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 318,
+  "share_changed": 0.0031,
+  "review_reasons": []
+}

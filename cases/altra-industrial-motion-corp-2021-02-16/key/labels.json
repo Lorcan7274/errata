@@ -1,0 +1,113 @@
+{
+  "entries": [
+    {
+      "start": 2932,
+      "end": 2938,
+      "old": "$204.2",
+      "new": null,
+      "context": "| \u2022 | Cash flow from operations for the year ended December 31, 2020 was $262.5 million, compared with cash flow from operations of $255.9 million for the prior year end. Non-GAAP Free Cash Flow for the year ended December 31, 2020 was $228.8 million, compared with Non-GAAP Free Cash Flow of $204.2 million for the prior year end. Non-GAAP Adjusted Free Cash Flow, which excludes the impact of the interest rate swap termination payment, was $263.5 million and $204.2 million for the years ended December 31, 2020 and 2019, respectively.* |",
+      "checkable": false
+    },
+    {
+      "start": 27051,
+      "end": 27052,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Acquisition related expenses | \u2014 | \u2014 | \u2014 | \u2014 | 6.6 | \u2014 | \u2014 | 6.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27055,
+      "end": 27056,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Acquisition related expenses | \u2014 | \u2014 | \u2014 | \u2014 | 6.6 | \u2014 | \u2014 | 6.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27059,
+      "end": 27060,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Acquisition related expenses | \u2014 | \u2014 | \u2014 | \u2014 | 6.6 | \u2014 | \u2014 | 6.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27063,
+      "end": 27064,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Acquisition related expenses | \u2014 | \u2014 | \u2014 | \u2014 | 6.6 | \u2014 | \u2014 | 6.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27067,
+      "end": 27070,
+      "old": "6.6",
+      "new": null,
+      "context": "| Acquisition related expenses | \u2014 | \u2014 | \u2014 | \u2014 | 6.6 | \u2014 | \u2014 | 6.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27073,
+      "end": 27074,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Acquisition related expenses | \u2014 | \u2014 | \u2014 | \u2014 | 6.6 | \u2014 | \u2014 | 6.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27077,
+      "end": 27078,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Acquisition related expenses | \u2014 | \u2014 | \u2014 | \u2014 | 6.6 | \u2014 | \u2014 | 6.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27081,
+      "end": 27084,
+      "old": "6.6",
+      "new": null,
+      "context": "| Acquisition related expenses | \u2014 | \u2014 | \u2014 | \u2014 | 6.6 | \u2014 | \u2014 | 6.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27162,
+      "end": 27168,
+      "old": "$112.8",
+      "new": "$106.2",
+      "context": "| Total Non-GAAP Income from operations | $26.6 | $53.0 | $(1.8) | $77.8 | $112.8 | $198.2 | $(0.4) | $310.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27189,
+      "end": 27195,
+      "old": "$310.6",
+      "new": "$304.0",
+      "context": "| Total Non-GAAP Income from operations | $26.6 | $53.0 | $(1.8) | $77.8 | $112.8 | $198.2 | $(0.4) | $310.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27299,
+      "end": 27304,
+      "old": "13.8%",
+      "new": "13.0%",
+      "context": "| Non-GAAP Income from operations as a percentage of Segment net sales* | 12.8% | 21.5% |  | 17.2% | 13.8% | 21.7% |  | 18.0% |",
+      "checkable": true
+    },
+    {
+      "start": 27318,
+      "end": 27323,
+      "old": "18.0%",
+      "new": "17.6%",
+      "context": "| Non-GAAP Income from operations as a percentage of Segment net sales* | 12.8% | 21.5% |  | 17.2% | 13.8% | 21.7% |  | 18.0% |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 908,
+  "share_changed": 0.0143,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

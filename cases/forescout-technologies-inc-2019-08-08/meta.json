@@ -1,0 +1,40 @@
+{
+  "case_id": "forescout-technologies-inc-2019-08-08",
+  "company": "FORESCOUT TECHNOLOGIES, INC",
+  "tickers": [],
+  "cik": 1145057,
+  "report_date": "2019-08-07",
+  "original": {
+    "adsh": "0001145057-19-000035",
+    "filed": "2019-08-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1145057/000114505719000035/0001145057-19-000035.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a06302019exhibit991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1145057/000114505719000035/a06302019exhibit991.htm",
+    "sha256": "0d5668f2216534048fd9a682aca89f6c7dbc0a97d3b07f43d6848bdda0d7b568"
+  },
+  "amendment": {
+    "adsh": "0001145057-19-000039",
+    "filed": "2019-08-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1145057/000114505719000039/0001145057-19-000039.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a06302019exhibit991rev.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1145057/000114505719000039/a06302019exhibit991rev.htm",
+    "sha256": "ced59c0abe01fa11434e170e1c9414154380cfa4864f58fc5bb9e0559c966a09",
+    "main_filename": "a063020198-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001145057-19-000037",
+    "form": "10-Q",
+    "period": "2019-06-30",
+    "filed": "2019-08-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1145057/000114505719000037/0001145057-19-000037.txt",
+    "filename": "forescout0630201910q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1145057/000114505719000037/forescout0630201910q.htm",
+    "sha256": "58c05fbacea49e180fd66c0f1e42d069fbfe3e6cbe4a55a48922eab97f5903a6",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

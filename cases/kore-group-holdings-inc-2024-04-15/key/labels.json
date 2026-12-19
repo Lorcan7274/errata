@@ -1,0 +1,137 @@
+{
+  "entries": [
+    {
+      "start": 2881,
+      "end": 2882,
+      "old": "1",
+      "new": null,
+      "context": "1 See \u201cNon-GAAP Financial Measures\u201d and \u201cReconciliation of Net Loss to EBITDA to Adjusted EBITDA\u201d below for more information.",
+      "checkable": false
+    },
+    {
+      "start": 3008,
+      "end": 3009,
+      "old": "2",
+      "new": null,
+      "context": "2 See \u201cKey Metrics\u201d below for definitions.",
+      "checkable": false
+    },
+    {
+      "start": 6746,
+      "end": 6750,
+      "old": "14.2",
+      "new": "15.2",
+      "context": "| Average Total Connections for the Period | 18.7 million |  | 14.2 million |  |",
+      "checkable": true
+    },
+    {
+      "start": 6898,
+      "end": 6901,
+      "old": "68%",
+      "new": "66%",
+      "context": "| IoT Connectivity | $202.3 | 73% | $175.9 | 68% |",
+      "checkable": true
+    },
+    {
+      "start": 6944,
+      "end": 6947,
+      "old": "32%",
+      "new": "34%",
+      "context": "| IoT Solutions | $74.3 | 27% | $92.5 | 32% |",
+      "checkable": true
+    },
+    {
+      "start": 6984,
+      "end": 6990,
+      "old": "$286.4",
+      "new": "$268.4",
+      "context": "| Total Revenue | $276.6 | 100% | $286.4 | 100% |",
+      "checkable": false
+    },
+    {
+      "start": 7132,
+      "end": 7136,
+      "old": "14.2",
+      "new": "15.2",
+      "context": "| Average Total Connections for the Period | 17.2 million |  | 14.2 million |  |",
+      "checkable": true
+    },
+    {
+      "start": 9312,
+      "end": 9313,
+      "old": "3",
+      "new": null,
+      "context": "3 See \u201cKey Metrics\u201d below for definitions.",
+      "checkable": false
+    },
+    {
+      "start": 9356,
+      "end": 9357,
+      "old": "4",
+      "new": null,
+      "context": "4 See \u201cKey Metrics\u201d below for definitions.",
+      "checkable": false
+    },
+    {
+      "start": 26579,
+      "end": 26584,
+      "old": "2,598",
+      "new": "6,436",
+      "context": "| Change in fair value of warrant liability | 2,598 | \u2014 | 2,584 | (254) |",
+      "checkable": true
+    },
+    {
+      "start": 26591,
+      "end": 26596,
+      "old": "2,584",
+      "new": "6,436",
+      "context": "| Change in fair value of warrant liability | 2,598 | \u2014 | 2,584 | (254) |",
+      "checkable": true
+    },
+    {
+      "start": 26639,
+      "end": 26644,
+      "old": "6,436",
+      "new": "2,584",
+      "context": "| Loss on debt extinguishment | 6,436 | \u2014 | 6,436 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 26651,
+      "end": 26656,
+      "old": "6,436",
+      "new": "2,584",
+      "context": "| Loss on debt extinguishment | 6,436 | \u2014 | 6,436 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 26813,
+      "end": 26818,
+      "old": "9,786",
+      "new": "8,213",
+      "context": "| Integration-related restructuring costs | 9,786 | 4,526 | 16,532 | 14,815 |",
+      "checkable": false
+    },
+    {
+      "start": 26838,
+      "end": 26844,
+      "old": "14,815",
+      "new": "14,814",
+      "context": "| Integration-related restructuring costs | 9,786 | 4,526 | 16,532 | 14,815 |",
+      "checkable": true
+    },
+    {
+      "start": 27036,
+      "end": 27043,
+      "old": "$15,411",
+      "new": "$13,824",
+      "context": "| Adjusted EBITDA | $15,411 | $15,657 | $55,550 | $62,835 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 181,
+  "share_changed": 0.0884,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

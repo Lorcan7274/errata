@@ -1,0 +1,577 @@
+{
+  "entries": [
+    {
+      "start": 567,
+      "end": 572,
+      "old": "$17.9",
+      "new": "$17.0",
+      "context": "| \u00b7 | Record annual net income of $17.9 million, up 9% |",
+      "checkable": true
+    },
+    {
+      "start": 585,
+      "end": 587,
+      "old": "9%",
+      "new": "4%",
+      "context": "| \u00b7 | Record annual net income of $17.9 million, up 9% |",
+      "checkable": true
+    },
+    {
+      "start": 1020,
+      "end": 1022,
+      "old": "9%",
+      "new": "4%",
+      "context": "For the full year 2019, net income increased 9% to $17.9 million, or $3.60 per diluted share, from $16.4 million, or $3.32 per diluted share, in 2018.",
+      "checkable": true
+    },
+    {
+      "start": 1026,
+      "end": 1031,
+      "old": "$17.9",
+      "new": "$17.0",
+      "context": "For the full year 2019, net income increased 9% to $17.9 million, or $3.60 per diluted share, from $16.4 million, or $3.32 per diluted share, in 2018.",
+      "checkable": true
+    },
+    {
+      "start": 1044,
+      "end": 1049,
+      "old": "$3.60",
+      "new": "$3.42",
+      "context": "For the full year 2019, net income increased 9% to $17.9 million, or $3.60 per diluted share, from $16.4 million, or $3.32 per diluted share, in 2018.",
+      "checkable": true
+    },
+    {
+      "start": 1304,
+      "end": 1310,
+      "old": "12.70%",
+      "new": "12.08%",
+      "context": "The return on average equity was 12.70% for 2019, compared with 13.20% in 2018.",
+      "checkable": true
+    },
+    {
+      "start": 1367,
+      "end": 1371,
+      "old": "$4.6",
+      "new": "$3.7",
+      "context": "Net income was $4.6 million, or $0.93 per diluted share, in the fourth quarter of 2019, compared with",
+      "checkable": true
+    },
+    {
+      "start": 1384,
+      "end": 1389,
+      "old": "$0.93",
+      "new": "$0.75",
+      "context": "Net income was $4.6 million, or $0.93 per diluted share, in the fourth quarter of 2019, compared with",
+      "checkable": true
+    },
+    {
+      "start": 1921,
+      "end": 1925,
+      "old": "$0.7",
+      "new": null,
+      "context": "These decreases were partially offset by a loss on a historic rehabilitation tax credit and a corresponding income tax reduction, resulting in a net benefit of $0.7 million in the fourth quarter of 2019.",
+      "checkable": false
+    },
+    {
+      "start": 1995,
+      "end": 2001,
+      "old": "12.52%",
+      "new": "10.16%",
+      "context": "Return on average equity was 12.52% for the fourth quarter of 2019, compared with 14.29% in the third quarter of 2019 and 13.86% in the fourth quarter of 2018.",
+      "checkable": true
+    },
+    {
+      "start": 3669,
+      "end": 3670,
+      "old": "2",
+      "new": null,
+      "context": "Page 2 of 10",
+      "checkable": false
+    },
+    {
+      "start": 3674,
+      "end": 3676,
+      "old": "10",
+      "new": null,
+      "context": "Page 2 of 10",
+      "checkable": false
+    },
+    {
+      "start": 6869,
+      "end": 6876,
+      "old": "(2,744)",
+      "new": "(158)",
+      "context": "| Loss on tax credit investment | (2,744) | - | (2,705) |",
+      "checkable": true
+    },
+    {
+      "start": 6937,
+      "end": 6942,
+      "old": "1,972",
+      "new": "115",
+      "context": "| Refundable NY state historic tax credit | 1,972 | - | 1,832 |",
+      "checkable": true
+    },
+    {
+      "start": 7026,
+      "end": 7032,
+      "old": "$3,264",
+      "new": "$3,993",
+      "context": "| Total non-interest income | $3,264 | $5,164 | $3,038 |",
+      "checkable": false
+    },
+    {
+      "start": 7569,
+      "end": 7573,
+      "old": "$0.8",
+      "new": "$0.9",
+      "context": "The fourth quarter of 2019 included a $0.8 million loss on an investment in a historic rehabilitation tax credit compared with $0.9 million loss in the prior-year period.",
+      "checkable": true
+    },
+    {
+      "start": 7658,
+      "end": 7662,
+      "old": "$0.9",
+      "new": null,
+      "context": "The fourth quarter of 2019 included a $0.8 million loss on an investment in a historic rehabilitation tax credit compared with $0.9 million loss in the prior-year period.",
+      "checkable": false
+    },
+    {
+      "start": 9361,
+      "end": 9362,
+      "old": "4",
+      "new": null,
+      "context": "Page 4 of 10",
+      "checkable": false
+    },
+    {
+      "start": 9366,
+      "end": 9368,
+      "old": "10",
+      "new": null,
+      "context": "Page 4 of 10",
+      "checkable": false
+    },
+    {
+      "start": 9776,
+      "end": 9781,
+      "old": "75.8%",
+      "new": "72.5%",
+      "context": "The Company\u2019s GAAP efficiency ratio, or noninterest expenses divided by the sum of net interest income and noninterest income, was 75.8% in the fourth quarter of 2019, 65.4% in the third quarter of 2019, and 74.2% in the fourth quarter of 2018.",
+      "checkable": true
+    },
+    {
+      "start": 10301,
+      "end": 10305,
+      "old": "$0.6",
+      "new": "$1.0",
+      "context": "During the fourth quarter 2019 the Company recognized an income tax benefit of $0.6 million, representing an effective tax rate of -15.2%, compared with $0.2 million, or -4.6%, in the prior year\u2019s fourth quarter.",
+      "checkable": true
+    },
+    {
+      "start": 10353,
+      "end": 10359,
+      "old": "-15.2%",
+      "new": "20.9%",
+      "context": "During the fourth quarter 2019 the Company recognized an income tax benefit of $0.6 million, representing an effective tax rate of -15.2%, compared with $0.2 million, or -4.6%, in the prior year\u2019s fourth quarter.",
+      "checkable": true
+    },
+    {
+      "start": 10541,
+      "end": 10546,
+      "old": "18.9%",
+      "new": null,
+      "context": "Excluding the impact of historic tax credit transactions, the fourth quarter 2019 effective tax rate was 18.9% compared with 23.1% in last year\u2019s comparative period.",
+      "checkable": false
+    },
+    {
+      "start": 10835,
+      "end": 10838,
+      "old": "$74",
+      "new": "$72",
+      "context": "Total assets were $1.46 billion as of December 31, 2019, consistent with September 30, 2019 and $74 million, or 5%, higher than year-end 2018.",
+      "checkable": true
+    },
+    {
+      "start": 12939,
+      "end": 12943,
+      "old": "$2.1",
+      "new": "$2.9",
+      "context": "Non-interest income was up $2.1 million, or 14%, to $17.4 million, mainly due to the increase in insurance service and fee revenue of $1.3 million, reflecting a full year of revenue from the R&S agency, which was acquired during 2018, and higher deposit service charges.",
+      "checkable": true
+    },
+    {
+      "start": 12956,
+      "end": 12959,
+      "old": "14%",
+      "new": "19%",
+      "context": "Non-interest income was up $2.1 million, or 14%, to $17.4 million, mainly due to the increase in insurance service and fee revenue of $1.3 million, reflecting a full year of revenue from the R&S agency, which was acquired during 2018, and higher deposit service charges.",
+      "checkable": true
+    },
+    {
+      "start": 12964,
+      "end": 12969,
+      "old": "$17.4",
+      "new": "$18.1",
+      "context": "Non-interest income was up $2.1 million, or 14%, to $17.4 million, mainly due to the increase in insurance service and fee revenue of $1.3 million, reflecting a full year of revenue from the R&S agency, which was acquired during 2018, and higher deposit service charges.",
+      "checkable": true
+    },
+    {
+      "start": 13805,
+      "end": 13806,
+      "old": "5",
+      "new": null,
+      "context": "Page 5 of 10",
+      "checkable": false
+    },
+    {
+      "start": 13810,
+      "end": 13812,
+      "old": "10",
+      "new": null,
+      "context": "Page 5 of 10",
+      "checkable": false
+    },
+    {
+      "start": 14219,
+      "end": 14224,
+      "old": "68.9%",
+      "new": "68.2%",
+      "context": "The Company\u2019s GAAP efficiency ratio was 68.9% in 2019 compared with 68.4% in 2018.",
+      "checkable": true
+    },
+    {
+      "start": 14396,
+      "end": 14400,
+      "old": "$3.6",
+      "new": "$5.2",
+      "context": "Income tax expense for the year was $3.6 million, representing an effective tax rate of 16.9% compared with an effective tax rate of 12.2% in 2018.",
+      "checkable": true
+    },
+    {
+      "start": 14448,
+      "end": 14453,
+      "old": "16.9%",
+      "new": "23.5%",
+      "context": "Income tax expense for the year was $3.6 million, representing an effective tax rate of 16.9% compared with an effective tax rate of 12.2% in 2018.",
+      "checkable": true
+    },
+    {
+      "start": 14612,
+      "end": 14617,
+      "old": "23.1%",
+      "new": null,
+      "context": "Excluding the impact of the 2019 and 2018 historic tax credit transactions, the effective tax rate was 23.1% and 18.8%, respectively.",
+      "checkable": false
+    },
+    {
+      "start": 14820,
+      "end": 14826,
+      "old": "10.39%",
+      "new": "10.33%",
+      "context": "The Company consistently maintains regulatory capital ratios measurably above the Federal \u201cwell capitalized\u201d standard, including a Tier 1 leverage ratio of 10.39% at December 31, 2019 compared with 10.11% at",
+      "checkable": true
+    },
+    {
+      "start": 14958,
+      "end": 14964,
+      "old": "$30.29",
+      "new": "$30.11",
+      "context": "Book value per share increased to $30.29 from $29.44 at September 30, 2019 and $27.13 at December 31, 2018.",
+      "checkable": false
+    },
+    {
+      "start": 17267,
+      "end": 17275,
+      "old": "13697526",
+      "new": null,
+      "context": "To listen to the archived call, dial (412) 317-6671 and enter conference ID number 13697526, or access the webcast replay at www.evansbancorp.com, where a transcript will be posted once available.",
+      "checkable": false
+    },
+    {
+      "start": 17460,
+      "end": 17461,
+      "old": "6",
+      "new": null,
+      "context": "Page 6 of 10",
+      "checkable": false
+    },
+    {
+      "start": 17465,
+      "end": 17467,
+      "old": "10",
+      "new": null,
+      "context": "Page 6 of 10",
+      "checkable": false
+    },
+    {
+      "start": 20899,
+      "end": 20906,
+      "old": "103,951",
+      "new": "102,301",
+      "context": "| All other assets | 103,951 | 97,826 | 119,460 | 128,206 | 100,281 |",
+      "checkable": false
+    },
+    {
+      "start": 20965,
+      "end": 20975,
+      "old": "$1,461,880",
+      "new": "$1,460,230",
+      "context": "| Total assets | $1,461,880 | $1,455,732 | $1,471,120 | $1,456,181 | $1,388,207 |",
+      "checkable": true
+    },
+    {
+      "start": 21629,
+      "end": 21635,
+      "old": "17,208",
+      "new": "16,428",
+      "context": "| Other liabilities | 17,208 | 19,007 | 17,175 | 17,617 | 17,031 |",
+      "checkable": true
+    },
+    {
+      "start": 21705,
+      "end": 21712,
+      "old": "149,323",
+      "new": "148,453",
+      "context": "| Total stockholders' equity | 149,323 | 144,869 | 141,287 | 134,435 | 131,646 |",
+      "checkable": true
+    },
+    {
+      "start": 21936,
+      "end": 21942,
+      "old": "$30.29",
+      "new": "$30.11",
+      "context": "| Book value per share | $30.29 | $29.44 | $28.74 | $27.66 | $27.13 |",
+      "checkable": false
+    },
+    {
+      "start": 22007,
+      "end": 22013,
+      "old": "10.39%",
+      "new": "10.33%",
+      "context": "| Tier 1 leverage ratio | 10.39% | 10.11% | 9.99% | 9.74% | 9.73% |",
+      "checkable": true
+    },
+    {
+      "start": 22085,
+      "end": 22091,
+      "old": "12.38%",
+      "new": "12.32%",
+      "context": "| Tier 1 risk-based capital ratio | 12.38% | 11.87% | 11.86% | 11.68% | 11.84% |",
+      "checkable": true
+    },
+    {
+      "start": 22165,
+      "end": 22171,
+      "old": "13.61%",
+      "new": "13.56%",
+      "context": "| Total risk-based capital ratio | 13.61% | 13.11% | 13.11% | 12.93% | 13.09% |",
+      "checkable": true
+    },
+    {
+      "start": 23833,
+      "end": 23840,
+      "old": "(2,744)",
+      "new": "(158)",
+      "context": "| Loss on tax credit investment | (2,744) | - | - | - | (2,705) |",
+      "checkable": true
+    },
+    {
+      "start": 23909,
+      "end": 23914,
+      "old": "1,972",
+      "new": "115",
+      "context": "| Refundable NY state historic tax credit | 1,972 | - | - | - | 1,832 |",
+      "checkable": true
+    },
+    {
+      "start": 24022,
+      "end": 24027,
+      "old": "3,264",
+      "new": "3,993",
+      "context": "| Total non-interest income | 3,264 | 5,164 | 4,730 | 4,195 | 3,038 |",
+      "checkable": false
+    },
+    {
+      "start": 24695,
+      "end": 24700,
+      "old": "4,007",
+      "new": "4,736",
+      "context": "| Income before income taxes | 4,007 | 6,940 | 5,625 | 4,941 | 4,255 |",
+      "checkable": false
+    },
+    {
+      "start": 24770,
+      "end": 24775,
+      "old": "(611)",
+      "new": "988",
+      "context": "| Income tax provision (benefit) | (611) | 1,776 | 1,243 | 1,221 | (196) |",
+      "checkable": false
+    },
+    {
+      "start": 24825,
+      "end": 24830,
+      "old": "4,618",
+      "new": "3,748",
+      "context": "| Net income | 4,618 | 5,164 | 4,382 | 3,720 | 4,451 |",
+      "checkable": true
+    },
+    {
+      "start": 24960,
+      "end": 24965,
+      "old": "$0.93",
+      "new": "$0.75",
+      "context": "| Net income per common share-diluted | $0.93 | $1.04 | $0.88 | $0.75 | $0.90 |",
+      "checkable": true
+    },
+    {
+      "start": 25267,
+      "end": 25272,
+      "old": "1.25%",
+      "new": "1.02%",
+      "context": "| Return on average total assets | 1.25% | 1.41% | 1.21% | 1.04% | 1.26% |",
+      "checkable": false
+    },
+    {
+      "start": 25350,
+      "end": 25356,
+      "old": "12.52%",
+      "new": "10.16%",
+      "context": "| Return on average stockholders' equity | 12.52% | 14.29% | 12.71% | 11.19% | 13.86% |",
+      "checkable": true
+    },
+    {
+      "start": 29261,
+      "end": 29268,
+      "old": "(2,744)",
+      "new": "(158)",
+      "context": "| Loss on tax credit investment | (2,744) | (2,870) | (4)% |",
+      "checkable": true
+    },
+    {
+      "start": 29281,
+      "end": 29285,
+      "old": "(4)%",
+      "new": "(94)%",
+      "context": "| Loss on tax credit investment | (2,744) | (2,870) | (4)% |",
+      "checkable": true
+    },
+    {
+      "start": 29332,
+      "end": 29337,
+      "old": "1,972",
+      "new": "115",
+      "context": "| Refundable NY state historic tax credit | 1,972 | 1,982 | (1)% |",
+      "checkable": true
+    },
+    {
+      "start": 29348,
+      "end": 29352,
+      "old": "(1)%",
+      "new": "(94)%",
+      "context": "| Refundable NY state historic tax credit | 1,972 | 1,982 | (1)% |",
+      "checkable": true
+    },
+    {
+      "start": 29423,
+      "end": 29429,
+      "old": "17,353",
+      "new": "18,082",
+      "context": "| Total non-interest income | 17,353 | 15,227 | 14% |",
+      "checkable": true
+    },
+    {
+      "start": 29441,
+      "end": 29444,
+      "old": "14%",
+      "new": "19%",
+      "context": "| Total non-interest income | 17,353 | 15,227 | 14% |",
+      "checkable": true
+    },
+    {
+      "start": 29953,
+      "end": 29959,
+      "old": "21,513",
+      "new": "22,242",
+      "context": "| Income before income taxes | 21,513 | 18,639 | 15% |",
+      "checkable": true
+    },
+    {
+      "start": 29971,
+      "end": 29974,
+      "old": "15%",
+      "new": "19%",
+      "context": "| Income before income taxes | 21,513 | 18,639 | 15% |",
+      "checkable": true
+    },
+    {
+      "start": 30002,
+      "end": 30007,
+      "old": "3,629",
+      "new": "5,228",
+      "context": "| Income tax provision | 3,629 | 2,283 | 59% |",
+      "checkable": true
+    },
+    {
+      "start": 30018,
+      "end": 30021,
+      "old": "59%",
+      "new": "129%",
+      "context": "| Income tax provision | 3,629 | 2,283 | 59% |",
+      "checkable": true
+    },
+    {
+      "start": 30039,
+      "end": 30045,
+      "old": "17,884",
+      "new": "17,014",
+      "context": "| Net income | 17,884 | 16,356 | 9% |",
+      "checkable": true
+    },
+    {
+      "start": 30057,
+      "end": 30059,
+      "old": "9%",
+      "new": "4%",
+      "context": "| Net income | 17,884 | 16,356 | 9% |",
+      "checkable": true
+    },
+    {
+      "start": 30145,
+      "end": 30150,
+      "old": "$3.60",
+      "new": "$3.42",
+      "context": "| Net income per common share-diluted | $3.60 | $3.32 | 8% |",
+      "checkable": true
+    },
+    {
+      "start": 30161,
+      "end": 30163,
+      "old": "8%",
+      "new": "3%",
+      "context": "| Net income per common share-diluted | $3.60 | $3.32 | 8% |",
+      "checkable": true
+    },
+    {
+      "start": 30379,
+      "end": 30384,
+      "old": "1.23%",
+      "new": "1.17%",
+      "context": "| Return on average total assets | 1.23% | 1.20% |  |",
+      "checkable": true
+    },
+    {
+      "start": 30441,
+      "end": 30447,
+      "old": "12.70%",
+      "new": "12.08%",
+      "context": "| Return on average stockholders' equity | 12.70% | 13.20% |  |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 748,
+  "share_changed": 0.0949,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "energous-corp-2020-05-07",
+  "company": "Energous Corp",
+  "tickers": [
+    "WATT"
+  ],
+  "cik": 1575793,
+  "report_date": "2020-05-06",
+  "original": {
+    "adsh": "0001193125-20-134990",
+    "filed": "2020-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1575793/000119312520134990/0001193125-20-134990.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d925989dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1575793/000119312520134990/d925989dex991.htm",
+    "sha256": "dc4d841e56aae7c4c71cb5cea7532b77f04634cde19a8a78ef80425f90ea8a2d"
+  },
+  "amendment": {
+    "adsh": "0001193125-20-136475",
+    "filed": "2020-05-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1575793/000119312520136475/0001193125-20-136475.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d924611dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1575793/000119312520136475/d924611dex991.htm",
+    "sha256": "fe16864de1266796ac03d068caa04a38e0cc699189413040a959f73cd26d49d0",
+    "main_filename": "d924611d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-20-024347",
+    "form": "10-Q",
+    "period": "2020-03-31",
+    "filed": "2020-05-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1575793/000156459020024347/0001564590-20-024347.txt",
+    "filename": "watt-10q_20200331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1575793/000156459020024347/watt-10q_20200331.htm",
+    "sha256": "f8575a8653218e5f07f14c14053233834bab7cdd40e7575840765e4abfbe5d92",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

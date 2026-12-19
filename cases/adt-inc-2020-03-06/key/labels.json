@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 41616,
+      "end": 41620,
+      "old": "$370",
+      "new": "(370)",
+      "context": "| Acquisition-related commercial revenue (2) | $370 | $\u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 41675,
+      "end": 41677,
+      "old": "28",
+      "new": "(28)",
+      "context": "| Divestiture-related commercial revenue (3) | 28 | 32 |",
+      "checkable": true
+    },
+    {
+      "start": 41680,
+      "end": 41682,
+      "old": "32",
+      "new": "(32)",
+      "context": "| Divestiture-related commercial revenue (3) | 28 | 32 |",
+      "checkable": true
+    },
+    {
+      "start": 41716,
+      "end": 41719,
+      "old": "666",
+      "new": "$667",
+      "context": "| Commercial organic revenue | 666 | 573 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 599,
+  "share_changed": 0.0067,
+  "review_reasons": []
+}

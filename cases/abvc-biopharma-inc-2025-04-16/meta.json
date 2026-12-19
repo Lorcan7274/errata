@@ -1,0 +1,45 @@
+{
+  "case_id": "abvc-biopharma-inc-2025-04-16",
+  "company": "ABVC BIOPHARMA, INC.",
+  "tickers": [
+    "ABVC",
+    "ECOC"
+  ],
+  "cik": 1173313,
+  "report_date": "2025-04-15",
+  "original": {
+    "adsh": "0001213900-25-032135",
+    "filed": "2025-04-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1173313/000121390025032135/0001213900-25-032135.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ea023837201ex99-1_abvcbio.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1173313/000121390025032135/ea023837201ex99-1_abvcbio.htm",
+    "sha256": "34abc8e22e937922c14839883c72c145a74729243911ffe4b3b5734f8fa73608"
+  },
+  "amendment": {
+    "adsh": "0001213900-25-032468",
+    "filed": "2025-04-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1173313/000121390025032468/0001213900-25-032468.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ea023854401ex99-1_abvc.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1173313/000121390025032468/ea023854401ex99-1_abvc.htm",
+    "sha256": "3800156f863d82d32fcbd755a5603605990f0b54b1d2bb55b7fc64c8f40858fc",
+    "main_filename": "ea0238544-8ka1_abvcbio.htm"
+  },
+  "evidence": {
+    "adsh": "0001213900-25-032118",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-04-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1173313/000121390025032118/0001213900-25-032118.txt",
+    "filename": "ea0232540-10k_abvcbio.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1173313/000121390025032118/ea0232540-10k_abvcbio.htm",
+    "sha256": "38083b956bece7f3f321289236fa03511c07aa16c41c3f4c72625a7370ff2ca2",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

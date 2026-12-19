@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 19029,
+      "end": 19033,
+      "old": "70.6",
+      "new": "36.2",
+      "context": "| Provision for income taxes | 70.6 | 10.6 | $17.2 | $14.3 | $22.2 |",
+      "checkable": false
+    },
+    {
+      "start": 19629,
+      "end": 19635,
+      "old": "$378.9",
+      "new": "$344.5",
+      "context": "| Adjusted EBITDA | $378.9 | $72.5 | $115.3 | $129.6 | $190.1 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 313,
+  "share_changed": 0.0064,
+  "review_reasons": []
+}

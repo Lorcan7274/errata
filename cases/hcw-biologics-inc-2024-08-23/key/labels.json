@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 14764,
+      "end": 14770,
+      "old": "95,101",
+      "new": "3,595,101",
+      "context": "| Cash and cash equivalents | $ 95,101 | $ 1,161,314 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 140,
+  "share_changed": 0.0071,
+  "review_reasons": []
+}

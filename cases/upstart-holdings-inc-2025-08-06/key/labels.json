@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 22022,
+      "end": 22027,
+      "old": "$0.36",
+      "new": "$0.40",
+      "context": "| Diluted |  | $(0.17) |  | $0.36 |  | $(0.48) |  | $0.62 |",
+      "checkable": true
+    },
+    {
+      "start": 22046,
+      "end": 22051,
+      "old": "$0.62",
+      "new": "$0.70",
+      "context": "| Diluted |  | $(0.17) |  | $0.36 |  | $(0.48) |  | $0.62 |",
+      "checkable": true
+    },
+    {
+      "start": 26669,
+      "end": 26674,
+      "old": "$0.36",
+      "new": "$0.40",
+      "context": "| Diluted | $(0.17) | $0.36 | $(0.48) | $0.62 |",
+      "checkable": true
+    },
+    {
+      "start": 26687,
+      "end": 26692,
+      "old": "$0.62",
+      "new": "$0.70",
+      "context": "| Diluted | $(0.17) | $0.36 | $(0.48) | $0.62 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 510,
+  "share_changed": 0.0078,
+  "review_reasons": []
+}

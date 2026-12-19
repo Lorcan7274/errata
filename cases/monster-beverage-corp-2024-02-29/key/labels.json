@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 19440,
+      "end": 19447,
+      "old": "983,372",
+      "new": "938,372",
+      "context": "| Gross profit\u00b9 | 983,372 | 784,315 | 3,794,206 | 3,174,567 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 278,
+  "share_changed": 0.0036,
+  "review_reasons": []
+}

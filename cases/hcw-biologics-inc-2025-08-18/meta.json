@@ -1,0 +1,44 @@
+{
+  "case_id": "hcw-biologics-inc-2025-08-18",
+  "company": "HCW Biologics Inc.",
+  "tickers": [
+    "HCWB"
+  ],
+  "cik": 1828673,
+  "report_date": "2025-08-14",
+  "original": {
+    "adsh": "0000950170-25-109035",
+    "filed": "2025-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1828673/000095017025109035/0000950170-25-109035.txt",
+    "exhibit": "EX-99.1",
+    "filename": "hcwb-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1828673/000095017025109035/hcwb-ex99_1.htm",
+    "sha256": "7fe58b7fe13bc58ae5b6f6f11caa62fc793a3016e3f5e476b7dd9a1d6544b8f0"
+  },
+  "amendment": {
+    "adsh": "0000950170-25-109637",
+    "filed": "2025-08-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1828673/000095017025109637/0000950170-25-109637.txt",
+    "exhibit": "EX-99.1",
+    "filename": "hcwb-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1828673/000095017025109637/hcwb-ex99_1.htm",
+    "sha256": "aa84dc496bec8bff43a136f086c20ed0d835b0e9d1f4833bf46093cad9a06d49",
+    "main_filename": "hcwb-20250814.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-25-109642",
+    "form": "10-Q",
+    "period": "2025-06-30",
+    "filed": "2025-08-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1828673/000095017025109642/0000950170-25-109642.txt",
+    "filename": "hcwb-20250630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1828673/000095017025109642/hcwb-20250630.htm",
+    "sha256": "9d24b0d1a7495a49d0b8bcc1c3597a4db6737e531bc3296a239599d537a61151",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

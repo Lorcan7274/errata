@@ -1,0 +1,42 @@
+{
+  "case_id": "agilysys-inc-2019-07-26",
+  "company": "AGILYSYS INC",
+  "tickers": [
+    "AGYS"
+  ],
+  "cik": 78749,
+  "report_date": "2019-07-25",
+  "original": {
+    "adsh": "0000078749-19-000031",
+    "filed": "2019-07-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/78749/000007874919000031/0000078749-19-000031.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q1fy20results.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/78749/000007874919000031/q1fy20results.htm",
+    "sha256": "2f5e1f40d7366ce22f98d3184e94d1b463dea971da8bab22b3fa4b57bbd2fc06"
+  },
+  "amendment": {
+    "adsh": "0000078749-19-000033",
+    "filed": "2019-07-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/78749/000007874919000033/0000078749-19-000033.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q1fy20resultsamended.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/78749/000007874919000033/q1fy20resultsamended.htm",
+    "sha256": "eaec5c6020b767bf8f172b9e7032ce5ae51a9933cd98bb63dc58c37963411c81",
+    "main_filename": "a8-ka_agysq1fy20earningsre.htm"
+  },
+  "evidence": {
+    "adsh": "0000078749-19-000035",
+    "form": "10-Q",
+    "period": "2019-06-30",
+    "filed": "2019-07-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/78749/000007874919000035/0000078749-19-000035.txt",
+    "filename": "agys-6302019x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/78749/000007874919000035/agys-6302019x10q.htm",
+    "sha256": "33fe32afec0b56841dc4ba9bf10bb22050894bbd96377c3a3e6d3435540720ca",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

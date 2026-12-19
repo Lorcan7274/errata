@@ -1,0 +1,44 @@
+{
+  "case_id": "brinks-co-2022-10-26",
+  "company": "BRINKS CO",
+  "tickers": [
+    "BCO"
+  ],
+  "cik": 78890,
+  "report_date": "2022-10-26",
+  "original": {
+    "adsh": "0000078890-22-000423",
+    "filed": "2022-10-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/78890/000007889022000423/0000078890-22-000423.txt",
+    "exhibit": "EX-99.2",
+    "filename": "a3q2022-exhibit992.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/78890/000007889022000423/a3q2022-exhibit992.htm",
+    "sha256": "c52430ea5558af0f147750d02cbd18d19a3ec7d14c4d90225ca8cae9208bab95"
+  },
+  "amendment": {
+    "adsh": "0000078890-22-000430",
+    "filed": "2022-10-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/78890/000007889022000430/0000078890-22-000430.txt",
+    "exhibit": "EX-99.2",
+    "filename": "a3q2022-exhibit992vf.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/78890/000007889022000430/a3q2022-exhibit992vf.htm",
+    "sha256": "05040091d859d22419cfe9100d67678bbb289f9b3c909d8da567975fd1108388",
+    "main_filename": "bco-20221026.htm"
+  },
+  "evidence": {
+    "adsh": "0000078890-22-000426",
+    "form": "10-Q",
+    "period": "2022-09-30",
+    "filed": "2022-10-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/78890/000007889022000426/0000078890-22-000426.txt",
+    "filename": "bco-20220930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/78890/000007889022000426/bco-20220930.htm",
+    "sha256": "059e1e6bbde6cc13ab097737ccd2f2465d46b8a2d2a44a6bb55f022144cf06f7",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

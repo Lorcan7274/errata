@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 19270,
+      "end": 19275,
+      "old": "101.0",
+      "new": "83.7",
+      "context": "| Cash, cash equivalents, and restricted cash at beginning of the period | 101.0 | 101.2 | 111.9 | 140.9 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 753,
+  "share_changed": 0.0013,
+  "review_reasons": []
+}

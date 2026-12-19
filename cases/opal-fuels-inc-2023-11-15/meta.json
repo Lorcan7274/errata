@@ -1,0 +1,42 @@
+{
+  "case_id": "opal-fuels-inc-2023-11-15",
+  "company": "OPAL Fuels Inc.",
+  "tickers": [
+    "OPAL"
+  ],
+  "cik": 1842279,
+  "report_date": "2023-11-13",
+  "original": {
+    "adsh": "0001842279-23-000090",
+    "filed": "2023-11-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000184227923000090/0001842279-23-000090.txt",
+    "exhibit": "EX-99.1",
+    "filename": "opalfuelsq32023earningsrel.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1842279/000184227923000090/opalfuelsq32023earningsrel.htm",
+    "sha256": "29ade4a787ef964ca637a14495a575cd88338ad0c56a99c16e5e11213a5372bf"
+  },
+  "amendment": {
+    "adsh": "0001842279-23-000094",
+    "filed": "2023-11-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000184227923000094/0001842279-23-000094.txt",
+    "exhibit": "EX-99.1",
+    "filename": "opalfuelsq32023earningsrel.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1842279/000184227923000094/opalfuelsq32023earningsrel.htm",
+    "sha256": "31f02505d8b4074b5e0078b848362ba1a43f7fd5e97f860910887adbe6f0489e",
+    "main_filename": "opal-20231113.htm"
+  },
+  "evidence": {
+    "adsh": "0001842279-23-000092",
+    "form": "10-Q",
+    "period": "2023-09-30",
+    "filed": "2023-11-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1842279/000184227923000092/0001842279-23-000092.txt",
+    "filename": "wdq-20230930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1842279/000184227923000092/wdq-20230930.htm",
+    "sha256": "7dddcc4efb1936d81eb1c2d8d68b5980d21a0050656a9055c27e156a4c2543d5",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

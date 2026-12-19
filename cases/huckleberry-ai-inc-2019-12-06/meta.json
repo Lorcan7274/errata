@@ -1,0 +1,42 @@
+{
+  "case_id": "huckleberry-ai-inc-2019-12-06",
+  "company": "Huckleberry.ai, Inc.",
+  "tickers": [
+    "HUCK"
+  ],
+  "cik": 1505952,
+  "report_date": "2019-12-05",
+  "original": {
+    "adsh": "0001505952-19-000049",
+    "filed": "2019-12-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1505952/000150595219000049/0001505952-19-000049.txt",
+    "exhibit": "EX-99.1",
+    "filename": "earningsreleasefy20q3.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1505952/000150595219000049/earningsreleasefy20q3.htm",
+    "sha256": "b6d837f9946de9dd259a6b1b0f270cc5cf036f94d0bcf5e45676cd544ca8c791"
+  },
+  "amendment": {
+    "adsh": "0001505952-19-000051",
+    "filed": "2019-12-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1505952/000150595219000051/0001505952-19-000051.txt",
+    "exhibit": "EX-99.1",
+    "filename": "correctedearningsrelea.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1505952/000150595219000051/correctedearningsrelea.htm",
+    "sha256": "c263d88983bd47ab84dd73111162d6f47fbeb7cb8e71f0568a06ca6421c14ab7",
+    "main_filename": "correctedearningsrelea1.htm"
+  },
+  "evidence": {
+    "adsh": "0001505952-19-000053",
+    "form": "10-Q",
+    "period": "2019-10-31",
+    "filed": "2019-12-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1505952/000150595219000053/0001505952-19-000053.txt",
+    "filename": "domofy20q310-q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1505952/000150595219000053/domofy20q310-q.htm",
+    "sha256": "5e593b9ab589a53985298f211aaa357d444a7445460ea52e760fc3723128ad05",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

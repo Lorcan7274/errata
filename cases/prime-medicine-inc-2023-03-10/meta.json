@@ -1,0 +1,42 @@
+{
+  "case_id": "prime-medicine-inc-2023-03-10",
+  "company": "Prime Medicine, Inc.",
+  "tickers": [
+    "PRME"
+  ],
+  "cik": 1894562,
+  "report_date": "2023-03-09",
+  "original": {
+    "adsh": "0001193125-23-065373",
+    "filed": "2023-03-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1894562/000119312523065373/0001193125-23-065373.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d367061dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1894562/000119312523065373/d367061dex991.htm",
+    "sha256": "6a7fe281cac2ded07f4bde03e016a70bfc4d82aa820a644afe9af5d2eeac80c5"
+  },
+  "amendment": {
+    "adsh": "0001193125-23-066791",
+    "filed": "2023-03-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1894562/000119312523066791/0001193125-23-066791.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d342589dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1894562/000119312523066791/d342589dex991.htm",
+    "sha256": "7f5c3f469f038282691214b0de672545639370999665c74e0945cdcabe96c248",
+    "main_filename": "d342589d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-23-007266",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-03-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828023007266/0001628280-23-007266.txt",
+    "filename": "prme-20221231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1894562/000162828023007266/prme-20221231.htm",
+    "sha256": "c5d94c9e6f95909dd1631cdfffb1413e97d7248cacd0e106fd50f20a3123350b",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

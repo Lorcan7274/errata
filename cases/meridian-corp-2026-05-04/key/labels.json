@@ -1,0 +1,1034 @@
+{
+  "entries": [
+    {
+      "start": 108,
+      "end": 113,
+      "old": "$0.14",
+      "new": null,
+      "context": "Meridian Corporation Reports First Quarter 2026 Results and Announces a Quarterly Dividend of $0.14 per Common Share.",
+      "checkable": false
+    },
+    {
+      "start": 426,
+      "end": 432,
+      "old": "$4,714",
+      "new": "$2,006",
+      "context": "| Net income | $4,714 | $7,186 | $2,399 |",
+      "checkable": true
+    },
+    {
+      "start": 491,
+      "end": 495,
+      "old": "0.39",
+      "new": "0.17",
+      "context": "| Diluted earnings per common share | 0.39 | 0.61 | 0.21 |",
+      "checkable": true
+    },
+    {
+      "start": 694,
+      "end": 698,
+      "old": "$4.7",
+      "new": "$2.0",
+      "context": "\u2022Net income for the quarter ended March 31, 2026 was $4.7 million, or $0.39 per diluted share, down $2.5 million, or 34%, from prior quarter.",
+      "checkable": true
+    },
+    {
+      "start": 711,
+      "end": 716,
+      "old": "$0.39",
+      "new": "$0.17",
+      "context": "\u2022Net income for the quarter ended March 31, 2026 was $4.7 million, or $0.39 per diluted share, down $2.5 million, or 34%, from prior quarter.",
+      "checkable": true
+    },
+    {
+      "start": 741,
+      "end": 745,
+      "old": "$2.5",
+      "new": "$5.2",
+      "context": "\u2022Net income for the quarter ended March 31, 2026 was $4.7 million, or $0.39 per diluted share, down $2.5 million, or 34%, from prior quarter.",
+      "checkable": true
+    },
+    {
+      "start": 758,
+      "end": 761,
+      "old": "34%",
+      "new": "72%",
+      "context": "\u2022Net income for the quarter ended March 31, 2026 was $4.7 million, or $0.39 per diluted share, down $2.5 million, or 34%, from prior quarter.",
+      "checkable": false
+    },
+    {
+      "start": 1191,
+      "end": 1196,
+      "old": "0.74%",
+      "new": "0.32%",
+      "context": "\u2022Return on average assets and return on average equity for the first quarter of 2026 were 0.74% and 9.44%, respectively.",
+      "checkable": true
+    },
+    {
+      "start": 1201,
+      "end": 1206,
+      "old": "9.44%",
+      "new": "4.02%",
+      "context": "\u2022Return on average assets and return on average equity for the first quarter of 2026 were 0.74% and 9.44%, respectively.",
+      "checkable": true
+    },
+    {
+      "start": 1404,
+      "end": 1409,
+      "old": "$17.9",
+      "new": "$14.1",
+      "context": "\u2022Commercial loans, excluding leases, increased $17.9 million, or 1% from prior quarter.",
+      "checkable": true
+    },
+    {
+      "start": 1717,
+      "end": 1721,
+      "old": "$4.7",
+      "new": null,
+      "context": "\u201cMeridian\u2019s first quarter 2026 earnings totaled $4.7 million, nearly doubling from Q1'2025, resulting from continued improvement in the net interest margin to 3.82% for the first quarter 2026 from 3.46% in Q1'2025.",
+      "checkable": false
+    },
+    {
+      "start": 1828,
+      "end": 1833,
+      "old": "3.82%",
+      "new": null,
+      "context": "\u201cMeridian\u2019s first quarter 2026 earnings totaled $4.7 million, nearly doubling from Q1'2025, resulting from continued improvement in the net interest margin to 3.82% for the first quarter 2026 from 3.46% in Q1'2025.",
+      "checkable": false
+    },
+    {
+      "start": 1866,
+      "end": 1871,
+      "old": "3.46%",
+      "new": null,
+      "context": "\u201cMeridian\u2019s first quarter 2026 earnings totaled $4.7 million, nearly doubling from Q1'2025, resulting from continued improvement in the net interest margin to 3.82% for the first quarter 2026 from 3.46% in Q1'2025.",
+      "checkable": false
+    },
+    {
+      "start": 2306,
+      "end": 2309,
+      "old": "20%",
+      "new": null,
+      "context": "Pre\u2011provision net revenue increased nearly 20% year over year, underscoring the durability of our underlying operating performance.",
+      "checkable": false
+    },
+    {
+      "start": 3672,
+      "end": 3678,
+      "old": "$4,714",
+      "new": "$2,006",
+      "context": "| Net income | $4,714 | $7,186 | $6,659 | $5,592 | $2,399 |",
+      "checkable": true
+    },
+    {
+      "start": 3753,
+      "end": 3757,
+      "old": "0.40",
+      "new": "0.17",
+      "context": "| Basic earnings per common share | 0.40 | 0.62 | 0.59 | 0.50 | 0.21 |",
+      "checkable": true
+    },
+    {
+      "start": 3826,
+      "end": 3830,
+      "old": "0.39",
+      "new": "0.17",
+      "context": "| Diluted earnings per common share | 0.39 | 0.61 | 0.58 | 0.49 | 0.21 |",
+      "checkable": true
+    },
+    {
+      "start": 3981,
+      "end": 3991,
+      "old": "$2,579,289",
+      "new": "$2,576,581",
+      "context": "| Total assets | $2,579,289 | $2,561,995 | $2,541,130 | $2,510,938 | $2,528,888 |",
+      "checkable": true
+    },
+    {
+      "start": 4079,
+      "end": 4088,
+      "old": "2,185,442",
+      "new": "2,181,575",
+      "context": "| Loans, net of fees and costs | 2,185,442 | 2,170,600 | 2,162,845 | 2,108,250 | 2,071,675 |",
+      "checkable": true
+    },
+    {
+      "start": 4327,
+      "end": 4334,
+      "old": "202,933",
+      "new": "200,225",
+      "context": "| Stockholders' equity | 202,933 | 199,716 | 188,029 | 178,020 | 173,568 |",
+      "checkable": true
+    },
+    {
+      "start": 4445,
+      "end": 4455,
+      "old": "$2,574,298",
+      "new": "$2,574,268",
+      "context": "| Total assets | $2,574,298 | $2,588,357 | $2,534,565 | $2,491,625 | $2,420,571 |",
+      "checkable": true
+    },
+    {
+      "start": 4544,
+      "end": 4553,
+      "old": "2,472,702",
+      "new": "2,472,659",
+      "context": "| Total interest earning assets | 2,472,702 | 2,495,922 | 2,443,261 | 2,404,952 | 2,330,224 |",
+      "checkable": true
+    },
+    {
+      "start": 4637,
+      "end": 4646,
+      "old": "2,175,981",
+      "new": "2,175,938",
+      "context": "| Loans, net of fees and costs | 2,175,981 | 2,200,626 | 2,146,651 | 2,113,411 | 2,039,676 |",
+      "checkable": true
+    },
+    {
+      "start": 4885,
+      "end": 4892,
+      "old": "202,607",
+      "new": "202,577",
+      "context": "| Stockholders' equity | 202,607 | 192,799 | 183,242 | 176,945 | 174,734 |",
+      "checkable": true
+    },
+    {
+      "start": 5016,
+      "end": 5021,
+      "old": "0.74%",
+      "new": "0.32%",
+      "context": "| Return on average assets | 0.74% | 1.10% | 1.04% | 0.90% | 0.40% |",
+      "checkable": true
+    },
+    {
+      "start": 5085,
+      "end": 5090,
+      "old": "9.44%",
+      "new": "4.02%",
+      "context": "| Return on average equity | 9.44% | 14.79% | 14.42% | 12.68% | 5.57% |",
+      "checkable": true
+    },
+    {
+      "start": 5235,
+      "end": 5239,
+      "old": "$2.5",
+      "new": "$5.2",
+      "context": "First quarter net income decreased $2.5 million, or 34.4%, to $4.7 million due largely to a decrease in non-interest income of $3.6 million, a decrease in net interest income of $425 thousand, and an increase of $712 thousand in the provision for credit losses, while non-interest expense decreased $1.5 million over the prior quarter.",
+      "checkable": true
+    },
+    {
+      "start": 5252,
+      "end": 5257,
+      "old": "34.4%",
+      "new": "72.1%",
+      "context": "First quarter net income decreased $2.5 million, or 34.4%, to $4.7 million due largely to a decrease in non-interest income of $3.6 million, a decrease in net interest income of $425 thousand, and an increase of $712 thousand in the provision for credit losses, while non-interest expense decreased $1.5 million over the prior quarter.",
+      "checkable": false
+    },
+    {
+      "start": 5262,
+      "end": 5266,
+      "old": "$4.7",
+      "new": "$2.0",
+      "context": "First quarter net income decreased $2.5 million, or 34.4%, to $4.7 million due largely to a decrease in non-interest income of $3.6 million, a decrease in net interest income of $425 thousand, and an increase of $712 thousand in the provision for credit losses, while non-interest expense decreased $1.5 million over the prior quarter.",
+      "checkable": true
+    },
+    {
+      "start": 5412,
+      "end": 5416,
+      "old": "$712",
+      "new": "$4.2",
+      "context": "First quarter net income decreased $2.5 million, or 34.4%, to $4.7 million due largely to a decrease in non-interest income of $3.6 million, a decrease in net interest income of $425 thousand, and an increase of $712 thousand in the provision for credit losses, while non-interest expense decreased $1.5 million over the prior quarter.",
+      "checkable": true
+    },
+    {
+      "start": 5565,
+      "end": 5569,
+      "old": "$743",
+      "new": "$1.5",
+      "context": "Income tax expense decreased $743 thousand over the prior quarter.",
+      "checkable": true
+    },
+    {
+      "start": 6902,
+      "end": 6909,
+      "old": "(1,173)",
+      "new": "(1,172)",
+      "context": "| Loans held for investment | 37,806 | 39,764 | (1,958) | (4.9)% |  | (1,173) | (785) |",
+      "checkable": false
+    },
+    {
+      "start": 6912,
+      "end": 6917,
+      "old": "(785)",
+      "new": "(786)",
+      "context": "| Loans held for investment | 37,806 | 39,764 | (1,958) | (4.9)% |  | (1,173) | (785) |",
+      "checkable": false
+    },
+    {
+      "start": 6976,
+      "end": 6983,
+      "old": "(1,189)",
+      "new": "(1,188)",
+      "context": "| Total loans | 38,144 | 40,264 | (2,120) | (5.3)% |  | (1,189) | (931) |",
+      "checkable": false
+    },
+    {
+      "start": 6986,
+      "end": 6991,
+      "old": "(931)",
+      "new": "(932)",
+      "context": "| Total loans | 38,144 | 40,264 | (2,120) | (5.3)% |  | (1,189) | (931) |",
+      "checkable": false
+    },
+    {
+      "start": 7063,
+      "end": 7071,
+      "old": "$(1,264)",
+      "new": "$(1,263)",
+      "context": "| Total interest income | $40,785 | $42,899 | $(2,114) | (4.9)% |  | $(1,264) | $(850) |",
+      "checkable": false
+    },
+    {
+      "start": 7074,
+      "end": 7080,
+      "old": "$(850)",
+      "new": "$(851)",
+      "context": "| Total interest income | $40,785 | $42,899 | $(2,114) | (4.9)% |  | $(1,264) | $(850) |",
+      "checkable": false
+    },
+    {
+      "start": 7771,
+      "end": 7775,
+      "old": "$148",
+      "new": "$149",
+      "context": "| Net interest income differential | $23,275 | $23,700 | $(425) | (1.79)% |  | $148 | $(573) |",
+      "checkable": true
+    },
+    {
+      "start": 7778,
+      "end": 7784,
+      "old": "$(573)",
+      "new": "$(574)",
+      "context": "| Net interest income differential | $23,275 | $23,700 | $(425) | (1.79)% |  | $148 | $(573) |",
+      "checkable": false
+    },
+    {
+      "start": 8200,
+      "end": 8205,
+      "old": "$23.2",
+      "new": "$23.3",
+      "context": "The yield on interest-earnings assets decreased 13 basis points and negatively impacted interest income by $1.3 million, while the average balance of interest earning assets decreased by $23.2 million, impacting interest income by $850 thousand.",
+      "checkable": false
+    },
+    {
+      "start": 8244,
+      "end": 8248,
+      "old": "$850",
+      "new": "$851",
+      "context": "The yield on interest-earnings assets decreased 13 basis points and negatively impacted interest income by $1.3 million, while the average balance of interest earning assets decreased by $23.2 million, impacting interest income by $850 thousand.",
+      "checkable": false
+    },
+    {
+      "start": 9815,
+      "end": 9819,
+      "old": "$712",
+      "new": "$4.2",
+      "context": "The overall provision for credit losses for the first quarter increased $712 thousand to $4.0 million, from $3.3 million in the fourth quarter.",
+      "checkable": true
+    },
+    {
+      "start": 9832,
+      "end": 9836,
+      "old": "$4.0",
+      "new": "$7.5",
+      "context": "The overall provision for credit losses for the first quarter increased $712 thousand to $4.0 million, from $3.3 million in the fourth quarter.",
+      "checkable": true
+    },
+    {
+      "start": 9938,
+      "end": 9942,
+      "old": "$373",
+      "new": "$4.2",
+      "context": "The higher level of provision was largely due to a $373 thousand increase in net charge-offs, combined with an increase in the baseline ACL and qualitative reserve factors on certain loan portfolios.",
+      "checkable": true
+    },
+    {
+      "start": 14004,
+      "end": 14009,
+      "old": "$17.3",
+      "new": "$14.6",
+      "context": "Total assets increased $17.3 million, or 0.7%, to $2.6 billion as of March 31, 2026 from $2.6 billion as of December 31, 2025.",
+      "checkable": true
+    },
+    {
+      "start": 14022,
+      "end": 14026,
+      "old": "0.7%",
+      "new": "0.6%",
+      "context": "Total assets increased $17.3 million, or 0.7%, to $2.6 billion as of March 31, 2026 from $2.6 billion as of December 31, 2025.",
+      "checkable": true
+    },
+    {
+      "start": 14130,
+      "end": 14135,
+      "old": "$15.0",
+      "new": "$11.1",
+      "context": "Portfolio loans grew $15.0 million, or 0.7% quarter-over-quarter.",
+      "checkable": true
+    },
+    {
+      "start": 14148,
+      "end": 14152,
+      "old": "0.7%",
+      "new": "0.5%",
+      "context": "Portfolio loans grew $15.0 million, or 0.7% quarter-over-quarter.",
+      "checkable": true
+    },
+    {
+      "start": 14371,
+      "end": 14375,
+      "old": "$5.0",
+      "new": "$8.9",
+      "context": "This growth was generated from commercial & industrial loans which increased $15.4 million, or 3.6%, construction loans increased $12.8 million, or 3.9%, while commercial mortgage loans decreased $5.0 million, or 0.6%, and SBA loan balances decreased $5.3 million, or 3.8%.",
+      "checkable": true
+    },
+    {
+      "start": 14388,
+      "end": 14392,
+      "old": "0.6%",
+      "new": "1.0%",
+      "context": "This growth was generated from commercial & industrial loans which increased $15.4 million, or 3.6%, construction loans increased $12.8 million, or 3.9%, while commercial mortgage loans decreased $5.0 million, or 0.6%, and SBA loan balances decreased $5.3 million, or 3.8%.",
+      "checkable": true
+    },
+    {
+      "start": 15031,
+      "end": 15035,
+      "old": "$3.2",
+      "new": "$509",
+      "context": "Total stockholders\u2019 equity increased by $3.2 million from December 31, 2025, to $202.9 million as of March 31, 2026.",
+      "checkable": false
+    },
+    {
+      "start": 15071,
+      "end": 15077,
+      "old": "$202.9",
+      "new": "$200.2",
+      "context": "Total stockholders\u2019 equity increased by $3.2 million from December 31, 2025, to $202.9 million as of March 31, 2026.",
+      "checkable": true
+    },
+    {
+      "start": 15165,
+      "end": 15169,
+      "old": "$4.7",
+      "new": "$2.0",
+      "context": "Changes to equity for the quarter included net income of $4.7 million, an increase of $424 thousand in other comprehensive income, partially offset by dividends paid of $1.7 million.",
+      "checkable": true
+    },
+    {
+      "start": 15342,
+      "end": 15347,
+      "old": "9.69%",
+      "new": "9.58%",
+      "context": "The Community Bank Leverage Ratio for the Bank was 9.69% at March 31, 2026.",
+      "checkable": true
+    },
+    {
+      "start": 15422,
+      "end": 15426,
+      "old": "$656",
+      "new": "$3.6",
+      "context": "Non-performing loans increased $656 thousand, to $55.7 million at March 31, 2026 compared to $55.1 million at December 31, 2025, with increases coming from commercial mortgage, land development, and commercial non-performing loans, partially offset by a decrease in non-performing SBA loans, residential mortgage loans, and construction loans.",
+      "checkable": true
+    },
+    {
+      "start": 15440,
+      "end": 15445,
+      "old": "$55.7",
+      "new": "$58.7",
+      "context": "Non-performing loans increased $656 thousand, to $55.7 million at March 31, 2026 compared to $55.1 million at December 31, 2025, with increases coming from commercial mortgage, land development, and commercial non-performing loans, partially offset by a decrease in non-performing SBA loans, residential mortgage loans, and construction loans.",
+      "checkable": true
+    },
+    {
+      "start": 16228,
+      "end": 16233,
+      "old": "2.50%",
+      "new": null,
+      "context": "Despite these changes in non-performing loans, the ratio of non-performing loans to total loans as of March 31, 2026 was unchanged from December 31, 2025 at 2.50%.",
+      "checkable": false
+    },
+    {
+      "start": 16343,
+      "end": 16348,
+      "old": "1.92%",
+      "new": "2.06%",
+      "context": "The ratio of non-performing loans to total loans, excluding the guaranteed portion of the SBA portfolio was 1.92%.",
+      "checkable": true
+    },
+    {
+      "start": 16573,
+      "end": 16577,
+      "old": "$3.9",
+      "new": "$7.8",
+      "context": "Net charge-offs increased to $3.9 million, or 0.18% of total average loans for the quarter ended March 31, 2026, compared to net charge-offs of $3.5 million, or 0.16%, for the quarter ended December 31, 2025.",
+      "checkable": true
+    },
+    {
+      "start": 16590,
+      "end": 16595,
+      "old": "0.18%",
+      "new": "0.35%",
+      "context": "Net charge-offs increased to $3.9 million, or 0.18% of total average loans for the quarter ended March 31, 2026, compared to net charge-offs of $3.5 million, or 0.16%, for the quarter ended December 31, 2025.",
+      "checkable": true
+    },
+    {
+      "start": 17132,
+      "end": 17137,
+      "old": "1.00%",
+      "new": "0.98%",
+      "context": "The ratio of allowance for credit losses to total loans held for investment was 1.00% as of March 31, 2026, consistent with the 1.00% reported as of December 31, 2025, due to the increase in provision for credit losses discussed above, combined with portfolio loan growth being below 1% for the current quarter.",
+      "checkable": true
+    },
+    {
+      "start": 22145,
+      "end": 22151,
+      "old": "$4,714",
+      "new": "$2,006",
+      "context": "| Net income | $4,714 | $7,186 | $6,659 | $5,592 | $2,399 |",
+      "checkable": true
+    },
+    {
+      "start": 22226,
+      "end": 22231,
+      "old": "$0.40",
+      "new": "$0.17",
+      "context": "| Basic earnings per common share | $0.40 | $0.62 | $0.59 | $0.50 | $0.21 |",
+      "checkable": true
+    },
+    {
+      "start": 22304,
+      "end": 22309,
+      "old": "$0.39",
+      "new": "$0.17",
+      "context": "| Diluted earnings per common share | $0.39 | $0.61 | $0.58 | $0.49 | $0.21 |",
+      "checkable": true
+    },
+    {
+      "start": 22491,
+      "end": 22496,
+      "old": "0.74%",
+      "new": "0.32%",
+      "context": "| Return on average assets (2) | 0.74% | 1.10% | 1.04% | 0.90% | 0.40% |",
+      "checkable": true
+    },
+    {
+      "start": 22564,
+      "end": 22568,
+      "old": "9.44",
+      "new": "4.02",
+      "context": "| Return on average equity (2) | 9.44 | 14.79 | 14.42 | 12.68 | 5.57 |",
+      "checkable": true
+    },
+    {
+      "start": 22980,
+      "end": 22985,
+      "old": "0.18%",
+      "new": "0.35%",
+      "context": "| Net charge-offs (recoveries) to average loans | 0.18% | 0.16% | 0.09% | 0.17% | 0.14% |",
+      "checkable": true
+    },
+    {
+      "start": 23060,
+      "end": 23064,
+      "old": "2.50",
+      "new": "2.64",
+      "context": "| Non-performing loans to total loans | 2.50 | 2.50 | 2.53 | 2.35 | 2.49 |",
+      "checkable": false
+    },
+    {
+      "start": 23137,
+      "end": 23141,
+      "old": "2.39",
+      "new": "2.51",
+      "context": "| Non-performing assets to total assets | 2.39 | 2.38 | 2.32 | 2.14 | 2.07 |",
+      "checkable": true
+    },
+    {
+      "start": 23269,
+      "end": 23273,
+      "old": "0.99",
+      "new": "0.97",
+      "context": "| Total loans and other finance receivables | 0.99 | 0.99 | 1.01 | 0.99 | 1.01 |",
+      "checkable": true
+    },
+    {
+      "start": 23386,
+      "end": 23390,
+      "old": "1.00",
+      "new": "0.98",
+      "context": "| Total loans and other finance receivables (excluding loans at fair value) (1) | 1.00 | 1.00 | 1.01 | 1.00 | 1.01 |",
+      "checkable": true
+    },
+    {
+      "start": 23446,
+      "end": 23452,
+      "old": "38.81%",
+      "new": "36.23%",
+      "context": "| Non-performing loans | 38.81% | 39.18% | 39.37% | 41.26% | 39.63% |",
+      "checkable": true
+    },
+    {
+      "start": 23558,
+      "end": 23564,
+      "old": "$17.09",
+      "new": "$16.86",
+      "context": "| Book value per common share | $17.09 | $16.89 | $16.33 | $15.76 | $15.38 |",
+      "checkable": true
+    },
+    {
+      "start": 23644,
+      "end": 23650,
+      "old": "$16.80",
+      "new": "$16.58",
+      "context": "| Tangible book value per common share | $16.80 | $16.59 | $16.02 | $15.44 | $15.06 |",
+      "checkable": false
+    },
+    {
+      "start": 23719,
+      "end": 23724,
+      "old": "7.87%",
+      "new": "7.77%",
+      "context": "| Total equity/Total assets | 7.87% | 7.80% | 7.40% | 7.09% | 6.86% |",
+      "checkable": true
+    },
+    {
+      "start": 23820,
+      "end": 23824,
+      "old": "7.75",
+      "new": "7.65",
+      "context": "| Tangible common equity/Tangible assets - Corporation (1) | 7.75 | 7.67 | 7.27 | 6.96 | 6.73 |",
+      "checkable": true
+    },
+    {
+      "start": 23909,
+      "end": 23913,
+      "old": "9.47",
+      "new": "9.38",
+      "context": "| Tangible common equity/Tangible assets - Bank (1) | 9.47 | 9.41 | 9.16 | 8.96 | 8.61 |",
+      "checkable": false
+    },
+    {
+      "start": 23977,
+      "end": 23981,
+      "old": "9.69",
+      "new": "9.58",
+      "context": "| Tier 1 leverage ratio - Bank | 9.69 | 9.50 | 9.41 | 9.32 | 9.30 |",
+      "checkable": true
+    },
+    {
+      "start": 24062,
+      "end": 24067,
+      "old": "10.63",
+      "new": "10.52",
+      "context": "| Common tier 1 risk-based capital ratio - Bank | 10.63 | 10.66 | 10.52 | 10.53 | 10.15 |",
+      "checkable": true
+    },
+    {
+      "start": 24145,
+      "end": 24150,
+      "old": "10.63",
+      "new": "10.52",
+      "context": "| Tier 1 risk-based capital ratio - Bank | 10.63 | 10.66 | 10.52 | 10.53 | 10.15 |",
+      "checkable": true
+    },
+    {
+      "start": 24227,
+      "end": 24233,
+      "old": "11.64%",
+      "new": "11.51%",
+      "context": "| Total risk-based capital ratio - Bank | 11.64% | 11.65% | 11.54% | 11.54% | 11.14% |",
+      "checkable": true
+    },
+    {
+      "start": 25264,
+      "end": 25269,
+      "old": "3,999",
+      "new": "7,493",
+      "context": "| Provision for credit losses | 3,999 | 3,287 | 5,212 |",
+      "checkable": true
+    },
+    {
+      "start": 25346,
+      "end": 25352,
+      "old": "19,203",
+      "new": "15,709",
+      "context": "| Net interest income after provision for credit losses | 19,203 | 20,340 | 14,564 |",
+      "checkable": true
+    },
+    {
+      "start": 26614,
+      "end": 26619,
+      "old": "6,082",
+      "new": "2,588",
+      "context": "| Income before income taxes | 6,082 | 9,297 | 3,145 |",
+      "checkable": true
+    },
+    {
+      "start": 26661,
+      "end": 26666,
+      "old": "1,368",
+      "new": "582",
+      "context": "| Income tax expense | 1,368 | 2,111 | 746 |",
+      "checkable": true
+    },
+    {
+      "start": 26698,
+      "end": 26704,
+      "old": "$4,714",
+      "new": "$2,006",
+      "context": "| Net income | $4,714 | $7,186 | $2,399 |",
+      "checkable": true
+    },
+    {
+      "start": 26761,
+      "end": 26766,
+      "old": "$0.40",
+      "new": "$0.17",
+      "context": "| Basic earnings per common share | $0.40 | $0.62 | $0.21 |",
+      "checkable": true
+    },
+    {
+      "start": 26823,
+      "end": 26828,
+      "old": "$0.39",
+      "new": "$0.17",
+      "context": "| Diluted earnings per common share | $0.39 | $0.61 | $0.21 |",
+      "checkable": true
+    },
+    {
+      "start": 28050,
+      "end": 28059,
+      "old": "2,185,442",
+      "new": "2,181,575",
+      "context": "| Loans and other finance receivables, net of fees and costs | 2,185,442 | 2,170,600 | 2,162,845 | 2,108,250 | 2,071,675 |",
+      "checkable": true
+    },
+    {
+      "start": 28142,
+      "end": 28150,
+      "old": "(21,625)",
+      "new": "(21,252)",
+      "context": "| Allowance for credit losses | (21,625) | (21,573) | (21,794) | (20,851) | (20,827) |",
+      "checkable": true
+    },
+    {
+      "start": 28277,
+      "end": 28286,
+      "old": "2,163,817",
+      "new": "2,160,323",
+      "context": "| Loans and other finance receivables, net of the allowance for credit losses | 2,163,817 | 2,149,027 | 2,141,051 | 2,087,399 | 2,050,848 |",
+      "checkable": true
+    },
+    {
+      "start": 28976,
+      "end": 28982,
+      "old": "37,967",
+      "new": "38,753",
+      "context": "| Other assets | 37,967 | 36,031 | 24,874 | 28,938 | 24,740 |",
+      "checkable": true
+    },
+    {
+      "start": 29038,
+      "end": 29048,
+      "old": "$2,579,289",
+      "new": "$2,576,581",
+      "context": "| Total assets | $2,579,289 | $2,561,995 | $2,541,130 | $2,510,938 | $2,528,888 |",
+      "checkable": true
+    },
+    {
+      "start": 30389,
+      "end": 30396,
+      "old": "131,180",
+      "new": "128,472",
+      "context": "| Retained earnings | 131,180 | 128,124 | 122,376 | 117,132 | 112,952 |",
+      "checkable": true
+    },
+    {
+      "start": 30561,
+      "end": 30568,
+      "old": "202,933",
+      "new": "200,225",
+      "context": "| Total stockholders\u2019 equity | 202,933 | 199,716 | 188,029 | 178,020 | 173,568 |",
+      "checkable": true
+    },
+    {
+      "start": 30658,
+      "end": 30668,
+      "old": "$2,579,289",
+      "new": "$2,576,581",
+      "context": "| Total liabilities and stockholders\u2019 equity | $2,579,289 | $2,561,995 | $2,541,130 | $2,510,938 | $2,528,888 |",
+      "checkable": true
+    },
+    {
+      "start": 31343,
+      "end": 31348,
+      "old": "3,999",
+      "new": "7,493",
+      "context": "| Provision for credit losses | 3,999 | 3,287 | 2,850 | 3,803 | 5,212 |",
+      "checkable": true
+    },
+    {
+      "start": 31556,
+      "end": 31561,
+      "old": "6,082",
+      "new": "2,588",
+      "context": "| Income before income tax expense | 6,082 | 9,297 | 8,673 | 7,287 | 3,145 |",
+      "checkable": true
+    },
+    {
+      "start": 31619,
+      "end": 31624,
+      "old": "1,368",
+      "new": "582",
+      "context": "| Income tax expense | 1,368 | 2,111 | 2,014 | 1,695 | 746 |",
+      "checkable": true
+    },
+    {
+      "start": 31672,
+      "end": 31678,
+      "old": "$4,714",
+      "new": "$2,006",
+      "context": "| Net Income | $4,714 | $7,186 | $6,659 | $5,592 | $2,399 |",
+      "checkable": true
+    },
+    {
+      "start": 31844,
+      "end": 31849,
+      "old": "$0.40",
+      "new": "$0.17",
+      "context": "| Basic earnings per common share | $0.40 | $0.62 | $0.59 | $0.50 | $0.21 |",
+      "checkable": true
+    },
+    {
+      "start": 32015,
+      "end": 32020,
+      "old": "$0.39",
+      "new": "$0.17",
+      "context": "| Diluted earnings per common share | $0.39 | $0.61 | $0.58 | $0.49 | $0.21 |",
+      "checkable": true
+    },
+    {
+      "start": 32471,
+      "end": 32476,
+      "old": "3,999",
+      "new": "7,493",
+      "context": "| Provision for credit losses | 3,999 | \u2014 | \u2014 | 3,999 | 5,212 | \u2014 | \u2014 | 5,212 |",
+      "checkable": true
+    },
+    {
+      "start": 32487,
+      "end": 32492,
+      "old": "3,999",
+      "new": "7,493",
+      "context": "| Provision for credit losses | 3,999 | \u2014 | \u2014 | 3,999 | 5,212 | \u2014 | \u2014 | 5,212 |",
+      "checkable": true
+    },
+    {
+      "start": 32559,
+      "end": 32565,
+      "old": "19,073",
+      "new": "15,579",
+      "context": "| Net interest income after provision | 19,073 | 60 | 70 | 19,203 | 14,494 | 9 | 61 | 14,564 |",
+      "checkable": true
+    },
+    {
+      "start": 32578,
+      "end": 32584,
+      "old": "19,203",
+      "new": "15,709",
+      "context": "| Net interest income after provision | 19,073 | 60 | 70 | 19,203 | 14,494 | 9 | 61 | 14,564 |",
+      "checkable": true
+    },
+    {
+      "start": 32822,
+      "end": 32828,
+      "old": "$6,514",
+      "new": "$3,020",
+      "context": "| Income before income taxes | $6,514 | $811 | $(1,243) | $6,082 | $3,648 | $726 | $(1,229) | $3,145 |",
+      "checkable": true
+    },
+    {
+      "start": 32849,
+      "end": 32855,
+      "old": "$6,082",
+      "new": "$2,588",
+      "context": "| Income before income taxes | $6,514 | $811 | $(1,243) | $6,082 | $3,648 | $726 | $(1,229) | $3,145 |",
+      "checkable": true
+    },
+    {
+      "start": 33956,
+      "end": 33962,
+      "old": "$6,082",
+      "new": "$2,588",
+      "context": "| Income before income tax expense | $6,082 | $9,297 | $3,145 |",
+      "checkable": true
+    },
+    {
+      "start": 34015,
+      "end": 34020,
+      "old": "3,999",
+      "new": "7,493",
+      "context": "| Provision for credit losses | 3,999 | 3,287 | 5,212 |",
+      "checkable": true
+    },
+    {
+      "start": 34788,
+      "end": 34795,
+      "old": "$21,625",
+      "new": "$21,252",
+      "context": "| Allowance for credit losses (GAAP) | $21,625 | $21,573 | $21,794 | $20,851 | $20,827 |",
+      "checkable": true
+    },
+    {
+      "start": 34885,
+      "end": 34894,
+      "old": "2,185,442",
+      "new": "2,181,575",
+      "context": "| Loans and other finance receivables (GAAP) | 2,185,442 | 2,170,600 | 2,162,845 | 2,108,250 | 2,071,675 |",
+      "checkable": true
+    },
+    {
+      "start": 35112,
+      "end": 35122,
+      "old": "$2,171,352",
+      "new": "$2,167,485",
+      "context": "| Loans and other finance receivables, excluding loans at fair value (non-GAAP) | $2,171,352 | $2,156,204 | $2,148,391 | $2,093,709 | $2,057,493 |",
+      "checkable": true
+    },
+    {
+      "start": 35231,
+      "end": 35236,
+      "old": "0.99%",
+      "new": "0.97%",
+      "context": "| ACL to loans and other finance receivables (GAAP) | 0.99% | 0.99% | 1.01% | 0.99% | 1.01% |",
+      "checkable": true
+    },
+    {
+      "start": 35360,
+      "end": 35365,
+      "old": "1.00%",
+      "new": "0.98%",
+      "context": "| ACL to loans and other finance receivables, excluding loans at fair value (non-GAAP) | 1.00% | 1.00% | 1.01% | 1.00% | 1.01% |",
+      "checkable": true
+    },
+    {
+      "start": 35659,
+      "end": 35667,
+      "old": "$202,933",
+      "new": "$200,225",
+      "context": "| Total stockholders' equity (GAAP) | $202,933 | $199,716 | $188,029 | $178,020 | $173,568 |",
+      "checkable": true
+    },
+    {
+      "start": 35843,
+      "end": 35850,
+      "old": "199,522",
+      "new": "196,814",
+      "context": "| Tangible common equity (non-GAAP) | 199,522 | 196,254 | 184,516 | 174,456 | 169,953 |",
+      "checkable": true
+    },
+    {
+      "start": 35917,
+      "end": 35926,
+      "old": "2,579,289",
+      "new": "2,576,581",
+      "context": "| Total assets (GAAP) | 2,579,289 | 2,561,995 | 2,541,130 | 2,510,938 | 2,528,888 |",
+      "checkable": true
+    },
+    {
+      "start": 36099,
+      "end": 36109,
+      "old": "$2,575,878",
+      "new": "$2,573,170",
+      "context": "| Tangible assets (non-GAAP) | $2,575,878 | $2,558,533 | $2,537,617 | $2,507,374 | $2,525,273 |",
+      "checkable": true
+    },
+    {
+      "start": 36241,
+      "end": 36246,
+      "old": "7.75%",
+      "new": "7.65%",
+      "context": "| Tangible common equity to tangible assets ratio - Corporation (non-GAAP) | 7.75% | 7.67% | 7.27% | 6.96% | 6.73% |",
+      "checkable": true
+    },
+    {
+      "start": 36524,
+      "end": 36532,
+      "old": "$247,329",
+      "new": "$244,621",
+      "context": "| Total stockholders' equity (GAAP) | $247,329 | $244,064 | $236,038 | $228,127 | $220,768 |",
+      "checkable": false
+    },
+    {
+      "start": 36708,
+      "end": 36715,
+      "old": "243,918",
+      "new": "241,210",
+      "context": "| Tangible common equity (non-GAAP) | 243,918 | 240,602 | 232,525 | 224,563 | 217,153 |",
+      "checkable": false
+    },
+    {
+      "start": 36782,
+      "end": 36791,
+      "old": "2,577,843",
+      "new": "2,575,135",
+      "context": "| Total assets (GAAP) | 2,577,843 | 2,560,485 | 2,541,395 | 2,510,684 | 2,525,029 |",
+      "checkable": false
+    },
+    {
+      "start": 36964,
+      "end": 36974,
+      "old": "$2,574,432",
+      "new": "$2,571,724",
+      "context": "| Tangible assets (non-GAAP) | $2,574,432 | $2,557,023 | $2,537,882 | $2,507,120 | $2,521,414 |",
+      "checkable": false
+    },
+    {
+      "start": 37099,
+      "end": 37104,
+      "old": "9.47%",
+      "new": "9.38%",
+      "context": "| Tangible common equity to tangible assets ratio - Bank (non-GAAP) | 9.47% | 9.41% | 9.16% | 8.96% | 8.61% |",
+      "checkable": false
+    },
+    {
+      "start": 37321,
+      "end": 37327,
+      "old": "$17.09",
+      "new": "$16.86",
+      "context": "| Book value per common share | $17.09 | $16.89 | $16.33 | $15.76 | $15.38 |",
+      "checkable": true
+    },
+    {
+      "start": 37414,
+      "end": 37418,
+      "old": "0.29",
+      "new": "0.28",
+      "context": "| Less: Impact of goodwill /intangible assets | 0.29 | 0.30 | 0.31 | 0.32 | 0.32 |",
+      "checkable": false
+    },
+    {
+      "start": 37490,
+      "end": 37496,
+      "old": "$16.80",
+      "new": "$16.58",
+      "context": "| Tangible book value per common share | $16.80 | $16.59 | $16.02 | $15.44 | $15.06 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 1128,
+  "share_changed": 0.1135,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 190000, 2.7",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

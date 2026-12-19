@@ -1,0 +1,42 @@
+{
+  "case_id": "century-casinos-inc-co-2019-11-05",
+  "company": "CENTURY CASINOS INC /CO/",
+  "tickers": [
+    "CNTY"
+  ],
+  "cik": 911147,
+  "report_date": "2019-11-01",
+  "original": {
+    "adsh": "0000911147-19-000046",
+    "filed": "2019-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/911147/000091114719000046/0000911147-19-000046.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cnty-20191101xex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/911147/000091114719000046/cnty-20191101xex99_1.htm",
+    "sha256": "0010405b9b9eefd02df297629f941dfc24464b0510fc1b61018b6e5a041d677d"
+  },
+  "amendment": {
+    "adsh": "0000911147-19-000050",
+    "filed": "2019-11-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/911147/000091114719000050/0000911147-19-000050.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cnty-20191101xex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/911147/000091114719000050/cnty-20191101xex99_1.htm",
+    "sha256": "1de177ecf4bf93e03e9206666186ace751c222373bfde65636cc29c93ccd2dd2",
+    "main_filename": "cnty-20191101x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000911147-19-000044",
+    "form": "10-Q",
+    "period": "2019-09-30",
+    "filed": "2019-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/911147/000091114719000044/0000911147-19-000044.txt",
+    "filename": "cnty-20190930x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/911147/000091114719000044/cnty-20190930x10q.htm",
+    "sha256": "70af10dbf226186af0ce2ee83970b0e7e5c979710a02ca5323e7971cd13e5178",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

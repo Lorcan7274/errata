@@ -1,0 +1,42 @@
+{
+  "case_id": "nutanix-inc-2023-06-02",
+  "company": "Nutanix, Inc.",
+  "tickers": [
+    "NTNX"
+  ],
+  "cik": 1618732,
+  "report_date": "2023-05-24",
+  "original": {
+    "adsh": "0001157523-23-000905",
+    "filed": "2023-05-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618732/000115752323000905/0001157523-23-000905.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a53406069_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1618732/000115752323000905/a53406069_ex991.htm",
+    "sha256": "06c9886cb96debe5b16656a7502799b971a9121333fb5e471831c14c9a41180f"
+  },
+  "amendment": {
+    "adsh": "0001157523-23-000933",
+    "filed": "2023-06-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618732/000115752323000933/0001157523-23-000933.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a53412748ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1618732/000115752323000933/a53412748ex99_1.htm",
+    "sha256": "20a7082ff41a373a5d8fc6bdaad3892d75fb48a1bedb982ff5c09507ab8decc1",
+    "main_filename": "a53412748.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-23-023905",
+    "form": "10-Q",
+    "period": "2023-01-31",
+    "filed": "2023-05-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1618732/000095017023023905/0000950170-23-023905.txt",
+    "filename": "ntnx-20230131.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1618732/000095017023023905/ntnx-20230131.htm",
+    "sha256": "2372fbcb714d84c33d10b083c8103d0710aeccf860e735e2e2b87024cdefbb7d",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

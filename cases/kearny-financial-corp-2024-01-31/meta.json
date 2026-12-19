@@ -1,0 +1,44 @@
+{
+  "case_id": "kearny-financial-corp-2024-01-31",
+  "company": "Kearny Financial Corp.",
+  "tickers": [
+    "KRNY"
+  ],
+  "cik": 1617242,
+  "report_date": "2024-01-25",
+  "original": {
+    "adsh": "0001617242-24-000006",
+    "filed": "2024-01-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1617242/000161724224000006/0001617242-24-000006.txt",
+    "exhibit": "EX-99.1",
+    "filename": "krny-20240125xexx991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1617242/000161724224000006/krny-20240125xexx991.htm",
+    "sha256": "c393b50d72e4e1ca6cdb241afbefb9d520e59d3cefd267c469e1b62d0cd841c2"
+  },
+  "amendment": {
+    "adsh": "0001617242-24-000010",
+    "filed": "2024-01-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1617242/000161724224000010/0001617242-24-000010.txt",
+    "exhibit": "EX-99.1",
+    "filename": "krny-20240125xexx991amended.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1617242/000161724224000010/krny-20240125xexx991amended.htm",
+    "sha256": "9d703e1304a4c781701680ddd361c354073387c090af2fa40459366919817359",
+    "main_filename": "krny-20240125.htm"
+  },
+  "evidence": {
+    "adsh": "0001617242-24-000015",
+    "form": "10-Q",
+    "period": "2023-12-31",
+    "filed": "2024-02-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1617242/000161724224000015/0001617242-24-000015.txt",
+    "filename": "krny-20231231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1617242/000161724224000015/krny-20231231.htm",
+    "sha256": "c349be924778f2e0efc40c83b7356a654859af6920c332695f1426512d4e7ccb",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

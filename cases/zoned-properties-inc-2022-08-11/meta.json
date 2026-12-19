@@ -1,0 +1,42 @@
+{
+  "case_id": "zoned-properties-inc-2022-08-11",
+  "company": "Zoned Properties, Inc.",
+  "tickers": [
+    "ZDPY"
+  ],
+  "cik": 1279620,
+  "report_date": "2022-08-11",
+  "original": {
+    "adsh": "0001213900-22-046626",
+    "filed": "2022-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390022046626/0001213900-22-046626.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ea164155ex99-1_zonedpro.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390022046626/ea164155ex99-1_zonedpro.htm",
+    "sha256": "b445008a3a450ad27a6cbe4fb26df3e4b493d795132fed8710ecb136b88dfc8e"
+  },
+  "amendment": {
+    "adsh": "0001213900-22-046734",
+    "filed": "2022-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390022046734/0001213900-22-046734.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ea164227ex99-1_zonedpro.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390022046734/ea164227ex99-1_zonedpro.htm",
+    "sha256": "0399b2d24116c800591499661ab74b254628b80f889f088d0bd673272f488dcd",
+    "main_filename": "ea164227-8ka1_zonedpro.htm"
+  },
+  "evidence": {
+    "adsh": "0001213900-22-046693",
+    "form": "10-Q",
+    "period": "2022-06-30",
+    "filed": "2022-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390022046693/0001213900-22-046693.txt",
+    "filename": "f10q0622_zonedprop.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1279620/000121390022046693/f10q0622_zonedprop.htm",
+    "sha256": "166caae5be2e18a2fd743f420d83bdbe02ee274e938051cadf462dd082f3454c",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

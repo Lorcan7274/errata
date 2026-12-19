@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 5045,
+      "end": 5051,
+      "old": "30.25%",
+      "new": "27%",
+      "context": "| GAAP Operating Margin | 24.8% | 33.7% | 30.25% - 31.25% |",
+      "checkable": true
+    },
+    {
+      "start": 5054,
+      "end": 5060,
+      "old": "31.25%",
+      "new": "28%",
+      "context": "| GAAP Operating Margin | 24.8% | 33.7% | 30.25% - 31.25% |",
+      "checkable": false
+    },
+    {
+      "start": 5109,
+      "end": 5115,
+      "old": "43.25%",
+      "new": "40%",
+      "context": "| Non-GAAP Operating Margin | 37.8% | 46.0% | 43.25% - 44.25% |",
+      "checkable": true
+    },
+    {
+      "start": 5118,
+      "end": 5124,
+      "old": "44.25%",
+      "new": "41%",
+      "context": "| Non-GAAP Operating Margin | 37.8% | 46.0% | 43.25% - 44.25% |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1238,
+  "share_changed": 0.0032,
+  "review_reasons": []
+}

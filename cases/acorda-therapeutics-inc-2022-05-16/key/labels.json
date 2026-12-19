@@ -1,0 +1,161 @@
+{
+  "entries": [
+    {
+      "start": 3536,
+      "end": 3540,
+      "old": "$0.2",
+      "new": "$0.3",
+      "context": "Provision for income taxes for the quarter ended March 31, 2022 was $0.2 million, compared to a benefit from income taxes of $3.2 million for the same quarter in 2021.",
+      "checkable": true
+    },
+    {
+      "start": 3677,
+      "end": 3682,
+      "old": "$25.6",
+      "new": "$24.5",
+      "context": "The Company reported a GAAP net loss of $25.6 million for the quarter ended March 31, 2022, or $1.93 per diluted share.",
+      "checkable": true
+    },
+    {
+      "start": 3732,
+      "end": 3737,
+      "old": "$1.93",
+      "new": "$1.85",
+      "context": "The Company reported a GAAP net loss of $25.6 million for the quarter ended March 31, 2022, or $1.93 per diluted share.",
+      "checkable": true
+    },
+    {
+      "start": 3906,
+      "end": 3911,
+      "old": "$22.0",
+      "new": "$21.0",
+      "context": "Non-GAAP net loss for the quarter ended March 31, 2022 was $22.0 million, or $1.66 per diluted share.",
+      "checkable": true
+    },
+    {
+      "start": 3924,
+      "end": 3929,
+      "old": "$1.66",
+      "new": "$1.58",
+      "context": "Non-GAAP net loss for the quarter ended March 31, 2022 was $22.0 million, or $1.66 per diluted share.",
+      "checkable": false
+    },
+    {
+      "start": 15190,
+      "end": 15197,
+      "old": "$36,096",
+      "new": "$34,996",
+      "context": "| Accounts payable, accrued expenses and other current liabilities | $36,096 | $39,450 |",
+      "checkable": false
+    },
+    {
+      "start": 15722,
+      "end": 15728,
+      "old": "14,117",
+      "new": "14,187",
+      "context": "| Deferred tax liability | 14,117 | 13,930 |",
+      "checkable": true
+    },
+    {
+      "start": 15819,
+      "end": 15826,
+      "old": "126,519",
+      "new": "127,549",
+      "context": "| Total stockholder's equity | 126,519 | 151,137 |",
+      "checkable": true
+    },
+    {
+      "start": 16315,
+      "end": 16320,
+      "old": "7,067",
+      "new": "5,967",
+      "context": "| Cost of sales | 7,067 | 11,961 |",
+      "checkable": true
+    },
+    {
+      "start": 16660,
+      "end": 16666,
+      "old": "40,337",
+      "new": "39,237",
+      "context": "| Total operating expenses | 40,337 | 57,643 |",
+      "checkable": true
+    },
+    {
+      "start": 16697,
+      "end": 16706,
+      "old": "$(17,803)",
+      "new": "$(16,703)",
+      "context": "| Operating loss | $(17,803) | $(28,781) |",
+      "checkable": true
+    },
+    {
+      "start": 16795,
+      "end": 16803,
+      "old": "(25,364)",
+      "new": "(24,264)",
+      "context": "| Loss before income taxes | (25,364) | (36,603) |",
+      "checkable": true
+    },
+    {
+      "start": 16863,
+      "end": 16868,
+      "old": "(188)",
+      "new": "(258)",
+      "context": "| Provision for (benefit from) income taxes | (188) | 3,152 |",
+      "checkable": true
+    },
+    {
+      "start": 16892,
+      "end": 16901,
+      "old": "$(25,552)",
+      "new": "$(24,522)",
+      "context": "| Net loss | $(25,552) | $(33,451) |",
+      "checkable": true
+    },
+    {
+      "start": 16966,
+      "end": 16973,
+      "old": "$(1.93)",
+      "new": "$(1.85)",
+      "context": "| Net loss per common share - basic and diluted | $(1.93) | $(3.53) |",
+      "checkable": true
+    },
+    {
+      "start": 17316,
+      "end": 17325,
+      "old": "$(25,552)",
+      "new": "$(24,522)",
+      "context": "| GAAP net loss | $(25,552) | $(33,451) |",
+      "checkable": true
+    },
+    {
+      "start": 17976,
+      "end": 17983,
+      "old": "(1,871)",
+      "new": "(1,864)",
+      "context": "| Income tax effect of reconciling items above (5) | (1,871) | (3,732) |",
+      "checkable": false
+    },
+    {
+      "start": 18018,
+      "end": 18027,
+      "old": "$(21,983)",
+      "new": "$(20,960)",
+      "context": "| Non-GAAP net loss | $(21,983) | $(23,343) |",
+      "checkable": false
+    },
+    {
+      "start": 18092,
+      "end": 18099,
+      "old": "$(1.66)",
+      "new": "$(1.58)",
+      "context": "| Net loss per common share - basic and diluted | $(1.66) | $(2.46) |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 170,
+  "share_changed": 0.1118,
+  "review_reasons": [
+    "no explanatory note found"
+  ]
+}

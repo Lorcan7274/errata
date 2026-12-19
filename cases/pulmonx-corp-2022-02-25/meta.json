@@ -1,0 +1,42 @@
+{
+  "case_id": "pulmonx-corp-2022-02-25",
+  "company": "Pulmonx Corp",
+  "tickers": [
+    "LUNG"
+  ],
+  "cik": 1127537,
+  "report_date": "2022-02-23",
+  "original": {
+    "adsh": "0001127537-22-000003",
+    "filed": "2022-02-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1127537/000112753722000003/0001127537-22-000003.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lung4q21earningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1127537/000112753722000003/lung4q21earningsrelease.htm",
+    "sha256": "a2247822ae7f2b284b1a2eff07492b9286361321c50c88920bcba1ee70ab7174"
+  },
+  "amendment": {
+    "adsh": "0001127537-22-000009",
+    "filed": "2022-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1127537/000112753722000009/0001127537-22-000009.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lung4q21earningsrelease022.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1127537/000112753722000009/lung4q21earningsrelease022.htm",
+    "sha256": "8cb55c2b215ff912cdeaba02cefccfc117edef20c76636b31af5793826a077da",
+    "main_filename": "lung-20220223.htm"
+  },
+  "evidence": {
+    "adsh": "0001127537-22-000013",
+    "form": "10-K",
+    "period": "2021-12-31",
+    "filed": "2022-03-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1127537/000112753722000013/0001127537-22-000013.txt",
+    "filename": "lung-20211231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1127537/000112753722000013/lung-20211231.htm",
+    "sha256": "fbb4986e9e67ca8d77af0ced56de33c378a0ceafc671af23dfc6a57f3dadf357",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

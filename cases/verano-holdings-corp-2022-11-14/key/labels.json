@@ -1,0 +1,73 @@
+{
+  "entries": [
+    {
+      "start": 13556,
+      "end": 13561,
+      "old": "(595)",
+      "new": "(11,785)",
+      "context": "| Interest Expense, net | (595) | 233 | 17,557 | (764) |",
+      "checkable": true
+    },
+    {
+      "start": 13564,
+      "end": 13567,
+      "old": "233",
+      "new": "(8,113)",
+      "context": "| Interest Expense, net | (595) | 233 | 17,557 | (764) |",
+      "checkable": true
+    },
+    {
+      "start": 13570,
+      "end": 13576,
+      "old": "17,557",
+      "new": "(34,082)",
+      "context": "| Interest Expense, net | (595) | 233 | 17,557 | (764) |",
+      "checkable": true
+    },
+    {
+      "start": 13579,
+      "end": 13584,
+      "old": "(764)",
+      "new": "(15,314)",
+      "context": "| Interest Expense, net | (595) | 233 | 17,557 | (764) |",
+      "checkable": true
+    },
+    {
+      "start": 13619,
+      "end": 13627,
+      "old": "(11,785)",
+      "new": "(595)",
+      "context": "| Other Income (Expense), net | (11,785) | (8,113) | (34,082) | (15,314) |",
+      "checkable": true
+    },
+    {
+      "start": 13630,
+      "end": 13637,
+      "old": "(8,113)",
+      "new": "233",
+      "context": "| Other Income (Expense), net | (11,785) | (8,113) | (34,082) | (15,314) |",
+      "checkable": true
+    },
+    {
+      "start": 13640,
+      "end": 13648,
+      "old": "(34,082)",
+      "new": "17,557",
+      "context": "| Other Income (Expense), net | (11,785) | (8,113) | (34,082) | (15,314) |",
+      "checkable": true
+    },
+    {
+      "start": 13651,
+      "end": 13659,
+      "old": "(15,314)",
+      "new": "(764)",
+      "context": "| Other Income (Expense), net | (11,785) | (8,113) | (34,082) | (15,314) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 271,
+  "share_changed": 0.0295,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 8"
+  ]
+}

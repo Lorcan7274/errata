@@ -1,0 +1,44 @@
+{
+  "case_id": "sotera-health-co-2024-05-02",
+  "company": "Sotera Health Co",
+  "tickers": [
+    "SHC"
+  ],
+  "cik": 1822479,
+  "report_date": "2024-05-02",
+  "original": {
+    "adsh": "0001822479-24-000015",
+    "filed": "2024-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247924000015/0001822479-24-000015.txt",
+    "exhibit": "EX-99.1",
+    "filename": "may22024-ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247924000015/may22024-ex991.htm",
+    "sha256": "107075e7cbc6da6549254fb0b83f87cb0c48d633c94d12e40b5ba372f4ac7c40"
+  },
+  "amendment": {
+    "adsh": "0001822479-24-000017",
+    "filed": "2024-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247924000017/0001822479-24-000017.txt",
+    "exhibit": "EX-99.1",
+    "filename": "may22024-ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247924000017/may22024-ex991.htm",
+    "sha256": "242abd385564b16869cddc3ad8ab4b84aa4bb6c5b96b7d476505cb0080fb6a0e",
+    "main_filename": "shc-20240502.htm"
+  },
+  "evidence": {
+    "adsh": "0001822479-24-000020",
+    "form": "10-Q",
+    "period": "2024-03-31",
+    "filed": "2024-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247924000020/0001822479-24-000020.txt",
+    "filename": "shc-20240331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1822479/000182247924000020/shc-20240331.htm",
+    "sha256": "84367e0fda6dff906f2305d68f57312cdfbd15827ef82ca453afdfeaa173bf5d",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

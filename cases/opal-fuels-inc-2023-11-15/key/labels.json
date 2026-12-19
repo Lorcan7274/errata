@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "start": 10475,
+      "end": 10482,
+      "old": "$21,503",
+      "new": "$25,423",
+      "context": "| RNG Fuel | $19,359 | $8,618 | $21,503 | $28,583 |",
+      "checkable": false
+    },
+    {
+      "start": 10646,
+      "end": 10654,
+      "old": "(34,652)",
+      "new": "(38,572)",
+      "context": "| Corporate | (15,357) | (11,039) | (34,652) | (23,994) |",
+      "checkable": false
+    },
+    {
+      "start": 38628,
+      "end": 38631,
+      "old": "696",
+      "new": "4,616",
+      "context": "| Interest and financing expense, net | 3,243 | (27) | 2 | (333) | 2,885 | 696 | (120) | 260 | 3,646 | 4,482 |",
+      "checkable": true
+    },
+    {
+      "start": 38648,
+      "end": 38653,
+      "old": "3,646",
+      "new": "(274)",
+      "context": "| Interest and financing expense, net | 3,243 | (27) | 2 | (333) | 2,885 | 696 | (120) | 260 | 3,646 | 4,482 |",
+      "checkable": true
+    },
+    {
+      "start": 39759,
+      "end": 39766,
+      "old": "$21,503",
+      "new": "$25,423",
+      "context": "| Adjusted EBITDA | $19,359 | $6,420 | $6,039 | $(15,357) | $16,461 | $21,503 | $10,813 | $22,267 | $(34,652) | $19,931 |",
+      "checkable": false
+    },
+    {
+      "start": 39789,
+      "end": 39798,
+      "old": "$(34,652)",
+      "new": "$(38,572)",
+      "context": "| Adjusted EBITDA | $19,359 | $6,420 | $6,039 | $(15,357) | $16,461 | $21,503 | $10,813 | $22,267 | $(34,652) | $19,931 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 846,
+  "share_changed": 0.0071,
+  "review_reasons": []
+}

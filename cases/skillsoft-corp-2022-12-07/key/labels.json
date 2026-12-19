@@ -1,0 +1,57 @@
+{
+  "entries": [
+    {
+      "start": 6983,
+      "end": 6984,
+      "old": "3",
+      "new": null,
+      "context": "**PRO FORMA ADJUSTED NET LOSS AND EBITDA**3",
+      "checkable": false
+    },
+    {
+      "start": 28242,
+      "end": 28249,
+      "old": "164,467",
+      "new": "164,368",
+      "context": "| Ordinary \u2013 Basic and Diluted (Successor) | 164,467 | 133,116 |",
+      "checkable": true
+    },
+    {
+      "start": 30402,
+      "end": 30408,
+      "old": "(4.78)",
+      "new": "(4.67)",
+      "context": "| Ordinary \u2013 Basic and Diluted (Successor) - Continuing operations | (4.78) | (0.44) | * |",
+      "checkable": true
+    },
+    {
+      "start": 30495,
+      "end": 30499,
+      "old": "0.41",
+      "new": "0.40",
+      "context": "| Ordinary \u2013 Basic and Diluted (Successor) - Discontinued operations | 0.41 | 0.03 | * |",
+      "checkable": true
+    },
+    {
+      "start": 30558,
+      "end": 30565,
+      "old": "$(4.37)",
+      "new": "$(4.27)",
+      "context": "| Ordinary \u2013 Basic and Diluted (Successor) | $(4.37) | $(0.41) | * |",
+      "checkable": true
+    },
+    {
+      "start": 30743,
+      "end": 30750,
+      "old": "153,523",
+      "new": "157,137",
+      "context": "| Ordinary \u2013 Basic and Diluted (Successor) | 153,523 | 133,116 | * |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 714,
+  "share_changed": 0.0084,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 4726,
+      "end": 4729,
+      "old": "500",
+      "new": "50",
+      "context": "\u2022Adjusted EBITDA margin expansion (calculated as a percentage of Gross Bookings) of approximately 500 basis points year-over-year.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 595,
+  "share_changed": 0.0017,
+  "review_reasons": []
+}

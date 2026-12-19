@@ -1,0 +1,3 @@
+.
+
+On February 15, 2023, Invitation Homes Inc. (the "Company") furnished a Current Report on Form 8-K (the “Original 8-K”) that included a press release announcing the results of the Company’s operations for the quarter and full year ended December 31, 2022. This Current Report on Form 8-K/A (Amendment No. 1) amends the Original 8-K solely for the purpose of correcting typographical errors in the Q3 2022 column of the Reconciliation of Net Income to Same Store NOI, Quarterly table in the “Glossary and Reconciliations” section on page 39 of the press release. Other than the correction of the errors discussed in this Current Report on Form 8-K/A (Amendment No. 1), no other changes have been made to the Original Form 8-K or the exhibits furnished therewith.

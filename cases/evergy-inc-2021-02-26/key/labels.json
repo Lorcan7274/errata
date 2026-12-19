@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 9024,
+      "end": 9030,
+      "old": "(0.10)",
+      "new": "(0.02)",
+      "context": "| Income tax benefit (c) | (0.10) |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 102,
+  "share_changed": 0.0098,
+  "review_reasons": []
+}

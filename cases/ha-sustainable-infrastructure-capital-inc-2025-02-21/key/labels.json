@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 41267,
+      "end": 41273,
+      "old": "32,802",
+      "new": "43,304",
+      "context": "| Equity method earnings adjustment (1) | 64,843 | 32,802 | 239,032 | 131,762 |",
+      "checkable": false
+    },
+    {
+      "start": 41286,
+      "end": 41293,
+      "old": "131,762",
+      "new": "156,757",
+      "context": "| Equity method earnings adjustment (1) | 64,843 | 32,802 | 239,032 | 131,762 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 753,
+  "share_changed": 0.0027,
+  "review_reasons": []
+}

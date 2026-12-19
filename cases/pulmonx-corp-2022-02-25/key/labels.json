@@ -1,0 +1,231 @@
+{
+  "entries": [
+    {
+      "start": 11056,
+      "end": 11063,
+      "old": "$10,612",
+      "new": "$9,830",
+      "context": "| Revenue | $13,708 | $10,612 | $48,416 | $22,903 |",
+      "checkable": false
+    },
+    {
+      "start": 11076,
+      "end": 11083,
+      "old": "$22,903",
+      "new": "$32,733",
+      "context": "| Revenue | $13,708 | $10,612 | $48,416 | $22,903 |",
+      "checkable": true
+    },
+    {
+      "start": 11117,
+      "end": 11122,
+      "old": "3,150",
+      "new": "2,752",
+      "context": "| Cost of goods sold | 3,457 | 3,150 | 12,786 | 8,779 |",
+      "checkable": false
+    },
+    {
+      "start": 11134,
+      "end": 11139,
+      "old": "8,779",
+      "new": "11,531",
+      "context": "| Cost of goods sold | 3,457 | 3,150 | 12,786 | 8,779 |",
+      "checkable": true
+    },
+    {
+      "start": 11168,
+      "end": 11173,
+      "old": "7,462",
+      "new": "7,078",
+      "context": "| Gross profit | 10,251 | 7,462 | 35,630 | 14,124 |",
+      "checkable": false
+    },
+    {
+      "start": 11185,
+      "end": 11191,
+      "old": "14,124",
+      "new": "21,202",
+      "context": "| Gross profit | 10,251 | 7,462 | 35,630 | 14,124 |",
+      "checkable": true
+    },
+    {
+      "start": 11266,
+      "end": 11271,
+      "old": "1,997",
+      "new": "2,472",
+      "context": "| Research and development | 3,708 | 1,997 | 13,063 | 4,988 |",
+      "checkable": false
+    },
+    {
+      "start": 11283,
+      "end": 11288,
+      "old": "4,988",
+      "new": "7,460",
+      "context": "| Research and development | 3,708 | 1,997 | 13,063 | 4,988 |",
+      "checkable": true
+    },
+    {
+      "start": 11340,
+      "end": 11346,
+      "old": "10,813",
+      "new": "13,960",
+      "context": "| Selling, general and administrative | 18,909 | 10,813 | 69,871 | 32,114 |",
+      "checkable": false
+    },
+    {
+      "start": 11358,
+      "end": 11364,
+      "old": "32,114",
+      "new": "46,074",
+      "context": "| Selling, general and administrative | 18,909 | 10,813 | 69,871 | 32,114 |",
+      "checkable": true
+    },
+    {
+      "start": 11405,
+      "end": 11411,
+      "old": "12,810",
+      "new": "16,432",
+      "context": "| Total operating expenses | 22,617 | 12,810 | 82,934 | 37,102 |",
+      "checkable": false
+    },
+    {
+      "start": 11423,
+      "end": 11429,
+      "old": "37,102",
+      "new": "53,534",
+      "context": "| Total operating expenses | 22,617 | 12,810 | 82,934 | 37,102 |",
+      "checkable": true
+    },
+    {
+      "start": 11468,
+      "end": 11475,
+      "old": "(5,348)",
+      "new": "(9,354)",
+      "context": "| Loss from operations | (12,366) | (5,348) | (47,304) | (22,978) |",
+      "checkable": false
+    },
+    {
+      "start": 11489,
+      "end": 11497,
+      "old": "(22,978)",
+      "new": "(32,332)",
+      "context": "| Loss from operations | (12,366) | (5,348) | (47,304) | (22,978) |",
+      "checkable": true
+    },
+    {
+      "start": 11525,
+      "end": 11526,
+      "old": "9",
+      "new": "115",
+      "context": "| Interest income | 94 | 9 | 400 | 98 |",
+      "checkable": true
+    },
+    {
+      "start": 11535,
+      "end": 11537,
+      "old": "98",
+      "new": "213",
+      "context": "| Interest income | 94 | 9 | 400 | 98 |",
+      "checkable": true
+    },
+    {
+      "start": 11569,
+      "end": 11576,
+      "old": "(1,103)",
+      "new": "(267)",
+      "context": "| Interest expense | (199) | (1,103) | (829) | (2,914) |",
+      "checkable": true
+    },
+    {
+      "start": 11587,
+      "end": 11594,
+      "old": "(2,914)",
+      "new": "(3,181)",
+      "context": "| Interest expense | (199) | (1,103) | (829) | (2,914) |",
+      "checkable": true
+    },
+    {
+      "start": 11637,
+      "end": 11642,
+      "old": "2,631",
+      "new": "230",
+      "context": "| Other income (expense), net | (383) | 2,631 | (585) | 3,052 |",
+      "checkable": false
+    },
+    {
+      "start": 11653,
+      "end": 11658,
+      "old": "3,052",
+      "new": "3,282",
+      "context": "| Other income (expense), net | (383) | 2,631 | (585) | 3,052 |",
+      "checkable": true
+    },
+    {
+      "start": 11696,
+      "end": 11703,
+      "old": "(3,811)",
+      "new": "(9,276)",
+      "context": "| Net loss before tax | (12,854) | (3,811) | (48,318) | (22,742) |",
+      "checkable": false
+    },
+    {
+      "start": 11717,
+      "end": 11725,
+      "old": "(22,742)",
+      "new": "(32,018)",
+      "context": "| Net loss before tax | (12,854) | (3,811) | (48,318) | (22,742) |",
+      "checkable": true
+    },
+    {
+      "start": 11757,
+      "end": 11759,
+      "old": "49",
+      "new": "21",
+      "context": "| Income tax expense | 152 | 49 | 343 | 192 |",
+      "checkable": true
+    },
+    {
+      "start": 11768,
+      "end": 11771,
+      "old": "192",
+      "new": "213",
+      "context": "| Income tax expense | 152 | 49 | 343 | 192 |",
+      "checkable": true
+    },
+    {
+      "start": 11799,
+      "end": 11807,
+      "old": "$(3,860)",
+      "new": "$(9,297)",
+      "context": "| Net loss | $(13,006) | $(3,860) | $(48,661) | $(22,934) |",
+      "checkable": false
+    },
+    {
+      "start": 11822,
+      "end": 11831,
+      "old": "$(22,934)",
+      "new": "$(32,231)",
+      "context": "| Net loss | $(13,006) | $(3,860) | $(48,661) | $(22,934) |",
+      "checkable": true
+    },
+    {
+      "start": 11922,
+      "end": 11929,
+      "old": "$(0.11)",
+      "new": "$(0.27)",
+      "context": "| Net loss per share attributable to common stockholders, basic and diluted | $(0.35) | $(0.11) | $(1.35) | $(2.25) |",
+      "checkable": false
+    },
+    {
+      "start": 11942,
+      "end": 11949,
+      "old": "$(2.25)",
+      "new": "$(3.16)",
+      "context": "| Net loss per share attributable to common stockholders, basic and diluted | $(0.35) | $(0.11) | $(1.35) | $(2.25) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 224,
+  "share_changed": 0.125,
+  "review_reasons": []
+}

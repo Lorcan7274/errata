@@ -1,0 +1,42 @@
+{
+  "case_id": "lightpath-technologies-inc-2019-09-13",
+  "company": "LIGHTPATH TECHNOLOGIES INC",
+  "tickers": [
+    "LPTH"
+  ],
+  "cik": 889971,
+  "report_date": "2019-09-12",
+  "original": {
+    "adsh": "0001654954-19-010665",
+    "filed": "2019-09-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000165495419010665/0001654954-19-010665.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lpth_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/889971/000165495419010665/lpth_ex991.htm",
+    "sha256": "241c8ac7be35450623444fab75acf4913aed7a9f5b61d94adfaa9e110c64528f"
+  },
+  "amendment": {
+    "adsh": "0001654954-19-010694",
+    "filed": "2019-09-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000165495419010694/0001654954-19-010694.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lpth_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/889971/000165495419010694/lpth_ex991.htm",
+    "sha256": "6b55ecbfa4090b73c95f374c240021048ebbaa77a414852987501357f851af42",
+    "main_filename": "lpth_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001654954-19-010669",
+    "form": "10-K",
+    "period": "2019-06-30",
+    "filed": "2019-09-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000165495419010669/0001654954-19-010669.txt",
+    "filename": "lpth_10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/889971/000165495419010669/lpth_10k.htm",
+    "sha256": "84f88d1c2b1fdb0e3cd9f89edc6e483630f0e2a2981a8ef6d0f59f65fa0ed81b",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

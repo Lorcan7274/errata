@@ -1,0 +1,44 @@
+{
+  "case_id": "encompass-health-corp-2019-02-27",
+  "company": "Encompass Health Corp",
+  "tickers": [
+    "EHC"
+  ],
+  "cik": 785161,
+  "report_date": "2019-02-07",
+  "original": {
+    "adsh": "0000785161-19-000005",
+    "filed": "2019-02-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/785161/000078516119000005/0000785161-19-000005.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ehcearningsrelease123118.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/785161/000078516119000005/ehcearningsrelease123118.htm",
+    "sha256": "d136c10830b40ab9e0eb48a741c2a2240610f7518ddfe20dc4e7202b15675650"
+  },
+  "amendment": {
+    "adsh": "0000785161-19-000010",
+    "filed": "2019-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/785161/000078516119000010/0000785161-19-000010.txt",
+    "exhibit": "EX-99.1",
+    "filename": "revisedehcearningsrelease1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/785161/000078516119000010/revisedehcearningsrelease1.htm",
+    "sha256": "e832c966fb18d20b3a7d2e38162af35f7e06f51117c7516228058388a95eed31",
+    "main_filename": "revisedehcq48-k123118.htm"
+  },
+  "evidence": {
+    "adsh": "0000785161-19-000011",
+    "form": "10-K",
+    "period": "2018-12-31",
+    "filed": "2019-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/785161/000078516119000011/0000785161-19-000011.txt",
+    "filename": "ehc10k123118.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/785161/000078516119000011/ehc10k123118.htm",
+    "sha256": "e47ca9767874e1b04729e6a52cd71baafb14ab1dd5908850bd7a7ee31d4abde8",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

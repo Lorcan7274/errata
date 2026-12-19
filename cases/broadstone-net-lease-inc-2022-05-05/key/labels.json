@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "start": 26829,
+      "end": 26834,
+      "old": "4,374",
+      "new": "3,225",
+      "context": "| Adjustment for current quarter acquisition activity (1) | 4,374 | 2,002 | 1,365 |",
+      "checkable": true
+    },
+    {
+      "start": 27365,
+      "end": 27372,
+      "old": "$85,589",
+      "new": "$84,440",
+      "context": "| Adjusted EBITDAre | $85,589 | $81,453 | $71,104 |",
+      "checkable": true
+    },
+    {
+      "start": 27485,
+      "end": 27493,
+      "old": "$342,356",
+      "new": "$337,759",
+      "context": "| Annualized Adjusted EBITDAre | $342,356 | $325,812 | $284,414 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 443,
+  "share_changed": 0.0068,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 1.149, 1.4"
+  ]
+}

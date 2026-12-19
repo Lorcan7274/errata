@@ -1,0 +1,46 @@
+{
+  "case_id": "quality-industrial-corp-2026-04-01",
+  "company": "Quality Industrial Corp.",
+  "tickers": [
+    "QIND"
+  ],
+  "cik": 1393781,
+  "report_date": "2026-03-31",
+  "original": {
+    "adsh": "0001493152-26-013747",
+    "filed": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1393781/000149315226013747/0001493152-26-013747.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1393781/000149315226013747/ex99-1.htm",
+    "sha256": "a56f1fdd8279abe7beced85cec8b0887b70e9c0e481212b09d08f1fdf0dda55c"
+  },
+  "amendment": {
+    "adsh": "0001493152-26-014536",
+    "filed": "2026-04-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1393781/000149315226014536/0001493152-26-014536.txt",
+    "exhibit": "EX-99.2",
+    "filename": "ex99-2.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1393781/000149315226014536/ex99-2.htm",
+    "sha256": "08a0bf1a935b17da0f500b104e9191a2fa1cf47cc0e509949e49cb17b03cde68",
+    "main_filename": "form8-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001493152-26-013723",
+    "form": "10-K",
+    "period": "2025-12-31",
+    "filed": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1393781/000149315226013723/0001493152-26-013723.txt",
+    "filename": "form10-k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1393781/000149315226013723/form10-k.htm",
+    "sha256": "db01d73834824696841a833aa80fe7b2f92f0e833a21443938624536a058d3f3",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "exhibit numbers differ: EX-99.2 paired with EX-99.1",
+    "51% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

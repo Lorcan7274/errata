@@ -1,0 +1,87 @@
+{
+  "entries": [
+    {
+      "start": 21618,
+      "end": 21624,
+      "old": "$147.0",
+      "new": "$106.0",
+      "context": "\u2022GAAP net loss is expected to be in the range of $147.0 million to $124.0 million.",
+      "checkable": false
+    },
+    {
+      "start": 21636,
+      "end": 21642,
+      "old": "$124.0",
+      "new": "$83.0",
+      "context": "\u2022GAAP net loss is expected to be in the range of $147.0 million to $124.0 million.",
+      "checkable": true
+    },
+    {
+      "start": 72681,
+      "end": 72689,
+      "old": "$(178.0)",
+      "new": "$(137.0)",
+      "context": "| GAAP net loss attributable to common stockholders | $(178.0) | $(155.0) |",
+      "checkable": true
+    },
+    {
+      "start": 72692,
+      "end": 72700,
+      "old": "$(155.0)",
+      "new": "$(114.0)",
+      "context": "| GAAP net loss attributable to common stockholders | $(178.0) | $(155.0) |",
+      "checkable": true
+    },
+    {
+      "start": 72767,
+      "end": 72774,
+      "old": "(147.0)",
+      "new": "(106.0)",
+      "context": "| GAAP net loss | (147.0) | (124.0) |",
+      "checkable": false
+    },
+    {
+      "start": 72777,
+      "end": 72784,
+      "old": "(124.0)",
+      "new": "(83.0)",
+      "context": "| GAAP net loss | (147.0) | (124.0) |",
+      "checkable": true
+    },
+    {
+      "start": 72983,
+      "end": 72987,
+      "old": "49.0",
+      "new": "\u2014",
+      "context": "| Amortization of intangible assets | 49.0 | 49.0 |",
+      "checkable": true
+    },
+    {
+      "start": 72990,
+      "end": 72994,
+      "old": "49.0",
+      "new": "\u2014",
+      "context": "| Amortization of intangible assets | 49.0 | 49.0 |",
+      "checkable": true
+    },
+    {
+      "start": 73065,
+      "end": 73071,
+      "old": "(29.0)",
+      "new": "(21.0)",
+      "context": "| Benefit from income taxes | (29.0) | (25.0) |",
+      "checkable": true
+    },
+    {
+      "start": 73074,
+      "end": 73080,
+      "old": "(25.0)",
+      "new": "(17.0)",
+      "context": "| Benefit from income taxes | (29.0) | (25.0) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1364,
+  "share_changed": 0.0073,
+  "review_reasons": []
+}

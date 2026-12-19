@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "start": 19517,
+      "end": 19520,
+      "old": "200",
+      "new": "512",
+      "context": "| Total adjustments | 200 | 1,183 |",
+      "checkable": false
+    },
+    {
+      "start": 19561,
+      "end": 19568,
+      "old": "(1,013)",
+      "new": "(701)",
+      "context": "| Non-GAAP Operating Profit | (1,013) | (3,798) |",
+      "checkable": false
+    },
+    {
+      "start": 19611,
+      "end": 19614,
+      "old": "-4%",
+      "new": "-3%",
+      "context": "| Non-GAAP Operating Margin | -4% | -16% |",
+      "checkable": true
+    },
+    {
+      "start": 19677,
+      "end": 19680,
+      "old": "$16",
+      "new": "$328",
+      "context": "| Adjusted EBITDA | $16 | $(2,483) |",
+      "checkable": false
+    },
+    {
+      "start": 19716,
+      "end": 19718,
+      "old": "0%",
+      "new": "1%",
+      "context": "| Adjusted EBITDA % | 0% | -10% |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 356,
+  "share_changed": 0.014,
+  "review_reasons": []
+}

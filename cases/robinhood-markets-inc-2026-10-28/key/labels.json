@@ -1,0 +1,127 @@
+{
+  "entries": [
+    {
+      "start": 2386,
+      "end": 2390,
+      "old": "$550",
+      "new": "$542",
+      "context": "\u2022Adjusted Net Income (non-GAAP) decreased 3% year-over-year to $550 million, and Adjusted EPS (non-GAAP) decreased 3% to $0.60.",
+      "checkable": false
+    },
+    {
+      "start": 29635,
+      "end": 29636,
+      "old": "2",
+      "new": "(2)",
+      "context": "| Tax impact of non-GAAP adjustments | 2 | 4 | (23) | 4 | (17) |",
+      "checkable": true
+    },
+    {
+      "start": 29639,
+      "end": 29640,
+      "old": "4",
+      "new": "(4)",
+      "context": "| Tax impact of non-GAAP adjustments | 2 | 4 | (23) | 4 | (17) |",
+      "checkable": true
+    },
+    {
+      "start": 29643,
+      "end": 29647,
+      "old": "(23)",
+      "new": "23",
+      "context": "| Tax impact of non-GAAP adjustments | 2 | 4 | (23) | 4 | (17) |",
+      "checkable": true
+    },
+    {
+      "start": 29650,
+      "end": 29651,
+      "old": "4",
+      "new": "(4)",
+      "context": "| Tax impact of non-GAAP adjustments | 2 | 4 | (23) | 4 | (17) |",
+      "checkable": true
+    },
+    {
+      "start": 29654,
+      "end": 29658,
+      "old": "(17)",
+      "new": "17",
+      "context": "| Tax impact of non-GAAP adjustments | 2 | 4 | (23) | 4 | (17) |",
+      "checkable": true
+    },
+    {
+      "start": 29685,
+      "end": 29689,
+      "old": "$565",
+      "new": "$561",
+      "context": "| Adjusted Net Income | $565 | $550 | $454 | $1,298 | $1,375 |",
+      "checkable": false
+    },
+    {
+      "start": 29692,
+      "end": 29696,
+      "old": "$550",
+      "new": "$542",
+      "context": "| Adjusted Net Income | $565 | $550 | $454 | $1,298 | $1,375 |",
+      "checkable": false
+    },
+    {
+      "start": 29699,
+      "end": 29703,
+      "old": "$454",
+      "new": "$500",
+      "context": "| Adjusted Net Income | $565 | $550 | $454 | $1,298 | $1,375 |",
+      "checkable": true
+    },
+    {
+      "start": 29706,
+      "end": 29712,
+      "old": "$1,298",
+      "new": "$1,290",
+      "context": "| Adjusted Net Income | $565 | $550 | $454 | $1,298 | $1,375 |",
+      "checkable": false
+    },
+    {
+      "start": 29715,
+      "end": 29721,
+      "old": "$1,375",
+      "new": "$1,409",
+      "context": "| Adjusted Net Income | $565 | $550 | $454 | $1,298 | $1,375 |",
+      "checkable": false
+    },
+    {
+      "start": 29892,
+      "end": 29897,
+      "old": "$0.62",
+      "new": "$0.61",
+      "context": "| Adjusted EPS | $0.62 | $0.60 | $0.50 | $1.41 | $1.51 |",
+      "checkable": true
+    },
+    {
+      "start": 29908,
+      "end": 29913,
+      "old": "$0.50",
+      "new": "$0.55",
+      "context": "| Adjusted EPS | $0.62 | $0.60 | $0.50 | $1.41 | $1.51 |",
+      "checkable": false
+    },
+    {
+      "start": 29916,
+      "end": 29921,
+      "old": "$1.41",
+      "new": "$1.40",
+      "context": "| Adjusted EPS | $0.62 | $0.60 | $0.50 | $1.41 | $1.51 |",
+      "checkable": false
+    },
+    {
+      "start": 29924,
+      "end": 29929,
+      "old": "$1.51",
+      "new": "$1.54",
+      "context": "| Adjusted EPS | $0.62 | $0.60 | $0.50 | $1.41 | $1.51 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 911,
+  "share_changed": 0.0165,
+  "review_reasons": []
+}

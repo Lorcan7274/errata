@@ -1,0 +1,305 @@
+{
+  "entries": [
+    {
+      "start": 1187,
+      "end": 1192,
+      "old": "$23.9",
+      "new": "$21.7",
+      "context": "| \u2022 | Net profit from operations was $23.9 million in the third quarter of 2021, compared to a net loss from operations of $3.7 million in the third quarter of 2020. Net profit from operations was $2.8 million for the nine months ended September 30, 2021, compared to a net loss from operations of $14.6 million for the nine months ended September 30, 2020. |",
+      "checkable": true
+    },
+    {
+      "start": 1347,
+      "end": 1351,
+      "old": "$2.8",
+      "new": "$0.6",
+      "context": "| \u2022 | Net profit from operations was $23.9 million in the third quarter of 2021, compared to a net loss from operations of $3.7 million in the third quarter of 2020. Net profit from operations was $2.8 million for the nine months ended September 30, 2021, compared to a net loss from operations of $14.6 million for the nine months ended September 30, 2020. |",
+      "checkable": true
+    },
+    {
+      "start": 13480,
+      "end": 13491,
+      "old": "186,181,438",
+      "new": "185,697,959",
+      "context": "| Common stock, $0.0001 par value; 1,000,000,000 and 183,300,000 shares authorized at September 30, 2021 and December 31, 2020; 186,181,438 and 39,510,108 shares issued and outstanding at September 30, 2021 and December 31, 2020, respectively | 19 | 4 |",
+      "checkable": true
+    },
+    {
+      "start": 13637,
+      "end": 13644,
+      "old": "309,865",
+      "new": "312,084",
+      "context": "| Additional paid-in capital | 309,865 | 5,538 |",
+      "checkable": true
+    },
+    {
+      "start": 13784,
+      "end": 13792,
+      "old": "(76,751)",
+      "new": "(78,970)",
+      "context": "| Accumulated deficit | (76,751) | (79,564) |",
+      "checkable": true
+    },
+    {
+      "start": 14610,
+      "end": 14616,
+      "old": "10,110",
+      "new": "10,399",
+      "context": "| Sales and marketing | 10,110 | 4,982 | 25,422 | 16,744 |",
+      "checkable": true
+    },
+    {
+      "start": 14627,
+      "end": 14633,
+      "old": "25,422",
+      "new": "25,711",
+      "context": "| Sales and marketing | 10,110 | 4,982 | 25,422 | 16,744 |",
+      "checkable": true
+    },
+    {
+      "start": 14674,
+      "end": 14679,
+      "old": "9,452",
+      "new": "9,761",
+      "context": "| Research and development | 9,452 | 4,031 | 21,178 | 12,883 |",
+      "checkable": true
+    },
+    {
+      "start": 14690,
+      "end": 14696,
+      "old": "21,178",
+      "new": "21,487",
+      "context": "| Research and development | 9,452 | 4,031 | 21,178 | 12,883 |",
+      "checkable": true
+    },
+    {
+      "start": 14739,
+      "end": 14745,
+      "old": "14,314",
+      "new": "15,935",
+      "context": "| General and administrative | 14,314 | 3,889 | 31,149 | 11,138 |",
+      "checkable": true
+    },
+    {
+      "start": 14756,
+      "end": 14762,
+      "old": "31,149",
+      "new": "32,770",
+      "context": "| General and administrative | 14,314 | 3,889 | 31,149 | 11,138 |",
+      "checkable": true
+    },
+    {
+      "start": 14803,
+      "end": 14809,
+      "old": "33,876",
+      "new": "36,095",
+      "context": "| Total operating expenses | 33,876 | 12,902 | 77,749 | 40,765 |",
+      "checkable": true
+    },
+    {
+      "start": 14821,
+      "end": 14827,
+      "old": "77,749",
+      "new": "79,968",
+      "context": "| Total operating expenses | 33,876 | 12,902 | 77,749 | 40,765 |",
+      "checkable": true
+    },
+    {
+      "start": 14864,
+      "end": 14872,
+      "old": "(20,161)",
+      "new": "(22,380)",
+      "context": "| Loss from operations | (20,161) | (3,582) | (39,894) | (14,567) |",
+      "checkable": true
+    },
+    {
+      "start": 14885,
+      "end": 14893,
+      "old": "(39,894)",
+      "new": "(42,113)",
+      "context": "| Loss from operations | (20,161) | (3,582) | (39,894) | (14,567) |",
+      "checkable": true
+    },
+    {
+      "start": 15249,
+      "end": 15255,
+      "old": "23,919",
+      "new": "21,700",
+      "context": "| Profit (loss) before income taxes | 23,919 | (3,693) | 2,812 | (14,540) |",
+      "checkable": true
+    },
+    {
+      "start": 15268,
+      "end": 15273,
+      "old": "2,812",
+      "new": "593",
+      "context": "| Profit (loss) before income taxes | 23,919 | (3,693) | 2,812 | (14,540) |",
+      "checkable": true
+    },
+    {
+      "start": 15397,
+      "end": 15404,
+      "old": "$23,922",
+      "new": "$21,703",
+      "context": "| Net profit (loss) and comprehensive income (loss) | $23,922 | $(3,719) | $2,813 | $(14,653) |",
+      "checkable": true
+    },
+    {
+      "start": 15418,
+      "end": 15424,
+      "old": "$2,813",
+      "new": "$594",
+      "context": "| Net profit (loss) and comprehensive income (loss) | $23,922 | $(3,719) | $2,813 | $(14,653) |",
+      "checkable": true
+    },
+    {
+      "start": 15487,
+      "end": 15498,
+      "old": "163,426,469",
+      "new": "162,942,990",
+      "context": "| Weighted average shares outstanding - basic | 163,426,469 | 38,778,614 | 81,856,744 | 38,382,999 |",
+      "checkable": true
+    },
+    {
+      "start": 15501,
+      "end": 15511,
+      "old": "38,778,614",
+      "new": "38,545,607",
+      "context": "| Weighted average shares outstanding - basic | 163,426,469 | 38,778,614 | 81,856,744 | 38,382,999 |",
+      "checkable": true
+    },
+    {
+      "start": 15514,
+      "end": 15524,
+      "old": "81,856,744",
+      "new": "81,373,265",
+      "context": "| Weighted average shares outstanding - basic | 163,426,469 | 38,778,614 | 81,856,744 | 38,382,999 |",
+      "checkable": true
+    },
+    {
+      "start": 15527,
+      "end": 15537,
+      "old": "38,382,999",
+      "new": "38,149,992",
+      "context": "| Weighted average shares outstanding - basic | 163,426,469 | 38,778,614 | 81,856,744 | 38,382,999 |",
+      "checkable": true
+    },
+    {
+      "start": 15590,
+      "end": 15601,
+      "old": "176,420,646",
+      "new": "167,091,320",
+      "context": "| Weighted average shares outstanding - diluted | 176,420,646 | 38,778,614 | 94,736,492 | 38,382,999 |",
+      "checkable": true
+    },
+    {
+      "start": 15604,
+      "end": 15614,
+      "old": "38,778,614",
+      "new": "38,545,607",
+      "context": "| Weighted average shares outstanding - diluted | 176,420,646 | 38,778,614 | 94,736,492 | 38,382,999 |",
+      "checkable": true
+    },
+    {
+      "start": 15617,
+      "end": 15627,
+      "old": "94,736,492",
+      "new": "85,407,166",
+      "context": "| Weighted average shares outstanding - diluted | 176,420,646 | 38,778,614 | 94,736,492 | 38,382,999 |",
+      "checkable": true
+    },
+    {
+      "start": 15630,
+      "end": 15640,
+      "old": "38,382,999",
+      "new": "38,149,992",
+      "context": "| Weighted average shares outstanding - diluted | 176,420,646 | 38,778,614 | 94,736,492 | 38,382,999 |",
+      "checkable": true
+    },
+    {
+      "start": 15683,
+      "end": 15688,
+      "old": "$0.15",
+      "new": "$0.13",
+      "context": "| Net profit (loss) per share - basic | $0.15 | $(0.10) | $0.03 | $(0.38) |",
+      "checkable": true
+    },
+    {
+      "start": 15701,
+      "end": 15706,
+      "old": "$0.03",
+      "new": "$0.01",
+      "context": "| Net profit (loss) per share - basic | $0.15 | $(0.10) | $0.03 | $(0.38) |",
+      "checkable": true
+    },
+    {
+      "start": 15761,
+      "end": 15765,
+      "old": "0.14",
+      "new": "0.13",
+      "context": "| Net profit (loss) per share - diluted | 0.14 | (0.10) | 0.03 | (0.38) |",
+      "checkable": true
+    },
+    {
+      "start": 15777,
+      "end": 15781,
+      "old": "0.03",
+      "new": "0.01",
+      "context": "| Net profit (loss) per share - diluted | 0.14 | (0.10) | 0.03 | (0.38) |",
+      "checkable": true
+    },
+    {
+      "start": 16210,
+      "end": 16217,
+      "old": "$23,922",
+      "new": "$21,703",
+      "context": "| Net loss and comprehensive loss | $23,922 | $(3,719) | $2,813 | $(14,653) |",
+      "checkable": true
+    },
+    {
+      "start": 16231,
+      "end": 16237,
+      "old": "$2,813",
+      "new": "$594",
+      "context": "| Net loss and comprehensive loss | $23,922 | $(3,719) | $2,813 | $(14,653) |",
+      "checkable": true
+    },
+    {
+      "start": 16457,
+      "end": 16464,
+      "old": "$24,348",
+      "new": "$22,129",
+      "context": "| EBITDA | $24,348 | $(3,218) | $4,087 | $(13,274) |",
+      "checkable": true
+    },
+    {
+      "start": 16478,
+      "end": 16484,
+      "old": "$4,087",
+      "new": "$1,868",
+      "context": "| EBITDA | $24,348 | $(3,218) | $4,087 | $(13,274) |",
+      "checkable": true
+    },
+    {
+      "start": 16530,
+      "end": 16535,
+      "old": "6,202",
+      "new": "8,421",
+      "context": "| Stock compensation expense | 6,202 | 521 | 9,176 | 1,528 |",
+      "checkable": true
+    },
+    {
+      "start": 16544,
+      "end": 16549,
+      "old": "9,176",
+      "new": "11,395",
+      "context": "| Stock compensation expense | 6,202 | 521 | 9,176 | 1,528 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 217,
+  "share_changed": 0.1705,
+  "review_reasons": [
+    "17% of numeric tokens changed"
+  ]
+}

@@ -1,0 +1,4939 @@
+{
+  "entries": [
+    {
+      "start": 439,
+      "end": 443,
+      "old": "$8.4",
+      "new": "$2.4",
+      "context": "\u201cBank\u201d), today reported net income available to common shareholders of $8.4 million, or $0.34 per diluted share, for the quarter",
+      "checkable": true
+    },
+    {
+      "start": 456,
+      "end": 461,
+      "old": "$0.34",
+      "new": "$0.10",
+      "context": "\u201cBank\u201d), today reported net income available to common shareholders of $8.4 million, or $0.34 per diluted share, for the quarter",
+      "checkable": true
+    },
+    {
+      "start": 718,
+      "end": 723,
+      "old": "$31.1",
+      "new": "$25.1",
+      "context": "reported net income available to common shareholders of $31.1 million, or $1.26 per diluted share, compared to a net income available",
+      "checkable": true
+    },
+    {
+      "start": 736,
+      "end": 741,
+      "old": "$1.26",
+      "new": "$1.01",
+      "context": "reported net income available to common shareholders of $31.1 million, or $1.26 per diluted share, compared to a net income available",
+      "checkable": true
+    },
+    {
+      "start": 3694,
+      "end": 3698,
+      "old": "$8.4",
+      "new": "$8.1",
+      "context": "for those items and the PFH gain, our run-rate pre-tax pre-provision earnings were approximately $8.4 million in the second quarter.",
+      "checkable": false
+    },
+    {
+      "start": 9605,
+      "end": 9610,
+      "old": "$25.5",
+      "new": "$25.2",
+      "context": "accrued interest on the consumer loan portfolio, net interest income decreased to $25.5 million during the second quarter of 2025 compared",
+      "checkable": true
+    },
+    {
+      "start": 9794,
+      "end": 9799,
+      "old": "2.89%",
+      "new": "2.86%",
+      "context": "The reported net interest margin was 2.89%",
+      "checkable": true
+    },
+    {
+      "start": 9975,
+      "end": 9980,
+      "old": "3.15%",
+      "new": "3.12%",
+      "context": "portfolio, the Company\u2019s net interest margin was 3.15%(1) in the second quarter of 2025 compared to 2.80%(1)",
+      "checkable": true
+    },
+    {
+      "start": 9980,
+      "end": 9983,
+      "old": "(1)",
+      "new": "(1",
+      "context": "portfolio, the Company\u2019s net interest margin was 3.15%(1) in the second quarter of 2025 compared to 2.80%(1)",
+      "checkable": true
+    },
+    {
+      "start": 10550,
+      "end": 10556,
+      "old": "$5,152",
+      "new": null,
+      "context": "| Int. Inc. Recog. \u2013 Consumer Prog. | $5,152 | $5,831 | $5,676 | $2,077 |",
+      "checkable": false
+    },
+    {
+      "start": 10568,
+      "end": 10574,
+      "old": "$5,676",
+      "new": null,
+      "context": "| Int. Inc. Recog. \u2013 Consumer Prog. | $5,152 | $5,831 | $5,676 | $2,077 |",
+      "checkable": false
+    },
+    {
+      "start": 10577,
+      "end": 10583,
+      "old": "$2,077",
+      "new": null,
+      "context": "| Int. Inc. Recog. \u2013 Consumer Prog. | $5,152 | $5,831 | $5,676 | $2,077 |",
+      "checkable": false
+    },
+    {
+      "start": 10627,
+      "end": 10628,
+      "old": "-",
+      "new": null,
+      "context": "| Int. Inc. Reversals \u2013 Consumer Prog. | - | (2,512) | (2,832) | (2,037) |",
+      "checkable": false
+    },
+    {
+      "start": 10641,
+      "end": 10648,
+      "old": "(2,832)",
+      "new": null,
+      "context": "| Int. Inc. Reversals \u2013 Consumer Prog. | - | (2,512) | (2,832) | (2,037) |",
+      "checkable": false
+    },
+    {
+      "start": 10651,
+      "end": 10658,
+      "old": "(2,037)",
+      "new": null,
+      "context": "| Int. Inc. Reversals \u2013 Consumer Prog. | - | (2,512) | (2,832) | (2,037) |",
+      "checkable": false
+    },
+    {
+      "start": 10697,
+      "end": 10702,
+      "old": "5,152",
+      "new": null,
+      "context": "| Int. Inc., Net \u2013 Consumer Prog, | 5,152 | 3,319 | 2,844 | 40 |",
+      "checkable": false
+    },
+    {
+      "start": 10713,
+      "end": 10718,
+      "old": "2,844",
+      "new": null,
+      "context": "| Int. Inc., Net \u2013 Consumer Prog, | 5,152 | 3,319 | 2,844 | 40 |",
+      "checkable": false
+    },
+    {
+      "start": 10721,
+      "end": 10723,
+      "old": "40",
+      "new": null,
+      "context": "| Int. Inc., Net \u2013 Consumer Prog, | 5,152 | 3,319 | 2,844 | 40 |",
+      "checkable": false
+    },
+    {
+      "start": 10763,
+      "end": 10768,
+      "old": "2,956",
+      "new": null,
+      "context": "| Promo Interest Income Recognized | 2,956 | 2,976 | 3,264 | 321 |",
+      "checkable": false
+    },
+    {
+      "start": 10779,
+      "end": 10784,
+      "old": "3,264",
+      "new": null,
+      "context": "| Promo Interest Income Recognized | 2,956 | 2,976 | 3,264 | 321 |",
+      "checkable": false
+    },
+    {
+      "start": 10787,
+      "end": 10790,
+      "old": "321",
+      "new": null,
+      "context": "| Promo Interest Income Recognized | 2,956 | 2,976 | 3,264 | 321 |",
+      "checkable": false
+    },
+    {
+      "start": 10822,
+      "end": 10823,
+      "old": "-",
+      "new": null,
+      "context": "| Promo Interest Reversals | - | (2,493) | (2,644) | (2,066) |",
+      "checkable": false
+    },
+    {
+      "start": 10836,
+      "end": 10843,
+      "old": "(2,644)",
+      "new": null,
+      "context": "| Promo Interest Reversals | - | (2,493) | (2,644) | (2,066) |",
+      "checkable": false
+    },
+    {
+      "start": 10846,
+      "end": 10853,
+      "old": "(2,066)",
+      "new": null,
+      "context": "| Promo Interest Reversals | - | (2,493) | (2,644) | (2,066) |",
+      "checkable": false
+    },
+    {
+      "start": 10887,
+      "end": 10893,
+      "old": "$2,956",
+      "new": null,
+      "context": "| Promo Interest Income, Net | $2,956 | $483 | $620 | $(1,745) |",
+      "checkable": false
+    },
+    {
+      "start": 10903,
+      "end": 10907,
+      "old": "$620",
+      "new": null,
+      "context": "| Promo Interest Income, Net | $2,956 | $483 | $620 | $(1,745) |",
+      "checkable": false
+    },
+    {
+      "start": 10910,
+      "end": 10918,
+      "old": "$(1,745)",
+      "new": null,
+      "context": "| Promo Interest Income, Net | $2,956 | $483 | $620 | $(1,745) |",
+      "checkable": false
+    },
+    {
+      "start": 12088,
+      "end": 12093,
+      "old": "3.15%",
+      "new": "3.12%",
+      "context": "margin for the rest of the Bank was 3.15%(1)  in the second quarter of 2025, up two basis points from 3.13%(1)",
+      "checkable": true
+    },
+    {
+      "start": 12314,
+      "end": 12319,
+      "old": "5.91%",
+      "new": "5.87%",
+      "context": "loan book the yield on loans and yield on average earnings assets was 5.91% and 5.68% in the second quarter of 2025, respectively, compared",
+      "checkable": true
+    },
+    {
+      "start": 12324,
+      "end": 12329,
+      "old": "5.68%",
+      "new": "5.64%",
+      "context": "loan book the yield on loans and yield on average earnings assets was 5.91% and 5.68% in the second quarter of 2025, respectively, compared",
+      "checkable": false
+    },
+    {
+      "start": 15829,
+      "end": 15832,
+      "old": "(2)",
+      "new": "(18)",
+      "context": "| Reserve for Unfunded Commitment | (2) | (13) | 6 | (96) | 546 |",
+      "checkable": true
+    },
+    {
+      "start": 15881,
+      "end": 15888,
+      "old": "(9,266)",
+      "new": "(9,282)",
+      "context": "| Total Adjustments | (9,266) | (7,348) | (10,715) | (8,231) | (7,179) |",
+      "checkable": false
+    },
+    {
+      "start": 15966,
+      "end": 15973,
+      "old": "$22,661",
+      "new": "$22,645",
+      "context": "| Core Operating Expense Burden | $22,661 | $20,414 | $23,485 | $19,796 | $20,136 |",
+      "checkable": false
+    },
+    {
+      "start": 19022,
+      "end": 19023,
+      "old": "1",
+      "new": null,
+      "context": "| 1-4 Family Loans (1st Lien) | 457 | 460 | 472 | 486 | 486 |",
+      "checkable": false
+    },
+    {
+      "start": 19024,
+      "end": 19025,
+      "old": "4",
+      "new": null,
+      "context": "| 1-4 Family Loans (1st Lien) | 457 | 460 | 472 | 486 | 486 |",
+      "checkable": false
+    },
+    {
+      "start": 19052,
+      "end": 19055,
+      "old": "457",
+      "new": null,
+      "context": "| 1-4 Family Loans (1st Lien) | 457 | 460 | 472 | 486 | 486 |",
+      "checkable": false
+    },
+    {
+      "start": 19058,
+      "end": 19061,
+      "old": "460",
+      "new": null,
+      "context": "| 1-4 Family Loans (1st Lien) | 457 | 460 | 472 | 486 | 486 |",
+      "checkable": false
+    },
+    {
+      "start": 19064,
+      "end": 19067,
+      "old": "472",
+      "new": null,
+      "context": "| 1-4 Family Loans (1st Lien) | 457 | 460 | 472 | 486 | 486 |",
+      "checkable": false
+    },
+    {
+      "start": 19070,
+      "end": 19073,
+      "old": "486",
+      "new": null,
+      "context": "| 1-4 Family Loans (1st Lien) | 457 | 460 | 472 | 486 | 486 |",
+      "checkable": false
+    },
+    {
+      "start": 19076,
+      "end": 19079,
+      "old": "486",
+      "new": null,
+      "context": "| 1-4 Family Loans (1st Lien) | 457 | 460 | 472 | 486 | 486 |",
+      "checkable": false
+    },
+    {
+      "start": 19094,
+      "end": 19097,
+      "old": "505",
+      "new": null,
+      "context": "| Panacea | 505 | 474 | 434 | 392 | 376 |",
+      "checkable": false
+    },
+    {
+      "start": 19100,
+      "end": 19103,
+      "old": "474",
+      "new": null,
+      "context": "| Panacea | 505 | 474 | 434 | 392 | 376 |",
+      "checkable": false
+    },
+    {
+      "start": 19106,
+      "end": 19109,
+      "old": "434",
+      "new": null,
+      "context": "| Panacea | 505 | 474 | 434 | 392 | 376 |",
+      "checkable": false
+    },
+    {
+      "start": 19112,
+      "end": 19115,
+      "old": "392",
+      "new": null,
+      "context": "| Panacea | 505 | 474 | 434 | 392 | 376 |",
+      "checkable": false
+    },
+    {
+      "start": 19118,
+      "end": 19121,
+      "old": "376",
+      "new": null,
+      "context": "| Panacea | 505 | 474 | 434 | 392 | 376 |",
+      "checkable": false
+    },
+    {
+      "start": 19147,
+      "end": 19150,
+      "old": "185",
+      "new": null,
+      "context": "| Mortgage Warehouse | 185 | 115 | 64 | 15 | 14 |",
+      "checkable": false
+    },
+    {
+      "start": 19153,
+      "end": 19156,
+      "old": "115",
+      "new": null,
+      "context": "| Mortgage Warehouse | 185 | 115 | 64 | 15 | 14 |",
+      "checkable": false
+    },
+    {
+      "start": 19159,
+      "end": 19161,
+      "old": "64",
+      "new": null,
+      "context": "| Mortgage Warehouse | 185 | 115 | 64 | 15 | 14 |",
+      "checkable": false
+    },
+    {
+      "start": 19164,
+      "end": 19166,
+      "old": "15",
+      "new": null,
+      "context": "| Mortgage Warehouse | 185 | 115 | 64 | 15 | 14 |",
+      "checkable": false
+    },
+    {
+      "start": 19169,
+      "end": 19171,
+      "old": "14",
+      "new": null,
+      "context": "| Mortgage Warehouse | 185 | 115 | 64 | 15 | 14 |",
+      "checkable": false
+    },
+    {
+      "start": 19199,
+      "end": 19202,
+      "old": "144",
+      "new": null,
+      "context": "| Life Premium Finance | 144 | 150 | 175 | 518 | 465 |",
+      "checkable": false
+    },
+    {
+      "start": 19205,
+      "end": 19208,
+      "old": "150",
+      "new": null,
+      "context": "| Life Premium Finance | 144 | 150 | 175 | 518 | 465 |",
+      "checkable": false
+    },
+    {
+      "start": 19211,
+      "end": 19214,
+      "old": "175",
+      "new": null,
+      "context": "| Life Premium Finance | 144 | 150 | 175 | 518 | 465 |",
+      "checkable": false
+    },
+    {
+      "start": 19217,
+      "end": 19220,
+      "old": "518",
+      "new": null,
+      "context": "| Life Premium Finance | 144 | 150 | 175 | 518 | 465 |",
+      "checkable": false
+    },
+    {
+      "start": 19223,
+      "end": 19226,
+      "old": "465",
+      "new": null,
+      "context": "| Life Premium Finance | 144 | 150 | 175 | 518 | 465 |",
+      "checkable": false
+    },
+    {
+      "start": 19261,
+      "end": 19263,
+      "old": "23",
+      "new": null,
+      "context": "| Loans guaranteed by the SBA | 23 | 21 | 22 | 23 | 26 |",
+      "checkable": false
+    },
+    {
+      "start": 19266,
+      "end": 19268,
+      "old": "21",
+      "new": null,
+      "context": "| Loans guaranteed by the SBA | 23 | 21 | 22 | 23 | 26 |",
+      "checkable": false
+    },
+    {
+      "start": 19271,
+      "end": 19273,
+      "old": "22",
+      "new": null,
+      "context": "| Loans guaranteed by the SBA | 23 | 21 | 22 | 23 | 26 |",
+      "checkable": false
+    },
+    {
+      "start": 19276,
+      "end": 19278,
+      "old": "23",
+      "new": null,
+      "context": "| Loans guaranteed by the SBA | 23 | 21 | 22 | 23 | 26 |",
+      "checkable": false
+    },
+    {
+      "start": 19281,
+      "end": 19283,
+      "old": "26",
+      "new": null,
+      "context": "| Loans guaranteed by the SBA | 23 | 21 | 22 | 23 | 26 |",
+      "checkable": false
+    },
+    {
+      "start": 19309,
+      "end": 19311,
+      "old": "12",
+      "new": null,
+      "context": "| Cash Secured Loans | 12 | 13 | 12 | 13 | 12 |",
+      "checkable": false
+    },
+    {
+      "start": 19314,
+      "end": 19316,
+      "old": "13",
+      "new": null,
+      "context": "| Cash Secured Loans | 12 | 13 | 12 | 13 | 12 |",
+      "checkable": false
+    },
+    {
+      "start": 19319,
+      "end": 19321,
+      "old": "12",
+      "new": null,
+      "context": "| Cash Secured Loans | 12 | 13 | 12 | 13 | 12 |",
+      "checkable": false
+    },
+    {
+      "start": 19324,
+      "end": 19326,
+      "old": "13",
+      "new": null,
+      "context": "| Cash Secured Loans | 12 | 13 | 12 | 13 | 12 |",
+      "checkable": false
+    },
+    {
+      "start": 19329,
+      "end": 19331,
+      "old": "12",
+      "new": null,
+      "context": "| Cash Secured Loans | 12 | 13 | 12 | 13 | 12 |",
+      "checkable": false
+    },
+    {
+      "start": 19367,
+      "end": 19370,
+      "old": "127",
+      "new": null,
+      "context": "| Mortgage Loans Held For Sale | 127 | 74 | 83 | 97 | 91 |",
+      "checkable": false
+    },
+    {
+      "start": 19373,
+      "end": 19375,
+      "old": "74",
+      "new": null,
+      "context": "| Mortgage Loans Held For Sale | 127 | 74 | 83 | 97 | 91 |",
+      "checkable": false
+    },
+    {
+      "start": 19378,
+      "end": 19380,
+      "old": "83",
+      "new": null,
+      "context": "| Mortgage Loans Held For Sale | 127 | 74 | 83 | 97 | 91 |",
+      "checkable": false
+    },
+    {
+      "start": 19383,
+      "end": 19385,
+      "old": "97",
+      "new": null,
+      "context": "| Mortgage Loans Held For Sale | 127 | 74 | 83 | 97 | 91 |",
+      "checkable": false
+    },
+    {
+      "start": 19388,
+      "end": 19390,
+      "old": "91",
+      "new": null,
+      "context": "| Mortgage Loans Held For Sale | 127 | 74 | 83 | 97 | 91 |",
+      "checkable": false
+    },
+    {
+      "start": 19403,
+      "end": 19408,
+      "old": "1,453",
+      "new": null,
+      "context": "| Total | 1,453 | 1,307 | 1,262 | 1,544 | 1,470 |",
+      "checkable": false
+    },
+    {
+      "start": 19411,
+      "end": 19416,
+      "old": "1,307",
+      "new": null,
+      "context": "| Total | 1,453 | 1,307 | 1,262 | 1,544 | 1,470 |",
+      "checkable": false
+    },
+    {
+      "start": 19419,
+      "end": 19424,
+      "old": "1,262",
+      "new": null,
+      "context": "| Total | 1,453 | 1,307 | 1,262 | 1,544 | 1,470 |",
+      "checkable": false
+    },
+    {
+      "start": 19427,
+      "end": 19432,
+      "old": "1,544",
+      "new": null,
+      "context": "| Total | 1,453 | 1,307 | 1,262 | 1,544 | 1,470 |",
+      "checkable": false
+    },
+    {
+      "start": 19435,
+      "end": 19440,
+      "old": "1,470",
+      "new": null,
+      "context": "| Total | 1,453 | 1,307 | 1,262 | 1,544 | 1,470 |",
+      "checkable": false
+    },
+    {
+      "start": 19473,
+      "end": 19478,
+      "old": "3,257",
+      "new": null,
+      "context": "| Total Loans (HFI and HFS) | 3,257 | 3,118 | 3,135 | 3,432 | 3,395 |",
+      "checkable": false
+    },
+    {
+      "start": 19481,
+      "end": 19486,
+      "old": "3,118",
+      "new": null,
+      "context": "| Total Loans (HFI and HFS) | 3,257 | 3,118 | 3,135 | 3,432 | 3,395 |",
+      "checkable": false
+    },
+    {
+      "start": 19489,
+      "end": 19494,
+      "old": "3,135",
+      "new": null,
+      "context": "| Total Loans (HFI and HFS) | 3,257 | 3,118 | 3,135 | 3,432 | 3,395 |",
+      "checkable": false
+    },
+    {
+      "start": 19497,
+      "end": 19502,
+      "old": "3,432",
+      "new": null,
+      "context": "| Total Loans (HFI and HFS) | 3,257 | 3,118 | 3,135 | 3,432 | 3,395 |",
+      "checkable": false
+    },
+    {
+      "start": 19505,
+      "end": 19510,
+      "old": "3,395",
+      "new": null,
+      "context": "| Total Loans (HFI and HFS) | 3,257 | 3,118 | 3,135 | 3,432 | 3,395 |",
+      "checkable": false
+    },
+    {
+      "start": 19552,
+      "end": 19557,
+      "old": "44.6%",
+      "new": null,
+      "context": "| % of loans with lower loss content | 44.6% | 41.9% | 40.3% | 45.0% | 43.3% |",
+      "checkable": false
+    },
+    {
+      "start": 19560,
+      "end": 19565,
+      "old": "41.9%",
+      "new": null,
+      "context": "| % of loans with lower loss content | 44.6% | 41.9% | 40.3% | 45.0% | 43.3% |",
+      "checkable": false
+    },
+    {
+      "start": 19568,
+      "end": 19573,
+      "old": "40.3%",
+      "new": null,
+      "context": "| % of loans with lower loss content | 44.6% | 41.9% | 40.3% | 45.0% | 43.3% |",
+      "checkable": false
+    },
+    {
+      "start": 19576,
+      "end": 19581,
+      "old": "45.0%",
+      "new": null,
+      "context": "| % of loans with lower loss content | 44.6% | 41.9% | 40.3% | 45.0% | 43.3% |",
+      "checkable": false
+    },
+    {
+      "start": 19584,
+      "end": 19589,
+      "old": "43.3%",
+      "new": null,
+      "context": "| % of loans with lower loss content | 44.6% | 41.9% | 40.3% | 45.0% | 43.3% |",
+      "checkable": false
+    },
+    {
+      "start": 19658,
+      "end": 19663,
+      "old": "0.26%",
+      "new": "1.54%",
+      "context": "by the SBA, were 0.26% of total loans at June 30, 2025 compared to 0.24% of total loans at June 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 19904,
+      "end": 19908,
+      "old": "$1.2",
+      "new": "$8.3",
+      "context": "of $1.2 million for the second quarter of 2025 compared to $1.6 million for the first quarter of 2025 and $3.1 million in the same quarter",
+      "checkable": true
+    },
+    {
+      "start": 20487,
+      "end": 20492,
+      "old": "1.24%",
+      "new": "1.47%",
+      "context": "allowance for credit losses was 1.24% at the end of the second quarter of 2025 compared to 1.56% at the end of the second quarter of 2024.",
+      "checkable": true
+    },
+    {
+      "start": 21391,
+      "end": 21397,
+      "old": "$15.52",
+      "new": "$15.27",
+      "context": "was $15.52, an increase of $0.30 or 2% from June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 21414,
+      "end": 21419,
+      "old": "$0.30",
+      "new": null,
+      "context": "was $15.52, an increase of $0.30 or 2% from June 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 21423,
+      "end": 21425,
+      "old": "2%",
+      "new": null,
+      "context": "was $15.52, an increase of $0.30 or 2% from June 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 21531,
+      "end": 21537,
+      "old": "$11.72",
+      "new": "$11.48",
+      "context": "quarter of 2025 was $11.72, an increase of $0.34 or 3% from June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 21554,
+      "end": 21559,
+      "old": "$0.34",
+      "new": null,
+      "context": "quarter of 2025 was $11.72, an increase of $0.34 or 3% from June 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 21563,
+      "end": 21565,
+      "old": "3%",
+      "new": null,
+      "context": "quarter of 2025 was $11.72, an increase of $0.34 or 3% from June 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 21618,
+      "end": 21622,
+      "old": "$382",
+      "new": "$376",
+      "context": "Common shareholders\u2019 equity was $382 million, or 9.86%",
+      "checkable": false
+    },
+    {
+      "start": 21635,
+      "end": 21640,
+      "old": "9.86%",
+      "new": "9.72%",
+      "context": "Common shareholders\u2019 equity was $382 million, or 9.86%",
+      "checkable": false
+    },
+    {
+      "start": 21723,
+      "end": 21727,
+      "old": "$289",
+      "new": "$283",
+      "context": "Tangible common equity(1) at June 30, 2025 was $289 million, or 7.63% of tangible assets(1).",
+      "checkable": false
+    },
+    {
+      "start": 21740,
+      "end": 21745,
+      "old": "7.63%",
+      "new": "7.49%",
+      "context": "Tangible common equity(1) at June 30, 2025 was $289 million, or 7.63% of tangible assets(1).",
+      "checkable": false
+    },
+    {
+      "start": 22105,
+      "end": 22108,
+      "old": "(1)",
+      "new": null,
+      "context": "*(1) Non-GAAP financial measure.",
+      "checkable": false
+    },
+    {
+      "start": 22266,
+      "end": 22267,
+      "old": "5",
+      "new": null,
+      "context": "| 5 |",
+      "checkable": false
+    },
+    {
+      "start": 32093,
+      "end": 32098,
+      "old": "0.89%",
+      "new": "0.26%",
+      "context": "| Return on average assets | 0.89% | 2.52% | (2.43)% | 0.12% | 0.35% | 1.68% | 0.31% |",
+      "checkable": true
+    },
+    {
+      "start": 32109,
+      "end": 32116,
+      "old": "(2.43)%",
+      "new": "(2.43",
+      "context": "| Return on average assets | 0.89% | 2.52% | (2.43)% | 0.12% | 0.35% | 1.68% | 0.31% |",
+      "checkable": true
+    },
+    {
+      "start": 32135,
+      "end": 32140,
+      "old": "1.68%",
+      "new": "1.36%",
+      "context": "| Return on average assets | 0.89% | 2.52% | (2.43)% | 0.12% | 0.35% | 1.68% | 0.31% |",
+      "checkable": false
+    },
+    {
+      "start": 32194,
+      "end": 32199,
+      "old": "0.29%",
+      "new": "(0.34)%",
+      "context": "| Operating return on average assets (1) | 0.29% | 0.40% | (2.51)% | 0.20% | 0.46% | 0.34% | 0.38% |",
+      "checkable": false
+    },
+    {
+      "start": 32210,
+      "end": 32217,
+      "old": "(2.51)%",
+      "new": "(2.51",
+      "context": "| Operating return on average assets (1) | 0.29% | 0.40% | (2.51)% | 0.20% | 0.46% | 0.34% | 0.38% |",
+      "checkable": false
+    },
+    {
+      "start": 32236,
+      "end": 32241,
+      "old": "0.34%",
+      "new": "0.02%",
+      "context": "| Operating return on average assets (1) | 0.29% | 0.40% | (2.51)% | 0.20% | 0.46% | 0.34% | 0.38% |",
+      "checkable": false
+    },
+    {
+      "start": 32301,
+      "end": 32304,
+      "old": "(1)",
+      "new": null,
+      "context": "| Pre-tax pre-provision return on average assets (1) | 1.23% | 3.32% | 0.44% | 0.86% | 0.75% | 2.24% | 0.88% |",
+      "checkable": false
+    },
+    {
+      "start": 32307,
+      "end": 32312,
+      "old": "1.23%",
+      "new": "1.20%",
+      "context": "| Pre-tax pre-provision return on average assets (1) | 1.23% | 3.32% | 0.44% | 0.86% | 0.75% | 2.24% | 0.88% |",
+      "checkable": true
+    },
+    {
+      "start": 32347,
+      "end": 32352,
+      "old": "2.24%",
+      "new": "2.23%",
+      "context": "| Pre-tax pre-provision return on average assets (1) | 1.23% | 3.32% | 0.44% | 0.86% | 0.75% | 2.24% | 0.88% |",
+      "checkable": false
+    },
+    {
+      "start": 32428,
+      "end": 32433,
+      "old": "0.47%",
+      "new": "0.44%",
+      "context": "| Pre-tax pre-provision operating return on average assets (1) | 0.47% | 0.71% | 0.33% | 0.96% | 0.85% | 0.58% | 0.97% |",
+      "checkable": false
+    },
+    {
+      "start": 32468,
+      "end": 32473,
+      "old": "0.58%",
+      "new": "0.57%",
+      "context": "| Pre-tax pre-provision operating return on average assets (1) | 0.47% | 0.71% | 0.33% | 0.96% | 0.85% | 0.58% | 0.97% |",
+      "checkable": false
+    },
+    {
+      "start": 32520,
+      "end": 32525,
+      "old": "8.89%",
+      "new": "2.57%",
+      "context": "| Return on average common equity | 8.89% | 26.66% | (24.28)% | 1.31% | 3.69% | 17.29% | 3.16% |",
+      "checkable": true
+    },
+    {
+      "start": 32537,
+      "end": 32545,
+      "old": "(24.28)%",
+      "new": "(24.28",
+      "context": "| Return on average common equity | 8.89% | 26.66% | (24.28)% | 1.31% | 3.69% | 17.29% | 3.16% |",
+      "checkable": false
+    },
+    {
+      "start": 32564,
+      "end": 32570,
+      "old": "17.29%",
+      "new": "13.96%",
+      "context": "| Return on average common equity | 8.89% | 26.66% | (24.28)% | 1.31% | 3.69% | 17.29% | 3.16% |",
+      "checkable": false
+    },
+    {
+      "start": 32631,
+      "end": 32636,
+      "old": "2.92%",
+      "new": "(3.40",
+      "context": "| Operating return on average common equity (1) | 2.92% | 4.21% | (25.13)% | 2.15% | 4.81% | 3.53% | 3.90% |",
+      "checkable": true
+    },
+    {
+      "start": 32647,
+      "end": 32655,
+      "old": "(25.13)%",
+      "new": "(25.13",
+      "context": "| Operating return on average common equity (1) | 2.92% | 4.21% | (25.13)% | 2.15% | 4.81% | 3.53% | 3.90% |",
+      "checkable": false
+    },
+    {
+      "start": 32674,
+      "end": 32679,
+      "old": "3.53%",
+      "new": "0.19%",
+      "context": "| Operating return on average common equity (1) | 2.92% | 4.21% | (25.13)% | 2.15% | 4.81% | 3.53% | 3.90% |",
+      "checkable": false
+    },
+    {
+      "start": 32749,
+      "end": 32754,
+      "old": "3.87%",
+      "new": "(4.51)%",
+      "context": "| Operating return on average tangible common equity (1) | 3.87% | 5.78% | (33.33)% | 2.86% | 6.42% | 4.76% | 5.23% |",
+      "checkable": false
+    },
+    {
+      "start": 32765,
+      "end": 32773,
+      "old": "(33.33)%",
+      "new": "(33.33",
+      "context": "| Operating return on average tangible common equity (1) | 3.87% | 5.78% | (33.33)% | 2.86% | 6.42% | 4.76% | 5.23% |",
+      "checkable": false
+    },
+    {
+      "start": 32792,
+      "end": 32797,
+      "old": "4.76%",
+      "new": "0.26%",
+      "context": "| Operating return on average tangible common equity (1) | 3.87% | 5.78% | (33.33)% | 2.86% | 6.42% | 4.76% | 5.23% |",
+      "checkable": true
+    },
+    {
+      "start": 32906,
+      "end": 32911,
+      "old": "2.89%",
+      "new": "2.86%",
+      "context": "| Net interest margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% | 3.02% | 2.78% |",
+      "checkable": true
+    },
+    {
+      "start": 32946,
+      "end": 32951,
+      "old": "3.02%",
+      "new": "3.00%",
+      "context": "| Net interest margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% | 3.02% | 2.78% |",
+      "checkable": true
+    },
+    {
+      "start": 32995,
+      "end": 33000,
+      "old": "3.15%",
+      "new": "3.12%",
+      "context": "| Core net interest margin (1) | 3.15% | 3.13% | 2.91% | 2.80% | 2.85% | 3.14% | 2.92% |",
+      "checkable": true
+    },
+    {
+      "start": 33035,
+      "end": 33040,
+      "old": "3.14%",
+      "new": "3.12%",
+      "context": "| Core net interest margin (1) | 3.15% | 3.13% | 2.91% | 2.80% | 2.85% | 3.14% | 2.92% |",
+      "checkable": true
+    },
+    {
+      "start": 33163,
+      "end": 33169,
+      "old": "73.37%",
+      "new": "73.92%",
+      "context": "| Efficiency ratio | 73.37% | 55.39% | 96.41% | 82.82% | 83.36% | 63.05% | 80.42% |",
+      "checkable": false
+    },
+    {
+      "start": 33208,
+      "end": 33214,
+      "old": "63.05%",
+      "new": "63.25%",
+      "context": "| Efficiency ratio | 73.37% | 55.39% | 96.41% | 82.82% | 83.36% | 63.05% | 80.42% |",
+      "checkable": false
+    },
+    {
+      "start": 33261,
+      "end": 33267,
+      "old": "87.88%",
+      "new": "88.67%",
+      "context": "| Operating efficiency ratio (1) | 87.88% | 91.97% | 98.92% | 79.92% | 79.56% | 89.85% | 77.94% |",
+      "checkable": false
+    },
+    {
+      "start": 33306,
+      "end": 33312,
+      "old": "89.85%",
+      "new": "90.27%",
+      "context": "| Operating efficiency ratio (1) | 87.88% | 91.97% | 98.92% | 79.92% | 79.56% | 89.85% | 77.94% |",
+      "checkable": false
+    },
+    {
+      "start": 33410,
+      "end": 33415,
+      "old": "$0.34",
+      "new": "$0.10",
+      "context": "| Earnings per common share - Basic | $0.34 | $0.92 | $(0.94) | $0.05 | $0.14 | $1.26 | $0.24 |",
+      "checkable": true
+    },
+    {
+      "start": 33452,
+      "end": 33457,
+      "old": "$1.26",
+      "new": "$1.01",
+      "context": "| Earnings per common share - Basic | $0.34 | $0.92 | $(0.94) | $0.05 | $0.14 | $1.26 | $0.24 |",
+      "checkable": true
+    },
+    {
+      "start": 33520,
+      "end": 33525,
+      "old": "$0.11",
+      "new": "$(0.13)",
+      "context": "| Operating earnings per common share - Basic (1) | $0.11 | $0.14 | $(0.98) | $0.08 | $0.18 | $0.26 | $0.30 |",
+      "checkable": false
+    },
+    {
+      "start": 33562,
+      "end": 33567,
+      "old": "$0.26",
+      "new": "$0.01",
+      "context": "| Operating earnings per common share - Basic (1) | $0.11 | $0.14 | $(0.98) | $0.08 | $0.18 | $0.26 | $0.30 |",
+      "checkable": true
+    },
+    {
+      "start": 33618,
+      "end": 33623,
+      "old": "$0.34",
+      "new": "$0.10",
+      "context": "| Earnings per common share - Diluted | $0.34 | $0.92 | $(0.94) | $0.05 | $0.14 | $1.26 | $0.24 |",
+      "checkable": true
+    },
+    {
+      "start": 33660,
+      "end": 33665,
+      "old": "$1.26",
+      "new": "$1.01",
+      "context": "| Earnings per common share - Diluted | $0.34 | $0.92 | $(0.94) | $0.05 | $0.14 | $1.26 | $0.24 |",
+      "checkable": true
+    },
+    {
+      "start": 33730,
+      "end": 33735,
+      "old": "$0.11",
+      "new": "$(0.13)",
+      "context": "| Operating earnings per common share - Diluted (1) | $0.11 | $0.14 | $(0.98) | $0.08 | $0.18 | $0.26 | $0.29 |",
+      "checkable": false
+    },
+    {
+      "start": 33772,
+      "end": 33777,
+      "old": "$0.26",
+      "new": "$0.01",
+      "context": "| Operating earnings per common share - Diluted (1) | $0.11 | $0.14 | $(0.98) | $0.08 | $0.18 | $0.26 | $0.29 |",
+      "checkable": true
+    },
+    {
+      "start": 33820,
+      "end": 33826,
+      "old": "$15.52",
+      "new": "$15.27",
+      "context": "| Book value per common share | $15.52 | $15.19 | $14.23 | $15.41 | $15.22 | $15.52 | $15.22 |",
+      "checkable": true
+    },
+    {
+      "start": 33865,
+      "end": 33871,
+      "old": "$15.52",
+      "new": "$15.27",
+      "context": "| Book value per common share | $15.52 | $15.19 | $14.23 | $15.41 | $15.22 | $15.52 | $15.22 |",
+      "checkable": true
+    },
+    {
+      "start": 33928,
+      "end": 33934,
+      "old": "$11.72",
+      "new": "$11.48",
+      "context": "| Tangible book value per common share (1) | $11.72 | $11.40 | $10.42 | $11.59 | $11.38 | $11.72 | $11.38 |",
+      "checkable": true
+    },
+    {
+      "start": 33973,
+      "end": 33979,
+      "old": "$11.72",
+      "new": "$11.48",
+      "context": "| Tangible book value per common share (1) | $11.72 | $11.40 | $10.42 | $11.59 | $11.38 | $11.72 | $11.38 |",
+      "checkable": true
+    },
+    {
+      "start": 34034,
+      "end": 34039,
+      "old": "$0.10",
+      "new": null,
+      "context": "| Cash dividend per common share | $0.10 | $0.10 | $0.10 | $0.10 | $0.10 | $0.20 | $0.20 |",
+      "checkable": false
+    },
+    {
+      "start": 34415,
+      "end": 34425,
+      "old": "24,722,734",
+      "new": null,
+      "context": "| Shares outstanding at end of period | 24,643,185 | 24,722,734 | 24,722,734 | 24,722,734 | 24,708,234 | 24,643,185 | 24,708,234 |",
+      "checkable": false
+    },
+    {
+      "start": 34621,
+      "end": 34626,
+      "old": "0.86%",
+      "new": "1.90%",
+      "context": "| Non-performing assets as a percent of total assets, excluding SBA guarantees | 0.86% | 0.28% | 0.29% | 0.25% | 0.25% | 0.86% | 0.25% |",
+      "checkable": true
+    },
+    {
+      "start": 34661,
+      "end": 34666,
+      "old": "0.86%",
+      "new": "1.90%",
+      "context": "| Non-performing assets as a percent of total assets, excluding SBA guarantees | 0.86% | 0.28% | 0.29% | 0.25% | 0.25% | 0.86% | 0.25% |",
+      "checkable": true
+    },
+    {
+      "start": 34926,
+      "end": 34933,
+      "old": "(0.07)%",
+      "new": "(0.07",
+      "context": "| Core net charge-offs (recoveries) as a percent of average loans (annualized) (1) | 0.15% | 0.06% | 0.05% | 0.11% | (0.07)% | 0.11% | 0.02% |",
+      "checkable": false
+    },
+    {
+      "start": 34999,
+      "end": 35004,
+      "old": "1.24%",
+      "new": "1.47%",
+      "context": "| Allowance for credit losses to total loans | 1.24% | 1.45% | 1.86% | 1.72% | 1.56% | 1.24% | 1.56% |",
+      "checkable": true
+    },
+    {
+      "start": 35039,
+      "end": 35044,
+      "old": "1.24%",
+      "new": "1.47%",
+      "context": "| Allowance for credit losses to total loans | 1.24% | 1.45% | 1.86% | 1.72% | 1.56% | 1.24% | 1.56% |",
+      "checkable": true
+    },
+    {
+      "start": 35124,
+      "end": 35129,
+      "old": "9.86%",
+      "new": "9.72%",
+      "context": "| Common equity to assets | 9.86% | 10.16% | 9.53% | 9.47% | 9.48% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 35221,
+      "end": 35226,
+      "old": "7.63%",
+      "new": "7.49%",
+      "context": "| Tangible common equity to tangible assets (1) | 7.63% | 7.82% | 7.16% | 7.29% | 7.27% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 35290,
+      "end": 35295,
+      "old": "8.50%",
+      "new": "8.34%",
+      "context": "| Leverage ratio (2) | 8.50% | 8.71% | 7.76% | 8.20% | 8.25% |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 35379,
+      "end": 35384,
+      "old": "9.16%",
+      "new": "8.92%",
+      "context": "| Common equity tier 1 capital ratio (2) | 9.16% | 9.35% | 8.74% | 8.23% | 8.85% |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 35465,
+      "end": 35470,
+      "old": "9.46%",
+      "new": "9.22%",
+      "context": "| Tier 1 risk-based capital ratio (2) | 9.46% | 9.66% | 9.05% | 8.51% | 9.14% |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 35550,
+      "end": 35556,
+      "old": "12.62%",
+      "new": "12.43%",
+      "context": "| Total risk-based capital ratio (2) | 12.62% | 12.96% | 12.53% | 11.68% | 12.45% |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 35602,
+      "end": 35605,
+      "old": "(1)",
+      "new": "(1",
+      "context": "(1) See Reconciliation of Non-GAAP financial measures.",
+      "checkable": true
+    },
+    {
+      "start": 35658,
+      "end": 35661,
+      "old": "(2)",
+      "new": null,
+      "context": "(2) Ratios are estimated and may be subject to change pending the final filing of the FR Y-9C.",
+      "checkable": false
+    },
+    {
+      "start": 36502,
+      "end": 36510,
+      "old": "(38,841)",
+      "new": "(45,985)",
+      "context": "| Allowance for credit losses | (38,841) | (44,021) | (53,724) | (51,132) | (51,574) |",
+      "checkable": true
+    },
+    {
+      "start": 36571,
+      "end": 36580,
+      "old": "3,091,680",
+      "new": "3,084,536",
+      "context": "| Net loans | 3,091,680 | 2,999,327 | 2,833,723 | 2,922,591 | 3,248,988 |",
+      "checkable": true
+    },
+    {
+      "start": 37163,
+      "end": 37169,
+      "old": "17,971",
+      "new": "19,466",
+      "context": "| Deferred tax assets, net | 17,971 | 21,399 | 26,466 | 25,582 | 25,232 |",
+      "checkable": true
+    },
+    {
+      "start": 37396,
+      "end": 37402,
+      "old": "82,117",
+      "new": "81,791",
+      "context": "| Other assets | 82,117 | 65,058 | 58,898 | 58,657 | 63,830 |",
+      "checkable": false
+    },
+    {
+      "start": 37458,
+      "end": 37468,
+      "old": "$3,877,701",
+      "new": "$3,871,726",
+      "context": "| Total assets | $3,877,701 | $3,697,310 | $3,690,115 | $4,024,347 | $3,966,018 |",
+      "checkable": true
+    },
+    {
+      "start": 38430,
+      "end": 38436,
+      "old": "24,589",
+      "new": "24,604",
+      "context": "| Other liabilities | 24,589 | 24,539 | 25,541 | 27,169 | 24,777 |",
+      "checkable": true
+    },
+    {
+      "start": 38497,
+      "end": 38506,
+      "old": "3,495,296",
+      "new": "3,495,311",
+      "context": "| Total liabilities | 3,495,296 | 3,321,747 | 3,325,133 | 3,627,284 | 3,571,807 |",
+      "checkable": true
+    },
+    {
+      "start": 38602,
+      "end": 38609,
+      "old": "382,405",
+      "new": "376,415",
+      "context": "| Total Primis common stockholders' equity | 382,405 | 375,563 | 351,756 | 381,022 | 376,047 |",
+      "checkable": true
+    },
+    {
+      "start": 38746,
+      "end": 38753,
+      "old": "382,405",
+      "new": "376,415",
+      "context": "| Total stockholders' equity | 382,405 | 375,563 | 364,982 | 397,063 | 394,211 |",
+      "checkable": true
+    },
+    {
+      "start": 38843,
+      "end": 38853,
+      "old": "$3,877,701",
+      "new": "$3,871,726",
+      "context": "| Total liabilities and stockholders' equity | $3,877,701 | $3,697,310 | $3,690,115 | $4,024,347 | $3,966,018 |",
+      "checkable": true
+    },
+    {
+      "start": 38939,
+      "end": 38947,
+      "old": "$288,897",
+      "new": "$282,907",
+      "context": "| Tangible common equity (1) | $288,897 | $281,759 | $257,632 | $286,578 | $281,279 |",
+      "checkable": true
+    },
+    {
+      "start": 39337,
+      "end": 39344,
+      "old": "$47,935",
+      "new": "$47,627",
+      "context": "| Interest and dividend income | $47,935 | $47,723 | $51,338 | $57,104 | $52,191 | $95,658 | $102,544 |",
+      "checkable": true
+    },
+    {
+      "start": 39387,
+      "end": 39394,
+      "old": "$95,658",
+      "new": "$95,350",
+      "context": "| Interest and dividend income | $47,935 | $47,723 | $51,338 | $57,104 | $52,191 | $95,658 | $102,544 |",
+      "checkable": true
+    },
+    {
+      "start": 39516,
+      "end": 39522,
+      "old": "25,488",
+      "new": "25,180",
+      "context": "| Net interest income | 25,488 | 26,364 | 26,077 | 28,023 | 24,853 | 51,852 | 50,122 |",
+      "checkable": true
+    },
+    {
+      "start": 39561,
+      "end": 39567,
+      "old": "51,852",
+      "new": "51,544",
+      "context": "| Net interest income | 25,488 | 26,364 | 26,077 | 28,023 | 24,853 | 51,852 | 50,122 |",
+      "checkable": true
+    },
+    {
+      "start": 39611,
+      "end": 39616,
+      "old": "1,159",
+      "new": "8,303",
+      "context": "| Provision for credit losses | 1,159 | 1,596 | 33,483 | 7,511 | 3,119 | 2,755 | 9,627 |",
+      "checkable": true
+    },
+    {
+      "start": 39652,
+      "end": 39657,
+      "old": "2,755",
+      "new": "9,899",
+      "context": "| Provision for credit losses | 1,159 | 1,596 | 33,483 | 7,511 | 3,119 | 2,755 | 9,627 |",
+      "checkable": true
+    },
+    {
+      "start": 39726,
+      "end": 39732,
+      "old": "24,329",
+      "new": "16,877",
+      "context": "| Net interest income after provision for credit losses | 24,329 | 24,768 | (7,406) | 20,512 | 21,734 | 49,097 | 40,495 |",
+      "checkable": true
+    },
+    {
+      "start": 39772,
+      "end": 39778,
+      "old": "49,097",
+      "new": "41,645",
+      "context": "| Net interest income after provision for credit losses | 24,329 | 24,768 | (7,406) | 20,512 | 21,734 | 49,097 | 40,495 |",
+      "checkable": true
+    },
+    {
+      "start": 41339,
+      "end": 41342,
+      "old": "885",
+      "new": "900",
+      "context": "| Miscellaneous lending expenses | 885 | 834 | 1,446 | 1,098 | 285 | 1,719 | 737 |",
+      "checkable": true
+    },
+    {
+      "start": 41373,
+      "end": 41378,
+      "old": "1,719",
+      "new": "1,734",
+      "context": "| Miscellaneous lending expenses | 885 | 834 | 1,446 | 1,098 | 285 | 1,719 | 737 |",
+      "checkable": true
+    },
+    {
+      "start": 41578,
+      "end": 41584,
+      "old": "31,927",
+      "new": "31,942",
+      "context": "| Noninterest expense | 31,927 | 32,516 | 37,841 | 30,603 | 29,662 | 64,443 | 57,323 |",
+      "checkable": true
+    },
+    {
+      "start": 41623,
+      "end": 41629,
+      "old": "64,443",
+      "new": "64,458",
+      "context": "| Noninterest expense | 31,927 | 32,516 | 37,841 | 30,603 | 29,662 | 64,443 | 57,323 |",
+      "checkable": true
+    },
+    {
+      "start": 41679,
+      "end": 41685,
+      "old": "10,432",
+      "new": "2,965",
+      "context": "| Income (loss) before income taxes | 10,432 | 24,587 | (32,072) | (1,161) | 2,800 | 35,019 | 4,330 |",
+      "checkable": true
+    },
+    {
+      "start": 41726,
+      "end": 41732,
+      "old": "35,019",
+      "new": "27,552",
+      "context": "| Income (loss) before income taxes | 10,432 | 24,587 | (32,072) | (1,161) | 2,800 | 35,019 | 4,330 |",
+      "checkable": true
+    },
+    {
+      "start": 41776,
+      "end": 41781,
+      "old": "2,005",
+      "new": "528",
+      "context": "| Income tax expense (benefit) | 2,005 | 5,553 | (5,917) | (304) | 1,265 | 7,558 | 1,983 |",
+      "checkable": true
+    },
+    {
+      "start": 41818,
+      "end": 41823,
+      "old": "7,558",
+      "new": "6,081",
+      "context": "| Income tax expense (benefit) | 2,005 | 5,553 | (5,917) | (304) | 1,265 | 7,558 | 1,983 |",
+      "checkable": true
+    },
+    {
+      "start": 41856,
+      "end": 41861,
+      "old": "8,427",
+      "new": "2,437",
+      "context": "| Net Income (loss) | 8,427 | 19,034 | (26,155) | (857) | 1,535 | 27,461 | 2,347 |",
+      "checkable": true
+    },
+    {
+      "start": 41900,
+      "end": 41906,
+      "old": "27,461",
+      "new": "21,471",
+      "context": "| Net Income (loss) | 8,427 | 19,034 | (26,155) | (857) | 1,535 | 27,461 | 2,347 |",
+      "checkable": true
+    },
+    {
+      "start": 42063,
+      "end": 42069,
+      "old": "$8,427",
+      "new": "$2,437",
+      "context": "| Net income (loss) attributable to Primis' common shareholders | $8,427 | $22,636 | $(23,335) | $1,228 | $3,436 | $31,063 | $5,902 |",
+      "checkable": true
+    },
+    {
+      "start": 42112,
+      "end": 42119,
+      "old": "$31,063",
+      "new": "$25,073",
+      "context": "| Net income (loss) attributable to Primis' common shareholders | $8,427 | $22,636 | $(23,335) | $1,228 | $3,436 | $31,063 | $5,902 |",
+      "checkable": true
+    },
+    {
+      "start": 43999,
+      "end": 44008,
+      "old": "1,127,608",
+      "new": "1,050,397",
+      "context": "| Pass Grade 4 - Pass | 1,127,608 | 1,124,901 | 1,041,947 | 1,184,671 | 1,204,268 |",
+      "checkable": false
+    },
+    {
+      "start": 44094,
+      "end": 44100,
+      "old": "25,459",
+      "new": "31,902",
+      "context": "| Pass Grade 5 - Special Mention | 25,459 | 28,498 | 30,111 | 53,473 | 87,471 |",
+      "checkable": false
+    },
+    {
+      "start": 44165,
+      "end": 44171,
+      "old": "69,074",
+      "new": "139,842",
+      "context": "| Grade 6 - Substandard | 69,074 | 69,733 | 71,630 | 47,591 | 15,485 |",
+      "checkable": false
+    },
+    {
+      "start": 44746,
+      "end": 44753,
+      "old": "(1,159)",
+      "new": "(8,303)",
+      "context": "| Provision for for credit losses | (1,159) | (1,596) | (33,483) | (7,511) | (3,119) |",
+      "checkable": true
+    },
+    {
+      "start": 44878,
+      "end": 44887,
+      "old": "$(38,841)",
+      "new": "$(45,985)",
+      "context": "| Ending balance | $(38,841) | $(44,021) | $(53,724) | $(51,132) | $(51,574) |",
+      "checkable": true
+    },
+    {
+      "start": 45146,
+      "end": 45149,
+      "old": "(2)",
+      "new": "(18)",
+      "context": "| (Expense for) / recovery of unfunded loan commitment reserve | (2) | (13) | 6 | (96) | 546 |",
+      "checkable": true
+    },
+    {
+      "start": 45219,
+      "end": 45227,
+      "old": "$(1,136)",
+      "new": "$(1,152)",
+      "context": "| Total Reserve for Unfunded Commitments | $(1,136) | $(1,134) | $(1,121) | $(1,127) | $(1,031) |",
+      "checkable": true
+    },
+    {
+      "start": 45372,
+      "end": 45379,
+      "old": "$12,983",
+      "new": "$53,059",
+      "context": "| Nonaccrual loans | $12,983 | $12,956 | $15,026 | $14,424 | $11,289 |",
+      "checkable": true
+    },
+    {
+      "start": 45541,
+      "end": 45548,
+      "old": "$38,171",
+      "new": "$78,247",
+      "context": "| Total non-performing assets | $38,171 | $14,669 | $16,739 | $16,138 | $13,186 |",
+      "checkable": true
+    },
+    {
+      "start": 46049,
+      "end": 46057,
+      "old": "$108,693",
+      "new": null,
+      "context": "| Loans held for sale | $108,693 | $170,509 | $100,243 | $98,110 | $84,389 | # | $139,431 | $71,643 |",
+      "checkable": false
+    },
+    {
+      "start": 46060,
+      "end": 46068,
+      "old": "$170,509",
+      "new": null,
+      "context": "| Loans held for sale | $108,693 | $170,509 | $100,243 | $98,110 | $84,389 | # | $139,431 | $71,643 |",
+      "checkable": false
+    },
+    {
+      "start": 46071,
+      "end": 46079,
+      "old": "$100,243",
+      "new": null,
+      "context": "| Loans held for sale | $108,693 | $170,509 | $100,243 | $98,110 | $84,389 | # | $139,431 | $71,643 |",
+      "checkable": false
+    },
+    {
+      "start": 46082,
+      "end": 46089,
+      "old": "$98,110",
+      "new": null,
+      "context": "| Loans held for sale | $108,693 | $170,509 | $100,243 | $98,110 | $84,389 | # | $139,431 | $71,643 |",
+      "checkable": false
+    },
+    {
+      "start": 46092,
+      "end": 46099,
+      "old": "$84,389",
+      "new": null,
+      "context": "| Loans held for sale | $108,693 | $170,509 | $100,243 | $98,110 | $84,389 | # | $139,431 | $71,643 |",
+      "checkable": false
+    },
+    {
+      "start": 46106,
+      "end": 46114,
+      "old": "$139,431",
+      "new": null,
+      "context": "| Loans held for sale | $108,693 | $170,509 | $100,243 | $98,110 | $84,389 | # | $139,431 | $71,643 |",
+      "checkable": false
+    },
+    {
+      "start": 46117,
+      "end": 46124,
+      "old": "$71,643",
+      "new": null,
+      "context": "| Loans held for sale | $108,693 | $170,509 | $100,243 | $98,110 | $84,389 | # | $139,431 | $71,643 |",
+      "checkable": false
+    },
+    {
+      "start": 46159,
+      "end": 46168,
+      "old": "3,074,993",
+      "new": null,
+      "context": "| Loans, net of deferred fees | 3,074,993 | 2,897,481 | 3,127,249 | 3,324,157 | 3,266,651 | # | 2,986,727 | 3,236,769 |",
+      "checkable": false
+    },
+    {
+      "start": 46171,
+      "end": 46180,
+      "old": "2,897,481",
+      "new": null,
+      "context": "| Loans, net of deferred fees | 3,074,993 | 2,897,481 | 3,127,249 | 3,324,157 | 3,266,651 | # | 2,986,727 | 3,236,769 |",
+      "checkable": false
+    },
+    {
+      "start": 46183,
+      "end": 46192,
+      "old": "3,127,249",
+      "new": null,
+      "context": "| Loans, net of deferred fees | 3,074,993 | 2,897,481 | 3,127,249 | 3,324,157 | 3,266,651 | # | 2,986,727 | 3,236,769 |",
+      "checkable": false
+    },
+    {
+      "start": 46195,
+      "end": 46204,
+      "old": "3,324,157",
+      "new": null,
+      "context": "| Loans, net of deferred fees | 3,074,993 | 2,897,481 | 3,127,249 | 3,324,157 | 3,266,651 | # | 2,986,727 | 3,236,769 |",
+      "checkable": false
+    },
+    {
+      "start": 46207,
+      "end": 46216,
+      "old": "3,266,651",
+      "new": null,
+      "context": "| Loans, net of deferred fees | 3,074,993 | 2,897,481 | 3,127,249 | 3,324,157 | 3,266,651 | # | 2,986,727 | 3,236,769 |",
+      "checkable": false
+    },
+    {
+      "start": 46223,
+      "end": 46232,
+      "old": "2,986,727",
+      "new": null,
+      "context": "| Loans, net of deferred fees | 3,074,993 | 2,897,481 | 3,127,249 | 3,324,157 | 3,266,651 | # | 2,986,727 | 3,236,769 |",
+      "checkable": false
+    },
+    {
+      "start": 46235,
+      "end": 46244,
+      "old": "3,236,769",
+      "new": null,
+      "context": "| Loans, net of deferred fees | 3,074,993 | 2,897,481 | 3,127,249 | 3,324,157 | 3,266,651 | # | 2,986,727 | 3,236,769 |",
+      "checkable": false
+    },
+    {
+      "start": 46273,
+      "end": 46280,
+      "old": "249,485",
+      "new": null,
+      "context": "| Investment securities | 249,485 | 245,216 | 253,120 | 242,631 | 244,308 | # | 247,362 | 242,743 |",
+      "checkable": false
+    },
+    {
+      "start": 46283,
+      "end": 46290,
+      "old": "245,216",
+      "new": null,
+      "context": "| Investment securities | 249,485 | 245,216 | 253,120 | 242,631 | 244,308 | # | 247,362 | 242,743 |",
+      "checkable": false
+    },
+    {
+      "start": 46293,
+      "end": 46300,
+      "old": "253,120",
+      "new": null,
+      "context": "| Investment securities | 249,485 | 245,216 | 253,120 | 242,631 | 244,308 | # | 247,362 | 242,743 |",
+      "checkable": false
+    },
+    {
+      "start": 46303,
+      "end": 46310,
+      "old": "242,631",
+      "new": null,
+      "context": "| Investment securities | 249,485 | 245,216 | 253,120 | 242,631 | 244,308 | # | 247,362 | 242,743 |",
+      "checkable": false
+    },
+    {
+      "start": 46313,
+      "end": 46320,
+      "old": "244,308",
+      "new": null,
+      "context": "| Investment securities | 249,485 | 245,216 | 253,120 | 242,631 | 244,308 | # | 247,362 | 242,743 |",
+      "checkable": false
+    },
+    {
+      "start": 46327,
+      "end": 46334,
+      "old": "247,362",
+      "new": null,
+      "context": "| Investment securities | 249,485 | 245,216 | 253,120 | 242,631 | 244,308 | # | 247,362 | 242,743 |",
+      "checkable": false
+    },
+    {
+      "start": 46337,
+      "end": 46344,
+      "old": "242,743",
+      "new": null,
+      "context": "| Investment securities | 249,485 | 245,216 | 253,120 | 242,631 | 244,308 | # | 247,362 | 242,743 |",
+      "checkable": false
+    },
+    {
+      "start": 46372,
+      "end": 46378,
+      "old": "98,369",
+      "new": null,
+      "context": "| Other earning assets | 98,369 | 86,479 | 96,697 | 83,405 | 73,697 | # | 92,457 | 75,382 |",
+      "checkable": false
+    },
+    {
+      "start": 46381,
+      "end": 46387,
+      "old": "86,479",
+      "new": null,
+      "context": "| Other earning assets | 98,369 | 86,479 | 96,697 | 83,405 | 73,697 | # | 92,457 | 75,382 |",
+      "checkable": false
+    },
+    {
+      "start": 46390,
+      "end": 46396,
+      "old": "96,697",
+      "new": null,
+      "context": "| Other earning assets | 98,369 | 86,479 | 96,697 | 83,405 | 73,697 | # | 92,457 | 75,382 |",
+      "checkable": false
+    },
+    {
+      "start": 46399,
+      "end": 46405,
+      "old": "83,405",
+      "new": null,
+      "context": "| Other earning assets | 98,369 | 86,479 | 96,697 | 83,405 | 73,697 | # | 92,457 | 75,382 |",
+      "checkable": false
+    },
+    {
+      "start": 46408,
+      "end": 46414,
+      "old": "73,697",
+      "new": null,
+      "context": "| Other earning assets | 98,369 | 86,479 | 96,697 | 83,405 | 73,697 | # | 92,457 | 75,382 |",
+      "checkable": false
+    },
+    {
+      "start": 46421,
+      "end": 46427,
+      "old": "92,457",
+      "new": null,
+      "context": "| Other earning assets | 98,369 | 86,479 | 96,697 | 83,405 | 73,697 | # | 92,457 | 75,382 |",
+      "checkable": false
+    },
+    {
+      "start": 46430,
+      "end": 46436,
+      "old": "75,382",
+      "new": null,
+      "context": "| Other earning assets | 98,369 | 86,479 | 96,697 | 83,405 | 73,697 | # | 92,457 | 75,382 |",
+      "checkable": false
+    },
+    {
+      "start": 46464,
+      "end": 46473,
+      "old": "3,531,540",
+      "new": null,
+      "context": "| Total earning assets | 3,531,540 | 3,399,685 | 3,577,309 | 3,748,303 | 3,669,045 |  | 3,465,977 | 3,626,537 |",
+      "checkable": false
+    },
+    {
+      "start": 46476,
+      "end": 46485,
+      "old": "3,399,685",
+      "new": null,
+      "context": "| Total earning assets | 3,531,540 | 3,399,685 | 3,577,309 | 3,748,303 | 3,669,045 |  | 3,465,977 | 3,626,537 |",
+      "checkable": false
+    },
+    {
+      "start": 46488,
+      "end": 46497,
+      "old": "3,577,309",
+      "new": null,
+      "context": "| Total earning assets | 3,531,540 | 3,399,685 | 3,577,309 | 3,748,303 | 3,669,045 |  | 3,465,977 | 3,626,537 |",
+      "checkable": false
+    },
+    {
+      "start": 46500,
+      "end": 46509,
+      "old": "3,748,303",
+      "new": null,
+      "context": "| Total earning assets | 3,531,540 | 3,399,685 | 3,577,309 | 3,748,303 | 3,669,045 |  | 3,465,977 | 3,626,537 |",
+      "checkable": false
+    },
+    {
+      "start": 46512,
+      "end": 46521,
+      "old": "3,669,045",
+      "new": null,
+      "context": "| Total earning assets | 3,531,540 | 3,399,685 | 3,577,309 | 3,748,303 | 3,669,045 |  | 3,465,977 | 3,626,537 |",
+      "checkable": false
+    },
+    {
+      "start": 46527,
+      "end": 46536,
+      "old": "3,465,977",
+      "new": null,
+      "context": "| Total earning assets | 3,531,540 | 3,399,685 | 3,577,309 | 3,748,303 | 3,669,045 |  | 3,465,977 | 3,626,537 |",
+      "checkable": false
+    },
+    {
+      "start": 46539,
+      "end": 46548,
+      "old": "3,626,537",
+      "new": null,
+      "context": "| Total earning assets | 3,531,540 | 3,399,685 | 3,577,309 | 3,748,303 | 3,669,045 |  | 3,465,977 | 3,626,537 |",
+      "checkable": false
+    },
+    {
+      "start": 46568,
+      "end": 46575,
+      "old": "262,975",
+      "new": null,
+      "context": "| Other assets | 262,975 | 241,912 | 237,704 | 243,715 | 243,196 |  | 252,502 | 245,641 |",
+      "checkable": false
+    },
+    {
+      "start": 46578,
+      "end": 46585,
+      "old": "241,912",
+      "new": null,
+      "context": "| Other assets | 262,975 | 241,912 | 237,704 | 243,715 | 243,196 |  | 252,502 | 245,641 |",
+      "checkable": false
+    },
+    {
+      "start": 46588,
+      "end": 46595,
+      "old": "237,704",
+      "new": null,
+      "context": "| Other assets | 262,975 | 241,912 | 237,704 | 243,715 | 243,196 |  | 252,502 | 245,641 |",
+      "checkable": false
+    },
+    {
+      "start": 46598,
+      "end": 46605,
+      "old": "243,715",
+      "new": null,
+      "context": "| Other assets | 262,975 | 241,912 | 237,704 | 243,715 | 243,196 |  | 252,502 | 245,641 |",
+      "checkable": false
+    },
+    {
+      "start": 46608,
+      "end": 46615,
+      "old": "243,196",
+      "new": null,
+      "context": "| Other assets | 262,975 | 241,912 | 237,704 | 243,715 | 243,196 |  | 252,502 | 245,641 |",
+      "checkable": false
+    },
+    {
+      "start": 46621,
+      "end": 46628,
+      "old": "252,502",
+      "new": null,
+      "context": "| Other assets | 262,975 | 241,912 | 237,704 | 243,715 | 243,196 |  | 252,502 | 245,641 |",
+      "checkable": false
+    },
+    {
+      "start": 46631,
+      "end": 46638,
+      "old": "245,641",
+      "new": null,
+      "context": "| Other assets | 262,975 | 241,912 | 237,704 | 243,715 | 243,196 |  | 252,502 | 245,641 |",
+      "checkable": false
+    },
+    {
+      "start": 46658,
+      "end": 46668,
+      "old": "$3,794,515",
+      "new": null,
+      "context": "| Total assets | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 46671,
+      "end": 46681,
+      "old": "$3,641,597",
+      "new": null,
+      "context": "| Total assets | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 46684,
+      "end": 46694,
+      "old": "$3,815,013",
+      "new": null,
+      "context": "| Total assets | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 46697,
+      "end": 46707,
+      "old": "$3,992,018",
+      "new": null,
+      "context": "| Total assets | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 46710,
+      "end": 46720,
+      "old": "$3,912,241",
+      "new": null,
+      "context": "| Total assets | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 46726,
+      "end": 46736,
+      "old": "$3,718,479",
+      "new": null,
+      "context": "| Total assets | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 46739,
+      "end": 46749,
+      "old": "$3,872,178",
+      "new": null,
+      "context": "| Total assets | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 46823,
+      "end": 46831,
+      "old": "$467,493",
+      "new": null,
+      "context": "| Demand deposits | $467,493 | $446,404 | $437,388 | $421,908 | $433,315 |  | $457,007 | $446,905 |",
+      "checkable": false
+    },
+    {
+      "start": 46834,
+      "end": 46842,
+      "old": "$446,404",
+      "new": null,
+      "context": "| Demand deposits | $467,493 | $446,404 | $437,388 | $421,908 | $433,315 |  | $457,007 | $446,905 |",
+      "checkable": false
+    },
+    {
+      "start": 46845,
+      "end": 46853,
+      "old": "$437,388",
+      "new": null,
+      "context": "| Demand deposits | $467,493 | $446,404 | $437,388 | $421,908 | $433,315 |  | $457,007 | $446,905 |",
+      "checkable": false
+    },
+    {
+      "start": 46856,
+      "end": 46864,
+      "old": "$421,908",
+      "new": null,
+      "context": "| Demand deposits | $467,493 | $446,404 | $437,388 | $421,908 | $433,315 |  | $457,007 | $446,905 |",
+      "checkable": false
+    },
+    {
+      "start": 46867,
+      "end": 46875,
+      "old": "$433,315",
+      "new": null,
+      "context": "| Demand deposits | $467,493 | $446,404 | $437,388 | $421,908 | $433,315 |  | $457,007 | $446,905 |",
+      "checkable": false
+    },
+    {
+      "start": 46881,
+      "end": 46889,
+      "old": "$457,007",
+      "new": null,
+      "context": "| Demand deposits | $467,493 | $446,404 | $437,388 | $421,908 | $433,315 |  | $457,007 | $446,905 |",
+      "checkable": false
+    },
+    {
+      "start": 46892,
+      "end": 46900,
+      "old": "$446,905",
+      "new": null,
+      "context": "| Demand deposits | $467,493 | $446,404 | $437,388 | $421,908 | $433,315 |  | $457,007 | $446,905 |",
+      "checkable": false
+    },
+    {
+      "start": 46995,
+      "end": 47002,
+      "old": "821,893",
+      "new": null,
+      "context": "| NOW and other demand accounts | 821,893 | 805,522 | 787,884 | 748,202 | 778,458 |  | 813,752 | 776,201 |",
+      "checkable": false
+    },
+    {
+      "start": 47005,
+      "end": 47012,
+      "old": "805,522",
+      "new": null,
+      "context": "| NOW and other demand accounts | 821,893 | 805,522 | 787,884 | 748,202 | 778,458 |  | 813,752 | 776,201 |",
+      "checkable": false
+    },
+    {
+      "start": 47015,
+      "end": 47022,
+      "old": "787,884",
+      "new": null,
+      "context": "| NOW and other demand accounts | 821,893 | 805,522 | 787,884 | 748,202 | 778,458 |  | 813,752 | 776,201 |",
+      "checkable": false
+    },
+    {
+      "start": 47025,
+      "end": 47032,
+      "old": "748,202",
+      "new": null,
+      "context": "| NOW and other demand accounts | 821,893 | 805,522 | 787,884 | 748,202 | 778,458 |  | 813,752 | 776,201 |",
+      "checkable": false
+    },
+    {
+      "start": 47035,
+      "end": 47042,
+      "old": "778,458",
+      "new": null,
+      "context": "| NOW and other demand accounts | 821,893 | 805,522 | 787,884 | 748,202 | 778,458 |  | 813,752 | 776,201 |",
+      "checkable": false
+    },
+    {
+      "start": 47048,
+      "end": 47055,
+      "old": "813,752",
+      "new": null,
+      "context": "| NOW and other demand accounts | 821,893 | 805,522 | 787,884 | 748,202 | 778,458 |  | 813,752 | 776,201 |",
+      "checkable": false
+    },
+    {
+      "start": 47058,
+      "end": 47065,
+      "old": "776,201",
+      "new": null,
+      "context": "| NOW and other demand accounts | 821,893 | 805,522 | 787,884 | 748,202 | 778,458 |  | 813,752 | 776,201 |",
+      "checkable": false
+    },
+    {
+      "start": 47094,
+      "end": 47101,
+      "old": "759,107",
+      "new": null,
+      "context": "| Money market accounts | 759,107 | 788,067 | 819,803 | 859,988 | 823,156 |  | 773,507 | 818,651 |",
+      "checkable": false
+    },
+    {
+      "start": 47104,
+      "end": 47111,
+      "old": "788,067",
+      "new": null,
+      "context": "| Money market accounts | 759,107 | 788,067 | 819,803 | 859,988 | 823,156 |  | 773,507 | 818,651 |",
+      "checkable": false
+    },
+    {
+      "start": 47114,
+      "end": 47121,
+      "old": "819,803",
+      "new": null,
+      "context": "| Money market accounts | 759,107 | 788,067 | 819,803 | 859,988 | 823,156 |  | 773,507 | 818,651 |",
+      "checkable": false
+    },
+    {
+      "start": 47124,
+      "end": 47131,
+      "old": "859,988",
+      "new": null,
+      "context": "| Money market accounts | 759,107 | 788,067 | 819,803 | 859,988 | 823,156 |  | 773,507 | 818,651 |",
+      "checkable": false
+    },
+    {
+      "start": 47134,
+      "end": 47141,
+      "old": "823,156",
+      "new": null,
+      "context": "| Money market accounts | 759,107 | 788,067 | 819,803 | 859,988 | 823,156 |  | 773,507 | 818,651 |",
+      "checkable": false
+    },
+    {
+      "start": 47147,
+      "end": 47154,
+      "old": "773,507",
+      "new": null,
+      "context": "| Money market accounts | 759,107 | 788,067 | 819,803 | 859,988 | 823,156 |  | 773,507 | 818,651 |",
+      "checkable": false
+    },
+    {
+      "start": 47157,
+      "end": 47164,
+      "old": "818,651",
+      "new": null,
+      "context": "| Money market accounts | 759,107 | 788,067 | 819,803 | 859,988 | 823,156 |  | 773,507 | 818,651 |",
+      "checkable": false
+    },
+    {
+      "start": 47188,
+      "end": 47195,
+      "old": "882,227",
+      "new": null,
+      "context": "| Savings accounts | 882,227 | 754,304 | 767,342 | 866,375 | 866,652 |  | 818,619 | 833,490 |",
+      "checkable": false
+    },
+    {
+      "start": 47198,
+      "end": 47205,
+      "old": "754,304",
+      "new": null,
+      "context": "| Savings accounts | 882,227 | 754,304 | 767,342 | 866,375 | 866,652 |  | 818,619 | 833,490 |",
+      "checkable": false
+    },
+    {
+      "start": 47208,
+      "end": 47215,
+      "old": "767,342",
+      "new": null,
+      "context": "| Savings accounts | 882,227 | 754,304 | 767,342 | 866,375 | 866,652 |  | 818,619 | 833,490 |",
+      "checkable": false
+    },
+    {
+      "start": 47218,
+      "end": 47225,
+      "old": "866,375",
+      "new": null,
+      "context": "| Savings accounts | 882,227 | 754,304 | 767,342 | 866,375 | 866,652 |  | 818,619 | 833,490 |",
+      "checkable": false
+    },
+    {
+      "start": 47228,
+      "end": 47235,
+      "old": "866,652",
+      "new": null,
+      "context": "| Savings accounts | 882,227 | 754,304 | 767,342 | 866,375 | 866,652 |  | 818,619 | 833,490 |",
+      "checkable": false
+    },
+    {
+      "start": 47241,
+      "end": 47248,
+      "old": "818,619",
+      "new": null,
+      "context": "| Savings accounts | 882,227 | 754,304 | 767,342 | 866,375 | 866,652 |  | 818,619 | 833,490 |",
+      "checkable": false
+    },
+    {
+      "start": 47251,
+      "end": 47258,
+      "old": "833,490",
+      "new": null,
+      "context": "| Savings accounts | 882,227 | 754,304 | 767,342 | 866,375 | 866,652 |  | 818,619 | 833,490 |",
+      "checkable": false
+    },
+    {
+      "start": 47279,
+      "end": 47286,
+      "old": "329,300",
+      "new": null,
+      "context": "| Time deposits | 329,300 | 335,702 | 404,682 | 425,238 | 423,107 |  | 332,484 | 427,224 |",
+      "checkable": false
+    },
+    {
+      "start": 47289,
+      "end": 47296,
+      "old": "335,702",
+      "new": null,
+      "context": "| Time deposits | 329,300 | 335,702 | 404,682 | 425,238 | 423,107 |  | 332,484 | 427,224 |",
+      "checkable": false
+    },
+    {
+      "start": 47299,
+      "end": 47306,
+      "old": "404,682",
+      "new": null,
+      "context": "| Time deposits | 329,300 | 335,702 | 404,682 | 425,238 | 423,107 |  | 332,484 | 427,224 |",
+      "checkable": false
+    },
+    {
+      "start": 47309,
+      "end": 47316,
+      "old": "425,238",
+      "new": null,
+      "context": "| Time deposits | 329,300 | 335,702 | 404,682 | 425,238 | 423,107 |  | 332,484 | 427,224 |",
+      "checkable": false
+    },
+    {
+      "start": 47319,
+      "end": 47326,
+      "old": "423,107",
+      "new": null,
+      "context": "| Time deposits | 329,300 | 335,702 | 404,682 | 425,238 | 423,107 |  | 332,484 | 427,224 |",
+      "checkable": false
+    },
+    {
+      "start": 47332,
+      "end": 47339,
+      "old": "332,484",
+      "new": null,
+      "context": "| Time deposits | 329,300 | 335,702 | 404,682 | 425,238 | 423,107 |  | 332,484 | 427,224 |",
+      "checkable": false
+    },
+    {
+      "start": 47342,
+      "end": 47349,
+      "old": "427,224",
+      "new": null,
+      "context": "| Time deposits | 329,300 | 335,702 | 404,682 | 425,238 | 423,107 |  | 332,484 | 427,224 |",
+      "checkable": false
+    },
+    {
+      "start": 47371,
+      "end": 47380,
+      "old": "3,260,020",
+      "new": null,
+      "context": "| Total Deposits | 3,260,020 | 3,129,999 | 3,217,099 | 3,321,711 | 3,324,688 |  | 3,195,369 | 3,302,471 |",
+      "checkable": false
+    },
+    {
+      "start": 47383,
+      "end": 47392,
+      "old": "3,129,999",
+      "new": null,
+      "context": "| Total Deposits | 3,260,020 | 3,129,999 | 3,217,099 | 3,321,711 | 3,324,688 |  | 3,195,369 | 3,302,471 |",
+      "checkable": false
+    },
+    {
+      "start": 47395,
+      "end": 47404,
+      "old": "3,217,099",
+      "new": null,
+      "context": "| Total Deposits | 3,260,020 | 3,129,999 | 3,217,099 | 3,321,711 | 3,324,688 |  | 3,195,369 | 3,302,471 |",
+      "checkable": false
+    },
+    {
+      "start": 47407,
+      "end": 47416,
+      "old": "3,321,711",
+      "new": null,
+      "context": "| Total Deposits | 3,260,020 | 3,129,999 | 3,217,099 | 3,321,711 | 3,324,688 |  | 3,195,369 | 3,302,471 |",
+      "checkable": false
+    },
+    {
+      "start": 47419,
+      "end": 47428,
+      "old": "3,324,688",
+      "new": null,
+      "context": "| Total Deposits | 3,260,020 | 3,129,999 | 3,217,099 | 3,321,711 | 3,324,688 |  | 3,195,369 | 3,302,471 |",
+      "checkable": false
+    },
+    {
+      "start": 47434,
+      "end": 47443,
+      "old": "3,195,369",
+      "new": null,
+      "context": "| Total Deposits | 3,260,020 | 3,129,999 | 3,217,099 | 3,321,711 | 3,324,688 |  | 3,195,369 | 3,302,471 |",
+      "checkable": false
+    },
+    {
+      "start": 47446,
+      "end": 47455,
+      "old": "3,302,471",
+      "new": null,
+      "context": "| Total Deposits | 3,260,020 | 3,129,999 | 3,217,099 | 3,321,711 | 3,324,688 |  | 3,195,369 | 3,302,471 |",
+      "checkable": false
+    },
+    {
+      "start": 47473,
+      "end": 47480,
+      "old": "117,701",
+      "new": null,
+      "context": "| Borrowings | 117,701 | 116,955 | 160,886 | 238,994 | 158,919 |  | 117,330 | 139,553 |",
+      "checkable": false
+    },
+    {
+      "start": 47483,
+      "end": 47490,
+      "old": "116,955",
+      "new": null,
+      "context": "| Borrowings | 117,701 | 116,955 | 160,886 | 238,994 | 158,919 |  | 117,330 | 139,553 |",
+      "checkable": false
+    },
+    {
+      "start": 47493,
+      "end": 47500,
+      "old": "160,886",
+      "new": null,
+      "context": "| Borrowings | 117,701 | 116,955 | 160,886 | 238,994 | 158,919 |  | 117,330 | 139,553 |",
+      "checkable": false
+    },
+    {
+      "start": 47503,
+      "end": 47510,
+      "old": "238,994",
+      "new": null,
+      "context": "| Borrowings | 117,701 | 116,955 | 160,886 | 238,994 | 158,919 |  | 117,330 | 139,553 |",
+      "checkable": false
+    },
+    {
+      "start": 47513,
+      "end": 47520,
+      "old": "158,919",
+      "new": null,
+      "context": "| Borrowings | 117,701 | 116,955 | 160,886 | 238,994 | 158,919 |  | 117,330 | 139,553 |",
+      "checkable": false
+    },
+    {
+      "start": 47526,
+      "end": 47533,
+      "old": "117,330",
+      "new": null,
+      "context": "| Borrowings | 117,701 | 116,955 | 160,886 | 238,994 | 158,919 |  | 117,330 | 139,553 |",
+      "checkable": false
+    },
+    {
+      "start": 47536,
+      "end": 47543,
+      "old": "139,553",
+      "new": null,
+      "context": "| Borrowings | 117,701 | 116,955 | 160,886 | 238,994 | 158,919 |  | 117,330 | 139,553 |",
+      "checkable": false
+    },
+    {
+      "start": 47564,
+      "end": 47573,
+      "old": "3,377,721",
+      "new": null,
+      "context": "| Total Funding | 3,377,721 | 3,246,954 | 3,377,985 | 3,560,705 | 3,483,607 |  | 3,312,699 | 3,442,024 |",
+      "checkable": false
+    },
+    {
+      "start": 47576,
+      "end": 47585,
+      "old": "3,246,954",
+      "new": null,
+      "context": "| Total Funding | 3,377,721 | 3,246,954 | 3,377,985 | 3,560,705 | 3,483,607 |  | 3,312,699 | 3,442,024 |",
+      "checkable": false
+    },
+    {
+      "start": 47588,
+      "end": 47597,
+      "old": "3,377,985",
+      "new": null,
+      "context": "| Total Funding | 3,377,721 | 3,246,954 | 3,377,985 | 3,560,705 | 3,483,607 |  | 3,312,699 | 3,442,024 |",
+      "checkable": false
+    },
+    {
+      "start": 47600,
+      "end": 47609,
+      "old": "3,560,705",
+      "new": null,
+      "context": "| Total Funding | 3,377,721 | 3,246,954 | 3,377,985 | 3,560,705 | 3,483,607 |  | 3,312,699 | 3,442,024 |",
+      "checkable": false
+    },
+    {
+      "start": 47612,
+      "end": 47621,
+      "old": "3,483,607",
+      "new": null,
+      "context": "| Total Funding | 3,377,721 | 3,246,954 | 3,377,985 | 3,560,705 | 3,483,607 |  | 3,312,699 | 3,442,024 |",
+      "checkable": false
+    },
+    {
+      "start": 47627,
+      "end": 47636,
+      "old": "3,312,699",
+      "new": null,
+      "context": "| Total Funding | 3,377,721 | 3,246,954 | 3,377,985 | 3,560,705 | 3,483,607 |  | 3,312,699 | 3,442,024 |",
+      "checkable": false
+    },
+    {
+      "start": 47639,
+      "end": 47648,
+      "old": "3,442,024",
+      "new": null,
+      "context": "| Total Funding | 3,377,721 | 3,246,954 | 3,377,985 | 3,560,705 | 3,483,607 |  | 3,312,699 | 3,442,024 |",
+      "checkable": false
+    },
+    {
+      "start": 47673,
+      "end": 47679,
+      "old": "36,649",
+      "new": null,
+      "context": "| Other Liabilities | 36,649 | 38,280 | 39,566 | 36,527 | 34,494 |  | 37,461 | 34,708 |",
+      "checkable": false
+    },
+    {
+      "start": 47682,
+      "end": 47688,
+      "old": "38,280",
+      "new": null,
+      "context": "| Other Liabilities | 36,649 | 38,280 | 39,566 | 36,527 | 34,494 |  | 37,461 | 34,708 |",
+      "checkable": false
+    },
+    {
+      "start": 47691,
+      "end": 47697,
+      "old": "39,566",
+      "new": null,
+      "context": "| Other Liabilities | 36,649 | 38,280 | 39,566 | 36,527 | 34,494 |  | 37,461 | 34,708 |",
+      "checkable": false
+    },
+    {
+      "start": 47700,
+      "end": 47706,
+      "old": "36,527",
+      "new": null,
+      "context": "| Other Liabilities | 36,649 | 38,280 | 39,566 | 36,527 | 34,494 |  | 37,461 | 34,708 |",
+      "checkable": false
+    },
+    {
+      "start": 47709,
+      "end": 47715,
+      "old": "34,494",
+      "new": null,
+      "context": "| Other Liabilities | 36,649 | 38,280 | 39,566 | 36,527 | 34,494 |  | 37,461 | 34,708 |",
+      "checkable": false
+    },
+    {
+      "start": 47721,
+      "end": 47727,
+      "old": "37,461",
+      "new": null,
+      "context": "| Other Liabilities | 36,649 | 38,280 | 39,566 | 36,527 | 34,494 |  | 37,461 | 34,708 |",
+      "checkable": false
+    },
+    {
+      "start": 47730,
+      "end": 47736,
+      "old": "34,708",
+      "new": null,
+      "context": "| Other Liabilities | 36,649 | 38,280 | 39,566 | 36,527 | 34,494 |  | 37,461 | 34,708 |",
+      "checkable": false
+    },
+    {
+      "start": 47760,
+      "end": 47769,
+      "old": "3,414,370",
+      "new": null,
+      "context": "| Total liabilites | 3,414,370 | 3,285,234 | 3,417,551 | 3,597,232 | 3,518,101 |  | 3,350,160 | 3,476,732 |",
+      "checkable": false
+    },
+    {
+      "start": 47772,
+      "end": 47781,
+      "old": "3,285,234",
+      "new": null,
+      "context": "| Total liabilites | 3,414,370 | 3,285,234 | 3,417,551 | 3,597,232 | 3,518,101 |  | 3,350,160 | 3,476,732 |",
+      "checkable": false
+    },
+    {
+      "start": 47784,
+      "end": 47793,
+      "old": "3,417,551",
+      "new": null,
+      "context": "| Total liabilites | 3,414,370 | 3,285,234 | 3,417,551 | 3,597,232 | 3,518,101 |  | 3,350,160 | 3,476,732 |",
+      "checkable": false
+    },
+    {
+      "start": 47796,
+      "end": 47805,
+      "old": "3,597,232",
+      "new": null,
+      "context": "| Total liabilites | 3,414,370 | 3,285,234 | 3,417,551 | 3,597,232 | 3,518,101 |  | 3,350,160 | 3,476,732 |",
+      "checkable": false
+    },
+    {
+      "start": 47808,
+      "end": 47817,
+      "old": "3,518,101",
+      "new": null,
+      "context": "| Total liabilites | 3,414,370 | 3,285,234 | 3,417,551 | 3,597,232 | 3,518,101 |  | 3,350,160 | 3,476,732 |",
+      "checkable": false
+    },
+    {
+      "start": 47823,
+      "end": 47832,
+      "old": "3,350,160",
+      "new": null,
+      "context": "| Total liabilites | 3,414,370 | 3,285,234 | 3,417,551 | 3,597,232 | 3,518,101 |  | 3,350,160 | 3,476,732 |",
+      "checkable": false
+    },
+    {
+      "start": 47835,
+      "end": 47844,
+      "old": "3,476,732",
+      "new": null,
+      "context": "| Total liabilites | 3,414,370 | 3,285,234 | 3,417,551 | 3,597,232 | 3,518,101 |  | 3,350,160 | 3,476,732 |",
+      "checkable": false
+    },
+    {
+      "start": 47886,
+      "end": 47893,
+      "old": "380,145",
+      "new": null,
+      "context": "| Primis common stockholders' equity | 380,145 | 344,381 | 382,370 | 377,314 | 374,731 |  | 362,328 | 375,265 |",
+      "checkable": false
+    },
+    {
+      "start": 47896,
+      "end": 47903,
+      "old": "344,381",
+      "new": null,
+      "context": "| Primis common stockholders' equity | 380,145 | 344,381 | 382,370 | 377,314 | 374,731 |  | 362,328 | 375,265 |",
+      "checkable": false
+    },
+    {
+      "start": 47906,
+      "end": 47913,
+      "old": "382,370",
+      "new": null,
+      "context": "| Primis common stockholders' equity | 380,145 | 344,381 | 382,370 | 377,314 | 374,731 |  | 362,328 | 375,265 |",
+      "checkable": false
+    },
+    {
+      "start": 47916,
+      "end": 47923,
+      "old": "377,314",
+      "new": null,
+      "context": "| Primis common stockholders' equity | 380,145 | 344,381 | 382,370 | 377,314 | 374,731 |  | 362,328 | 375,265 |",
+      "checkable": false
+    },
+    {
+      "start": 47926,
+      "end": 47933,
+      "old": "374,731",
+      "new": null,
+      "context": "| Primis common stockholders' equity | 380,145 | 344,381 | 382,370 | 377,314 | 374,731 |  | 362,328 | 375,265 |",
+      "checkable": false
+    },
+    {
+      "start": 47939,
+      "end": 47946,
+      "old": "362,328",
+      "new": null,
+      "context": "| Primis common stockholders' equity | 380,145 | 344,381 | 382,370 | 377,314 | 374,731 |  | 362,328 | 375,265 |",
+      "checkable": false
+    },
+    {
+      "start": 47949,
+      "end": 47956,
+      "old": "375,265",
+      "new": null,
+      "context": "| Primis common stockholders' equity | 380,145 | 344,381 | 382,370 | 377,314 | 374,731 |  | 362,328 | 375,265 |",
+      "checkable": false
+    },
+    {
+      "start": 47987,
+      "end": 47988,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Noncontrolling interest | \u2014 | 11,982 | 15,092 | 17,472 | 19,409 |  | 5,991 | 20,181 |",
+      "checkable": false
+    },
+    {
+      "start": 47991,
+      "end": 47997,
+      "old": "11,982",
+      "new": null,
+      "context": "| Noncontrolling interest | \u2014 | 11,982 | 15,092 | 17,472 | 19,409 |  | 5,991 | 20,181 |",
+      "checkable": false
+    },
+    {
+      "start": 48000,
+      "end": 48006,
+      "old": "15,092",
+      "new": null,
+      "context": "| Noncontrolling interest | \u2014 | 11,982 | 15,092 | 17,472 | 19,409 |  | 5,991 | 20,181 |",
+      "checkable": false
+    },
+    {
+      "start": 48009,
+      "end": 48015,
+      "old": "17,472",
+      "new": null,
+      "context": "| Noncontrolling interest | \u2014 | 11,982 | 15,092 | 17,472 | 19,409 |  | 5,991 | 20,181 |",
+      "checkable": false
+    },
+    {
+      "start": 48018,
+      "end": 48024,
+      "old": "19,409",
+      "new": null,
+      "context": "| Noncontrolling interest | \u2014 | 11,982 | 15,092 | 17,472 | 19,409 |  | 5,991 | 20,181 |",
+      "checkable": false
+    },
+    {
+      "start": 48030,
+      "end": 48035,
+      "old": "5,991",
+      "new": null,
+      "context": "| Noncontrolling interest | \u2014 | 11,982 | 15,092 | 17,472 | 19,409 |  | 5,991 | 20,181 |",
+      "checkable": false
+    },
+    {
+      "start": 48038,
+      "end": 48044,
+      "old": "20,181",
+      "new": null,
+      "context": "| Noncontrolling interest | \u2014 | 11,982 | 15,092 | 17,472 | 19,409 |  | 5,991 | 20,181 |",
+      "checkable": false
+    },
+    {
+      "start": 48078,
+      "end": 48085,
+      "old": "380,145",
+      "new": null,
+      "context": "| Total stockholders' equity | 380,145 | 356,363 | 397,462 | 394,786 | 394,140 |  | 368,319 | 395,446 |",
+      "checkable": false
+    },
+    {
+      "start": 48088,
+      "end": 48095,
+      "old": "356,363",
+      "new": null,
+      "context": "| Total stockholders' equity | 380,145 | 356,363 | 397,462 | 394,786 | 394,140 |  | 368,319 | 395,446 |",
+      "checkable": false
+    },
+    {
+      "start": 48098,
+      "end": 48105,
+      "old": "397,462",
+      "new": null,
+      "context": "| Total stockholders' equity | 380,145 | 356,363 | 397,462 | 394,786 | 394,140 |  | 368,319 | 395,446 |",
+      "checkable": false
+    },
+    {
+      "start": 48108,
+      "end": 48115,
+      "old": "394,786",
+      "new": null,
+      "context": "| Total stockholders' equity | 380,145 | 356,363 | 397,462 | 394,786 | 394,140 |  | 368,319 | 395,446 |",
+      "checkable": false
+    },
+    {
+      "start": 48118,
+      "end": 48125,
+      "old": "394,140",
+      "new": null,
+      "context": "| Total stockholders' equity | 380,145 | 356,363 | 397,462 | 394,786 | 394,140 |  | 368,319 | 395,446 |",
+      "checkable": false
+    },
+    {
+      "start": 48131,
+      "end": 48138,
+      "old": "368,319",
+      "new": null,
+      "context": "| Total stockholders' equity | 380,145 | 356,363 | 397,462 | 394,786 | 394,140 |  | 368,319 | 395,446 |",
+      "checkable": false
+    },
+    {
+      "start": 48141,
+      "end": 48148,
+      "old": "395,446",
+      "new": null,
+      "context": "| Total stockholders' equity | 380,145 | 356,363 | 397,462 | 394,786 | 394,140 |  | 368,319 | 395,446 |",
+      "checkable": false
+    },
+    {
+      "start": 48198,
+      "end": 48208,
+      "old": "$3,794,515",
+      "new": null,
+      "context": "| Total liabilities and stockholders' equity | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 48211,
+      "end": 48221,
+      "old": "$3,641,597",
+      "new": null,
+      "context": "| Total liabilities and stockholders' equity | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 48224,
+      "end": 48234,
+      "old": "$3,815,013",
+      "new": null,
+      "context": "| Total liabilities and stockholders' equity | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 48237,
+      "end": 48247,
+      "old": "$3,992,018",
+      "new": null,
+      "context": "| Total liabilities and stockholders' equity | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 48250,
+      "end": 48260,
+      "old": "$3,912,241",
+      "new": null,
+      "context": "| Total liabilities and stockholders' equity | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 48266,
+      "end": 48276,
+      "old": "$3,718,479",
+      "new": null,
+      "context": "| Total liabilities and stockholders' equity | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 48279,
+      "end": 48289,
+      "old": "$3,872,178",
+      "new": null,
+      "context": "| Total liabilities and stockholders' equity | $3,794,515 | $3,641,597 | $3,815,013 | $3,992,018 | $3,912,241 |  | $3,718,479 | $3,872,178 |",
+      "checkable": false
+    },
+    {
+      "start": 48364,
+      "end": 48370,
+      "old": "$1,754",
+      "new": null,
+      "context": "| Loans held for sale | $1,754 | $2,564 | $1,553 | $1,589 | $1,521 |  | $2,810 | $2,428 |",
+      "checkable": false
+    },
+    {
+      "start": 48373,
+      "end": 48379,
+      "old": "$2,564",
+      "new": null,
+      "context": "| Loans held for sale | $1,754 | $2,564 | $1,553 | $1,589 | $1,521 |  | $2,810 | $2,428 |",
+      "checkable": false
+    },
+    {
+      "start": 48382,
+      "end": 48388,
+      "old": "$1,553",
+      "new": null,
+      "context": "| Loans held for sale | $1,754 | $2,564 | $1,553 | $1,589 | $1,521 |  | $2,810 | $2,428 |",
+      "checkable": false
+    },
+    {
+      "start": 48391,
+      "end": 48397,
+      "old": "$1,589",
+      "new": null,
+      "context": "| Loans held for sale | $1,754 | $2,564 | $1,553 | $1,589 | $1,521 |  | $2,810 | $2,428 |",
+      "checkable": false
+    },
+    {
+      "start": 48400,
+      "end": 48406,
+      "old": "$1,521",
+      "new": null,
+      "context": "| Loans held for sale | $1,754 | $2,564 | $1,553 | $1,589 | $1,521 |  | $2,810 | $2,428 |",
+      "checkable": false
+    },
+    {
+      "start": 48412,
+      "end": 48418,
+      "old": "$2,810",
+      "new": null,
+      "context": "| Loans held for sale | $1,754 | $2,564 | $1,553 | $1,589 | $1,521 |  | $2,810 | $2,428 |",
+      "checkable": false
+    },
+    {
+      "start": 48421,
+      "end": 48427,
+      "old": "$2,428",
+      "new": null,
+      "context": "| Loans held for sale | $1,754 | $2,564 | $1,553 | $1,589 | $1,521 |  | $2,810 | $2,428 |",
+      "checkable": false
+    },
+    {
+      "start": 48440,
+      "end": 48446,
+      "old": "43,271",
+      "new": null,
+      "context": "| Loans | 43,271 | 42,400 | 46,831 | 52,699 | 48,024 |  | 87,179 | 94,857 |",
+      "checkable": false
+    },
+    {
+      "start": 48449,
+      "end": 48455,
+      "old": "42,400",
+      "new": null,
+      "context": "| Loans | 43,271 | 42,400 | 46,831 | 52,699 | 48,024 |  | 87,179 | 94,857 |",
+      "checkable": false
+    },
+    {
+      "start": 48458,
+      "end": 48464,
+      "old": "46,831",
+      "new": null,
+      "context": "| Loans | 43,271 | 42,400 | 46,831 | 52,699 | 48,024 |  | 87,179 | 94,857 |",
+      "checkable": false
+    },
+    {
+      "start": 48467,
+      "end": 48473,
+      "old": "52,699",
+      "new": null,
+      "context": "| Loans | 43,271 | 42,400 | 46,831 | 52,699 | 48,024 |  | 87,179 | 94,857 |",
+      "checkable": false
+    },
+    {
+      "start": 48476,
+      "end": 48482,
+      "old": "48,024",
+      "new": null,
+      "context": "| Loans | 43,271 | 42,400 | 46,831 | 52,699 | 48,024 |  | 87,179 | 94,857 |",
+      "checkable": false
+    },
+    {
+      "start": 48488,
+      "end": 48494,
+      "old": "87,179",
+      "new": null,
+      "context": "| Loans | 43,271 | 42,400 | 46,831 | 52,699 | 48,024 |  | 87,179 | 94,857 |",
+      "checkable": false
+    },
+    {
+      "start": 48497,
+      "end": 48503,
+      "old": "94,857",
+      "new": null,
+      "context": "| Loans | 43,271 | 42,400 | 46,831 | 52,699 | 48,024 |  | 87,179 | 94,857 |",
+      "checkable": false
+    },
+    {
+      "start": 48532,
+      "end": 48537,
+      "old": "1,928",
+      "new": null,
+      "context": "| Investment securities | 1,928 | 1,906 | 1,894 | 1,799 | 1,805 |  | 3,834 | 3,520 |",
+      "checkable": false
+    },
+    {
+      "start": 48540,
+      "end": 48545,
+      "old": "1,906",
+      "new": null,
+      "context": "| Investment securities | 1,928 | 1,906 | 1,894 | 1,799 | 1,805 |  | 3,834 | 3,520 |",
+      "checkable": false
+    },
+    {
+      "start": 48548,
+      "end": 48553,
+      "old": "1,894",
+      "new": null,
+      "context": "| Investment securities | 1,928 | 1,906 | 1,894 | 1,799 | 1,805 |  | 3,834 | 3,520 |",
+      "checkable": false
+    },
+    {
+      "start": 48556,
+      "end": 48561,
+      "old": "1,799",
+      "new": null,
+      "context": "| Investment securities | 1,928 | 1,906 | 1,894 | 1,799 | 1,805 |  | 3,834 | 3,520 |",
+      "checkable": false
+    },
+    {
+      "start": 48564,
+      "end": 48569,
+      "old": "1,805",
+      "new": null,
+      "context": "| Investment securities | 1,928 | 1,906 | 1,894 | 1,799 | 1,805 |  | 3,834 | 3,520 |",
+      "checkable": false
+    },
+    {
+      "start": 48575,
+      "end": 48580,
+      "old": "3,834",
+      "new": null,
+      "context": "| Investment securities | 1,928 | 1,906 | 1,894 | 1,799 | 1,805 |  | 3,834 | 3,520 |",
+      "checkable": false
+    },
+    {
+      "start": 48583,
+      "end": 48588,
+      "old": "3,520",
+      "new": null,
+      "context": "| Investment securities | 1,928 | 1,906 | 1,894 | 1,799 | 1,805 |  | 3,834 | 3,520 |",
+      "checkable": false
+    },
+    {
+      "start": 48616,
+      "end": 48619,
+      "old": "982",
+      "new": null,
+      "context": "| Other earning assets | 982 | 853 | 1,060 | 1,017 | 841 |  | 1,835 | 1,739 |",
+      "checkable": false
+    },
+    {
+      "start": 48622,
+      "end": 48625,
+      "old": "853",
+      "new": null,
+      "context": "| Other earning assets | 982 | 853 | 1,060 | 1,017 | 841 |  | 1,835 | 1,739 |",
+      "checkable": false
+    },
+    {
+      "start": 48628,
+      "end": 48633,
+      "old": "1,060",
+      "new": null,
+      "context": "| Other earning assets | 982 | 853 | 1,060 | 1,017 | 841 |  | 1,835 | 1,739 |",
+      "checkable": false
+    },
+    {
+      "start": 48636,
+      "end": 48641,
+      "old": "1,017",
+      "new": null,
+      "context": "| Other earning assets | 982 | 853 | 1,060 | 1,017 | 841 |  | 1,835 | 1,739 |",
+      "checkable": false
+    },
+    {
+      "start": 48644,
+      "end": 48647,
+      "old": "841",
+      "new": null,
+      "context": "| Other earning assets | 982 | 853 | 1,060 | 1,017 | 841 |  | 1,835 | 1,739 |",
+      "checkable": false
+    },
+    {
+      "start": 48653,
+      "end": 48658,
+      "old": "1,835",
+      "new": null,
+      "context": "| Other earning assets | 982 | 853 | 1,060 | 1,017 | 841 |  | 1,835 | 1,739 |",
+      "checkable": false
+    },
+    {
+      "start": 48661,
+      "end": 48666,
+      "old": "1,739",
+      "new": null,
+      "context": "| Other earning assets | 982 | 853 | 1,060 | 1,017 | 841 |  | 1,835 | 1,739 |",
+      "checkable": false
+    },
+    {
+      "start": 48701,
+      "end": 48707,
+      "old": "47,935",
+      "new": null,
+      "context": "| Total Earning Assets Income | 47,935 | 47,723 | 51,338 | 57,104 | 52,191 |  | 95,658 | 102,544 |",
+      "checkable": false
+    },
+    {
+      "start": 48710,
+      "end": 48716,
+      "old": "47,723",
+      "new": null,
+      "context": "| Total Earning Assets Income | 47,935 | 47,723 | 51,338 | 57,104 | 52,191 |  | 95,658 | 102,544 |",
+      "checkable": false
+    },
+    {
+      "start": 48719,
+      "end": 48725,
+      "old": "51,338",
+      "new": null,
+      "context": "| Total Earning Assets Income | 47,935 | 47,723 | 51,338 | 57,104 | 52,191 |  | 95,658 | 102,544 |",
+      "checkable": false
+    },
+    {
+      "start": 48728,
+      "end": 48734,
+      "old": "57,104",
+      "new": null,
+      "context": "| Total Earning Assets Income | 47,935 | 47,723 | 51,338 | 57,104 | 52,191 |  | 95,658 | 102,544 |",
+      "checkable": false
+    },
+    {
+      "start": 48737,
+      "end": 48743,
+      "old": "52,191",
+      "new": null,
+      "context": "| Total Earning Assets Income | 47,935 | 47,723 | 51,338 | 57,104 | 52,191 |  | 95,658 | 102,544 |",
+      "checkable": false
+    },
+    {
+      "start": 48749,
+      "end": 48755,
+      "old": "95,658",
+      "new": null,
+      "context": "| Total Earning Assets Income | 47,935 | 47,723 | 51,338 | 57,104 | 52,191 |  | 95,658 | 102,544 |",
+      "checkable": false
+    },
+    {
+      "start": 48758,
+      "end": 48765,
+      "old": "102,544",
+      "new": null,
+      "context": "| Total Earning Assets Income | 47,935 | 47,723 | 51,338 | 57,104 | 52,191 |  | 95,658 | 102,544 |",
+      "checkable": false
+    },
+    {
+      "start": 48797,
+      "end": 48798,
+      "old": "-",
+      "new": null,
+      "context": "| Non-interest bearing DDA | - | - | - | - | - |  | - | - |",
+      "checkable": false
+    },
+    {
+      "start": 48801,
+      "end": 48802,
+      "old": "-",
+      "new": null,
+      "context": "| Non-interest bearing DDA | - | - | - | - | - |  | - | - |",
+      "checkable": false
+    },
+    {
+      "start": 48805,
+      "end": 48806,
+      "old": "-",
+      "new": null,
+      "context": "| Non-interest bearing DDA | - | - | - | - | - |  | - | - |",
+      "checkable": false
+    },
+    {
+      "start": 48809,
+      "end": 48810,
+      "old": "-",
+      "new": null,
+      "context": "| Non-interest bearing DDA | - | - | - | - | - |  | - | - |",
+      "checkable": false
+    },
+    {
+      "start": 48813,
+      "end": 48814,
+      "old": "-",
+      "new": null,
+      "context": "| Non-interest bearing DDA | - | - | - | - | - |  | - | - |",
+      "checkable": false
+    },
+    {
+      "start": 48820,
+      "end": 48821,
+      "old": "-",
+      "new": null,
+      "context": "| Non-interest bearing DDA | - | - | - | - | - |  | - | - |",
+      "checkable": false
+    },
+    {
+      "start": 48824,
+      "end": 48825,
+      "old": "-",
+      "new": null,
+      "context": "| Non-interest bearing DDA | - | - | - | - | - |  | - | - |",
+      "checkable": false
+    },
+    {
+      "start": 48879,
+      "end": 48884,
+      "old": "4,603",
+      "new": null,
+      "context": "| NOW and other interest-bearing demand accounts | 4,603 | 4,515 | 4,771 | 4,630 | 4,827 |  | 9,118 | 9,294 |",
+      "checkable": false
+    },
+    {
+      "start": 48887,
+      "end": 48892,
+      "old": "4,515",
+      "new": null,
+      "context": "| NOW and other interest-bearing demand accounts | 4,603 | 4,515 | 4,771 | 4,630 | 4,827 |  | 9,118 | 9,294 |",
+      "checkable": false
+    },
+    {
+      "start": 48895,
+      "end": 48900,
+      "old": "4,771",
+      "new": null,
+      "context": "| NOW and other interest-bearing demand accounts | 4,603 | 4,515 | 4,771 | 4,630 | 4,827 |  | 9,118 | 9,294 |",
+      "checkable": false
+    },
+    {
+      "start": 48903,
+      "end": 48908,
+      "old": "4,630",
+      "new": null,
+      "context": "| NOW and other interest-bearing demand accounts | 4,603 | 4,515 | 4,771 | 4,630 | 4,827 |  | 9,118 | 9,294 |",
+      "checkable": false
+    },
+    {
+      "start": 48911,
+      "end": 48916,
+      "old": "4,827",
+      "new": null,
+      "context": "| NOW and other interest-bearing demand accounts | 4,603 | 4,515 | 4,771 | 4,630 | 4,827 |  | 9,118 | 9,294 |",
+      "checkable": false
+    },
+    {
+      "start": 48922,
+      "end": 48927,
+      "old": "9,118",
+      "new": null,
+      "context": "| NOW and other interest-bearing demand accounts | 4,603 | 4,515 | 4,771 | 4,630 | 4,827 |  | 9,118 | 9,294 |",
+      "checkable": false
+    },
+    {
+      "start": 48930,
+      "end": 48935,
+      "old": "9,294",
+      "new": null,
+      "context": "| NOW and other interest-bearing demand accounts | 4,603 | 4,515 | 4,771 | 4,630 | 4,827 |  | 9,118 | 9,294 |",
+      "checkable": false
+    },
+    {
+      "start": 48964,
+      "end": 48969,
+      "old": "5,271",
+      "new": null,
+      "context": "| Money market accounts | 5,271 | 5,420 | 6,190 | 7,432 | 6,788 |  | 10,691 | 13,300 |",
+      "checkable": false
+    },
+    {
+      "start": 48972,
+      "end": 48977,
+      "old": "5,420",
+      "new": null,
+      "context": "| Money market accounts | 5,271 | 5,420 | 6,190 | 7,432 | 6,788 |  | 10,691 | 13,300 |",
+      "checkable": false
+    },
+    {
+      "start": 48980,
+      "end": 48985,
+      "old": "6,190",
+      "new": null,
+      "context": "| Money market accounts | 5,271 | 5,420 | 6,190 | 7,432 | 6,788 |  | 10,691 | 13,300 |",
+      "checkable": false
+    },
+    {
+      "start": 48988,
+      "end": 48993,
+      "old": "7,432",
+      "new": null,
+      "context": "| Money market accounts | 5,271 | 5,420 | 6,190 | 7,432 | 6,788 |  | 10,691 | 13,300 |",
+      "checkable": false
+    },
+    {
+      "start": 48996,
+      "end": 49001,
+      "old": "6,788",
+      "new": null,
+      "context": "| Money market accounts | 5,271 | 5,420 | 6,190 | 7,432 | 6,788 |  | 10,691 | 13,300 |",
+      "checkable": false
+    },
+    {
+      "start": 49007,
+      "end": 49013,
+      "old": "10,691",
+      "new": null,
+      "context": "| Money market accounts | 5,271 | 5,420 | 6,190 | 7,432 | 6,788 |  | 10,691 | 13,300 |",
+      "checkable": false
+    },
+    {
+      "start": 49016,
+      "end": 49022,
+      "old": "13,300",
+      "new": null,
+      "context": "| Money market accounts | 5,271 | 5,420 | 6,190 | 7,432 | 6,788 |  | 10,691 | 13,300 |",
+      "checkable": false
+    },
+    {
+      "start": 49046,
+      "end": 49051,
+      "old": "7,793",
+      "new": null,
+      "context": "| Savings accounts | 7,793 | 6,418 | 7,587 | 8,918 | 8,912 |  | 14,211 | 16,957 |",
+      "checkable": false
+    },
+    {
+      "start": 49054,
+      "end": 49059,
+      "old": "6,418",
+      "new": null,
+      "context": "| Savings accounts | 7,793 | 6,418 | 7,587 | 8,918 | 8,912 |  | 14,211 | 16,957 |",
+      "checkable": false
+    },
+    {
+      "start": 49062,
+      "end": 49067,
+      "old": "7,587",
+      "new": null,
+      "context": "| Savings accounts | 7,793 | 6,418 | 7,587 | 8,918 | 8,912 |  | 14,211 | 16,957 |",
+      "checkable": false
+    },
+    {
+      "start": 49070,
+      "end": 49075,
+      "old": "8,918",
+      "new": null,
+      "context": "| Savings accounts | 7,793 | 6,418 | 7,587 | 8,918 | 8,912 |  | 14,211 | 16,957 |",
+      "checkable": false
+    },
+    {
+      "start": 49078,
+      "end": 49083,
+      "old": "8,912",
+      "new": null,
+      "context": "| Savings accounts | 7,793 | 6,418 | 7,587 | 8,918 | 8,912 |  | 14,211 | 16,957 |",
+      "checkable": false
+    },
+    {
+      "start": 49089,
+      "end": 49095,
+      "old": "14,211",
+      "new": null,
+      "context": "| Savings accounts | 7,793 | 6,418 | 7,587 | 8,918 | 8,912 |  | 14,211 | 16,957 |",
+      "checkable": false
+    },
+    {
+      "start": 49098,
+      "end": 49104,
+      "old": "16,957",
+      "new": null,
+      "context": "| Savings accounts | 7,793 | 6,418 | 7,587 | 8,918 | 8,912 |  | 14,211 | 16,957 |",
+      "checkable": false
+    },
+    {
+      "start": 49125,
+      "end": 49130,
+      "old": "2,830",
+      "new": null,
+      "context": "| Time deposits | 2,830 | 3,039 | 4,127 | 4,371 | 4,095 |  | 5,869 | 8,085 |",
+      "checkable": false
+    },
+    {
+      "start": 49133,
+      "end": 49138,
+      "old": "3,039",
+      "new": null,
+      "context": "| Time deposits | 2,830 | 3,039 | 4,127 | 4,371 | 4,095 |  | 5,869 | 8,085 |",
+      "checkable": false
+    },
+    {
+      "start": 49141,
+      "end": 49146,
+      "old": "4,127",
+      "new": null,
+      "context": "| Time deposits | 2,830 | 3,039 | 4,127 | 4,371 | 4,095 |  | 5,869 | 8,085 |",
+      "checkable": false
+    },
+    {
+      "start": 49149,
+      "end": 49154,
+      "old": "4,371",
+      "new": null,
+      "context": "| Time deposits | 2,830 | 3,039 | 4,127 | 4,371 | 4,095 |  | 5,869 | 8,085 |",
+      "checkable": false
+    },
+    {
+      "start": 49157,
+      "end": 49162,
+      "old": "4,095",
+      "new": null,
+      "context": "| Time deposits | 2,830 | 3,039 | 4,127 | 4,371 | 4,095 |  | 5,869 | 8,085 |",
+      "checkable": false
+    },
+    {
+      "start": 49168,
+      "end": 49173,
+      "old": "5,869",
+      "new": null,
+      "context": "| Time deposits | 2,830 | 3,039 | 4,127 | 4,371 | 4,095 |  | 5,869 | 8,085 |",
+      "checkable": false
+    },
+    {
+      "start": 49176,
+      "end": 49181,
+      "old": "8,085",
+      "new": null,
+      "context": "| Time deposits | 2,830 | 3,039 | 4,127 | 4,371 | 4,095 |  | 5,869 | 8,085 |",
+      "checkable": false
+    },
+    {
+      "start": 49208,
+      "end": 49214,
+      "old": "20,497",
+      "new": null,
+      "context": "| Total Deposit Costs | 20,497 | 19,392 | 22,675 | 25,351 | 24,622 |  | 39,889 | 47,636 |",
+      "checkable": false
+    },
+    {
+      "start": 49217,
+      "end": 49223,
+      "old": "19,392",
+      "new": null,
+      "context": "| Total Deposit Costs | 20,497 | 19,392 | 22,675 | 25,351 | 24,622 |  | 39,889 | 47,636 |",
+      "checkable": false
+    },
+    {
+      "start": 49226,
+      "end": 49232,
+      "old": "22,675",
+      "new": null,
+      "context": "| Total Deposit Costs | 20,497 | 19,392 | 22,675 | 25,351 | 24,622 |  | 39,889 | 47,636 |",
+      "checkable": false
+    },
+    {
+      "start": 49235,
+      "end": 49241,
+      "old": "25,351",
+      "new": null,
+      "context": "| Total Deposit Costs | 20,497 | 19,392 | 22,675 | 25,351 | 24,622 |  | 39,889 | 47,636 |",
+      "checkable": false
+    },
+    {
+      "start": 49244,
+      "end": 49250,
+      "old": "24,622",
+      "new": null,
+      "context": "| Total Deposit Costs | 20,497 | 19,392 | 22,675 | 25,351 | 24,622 |  | 39,889 | 47,636 |",
+      "checkable": false
+    },
+    {
+      "start": 49256,
+      "end": 49262,
+      "old": "39,889",
+      "new": null,
+      "context": "| Total Deposit Costs | 20,497 | 19,392 | 22,675 | 25,351 | 24,622 |  | 39,889 | 47,636 |",
+      "checkable": false
+    },
+    {
+      "start": 49265,
+      "end": 49271,
+      "old": "47,636",
+      "new": null,
+      "context": "| Total Deposit Costs | 20,497 | 19,392 | 22,675 | 25,351 | 24,622 |  | 39,889 | 47,636 |",
+      "checkable": false
+    },
+    {
+      "start": 49289,
+      "end": 49294,
+      "old": "1,950",
+      "new": null,
+      "context": "| Borrowings | 1,950 | 1,967 | 2,586 | 3,730 | 2,716 |  | 3,917 | 4,786 |",
+      "checkable": false
+    },
+    {
+      "start": 49297,
+      "end": 49302,
+      "old": "1,967",
+      "new": null,
+      "context": "| Borrowings | 1,950 | 1,967 | 2,586 | 3,730 | 2,716 |  | 3,917 | 4,786 |",
+      "checkable": false
+    },
+    {
+      "start": 49305,
+      "end": 49310,
+      "old": "2,586",
+      "new": null,
+      "context": "| Borrowings | 1,950 | 1,967 | 2,586 | 3,730 | 2,716 |  | 3,917 | 4,786 |",
+      "checkable": false
+    },
+    {
+      "start": 49313,
+      "end": 49318,
+      "old": "3,730",
+      "new": null,
+      "context": "| Borrowings | 1,950 | 1,967 | 2,586 | 3,730 | 2,716 |  | 3,917 | 4,786 |",
+      "checkable": false
+    },
+    {
+      "start": 49321,
+      "end": 49326,
+      "old": "2,716",
+      "new": null,
+      "context": "| Borrowings | 1,950 | 1,967 | 2,586 | 3,730 | 2,716 |  | 3,917 | 4,786 |",
+      "checkable": false
+    },
+    {
+      "start": 49332,
+      "end": 49337,
+      "old": "3,917",
+      "new": null,
+      "context": "| Borrowings | 1,950 | 1,967 | 2,586 | 3,730 | 2,716 |  | 3,917 | 4,786 |",
+      "checkable": false
+    },
+    {
+      "start": 49340,
+      "end": 49345,
+      "old": "4,786",
+      "new": null,
+      "context": "| Borrowings | 1,950 | 1,967 | 2,586 | 3,730 | 2,716 |  | 3,917 | 4,786 |",
+      "checkable": false
+    },
+    {
+      "start": 49372,
+      "end": 49378,
+      "old": "22,447",
+      "new": null,
+      "context": "| Total Funding Costs | 22,447 | 21,359 | 25,261 | 29,081 | 27,338 |  | 43,806 | 52,422 |",
+      "checkable": false
+    },
+    {
+      "start": 49381,
+      "end": 49387,
+      "old": "21,359",
+      "new": null,
+      "context": "| Total Funding Costs | 22,447 | 21,359 | 25,261 | 29,081 | 27,338 |  | 43,806 | 52,422 |",
+      "checkable": false
+    },
+    {
+      "start": 49390,
+      "end": 49396,
+      "old": "25,261",
+      "new": null,
+      "context": "| Total Funding Costs | 22,447 | 21,359 | 25,261 | 29,081 | 27,338 |  | 43,806 | 52,422 |",
+      "checkable": false
+    },
+    {
+      "start": 49399,
+      "end": 49405,
+      "old": "29,081",
+      "new": null,
+      "context": "| Total Funding Costs | 22,447 | 21,359 | 25,261 | 29,081 | 27,338 |  | 43,806 | 52,422 |",
+      "checkable": false
+    },
+    {
+      "start": 49408,
+      "end": 49414,
+      "old": "27,338",
+      "new": null,
+      "context": "| Total Funding Costs | 22,447 | 21,359 | 25,261 | 29,081 | 27,338 |  | 43,806 | 52,422 |",
+      "checkable": false
+    },
+    {
+      "start": 49420,
+      "end": 49426,
+      "old": "43,806",
+      "new": null,
+      "context": "| Total Funding Costs | 22,447 | 21,359 | 25,261 | 29,081 | 27,338 |  | 43,806 | 52,422 |",
+      "checkable": false
+    },
+    {
+      "start": 49429,
+      "end": 49435,
+      "old": "52,422",
+      "new": null,
+      "context": "| Total Funding Costs | 22,447 | 21,359 | 25,261 | 29,081 | 27,338 |  | 43,806 | 52,422 |",
+      "checkable": false
+    },
+    {
+      "start": 49462,
+      "end": 49469,
+      "old": "$25,488",
+      "new": null,
+      "context": "| Net Interest Income | $25,488 | $26,364 | $26,077 | $28,023 | $24,853 |  | $51,852 | $50,122 |",
+      "checkable": false
+    },
+    {
+      "start": 49472,
+      "end": 49479,
+      "old": "$26,364",
+      "new": null,
+      "context": "| Net Interest Income | $25,488 | $26,364 | $26,077 | $28,023 | $24,853 |  | $51,852 | $50,122 |",
+      "checkable": false
+    },
+    {
+      "start": 49482,
+      "end": 49489,
+      "old": "$26,077",
+      "new": null,
+      "context": "| Net Interest Income | $25,488 | $26,364 | $26,077 | $28,023 | $24,853 |  | $51,852 | $50,122 |",
+      "checkable": false
+    },
+    {
+      "start": 49492,
+      "end": 49499,
+      "old": "$28,023",
+      "new": null,
+      "context": "| Net Interest Income | $25,488 | $26,364 | $26,077 | $28,023 | $24,853 |  | $51,852 | $50,122 |",
+      "checkable": false
+    },
+    {
+      "start": 49502,
+      "end": 49509,
+      "old": "$24,853",
+      "new": null,
+      "context": "| Net Interest Income | $25,488 | $26,364 | $26,077 | $28,023 | $24,853 |  | $51,852 | $50,122 |",
+      "checkable": false
+    },
+    {
+      "start": 49515,
+      "end": 49522,
+      "old": "$51,852",
+      "new": null,
+      "context": "| Net Interest Income | $25,488 | $26,364 | $26,077 | $28,023 | $24,853 |  | $51,852 | $50,122 |",
+      "checkable": false
+    },
+    {
+      "start": 49525,
+      "end": 49532,
+      "old": "$50,122",
+      "new": null,
+      "context": "| Net Interest Income | $25,488 | $26,364 | $26,077 | $28,023 | $24,853 |  | $51,852 | $50,122 |",
+      "checkable": false
+    },
+    {
+      "start": 49607,
+      "end": 49612,
+      "old": "6.47%",
+      "new": null,
+      "context": "| Loans held for sale | 6.47% | 6.10% | 6.16% | 6.44% | 7.25% |  | 4.06% | 6.82% |",
+      "checkable": false
+    },
+    {
+      "start": 49615,
+      "end": 49620,
+      "old": "6.10%",
+      "new": null,
+      "context": "| Loans held for sale | 6.47% | 6.10% | 6.16% | 6.44% | 7.25% |  | 4.06% | 6.82% |",
+      "checkable": false
+    },
+    {
+      "start": 49623,
+      "end": 49628,
+      "old": "6.16%",
+      "new": null,
+      "context": "| Loans held for sale | 6.47% | 6.10% | 6.16% | 6.44% | 7.25% |  | 4.06% | 6.82% |",
+      "checkable": false
+    },
+    {
+      "start": 49631,
+      "end": 49636,
+      "old": "6.44%",
+      "new": null,
+      "context": "| Loans held for sale | 6.47% | 6.10% | 6.16% | 6.44% | 7.25% |  | 4.06% | 6.82% |",
+      "checkable": false
+    },
+    {
+      "start": 49639,
+      "end": 49644,
+      "old": "7.25%",
+      "new": null,
+      "context": "| Loans held for sale | 6.47% | 6.10% | 6.16% | 6.44% | 7.25% |  | 4.06% | 6.82% |",
+      "checkable": false
+    },
+    {
+      "start": 49650,
+      "end": 49655,
+      "old": "4.06%",
+      "new": null,
+      "context": "| Loans held for sale | 6.47% | 6.10% | 6.16% | 6.44% | 7.25% |  | 4.06% | 6.82% |",
+      "checkable": false
+    },
+    {
+      "start": 49658,
+      "end": 49663,
+      "old": "6.82%",
+      "new": null,
+      "context": "| Loans held for sale | 6.47% | 6.10% | 6.16% | 6.44% | 7.25% |  | 4.06% | 6.82% |",
+      "checkable": false
+    },
+    {
+      "start": 49676,
+      "end": 49681,
+      "old": "5.64%",
+      "new": null,
+      "context": "| Loans | 5.64% | 5.93% | 5.96% | 6.31% | 5.91% |  | 5.89% | 5.89% |",
+      "checkable": false
+    },
+    {
+      "start": 49684,
+      "end": 49689,
+      "old": "5.93%",
+      "new": null,
+      "context": "| Loans | 5.64% | 5.93% | 5.96% | 6.31% | 5.91% |  | 5.89% | 5.89% |",
+      "checkable": false
+    },
+    {
+      "start": 49692,
+      "end": 49697,
+      "old": "5.96%",
+      "new": null,
+      "context": "| Loans | 5.64% | 5.93% | 5.96% | 6.31% | 5.91% |  | 5.89% | 5.89% |",
+      "checkable": false
+    },
+    {
+      "start": 49700,
+      "end": 49705,
+      "old": "6.31%",
+      "new": null,
+      "context": "| Loans | 5.64% | 5.93% | 5.96% | 6.31% | 5.91% |  | 5.89% | 5.89% |",
+      "checkable": false
+    },
+    {
+      "start": 49708,
+      "end": 49713,
+      "old": "5.91%",
+      "new": null,
+      "context": "| Loans | 5.64% | 5.93% | 5.96% | 6.31% | 5.91% |  | 5.89% | 5.89% |",
+      "checkable": false
+    },
+    {
+      "start": 49719,
+      "end": 49724,
+      "old": "5.89%",
+      "new": null,
+      "context": "| Loans | 5.64% | 5.93% | 5.96% | 6.31% | 5.91% |  | 5.89% | 5.89% |",
+      "checkable": false
+    },
+    {
+      "start": 49727,
+      "end": 49732,
+      "old": "5.89%",
+      "new": null,
+      "context": "| Loans | 5.64% | 5.93% | 5.96% | 6.31% | 5.91% |  | 5.89% | 5.89% |",
+      "checkable": false
+    },
+    {
+      "start": 49751,
+      "end": 49756,
+      "old": "3.10%",
+      "new": null,
+      "context": "| Investments | 3.10% | 3.15% | 2.98% | 2.95% | 2.97% |  | 3.13% | 2.92% |",
+      "checkable": false
+    },
+    {
+      "start": 49759,
+      "end": 49764,
+      "old": "3.15%",
+      "new": null,
+      "context": "| Investments | 3.10% | 3.15% | 2.98% | 2.95% | 2.97% |  | 3.13% | 2.92% |",
+      "checkable": false
+    },
+    {
+      "start": 49767,
+      "end": 49772,
+      "old": "2.98%",
+      "new": null,
+      "context": "| Investments | 3.10% | 3.15% | 2.98% | 2.95% | 2.97% |  | 3.13% | 2.92% |",
+      "checkable": false
+    },
+    {
+      "start": 49775,
+      "end": 49780,
+      "old": "2.95%",
+      "new": null,
+      "context": "| Investments | 3.10% | 3.15% | 2.98% | 2.95% | 2.97% |  | 3.13% | 2.92% |",
+      "checkable": false
+    },
+    {
+      "start": 49783,
+      "end": 49788,
+      "old": "2.97%",
+      "new": null,
+      "context": "| Investments | 3.10% | 3.15% | 2.98% | 2.95% | 2.97% |  | 3.13% | 2.92% |",
+      "checkable": false
+    },
+    {
+      "start": 49794,
+      "end": 49799,
+      "old": "3.13%",
+      "new": null,
+      "context": "| Investments | 3.10% | 3.15% | 2.98% | 2.95% | 2.97% |  | 3.13% | 2.92% |",
+      "checkable": false
+    },
+    {
+      "start": 49802,
+      "end": 49807,
+      "old": "2.92%",
+      "new": null,
+      "context": "| Investments | 3.10% | 3.15% | 2.98% | 2.95% | 2.97% |  | 3.13% | 2.92% |",
+      "checkable": false
+    },
+    {
+      "start": 49835,
+      "end": 49840,
+      "old": "4.00%",
+      "new": null,
+      "context": "| Other Earning Assets | 4.00% | 4.00% | 4.36% | 4.85% | 4.59% |  | 4.00% | 4.64% |",
+      "checkable": false
+    },
+    {
+      "start": 49843,
+      "end": 49848,
+      "old": "4.00%",
+      "new": null,
+      "context": "| Other Earning Assets | 4.00% | 4.00% | 4.36% | 4.85% | 4.59% |  | 4.00% | 4.64% |",
+      "checkable": false
+    },
+    {
+      "start": 49851,
+      "end": 49856,
+      "old": "4.36%",
+      "new": null,
+      "context": "| Other Earning Assets | 4.00% | 4.00% | 4.36% | 4.85% | 4.59% |  | 4.00% | 4.64% |",
+      "checkable": false
+    },
+    {
+      "start": 49859,
+      "end": 49864,
+      "old": "4.85%",
+      "new": null,
+      "context": "| Other Earning Assets | 4.00% | 4.00% | 4.36% | 4.85% | 4.59% |  | 4.00% | 4.64% |",
+      "checkable": false
+    },
+    {
+      "start": 49867,
+      "end": 49872,
+      "old": "4.59%",
+      "new": null,
+      "context": "| Other Earning Assets | 4.00% | 4.00% | 4.36% | 4.85% | 4.59% |  | 4.00% | 4.64% |",
+      "checkable": false
+    },
+    {
+      "start": 49878,
+      "end": 49883,
+      "old": "4.00%",
+      "new": null,
+      "context": "| Other Earning Assets | 4.00% | 4.00% | 4.36% | 4.85% | 4.59% |  | 4.00% | 4.64% |",
+      "checkable": false
+    },
+    {
+      "start": 49886,
+      "end": 49891,
+      "old": "4.64%",
+      "new": null,
+      "context": "| Other Earning Assets | 4.00% | 4.00% | 4.36% | 4.85% | 4.59% |  | 4.00% | 4.64% |",
+      "checkable": false
+    },
+    {
+      "start": 49919,
+      "end": 49924,
+      "old": "5.44%",
+      "new": null,
+      "context": "| Total Earning Assets | 5.44% | 5.69% | 5.71% | 6.06% | 5.72% |  | 5.57% | 5.69% |",
+      "checkable": false
+    },
+    {
+      "start": 49927,
+      "end": 49932,
+      "old": "5.69%",
+      "new": null,
+      "context": "| Total Earning Assets | 5.44% | 5.69% | 5.71% | 6.06% | 5.72% |  | 5.57% | 5.69% |",
+      "checkable": false
+    },
+    {
+      "start": 49935,
+      "end": 49940,
+      "old": "5.71%",
+      "new": null,
+      "context": "| Total Earning Assets | 5.44% | 5.69% | 5.71% | 6.06% | 5.72% |  | 5.57% | 5.69% |",
+      "checkable": false
+    },
+    {
+      "start": 49943,
+      "end": 49948,
+      "old": "6.06%",
+      "new": null,
+      "context": "| Total Earning Assets | 5.44% | 5.69% | 5.71% | 6.06% | 5.72% |  | 5.57% | 5.69% |",
+      "checkable": false
+    },
+    {
+      "start": 49951,
+      "end": 49956,
+      "old": "5.72%",
+      "new": null,
+      "context": "| Total Earning Assets | 5.44% | 5.69% | 5.71% | 6.06% | 5.72% |  | 5.57% | 5.69% |",
+      "checkable": false
+    },
+    {
+      "start": 49962,
+      "end": 49967,
+      "old": "5.57%",
+      "new": null,
+      "context": "| Total Earning Assets | 5.44% | 5.69% | 5.71% | 6.06% | 5.72% |  | 5.57% | 5.69% |",
+      "checkable": false
+    },
+    {
+      "start": 49970,
+      "end": 49975,
+      "old": "5.69%",
+      "new": null,
+      "context": "| Total Earning Assets | 5.44% | 5.69% | 5.71% | 6.06% | 5.72% |  | 5.57% | 5.69% |",
+      "checkable": false
+    },
+    {
+      "start": 49986,
+      "end": 49991,
+      "old": "2.25%",
+      "new": null,
+      "context": "| NOW | 2.25% | 2.27% | 2.41% | 2.46% | 2.49% |  | 2.26% | 2.41% |",
+      "checkable": false
+    },
+    {
+      "start": 49994,
+      "end": 49999,
+      "old": "2.27%",
+      "new": null,
+      "context": "| NOW | 2.25% | 2.27% | 2.41% | 2.46% | 2.49% |  | 2.26% | 2.41% |",
+      "checkable": false
+    },
+    {
+      "start": 50002,
+      "end": 50007,
+      "old": "2.41%",
+      "new": null,
+      "context": "| NOW | 2.25% | 2.27% | 2.41% | 2.46% | 2.49% |  | 2.26% | 2.41% |",
+      "checkable": false
+    },
+    {
+      "start": 50010,
+      "end": 50015,
+      "old": "2.46%",
+      "new": null,
+      "context": "| NOW | 2.25% | 2.27% | 2.41% | 2.46% | 2.49% |  | 2.26% | 2.41% |",
+      "checkable": false
+    },
+    {
+      "start": 50018,
+      "end": 50023,
+      "old": "2.49%",
+      "new": null,
+      "context": "| NOW | 2.25% | 2.27% | 2.41% | 2.46% | 2.49% |  | 2.26% | 2.41% |",
+      "checkable": false
+    },
+    {
+      "start": 50029,
+      "end": 50034,
+      "old": "2.26%",
+      "new": null,
+      "context": "| NOW | 2.25% | 2.27% | 2.41% | 2.46% | 2.49% |  | 2.26% | 2.41% |",
+      "checkable": false
+    },
+    {
+      "start": 50037,
+      "end": 50042,
+      "old": "2.41%",
+      "new": null,
+      "context": "| NOW | 2.25% | 2.27% | 2.41% | 2.46% | 2.49% |  | 2.26% | 2.41% |",
+      "checkable": false
+    },
+    {
+      "start": 50054,
+      "end": 50059,
+      "old": "2.79%",
+      "new": null,
+      "context": "| MMDA | 2.79% | 2.79% | 3.00% | 3.44% | 3.32% |  | 2.79% | 3.27% |",
+      "checkable": false
+    },
+    {
+      "start": 50062,
+      "end": 50067,
+      "old": "2.79%",
+      "new": null,
+      "context": "| MMDA | 2.79% | 2.79% | 3.00% | 3.44% | 3.32% |  | 2.79% | 3.27% |",
+      "checkable": false
+    },
+    {
+      "start": 50070,
+      "end": 50075,
+      "old": "3.00%",
+      "new": null,
+      "context": "| MMDA | 2.79% | 2.79% | 3.00% | 3.44% | 3.32% |  | 2.79% | 3.27% |",
+      "checkable": false
+    },
+    {
+      "start": 50078,
+      "end": 50083,
+      "old": "3.44%",
+      "new": null,
+      "context": "| MMDA | 2.79% | 2.79% | 3.00% | 3.44% | 3.32% |  | 2.79% | 3.27% |",
+      "checkable": false
+    },
+    {
+      "start": 50086,
+      "end": 50091,
+      "old": "3.32%",
+      "new": null,
+      "context": "| MMDA | 2.79% | 2.79% | 3.00% | 3.44% | 3.32% |  | 2.79% | 3.27% |",
+      "checkable": false
+    },
+    {
+      "start": 50097,
+      "end": 50102,
+      "old": "2.79%",
+      "new": null,
+      "context": "| MMDA | 2.79% | 2.79% | 3.00% | 3.44% | 3.32% |  | 2.79% | 3.27% |",
+      "checkable": false
+    },
+    {
+      "start": 50105,
+      "end": 50110,
+      "old": "3.27%",
+      "new": null,
+      "context": "| MMDA | 2.79% | 2.79% | 3.00% | 3.44% | 3.32% |  | 2.79% | 3.27% |",
+      "checkable": false
+    },
+    {
+      "start": 50125,
+      "end": 50130,
+      "old": "3.54%",
+      "new": null,
+      "context": "| Savings | 3.54% | 3.45% | 3.93% | 4.10% | 4.14% |  | 3.50% | 4.09% |",
+      "checkable": false
+    },
+    {
+      "start": 50133,
+      "end": 50138,
+      "old": "3.45%",
+      "new": null,
+      "context": "| Savings | 3.54% | 3.45% | 3.93% | 4.10% | 4.14% |  | 3.50% | 4.09% |",
+      "checkable": false
+    },
+    {
+      "start": 50141,
+      "end": 50146,
+      "old": "3.93%",
+      "new": null,
+      "context": "| Savings | 3.54% | 3.45% | 3.93% | 4.10% | 4.14% |  | 3.50% | 4.09% |",
+      "checkable": false
+    },
+    {
+      "start": 50149,
+      "end": 50154,
+      "old": "4.10%",
+      "new": null,
+      "context": "| Savings | 3.54% | 3.45% | 3.93% | 4.10% | 4.14% |  | 3.50% | 4.09% |",
+      "checkable": false
+    },
+    {
+      "start": 50157,
+      "end": 50162,
+      "old": "4.14%",
+      "new": null,
+      "context": "| Savings | 3.54% | 3.45% | 3.93% | 4.10% | 4.14% |  | 3.50% | 4.09% |",
+      "checkable": false
+    },
+    {
+      "start": 50168,
+      "end": 50173,
+      "old": "3.50%",
+      "new": null,
+      "context": "| Savings | 3.54% | 3.45% | 3.93% | 4.10% | 4.14% |  | 3.50% | 4.09% |",
+      "checkable": false
+    },
+    {
+      "start": 50176,
+      "end": 50181,
+      "old": "4.09%",
+      "new": null,
+      "context": "| Savings | 3.54% | 3.45% | 3.93% | 4.10% | 4.14% |  | 3.50% | 4.09% |",
+      "checkable": false
+    },
+    {
+      "start": 50192,
+      "end": 50197,
+      "old": "3.45%",
+      "new": null,
+      "context": "| CDs | 3.45% | 3.67% | 4.06% | 4.09% | 3.89% |  | 3.56% | 3.81% |",
+      "checkable": false
+    },
+    {
+      "start": 50200,
+      "end": 50205,
+      "old": "3.67%",
+      "new": null,
+      "context": "| CDs | 3.45% | 3.67% | 4.06% | 4.09% | 3.89% |  | 3.56% | 3.81% |",
+      "checkable": false
+    },
+    {
+      "start": 50208,
+      "end": 50213,
+      "old": "4.06%",
+      "new": null,
+      "context": "| CDs | 3.45% | 3.67% | 4.06% | 4.09% | 3.89% |  | 3.56% | 3.81% |",
+      "checkable": false
+    },
+    {
+      "start": 50216,
+      "end": 50221,
+      "old": "4.09%",
+      "new": null,
+      "context": "| CDs | 3.45% | 3.67% | 4.06% | 4.09% | 3.89% |  | 3.56% | 3.81% |",
+      "checkable": false
+    },
+    {
+      "start": 50224,
+      "end": 50229,
+      "old": "3.89%",
+      "new": null,
+      "context": "| CDs | 3.45% | 3.67% | 4.06% | 4.09% | 3.89% |  | 3.56% | 3.81% |",
+      "checkable": false
+    },
+    {
+      "start": 50235,
+      "end": 50240,
+      "old": "3.56%",
+      "new": null,
+      "context": "| CDs | 3.45% | 3.67% | 4.06% | 4.09% | 3.89% |  | 3.56% | 3.81% |",
+      "checkable": false
+    },
+    {
+      "start": 50243,
+      "end": 50248,
+      "old": "3.81%",
+      "new": null,
+      "context": "| CDs | 3.45% | 3.67% | 4.06% | 4.09% | 3.89% |  | 3.56% | 3.81% |",
+      "checkable": false
+    },
+    {
+      "start": 50289,
+      "end": 50294,
+      "old": "2.94%",
+      "new": null,
+      "context": "| Cost of Interest Bearing Deposits | 2.94% | 2.93% | 3.25% | 3.48% | 3.42% |  | 2.94% | 3.35% |",
+      "checkable": false
+    },
+    {
+      "start": 50297,
+      "end": 50302,
+      "old": "2.93%",
+      "new": null,
+      "context": "| Cost of Interest Bearing Deposits | 2.94% | 2.93% | 3.25% | 3.48% | 3.42% |  | 2.94% | 3.35% |",
+      "checkable": false
+    },
+    {
+      "start": 50305,
+      "end": 50310,
+      "old": "3.25%",
+      "new": null,
+      "context": "| Cost of Interest Bearing Deposits | 2.94% | 2.93% | 3.25% | 3.48% | 3.42% |  | 2.94% | 3.35% |",
+      "checkable": false
+    },
+    {
+      "start": 50313,
+      "end": 50318,
+      "old": "3.48%",
+      "new": null,
+      "context": "| Cost of Interest Bearing Deposits | 2.94% | 2.93% | 3.25% | 3.48% | 3.42% |  | 2.94% | 3.35% |",
+      "checkable": false
+    },
+    {
+      "start": 50321,
+      "end": 50326,
+      "old": "3.42%",
+      "new": null,
+      "context": "| Cost of Interest Bearing Deposits | 2.94% | 2.93% | 3.25% | 3.48% | 3.42% |  | 2.94% | 3.35% |",
+      "checkable": false
+    },
+    {
+      "start": 50332,
+      "end": 50337,
+      "old": "2.94%",
+      "new": null,
+      "context": "| Cost of Interest Bearing Deposits | 2.94% | 2.93% | 3.25% | 3.48% | 3.42% |  | 2.94% | 3.35% |",
+      "checkable": false
+    },
+    {
+      "start": 50340,
+      "end": 50345,
+      "old": "3.35%",
+      "new": null,
+      "context": "| Cost of Interest Bearing Deposits | 2.94% | 2.93% | 3.25% | 3.48% | 3.42% |  | 2.94% | 3.35% |",
+      "checkable": false
+    },
+    {
+      "start": 50369,
+      "end": 50374,
+      "old": "2.52%",
+      "new": null,
+      "context": "| Cost of Deposits | 2.52% | 2.52% | 2.80% | 3.04% | 2.98% |  | 2.52% | 2.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50377,
+      "end": 50382,
+      "old": "2.52%",
+      "new": null,
+      "context": "| Cost of Deposits | 2.52% | 2.52% | 2.80% | 3.04% | 2.98% |  | 2.52% | 2.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50385,
+      "end": 50390,
+      "old": "2.80%",
+      "new": null,
+      "context": "| Cost of Deposits | 2.52% | 2.52% | 2.80% | 3.04% | 2.98% |  | 2.52% | 2.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50393,
+      "end": 50398,
+      "old": "3.04%",
+      "new": null,
+      "context": "| Cost of Deposits | 2.52% | 2.52% | 2.80% | 3.04% | 2.98% |  | 2.52% | 2.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50401,
+      "end": 50406,
+      "old": "2.98%",
+      "new": null,
+      "context": "| Cost of Deposits | 2.52% | 2.52% | 2.80% | 3.04% | 2.98% |  | 2.52% | 2.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50412,
+      "end": 50417,
+      "old": "2.52%",
+      "new": null,
+      "context": "| Cost of Deposits | 2.52% | 2.52% | 2.80% | 3.04% | 2.98% |  | 2.52% | 2.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50420,
+      "end": 50425,
+      "old": "2.90%",
+      "new": null,
+      "context": "| Cost of Deposits | 2.52% | 2.52% | 2.80% | 3.04% | 2.98% |  | 2.52% | 2.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50446,
+      "end": 50451,
+      "old": "6.65%",
+      "new": null,
+      "context": "| Other Funding | 6.65% | 6.82% | 6.39% | 6.22% | 6.89% |  | 6.73% | 6.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50454,
+      "end": 50459,
+      "old": "6.82%",
+      "new": null,
+      "context": "| Other Funding | 6.65% | 6.82% | 6.39% | 6.22% | 6.89% |  | 6.73% | 6.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50462,
+      "end": 50467,
+      "old": "6.39%",
+      "new": null,
+      "context": "| Other Funding | 6.65% | 6.82% | 6.39% | 6.22% | 6.89% |  | 6.73% | 6.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50470,
+      "end": 50475,
+      "old": "6.22%",
+      "new": null,
+      "context": "| Other Funding | 6.65% | 6.82% | 6.39% | 6.22% | 6.89% |  | 6.73% | 6.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50478,
+      "end": 50483,
+      "old": "6.89%",
+      "new": null,
+      "context": "| Other Funding | 6.65% | 6.82% | 6.39% | 6.22% | 6.89% |  | 6.73% | 6.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50489,
+      "end": 50494,
+      "old": "6.73%",
+      "new": null,
+      "context": "| Other Funding | 6.65% | 6.82% | 6.39% | 6.22% | 6.89% |  | 6.73% | 6.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50497,
+      "end": 50502,
+      "old": "6.90%",
+      "new": null,
+      "context": "| Other Funding | 6.65% | 6.82% | 6.39% | 6.22% | 6.89% |  | 6.73% | 6.90% |",
+      "checkable": false
+    },
+    {
+      "start": 50529,
+      "end": 50534,
+      "old": "2.67%",
+      "new": null,
+      "context": "| Total Cost of Funds | 2.67% | 2.67% | 2.97% | 3.25% | 3.16% |  | 2.67% | 3.06% |",
+      "checkable": false
+    },
+    {
+      "start": 50537,
+      "end": 50542,
+      "old": "2.67%",
+      "new": null,
+      "context": "| Total Cost of Funds | 2.67% | 2.67% | 2.97% | 3.25% | 3.16% |  | 2.67% | 3.06% |",
+      "checkable": false
+    },
+    {
+      "start": 50545,
+      "end": 50550,
+      "old": "2.97%",
+      "new": null,
+      "context": "| Total Cost of Funds | 2.67% | 2.67% | 2.97% | 3.25% | 3.16% |  | 2.67% | 3.06% |",
+      "checkable": false
+    },
+    {
+      "start": 50553,
+      "end": 50558,
+      "old": "3.25%",
+      "new": null,
+      "context": "| Total Cost of Funds | 2.67% | 2.67% | 2.97% | 3.25% | 3.16% |  | 2.67% | 3.06% |",
+      "checkable": false
+    },
+    {
+      "start": 50561,
+      "end": 50566,
+      "old": "3.16%",
+      "new": null,
+      "context": "| Total Cost of Funds | 2.67% | 2.67% | 2.97% | 3.25% | 3.16% |  | 2.67% | 3.06% |",
+      "checkable": false
+    },
+    {
+      "start": 50572,
+      "end": 50577,
+      "old": "2.67%",
+      "new": null,
+      "context": "| Total Cost of Funds | 2.67% | 2.67% | 2.97% | 3.25% | 3.16% |  | 2.67% | 3.06% |",
+      "checkable": false
+    },
+    {
+      "start": 50580,
+      "end": 50585,
+      "old": "3.06%",
+      "new": null,
+      "context": "| Total Cost of Funds | 2.67% | 2.67% | 2.97% | 3.25% | 3.16% |  | 2.67% | 3.06% |",
+      "checkable": false
+    },
+    {
+      "start": 50612,
+      "end": 50617,
+      "old": "2.89%",
+      "new": null,
+      "context": "| Net Interest Margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% |  | 3.02% | 2.78% |",
+      "checkable": false
+    },
+    {
+      "start": 50620,
+      "end": 50625,
+      "old": "3.15%",
+      "new": null,
+      "context": "| Net Interest Margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% |  | 3.02% | 2.78% |",
+      "checkable": false
+    },
+    {
+      "start": 50628,
+      "end": 50633,
+      "old": "2.90%",
+      "new": null,
+      "context": "| Net Interest Margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% |  | 3.02% | 2.78% |",
+      "checkable": false
+    },
+    {
+      "start": 50636,
+      "end": 50641,
+      "old": "2.97%",
+      "new": null,
+      "context": "| Net Interest Margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% |  | 3.02% | 2.78% |",
+      "checkable": false
+    },
+    {
+      "start": 50644,
+      "end": 50649,
+      "old": "2.72%",
+      "new": null,
+      "context": "| Net Interest Margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% |  | 3.02% | 2.78% |",
+      "checkable": false
+    },
+    {
+      "start": 50655,
+      "end": 50660,
+      "old": "3.02%",
+      "new": null,
+      "context": "| Net Interest Margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% |  | 3.02% | 2.78% |",
+      "checkable": false
+    },
+    {
+      "start": 50663,
+      "end": 50668,
+      "old": "2.78%",
+      "new": null,
+      "context": "| Net Interest Margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% |  | 3.02% | 2.78% |",
+      "checkable": false
+    },
+    {
+      "start": 50695,
+      "end": 50700,
+      "old": "2.35%",
+      "new": null,
+      "context": "| Net Interest Spread | 2.35% | 2.60% | 2.30% | 2.37% | 2.11% |  | 2.47% | 2.17% |",
+      "checkable": false
+    },
+    {
+      "start": 50703,
+      "end": 50708,
+      "old": "2.60%",
+      "new": null,
+      "context": "| Net Interest Spread | 2.35% | 2.60% | 2.30% | 2.37% | 2.11% |  | 2.47% | 2.17% |",
+      "checkable": false
+    },
+    {
+      "start": 50711,
+      "end": 50716,
+      "old": "2.30%",
+      "new": null,
+      "context": "| Net Interest Spread | 2.35% | 2.60% | 2.30% | 2.37% | 2.11% |  | 2.47% | 2.17% |",
+      "checkable": false
+    },
+    {
+      "start": 50719,
+      "end": 50724,
+      "old": "2.37%",
+      "new": null,
+      "context": "| Net Interest Spread | 2.35% | 2.60% | 2.30% | 2.37% | 2.11% |  | 2.47% | 2.17% |",
+      "checkable": false
+    },
+    {
+      "start": 50727,
+      "end": 50732,
+      "old": "2.11%",
+      "new": null,
+      "context": "| Net Interest Spread | 2.35% | 2.60% | 2.30% | 2.37% | 2.11% |  | 2.47% | 2.17% |",
+      "checkable": false
+    },
+    {
+      "start": 50738,
+      "end": 50743,
+      "old": "2.47%",
+      "new": null,
+      "context": "| Net Interest Spread | 2.35% | 2.60% | 2.30% | 2.37% | 2.11% |  | 2.47% | 2.17% |",
+      "checkable": false
+    },
+    {
+      "start": 50746,
+      "end": 50751,
+      "old": "2.17%",
+      "new": null,
+      "context": "| Net Interest Spread | 2.35% | 2.60% | 2.30% | 2.37% | 2.11% |  | 2.47% | 2.17% |",
+      "checkable": false
+    },
+    {
+      "start": 50757,
+      "end": 50759,
+      "old": "11",
+      "new": null,
+      "context": "| 11 |",
+      "checkable": false
+    },
+    {
+      "start": 51150,
+      "end": 51156,
+      "old": "$8,427",
+      "new": "$2,437",
+      "context": "| Net income (loss) attributable to Primis' common shareholders | $8,427 | $22,636 | $(23,335) | $1,228 | $3,436 | $31,063 | $5,902 |",
+      "checkable": true
+    },
+    {
+      "start": 51199,
+      "end": 51206,
+      "old": "$31,063",
+      "new": "$25,073",
+      "context": "| Net income (loss) attributable to Primis' common shareholders | $8,427 | $22,636 | $(23,335) | $1,228 | $3,436 | $31,063 | $5,902 |",
+      "checkable": true
+    },
+    {
+      "start": 52034,
+      "end": 52040,
+      "old": "$2,768",
+      "new": "$(3,222)",
+      "context": "| Net income (loss) attributable to Primis' common shareholders adjusted for nonrecurring income and expenses | $2,768 | $3,572 | $(24,148) | $2,012 | $4,478 | $6,340 | $7,287 |",
+      "checkable": false
+    },
+    {
+      "start": 52082,
+      "end": 52088,
+      "old": "$6,340",
+      "new": "$350",
+      "context": "| Net income (loss) attributable to Primis' common shareholders adjusted for nonrecurring income and expenses | $2,768 | $3,572 | $(24,148) | $2,012 | $4,478 | $6,340 | $7,287 |",
+      "checkable": false
+    },
+    {
+      "start": 52166,
+      "end": 52172,
+      "old": "$8,427",
+      "new": "$2,437",
+      "context": "| Net income (loss) attributable to Primis' common shareholders | $8,427 | $22,636 | $(23,335) | $1,228 | $3,436 | $31,063 | $5,902 |",
+      "checkable": true
+    },
+    {
+      "start": 52215,
+      "end": 52222,
+      "old": "$31,063",
+      "new": "$25,073",
+      "context": "| Net income (loss) attributable to Primis' common shareholders | $8,427 | $22,636 | $(23,335) | $1,228 | $3,436 | $31,063 | $5,902 |",
+      "checkable": true
+    },
+    {
+      "start": 52267,
+      "end": 52272,
+      "old": "2,005",
+      "new": "528",
+      "context": "| Income tax expense (benefit) | 2,005 | 5,553 | (5,917) | (304) | 1,265 | 7,558 | 1,983 |",
+      "checkable": true
+    },
+    {
+      "start": 52309,
+      "end": 52314,
+      "old": "7,558",
+      "new": "6,081",
+      "context": "| Income tax expense (benefit) | 2,005 | 5,553 | (5,917) | (304) | 1,265 | 7,558 | 1,983 |",
+      "checkable": true
+    },
+    {
+      "start": 52393,
+      "end": 52398,
+      "old": "1,161",
+      "new": "8,321",
+      "context": "| Provision for credit losses (incl. unfunded commitment expense) | 1,161 | 1,609 | 33,477 | 7,607 | 2,573 | 2,770 | 9,079 |",
+      "checkable": false
+    },
+    {
+      "start": 52434,
+      "end": 52439,
+      "old": "2,770",
+      "new": "9,930",
+      "context": "| Provision for credit losses (incl. unfunded commitment expense) | 1,161 | 1,609 | 33,477 | 7,607 | 2,573 | 2,770 | 9,079 |",
+      "checkable": false
+    },
+    {
+      "start": 52485,
+      "end": 52492,
+      "old": "$11,593",
+      "new": "$11,286",
+      "context": "| Pre-tax pre-provision earnings | $11,593 | $29,798 | $4,225 | $8,531 | $7,274 | $41,391 | $16,964 |",
+      "checkable": false
+    },
+    {
+      "start": 52532,
+      "end": 52539,
+      "old": "$41,391",
+      "new": "$41,084",
+      "context": "| Pre-tax pre-provision earnings | $11,593 | $29,798 | $4,225 | $8,531 | $7,274 | $41,391 | $16,964 |",
+      "checkable": false
+    },
+    {
+      "start": 52725,
+      "end": 52731,
+      "old": "$4,375",
+      "new": "$4,068",
+      "context": "| Pre-tax pre-provision operating earnings | $4,375 | $6,364 | $3,188 | $9,531 | $8,603 | $10,739 | $18,731 |",
+      "checkable": false
+    },
+    {
+      "start": 52770,
+      "end": 52777,
+      "old": "$10,739",
+      "new": "$10,432",
+      "context": "| Pre-tax pre-provision operating earnings | $4,375 | $6,364 | $3,188 | $9,531 | $8,603 | $10,739 | $18,731 |",
+      "checkable": false
+    },
+    {
+      "start": 52819,
+      "end": 52824,
+      "old": "0.89%",
+      "new": "0.26%",
+      "context": "| Return on average assets | 0.89% | 2.52% | (2.43)% | 0.12% | 0.35% | 1.68% | 0.31% |",
+      "checkable": true
+    },
+    {
+      "start": 52861,
+      "end": 52866,
+      "old": "1.68%",
+      "new": "1.36%",
+      "context": "| Return on average assets | 0.89% | 2.52% | (2.43)% | 0.12% | 0.35% | 1.68% | 0.31% |",
+      "checkable": false
+    },
+    {
+      "start": 53042,
+      "end": 53047,
+      "old": "0.29%",
+      "new": "(0.34)%",
+      "context": "| Operating return on average assets | 0.29% | 0.40% | (2.51)% | 0.20% | 0.46% | 0.34% | 0.38% |",
+      "checkable": false
+    },
+    {
+      "start": 53084,
+      "end": 53089,
+      "old": "0.34%",
+      "new": "0.02%",
+      "context": "| Operating return on average assets | 0.29% | 0.40% | (2.51)% | 0.20% | 0.46% | 0.34% | 0.38% |",
+      "checkable": false
+    },
+    {
+      "start": 53129,
+      "end": 53134,
+      "old": "0.89%",
+      "new": "0.26%",
+      "context": "| Return on average assets | 0.89% | 2.52% | (2.43%) | 0.12% | 0.35% | 1.68% | 0.31% |",
+      "checkable": true
+    },
+    {
+      "start": 53171,
+      "end": 53176,
+      "old": "1.68%",
+      "new": "1.36%",
+      "context": "| Return on average assets | 0.89% | 2.52% | (2.43%) | 0.12% | 0.35% | 1.68% | 0.31% |",
+      "checkable": false
+    },
+    {
+      "start": 53213,
+      "end": 53218,
+      "old": "0.21%",
+      "new": "0.06%",
+      "context": "| Effect of tax expense | 0.21% | 0.62% | (0.62%) | (0.03%) | 0.13% | 0.41% | 0.10% |",
+      "checkable": false
+    },
+    {
+      "start": 53257,
+      "end": 53262,
+      "old": "0.41%",
+      "new": "0.33%",
+      "context": "| Effect of tax expense | 0.21% | 0.62% | (0.62%) | (0.03%) | 0.13% | 0.41% | 0.10% |",
+      "checkable": false
+    },
+    {
+      "start": 53351,
+      "end": 53356,
+      "old": "0.13%",
+      "new": "0.88%",
+      "context": "| Effect of provision for credit losses (incl. unfunded commitment expense) | 0.13% | 0.18% | 3.49% | 0.77% | 0.27% | 0.15% | 0.47% |",
+      "checkable": false
+    },
+    {
+      "start": 53391,
+      "end": 53396,
+      "old": "0.15%",
+      "new": "0.54%",
+      "context": "| Effect of provision for credit losses (incl. unfunded commitment expense) | 0.13% | 0.18% | 3.49% | 0.77% | 0.27% | 0.15% | 0.47% |",
+      "checkable": false
+    },
+    {
+      "start": 53458,
+      "end": 53463,
+      "old": "1.23%",
+      "new": "1.20%",
+      "context": "| Pre-tax pre-provision return on average assets | 1.23% | 3.32% | 0.44% | 0.86% | 0.75% | 2.24% | 0.88% |",
+      "checkable": true
+    },
+    {
+      "start": 53498,
+      "end": 53503,
+      "old": "2.24%",
+      "new": "2.23%",
+      "context": "| Pre-tax pre-provision return on average assets | 1.23% | 3.32% | 0.44% | 0.86% | 0.75% | 2.24% | 0.88% |",
+      "checkable": false
+    },
+    {
+      "start": 53609,
+      "end": 53616,
+      "old": "(0.11)%",
+      "new": "(0.11",
+      "context": "| Effect of adjustment for nonrecurring income and expenses and expenses | (0.76)% | (2.61)% | (0.11)% | 0.10% | 0.10% | (1.66)% | 0.09% |",
+      "checkable": false
+    },
+    {
+      "start": 53714,
+      "end": 53719,
+      "old": "0.47%",
+      "new": "0.44%",
+      "context": "| Pre-tax pre-provision operating return on average assets | 0.47% | 0.71% | 0.33% | 0.96% | 0.85% | 0.58% | 0.97% |",
+      "checkable": false
+    },
+    {
+      "start": 53754,
+      "end": 53759,
+      "old": "0.58%",
+      "new": "0.57%",
+      "context": "| Pre-tax pre-provision operating return on average assets | 0.47% | 0.71% | 0.33% | 0.96% | 0.85% | 0.58% | 0.97% |",
+      "checkable": false
+    },
+    {
+      "start": 53806,
+      "end": 53811,
+      "old": "8.89%",
+      "new": "2.57%",
+      "context": "| Return on average common equity | 8.89% | 26.66% | (24.28)% | 1.31% | 3.69% | 17.29% | 3.16% |",
+      "checkable": true
+    },
+    {
+      "start": 53850,
+      "end": 53856,
+      "old": "17.29%",
+      "new": "13.96%",
+      "context": "| Return on average common equity | 8.89% | 26.66% | (24.28)% | 1.31% | 3.69% | 17.29% | 3.16% |",
+      "checkable": false
+    },
+    {
+      "start": 53976,
+      "end": 53984,
+      "old": "(13.76)%",
+      "new": "(13.77)%",
+      "context": "| Effect of adjustment for nonrecurring income and expenses | (5.97)% | (22.45)% | (0.85)% | 0.84% | 1.12% | (13.76)% | 0.74% |",
+      "checkable": false
+    },
+    {
+      "start": 54041,
+      "end": 54046,
+      "old": "2.92%",
+      "new": "(3.40)%",
+      "context": "| Operating return on average common equity | 2.92% | 4.21% | (25.13)% | 2.15% | 4.81% | 3.53% | 3.90% |",
+      "checkable": true
+    },
+    {
+      "start": 54084,
+      "end": 54089,
+      "old": "3.53%",
+      "new": "0.19%",
+      "context": "| Operating return on average common equity | 2.92% | 4.21% | (25.13)% | 2.15% | 4.81% | 3.53% | 3.90% |",
+      "checkable": false
+    },
+    {
+      "start": 54151,
+      "end": 54156,
+      "old": "0.95%",
+      "new": "(1.11)%",
+      "context": "| Effect of goodwill and other intangible assets | 0.95% | 1.57% | (8.20)% | 0.71% | 1.61% | 1.23% | 1.33% |",
+      "checkable": false
+    },
+    {
+      "start": 54193,
+      "end": 54198,
+      "old": "1.23%",
+      "new": "0.07%",
+      "context": "| Effect of goodwill and other intangible assets | 0.95% | 1.57% | (8.20)% | 0.71% | 1.61% | 1.23% | 1.33% |",
+      "checkable": false
+    },
+    {
+      "start": 54264,
+      "end": 54269,
+      "old": "3.87%",
+      "new": "(4.51)%",
+      "context": "| Operating return on average tangible common equity | 3.87% | 5.78% | (33.33)% | 2.86% | 6.42% | 4.76% | 5.23% |",
+      "checkable": false
+    },
+    {
+      "start": 54307,
+      "end": 54312,
+      "old": "4.76%",
+      "new": "0.26%",
+      "context": "| Operating return on average tangible common equity | 3.87% | 5.78% | (33.33)% | 2.86% | 6.42% | 4.76% | 5.23% |",
+      "checkable": true
+    },
+    {
+      "start": 54344,
+      "end": 54350,
+      "old": "73.37%",
+      "new": "73.92%",
+      "context": "| Efficiency ratio | 73.37% | 55.39% | 96.36% | 82.98% | 83.42% | 63.05% | 80.42% |",
+      "checkable": false
+    },
+    {
+      "start": 54389,
+      "end": 54395,
+      "old": "63.05%",
+      "new": "63.25%",
+      "context": "| Efficiency ratio | 73.37% | 55.39% | 96.36% | 82.98% | 83.42% | 63.05% | 80.42% |",
+      "checkable": false
+    },
+    {
+      "start": 54469,
+      "end": 54475,
+      "old": "14.51%",
+      "new": "14.75%",
+      "context": "| Effect of adjustment for nonrecurring income and expenses | 14.51% | 36.58% | 2.54% | (2.87)% | (3.79)% | 26.80% | (2.48)% |",
+      "checkable": true
+    },
+    {
+      "start": 54515,
+      "end": 54521,
+      "old": "26.80%",
+      "new": "27.02%",
+      "context": "| Effect of adjustment for nonrecurring income and expenses | 14.51% | 36.58% | 2.54% | (2.87)% | (3.79)% | 26.80% | (2.48)% |",
+      "checkable": false
+    },
+    {
+      "start": 54565,
+      "end": 54571,
+      "old": "87.88%",
+      "new": "88.67%",
+      "context": "| Operating efficiency ratio | 87.88% | 91.97% | 98.90% | 80.11% | 79.63% | 89.85% | 77.94% |",
+      "checkable": false
+    },
+    {
+      "start": 54610,
+      "end": 54616,
+      "old": "89.85%",
+      "new": "90.27%",
+      "context": "| Operating efficiency ratio | 87.88% | 91.97% | 98.90% | 80.11% | 79.63% | 89.85% | 77.94% |",
+      "checkable": false
+    },
+    {
+      "start": 54666,
+      "end": 54671,
+      "old": "$0.34",
+      "new": "$0.10",
+      "context": "| Earnings per common share - Basic | $0.34 | $0.92 | $(0.94) | $0.05 | $0.14 | $1.26 | $0.24 |",
+      "checkable": true
+    },
+    {
+      "start": 54708,
+      "end": 54713,
+      "old": "$1.26",
+      "new": "$1.01",
+      "context": "| Earnings per common share - Basic | $0.34 | $0.92 | $(0.94) | $0.05 | $0.14 | $1.26 | $0.24 |",
+      "checkable": true
+    },
+    {
+      "start": 54891,
+      "end": 54896,
+      "old": "$0.11",
+      "new": "$(0.13)",
+      "context": "| Operating earnings per common share - Basic | $0.11 | $0.14 | $(0.98) | $0.08 | $0.18 | $0.26 | $0.30 |",
+      "checkable": false
+    },
+    {
+      "start": 54933,
+      "end": 54938,
+      "old": "$0.26",
+      "new": "$0.01",
+      "context": "| Operating earnings per common share - Basic | $0.11 | $0.14 | $(0.98) | $0.08 | $0.18 | $0.26 | $0.30 |",
+      "checkable": true
+    },
+    {
+      "start": 54989,
+      "end": 54994,
+      "old": "$0.34",
+      "new": "$0.10",
+      "context": "| Earnings per common share - Diluted | $0.34 | $0.92 | $(0.94) | $0.05 | $0.14 | $1.26 | $0.24 |",
+      "checkable": true
+    },
+    {
+      "start": 55031,
+      "end": 55036,
+      "old": "$1.26",
+      "new": "$1.01",
+      "context": "| Earnings per common share - Diluted | $0.34 | $0.92 | $(0.94) | $0.05 | $0.14 | $1.26 | $0.24 |",
+      "checkable": true
+    },
+    {
+      "start": 55216,
+      "end": 55221,
+      "old": "$0.11",
+      "new": "$(0.13)",
+      "context": "| Operating earnings per common share - Diluted | $0.11 | $0.14 | $(0.98) | $0.08 | $0.18 | $0.26 | $0.29 |",
+      "checkable": false
+    },
+    {
+      "start": 55258,
+      "end": 55263,
+      "old": "$0.26",
+      "new": "$0.01",
+      "context": "| Operating earnings per common share - Diluted | $0.11 | $0.14 | $(0.98) | $0.08 | $0.18 | $0.26 | $0.29 |",
+      "checkable": true
+    },
+    {
+      "start": 55306,
+      "end": 55312,
+      "old": "$15.52",
+      "new": "$15.27",
+      "context": "| Book value per common share | $15.52 | $15.19 | $14.23 | $15.41 | $15.22 | $15.52 | $15.22 |",
+      "checkable": true
+    },
+    {
+      "start": 55351,
+      "end": 55357,
+      "old": "$15.52",
+      "new": "$15.27",
+      "context": "| Book value per common share | $15.52 | $15.19 | $14.23 | $15.41 | $15.22 | $15.52 | $15.22 |",
+      "checkable": true
+    },
+    {
+      "start": 55420,
+      "end": 55426,
+      "old": "(3.80)",
+      "new": "(3.79)",
+      "context": "| Effect of goodwill and other intangible assets | (3.80) | (3.79) | (3.81) | (3.82) | (3.84) | (3.80) | (3.84) |",
+      "checkable": true
+    },
+    {
+      "start": 55465,
+      "end": 55471,
+      "old": "(3.80)",
+      "new": "(3.79)",
+      "context": "| Effect of goodwill and other intangible assets | (3.80) | (3.79) | (3.81) | (3.82) | (3.84) | (3.80) | (3.84) |",
+      "checkable": true
+    },
+    {
+      "start": 55524,
+      "end": 55530,
+      "old": "$11.72",
+      "new": "$11.48",
+      "context": "| Tangible book value per common share | $11.72 | $11.40 | $10.42 | $11.59 | $11.38 | $11.72 | $11.38 |",
+      "checkable": true
+    },
+    {
+      "start": 55569,
+      "end": 55575,
+      "old": "$11.72",
+      "new": "$11.48",
+      "context": "| Tangible book value per common share | $11.72 | $11.40 | $10.42 | $11.59 | $11.38 | $11.72 | $11.38 |",
+      "checkable": true
+    },
+    {
+      "start": 56018,
+      "end": 56026,
+      "old": "$382,405",
+      "new": "$376,415",
+      "context": "| Total Primis common stockholders' equity | $382,405 | $375,563 | $351,756 | $381,022 | $376,047 | $382,405 | $376,047 |",
+      "checkable": true
+    },
+    {
+      "start": 56073,
+      "end": 56081,
+      "old": "$382,405",
+      "new": "$376,415",
+      "context": "| Total Primis common stockholders' equity | $382,405 | $375,563 | $351,756 | $381,022 | $376,047 | $382,405 | $376,047 |",
+      "checkable": true
+    },
+    {
+      "start": 56245,
+      "end": 56253,
+      "old": "$288,897",
+      "new": "$282,907",
+      "context": "| Tangible common equity | $288,897 | $281,759 | $257,632 | $286,578 | $281,279 | $288,897 | $281,279 |",
+      "checkable": true
+    },
+    {
+      "start": 56300,
+      "end": 56308,
+      "old": "$288,897",
+      "new": "$282,907",
+      "context": "| Tangible common equity | $288,897 | $281,759 | $257,632 | $286,578 | $281,279 | $288,897 | $281,279 |",
+      "checkable": true
+    },
+    {
+      "start": 56350,
+      "end": 56355,
+      "old": "9.86%",
+      "new": "9.72%",
+      "context": "| Common equity to assets | 9.86% | 10.16% | 9.53% | 9.47% | 9.48% | 9.86% | 9.48% |",
+      "checkable": false
+    },
+    {
+      "start": 56391,
+      "end": 56396,
+      "old": "9.86%",
+      "new": "9.72%",
+      "context": "| Common equity to assets | 9.86% | 10.16% | 9.53% | 9.47% | 9.48% | 9.86% | 9.48% |",
+      "checkable": false
+    },
+    {
+      "start": 56574,
+      "end": 56579,
+      "old": "7.63%",
+      "new": "7.49%",
+      "context": "| Tangible common equity to tangible assets | 7.63% | 7.82% | 7.16% | 7.29% | 7.27% | 7.63% | 7.27% |",
+      "checkable": false
+    },
+    {
+      "start": 56614,
+      "end": 56619,
+      "old": "7.63%",
+      "new": "7.49%",
+      "context": "| Tangible common equity to tangible assets | 7.63% | 7.82% | 7.16% | 7.29% | 7.27% | 7.63% | 7.27% |",
+      "checkable": false
+    },
+    {
+      "start": 56654,
+      "end": 56659,
+      "old": "2.89%",
+      "new": "2.86%",
+      "context": "| Net interest margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% | 3.02% | 2.78% |",
+      "checkable": true
+    },
+    {
+      "start": 56694,
+      "end": 56699,
+      "old": "3.02%",
+      "new": "3.00%",
+      "context": "| Net interest margin | 2.89% | 3.15% | 2.90% | 2.97% | 2.72% | 3.02% | 2.78% |",
+      "checkable": true
+    },
+    {
+      "start": 56847,
+      "end": 56852,
+      "old": "3.15%",
+      "new": "3.12%",
+      "context": "| Core net interest margin | 3.15% | 3.13% | 2.91% | 2.80% | 2.85% | 3.14% | 2.92% |",
+      "checkable": true
+    },
+    {
+      "start": 56887,
+      "end": 56892,
+      "old": "3.14%",
+      "new": "3.12%",
+      "context": "| Core net interest margin | 3.15% | 3.13% | 2.91% | 2.80% | 2.85% | 3.14% | 2.92% |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1867,
+  "share_changed": 0.3299,
+  "review_reasons": [
+    "33% of numeric tokens changed",
+    "note mentions numbers in neither the diff nor the revision: 30.7, 38, 57, 6.4, 7.7",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

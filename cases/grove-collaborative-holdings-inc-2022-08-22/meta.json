@@ -1,0 +1,43 @@
+{
+  "case_id": "grove-collaborative-holdings-inc-2022-08-22",
+  "company": "Grove Collaborative Holdings, Inc.",
+  "tickers": [
+    "GROV",
+    "GROVW"
+  ],
+  "cik": 1841761,
+  "report_date": "2022-08-11",
+  "original": {
+    "adsh": "0001841761-22-000012",
+    "filed": "2022-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841761/000184176122000012/0001841761-22-000012.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex9912q22earningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1841761/000184176122000012/ex9912q22earningsrelease.htm",
+    "sha256": "3927b16a202c309e7043922d4fa69a0b82d018b6ec92fd421318f401764fc766"
+  },
+  "amendment": {
+    "adsh": "0001841761-22-000019",
+    "filed": "2022-08-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841761/000184176122000019/0001841761-22-000019.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex9912q22earningsreleasea.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1841761/000184176122000019/ex9912q22earningsreleasea.htm",
+    "sha256": "0cb2a783cdf7f24eaf3dfe413522462ffbc250d563f3a5203493b958c44c55f7",
+    "main_filename": "grov-20220811.htm"
+  },
+  "evidence": {
+    "adsh": "0001841761-22-000015",
+    "form": "10-Q",
+    "period": "2022-06-30",
+    "filed": "2022-08-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1841761/000184176122000015/0001841761-22-000015.txt",
+    "filename": "grov-20220630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1841761/000184176122000015/grov-20220630.htm",
+    "sha256": "03b3cbd9934841dd7a1ee38568f0b9297675a3fa38ff30c508d93700ab94db45",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

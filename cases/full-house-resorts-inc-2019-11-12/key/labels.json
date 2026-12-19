@@ -1,0 +1,119 @@
+{
+  "entries": [
+    {
+      "start": 795,
+      "end": 799,
+      "old": "$1.6",
+      "new": "$0.9",
+      "context": "Net income for the third quarter of 2019 was $1.6 million, or $0.06 per diluted common share, in-line with $1.6 million, or $0.04 per diluted common share, in the prior-year period.",
+      "checkable": true
+    },
+    {
+      "start": 812,
+      "end": 817,
+      "old": "$0.06",
+      "new": "$0.03",
+      "context": "Net income for the third quarter of 2019 was $1.6 million, or $0.06 per diluted common share, in-line with $1.6 million, or $0.04 per diluted common share, in the prior-year period.",
+      "checkable": true
+    },
+    {
+      "start": 19762,
+      "end": 19767,
+      "old": "(920)",
+      "new": "(234)",
+      "context": "| (Benefit) provision for income taxes | (920) | 119 | (635) | 356 |",
+      "checkable": true
+    },
+    {
+      "start": 19776,
+      "end": 19781,
+      "old": "(635)",
+      "new": "51",
+      "context": "| (Benefit) provision for income taxes | (920) | 119 | (635) | 356 |",
+      "checkable": true
+    },
+    {
+      "start": 19812,
+      "end": 19818,
+      "old": "$1,624",
+      "new": "$938",
+      "context": "| Net income (loss) | $1,624 | $1,565 | $(1,003) | $(3,382) |",
+      "checkable": true
+    },
+    {
+      "start": 19830,
+      "end": 19838,
+      "old": "$(1,003)",
+      "new": "$(1,689)",
+      "context": "| Net income (loss) | $1,624 | $1,565 | $(1,003) | $(3,382) |",
+      "checkable": true
+    },
+    {
+      "start": 19888,
+      "end": 19893,
+      "old": "$0.06",
+      "new": "$0.03",
+      "context": "| Basic earnings (loss) per share | $0.06 | $0.06 | $(0.04) | $(0.13) |",
+      "checkable": true
+    },
+    {
+      "start": 19904,
+      "end": 19911,
+      "old": "$(0.04)",
+      "new": "$(0.06)",
+      "context": "| Basic earnings (loss) per share | $0.06 | $0.06 | $(0.04) | $(0.13) |",
+      "checkable": true
+    },
+    {
+      "start": 19962,
+      "end": 19967,
+      "old": "$0.06",
+      "new": "$0.03",
+      "context": "| Diluted earnings (loss) per share | $0.06 | $0.04 | $(0.04) | $(0.16) |",
+      "checkable": true
+    },
+    {
+      "start": 19978,
+      "end": 19985,
+      "old": "$(0.04)",
+      "new": "$(0.06)",
+      "context": "| Diluted earnings (loss) per share | $0.06 | $0.04 | $(0.04) | $(0.16) |",
+      "checkable": true
+    },
+    {
+      "start": 21654,
+      "end": 21660,
+      "old": "$1,624",
+      "new": "$938",
+      "context": "| Net income (loss) | $1,624 | $1,565 | $(1,003) | $(3,382) |",
+      "checkable": true
+    },
+    {
+      "start": 21672,
+      "end": 21680,
+      "old": "$(1,003)",
+      "new": "$(1,689)",
+      "context": "| Net income (loss) | $1,624 | $1,565 | $(1,003) | $(3,382) |",
+      "checkable": true
+    },
+    {
+      "start": 21735,
+      "end": 21740,
+      "old": "(920)",
+      "new": "(234)",
+      "context": "| (Benefit) provision for income taxes | (920) | 119 | (635) | 356 |",
+      "checkable": true
+    },
+    {
+      "start": 21749,
+      "end": 21754,
+      "old": "(635)",
+      "new": "51",
+      "context": "| (Benefit) provision for income taxes | (920) | 119 | (635) | 356 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 427,
+  "share_changed": 0.0328,
+  "review_reasons": []
+}

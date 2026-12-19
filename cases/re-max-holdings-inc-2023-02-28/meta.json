@@ -1,0 +1,43 @@
+{
+  "case_id": "re-max-holdings-inc-2023-02-28",
+  "company": "RE/MAX Holdings, Inc.",
+  "tickers": [],
+  "cik": 1581091,
+  "report_date": "2023-02-16",
+  "original": {
+    "adsh": "0000950170-23-003056",
+    "filed": "2023-02-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1581091/000095017023003056/0000950170-23-003056.txt",
+    "exhibit": "EX-99.1",
+    "filename": "rmax-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1581091/000095017023003056/rmax-ex99_1.htm",
+    "sha256": "203f5b8e60d0e91511527d21598b8156f22f88dff9b69946c920f8c917a239b0"
+  },
+  "amendment": {
+    "adsh": "0001104659-23-026716",
+    "filed": "2023-02-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1581091/000110465923026716/0001104659-23-026716.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm237812d2_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1581091/000110465923026716/tm237812d2_ex99-1.htm",
+    "sha256": "5a02475e8fc7962b1cfd7c34e23dfbfc1af7e4f55ab5466d87363cb69730247d",
+    "main_filename": "tm237812d2_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-23-002369",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-02-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1581091/000155837023002369/0001558370-23-002369.txt",
+    "filename": "rmax-20221231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1581091/000155837023002369/rmax-20221231x10k.htm",
+    "sha256": "7d222e979dea518488082e9a6e9b8313c6d50896dfd96573caa912ee5eeb46fa",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 0.06, 1272",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

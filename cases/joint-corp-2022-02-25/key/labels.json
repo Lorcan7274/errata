@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {
+      "start": 8045,
+      "end": 8048,
+      "old": "140",
+      "new": null,
+      "context": "* Franchised clinic openings are expected to be between 130 and 140, compared to 110 in 2020",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 419,
+  "share_changed": 0.0024,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 140",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

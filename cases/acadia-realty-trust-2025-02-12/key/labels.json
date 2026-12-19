@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 15789,
+      "end": 15794,
+      "old": "$1.18",
+      "new": "$1.19",
+      "context": "| Funds From Operations Before Special Items and Realized Gains per share attributable to Common Shareholders and Common OP Unit holders | $1.18-$1.24 | $1.16 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 551,
+  "share_changed": 0.0018,
+  "review_reasons": []
+}

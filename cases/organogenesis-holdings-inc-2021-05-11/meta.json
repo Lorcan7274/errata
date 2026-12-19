@@ -1,0 +1,42 @@
+{
+  "case_id": "organogenesis-holdings-inc-2021-05-11",
+  "company": "Organogenesis Holdings Inc.",
+  "tickers": [
+    "ORGO"
+  ],
+  "cik": 1661181,
+  "report_date": "2021-05-06",
+  "original": {
+    "adsh": "0001193125-21-156247",
+    "filed": "2021-05-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1661181/000119312521156247/0001193125-21-156247.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d420713dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1661181/000119312521156247/d420713dex991.htm",
+    "sha256": "6f79791cc86162dc2de62262fa25faabe8bb2d039db3c88b0ba247840a5a353d"
+  },
+  "amendment": {
+    "adsh": "0001193125-21-157083",
+    "filed": "2021-05-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1661181/000119312521157083/0001193125-21-157083.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d909460dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1661181/000119312521157083/d909460dex991.htm",
+    "sha256": "2c39d26f6404c54ede0f872d3e9ec0e59d0ef1af95c105079472719039f21d54",
+    "main_filename": "d909460d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001193125-21-156534",
+    "form": "10-Q",
+    "period": "2021-03-31",
+    "filed": "2021-05-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1661181/000119312521156534/0001193125-21-156534.txt",
+    "filename": "d143487d10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1661181/000119312521156534/d143487d10q.htm",
+    "sha256": "602a49c10074f4007a751405ef99e5367f443e3136aaa3ab35f57840fc53b55b",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

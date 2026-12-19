@@ -1,0 +1,44 @@
+{
+  "case_id": "broadstone-net-lease-inc-2022-05-05",
+  "company": "Broadstone Net Lease, Inc.",
+  "tickers": [
+    "BNL"
+  ],
+  "cik": 1424182,
+  "report_date": "2022-05-03",
+  "original": {
+    "adsh": "0000950170-22-007064",
+    "filed": "2022-05-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1424182/000095017022007064/0000950170-22-007064.txt",
+    "exhibit": "EX-99.1",
+    "filename": "bnl-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1424182/000095017022007064/bnl-ex99_1.htm",
+    "sha256": "f230c54e8fe57bf496f263cf8e90803611c4b5c1d056d9480c7ce3425a8ba890"
+  },
+  "amendment": {
+    "adsh": "0000950123-22-004550",
+    "filed": "2022-05-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1424182/000095012322004550/0000950123-22-004550.txt",
+    "exhibit": "EX-99.1",
+    "filename": "bnl-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1424182/000095012322004550/bnl-ex99_1.htm",
+    "sha256": "0a0dbeb884e5ba573951bcd5a3e9015325f5da0f0d84d4215da1b9b6434f9e5b",
+    "main_filename": "bnl-20220503.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-22-007492",
+    "form": "10-Q",
+    "period": "2022-03-31",
+    "filed": "2022-05-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1424182/000095017022007492/0000950170-22-007492.txt",
+    "filename": "bnl-20220331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1424182/000095017022007492/bnl-20220331.htm",
+    "sha256": "684c0474f511095eadaaf8da4277587d8a1ed7f741c78d78494941aaec83cc04",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 1.149, 1.4"
+  ]
+}

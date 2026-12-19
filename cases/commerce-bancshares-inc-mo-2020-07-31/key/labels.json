@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "start": 3418,
+      "end": 3422,
+      "old": "99.1",
+      "new": null,
+      "context": "Exhibit 99.1",
+      "checkable": false
+    },
+    {
+      "start": 9427,
+      "end": 9433,
+      "old": "10.78%",
+      "new": "9.88%",
+      "context": "| Tier I leverage ratio | 10.78% | 11.13% | 11.75% |  |  |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1422,
+  "share_changed": 0.0014,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

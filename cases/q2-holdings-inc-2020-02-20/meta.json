@@ -1,0 +1,42 @@
+{
+  "case_id": "q2-holdings-inc-2020-02-20",
+  "company": "Q2 Holdings, Inc.",
+  "tickers": [
+    "QTWO"
+  ],
+  "cik": 1410384,
+  "report_date": "2020-02-19",
+  "original": {
+    "adsh": "0001410384-20-000011",
+    "filed": "2020-02-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038420000011/0001410384-20-000011.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a191231ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038420000011/a191231ex991.htm",
+    "sha256": "afe16f5d28426bdace54f8b1672afca8f5b67b8a35a16b9ebf09d0dcb83e10f3"
+  },
+  "amendment": {
+    "adsh": "0001410384-20-000013",
+    "filed": "2020-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038420000013/0001410384-20-000013.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a191231ex9918ka.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038420000013/a191231ex9918ka.htm",
+    "sha256": "1f8f0e5f5e2c9db53a0bbf6c771b934b6d4a3b1b17522ba1dbae71d8ddcc5256",
+    "main_filename": "a1912318ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001410384-20-000025",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-02-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038420000025/0001410384-20-000025.txt",
+    "filename": "a191231qtwo10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1410384/000141038420000025/a191231qtwo10k.htm",
+    "sha256": "968e0adc18c15746d7b757cd0bf1ac51da533a43198f7e3df443f05dd0a54c0a",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

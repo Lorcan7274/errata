@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 9596,
+      "end": 9603,
+      "old": "$55,336",
+      "new": "$53,336",
+      "context": "| Net sales | $55,425 | $55,336 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 164,
+  "share_changed": 0.0061,
+  "review_reasons": []
+}

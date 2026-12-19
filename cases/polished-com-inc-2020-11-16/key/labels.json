@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 5600,
+      "end": 5604,
+      "old": "$7.6",
+      "new": "$6.2",
+      "context": "| \u00b7 | Driven primarily by non-cash items totaling approximately $4.7 million, net loss before income taxes for the nine-month period ended September 30, 2020 was $10.9 million, as compared to a net loss before income taxes of $2.1 million for the nine months ended September 30, 2019. Excluding non-cash charges, pre-tax net loss for the nine months ended September 30, 2020 would have been $7.6 million. |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 60,
+  "share_changed": 0.0167,
+  "review_reasons": []
+}

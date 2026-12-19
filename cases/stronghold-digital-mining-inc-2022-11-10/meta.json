@@ -1,0 +1,44 @@
+{
+  "case_id": "stronghold-digital-mining-inc-2022-11-10",
+  "company": "Stronghold Digital Mining, Inc.",
+  "tickers": [],
+  "cik": 1856028,
+  "report_date": "2022-11-09",
+  "original": {
+    "adsh": "0001140361-22-040729",
+    "filed": "2022-11-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036122040729/0001140361-22-040729.txt",
+    "exhibit": "EX-99.1",
+    "filename": "brhc10043949_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036122040729/brhc10043949_ex99-1.htm",
+    "sha256": "ce4f9d45854e42c80baf3f28ba0e93f3b7c194b4d0563f4fa81418523c49b0a9"
+  },
+  "amendment": {
+    "adsh": "0001140361-22-040983",
+    "filed": "2022-11-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036122040983/0001140361-22-040983.txt",
+    "exhibit": "EX-99.1",
+    "filename": "brhc10044016_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1856028/000114036122040983/brhc10044016_ex99-1.htm",
+    "sha256": "f9bba2cc7a8c63cd4aa4717c9ca5b85ebad5f4ebc8e2a2ceab29c200e270dd3d",
+    "main_filename": "brhc10044016_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-22-029524",
+    "form": "10-Q",
+    "period": "2022-09-30",
+    "filed": "2022-11-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1856028/000162828022029524/0001628280-22-029524.txt",
+    "filename": "sdig-20220930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1856028/000162828022029524/sdig-20220930.htm",
+    "sha256": "ee97f264d74265d4ef9f023268ccb2323583edb86ce1ed6626645bfbd4a17846",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "18% of numeric tokens changed",
+    "note mentions numbers in neither the diff nor the revision: 8",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

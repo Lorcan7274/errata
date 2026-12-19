@@ -1,0 +1,40 @@
+{
+  "case_id": "ep-energy-corp-2019-03-15",
+  "company": "EP Energy Corp",
+  "tickers": [],
+  "cik": 1584952,
+  "report_date": "2019-03-14",
+  "original": {
+    "adsh": "0001104659-19-014903",
+    "filed": "2019-03-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1584952/000110465919014903/0001104659-19-014903.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a19-6595_1ex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1584952/000110465919014903/a19-6595_1ex99d1.htm",
+    "sha256": "a12acfe147f8f71f30309acf436d64cb6b8b1cbfb5e78d12d493d6545828a52a"
+  },
+  "amendment": {
+    "adsh": "0001104659-19-014993",
+    "filed": "2019-03-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1584952/000110465919014993/0001104659-19-014993.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a19-6595_2ex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1584952/000110465919014993/a19-6595_2ex99d1.htm",
+    "sha256": "3e78179c958f445be3cf61b03d660c47cba805419366be927fd1cfb423f1d4cd",
+    "main_filename": "a19-6595_28ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001584952-19-000003",
+    "form": "10-K",
+    "period": "2018-12-31",
+    "filed": "2019-03-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1584952/000158495219000003/0001584952-19-000003.txt",
+    "filename": "epenergycorp-12312018x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1584952/000158495219000003/epenergycorp-12312018x10k.htm",
+    "sha256": "069056752fbb8e34befd397f961d0691be8d65b184c6dd56251320ac16fcc819",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

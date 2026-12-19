@@ -1,0 +1,634 @@
+{
+  "entries": [
+    {
+      "start": 87,
+      "end": 92,
+      "old": "$23.1",
+      "new": null,
+      "context": "Announces Net Income for First Quarter 2020 of $23.1 Million and Total Assets of $10.01 Billion**",
+      "checkable": false
+    },
+    {
+      "start": 121,
+      "end": 127,
+      "old": "$10.01",
+      "new": null,
+      "context": "Announces Net Income for First Quarter 2020 of $23.1 Million and Total Assets of $10.01 Billion**",
+      "checkable": false
+    },
+    {
+      "start": 1682,
+      "end": 1688,
+      "old": "$10.01",
+      "new": "$10.0",
+      "context": "Riel continued, \u201cCapital levels remain strong and the Company\u2019s assets ended the first quarter of 2020 at $10.01 billion, representing 19% growth over the first quarter of 2019, with total shareholders\u2019 equity of $1.18 billion.",
+      "checkable": true
+    },
+    {
+      "start": 1789,
+      "end": 1794,
+      "old": "$1.18",
+      "new": "$1.16",
+      "context": "Riel continued, \u201cCapital levels remain strong and the Company\u2019s assets ended the first quarter of 2020 at $10.01 billion, representing 19% growth over the first quarter of 2019, with total shareholders\u2019 equity of $1.18 billion.",
+      "checkable": true
+    },
+    {
+      "start": 1966,
+      "end": 1971,
+      "old": "8.39%",
+      "new": "8.56%",
+      "context": "Net income in the first quarter of 2020 resulted in an annualized return on average assets of 0.98% and an annualized return on average tangible common equity of 8.39%.\u201d",
+      "checkable": true
+    },
+    {
+      "start": 3431,
+      "end": 3437,
+      "old": "($47.0",
+      "new": "($47.7",
+      "context": "Nonperforming loans were down slightly at March 31, 2020 ($47.0 million or 0.60% of total loans) as compared to December 31, 2019 ($48.7 million or 0.65% of total loans).",
+      "checkable": true
+    },
+    {
+      "start": 3449,
+      "end": 3454,
+      "old": "0.60%",
+      "new": "0.61%",
+      "context": "Nonperforming loans were down slightly at March 31, 2020 ($47.0 million or 0.60% of total loans) as compared to December 31, 2019 ($48.7 million or 0.65% of total loans).",
+      "checkable": true
+    },
+    {
+      "start": 4420,
+      "end": 4425,
+      "old": "11.3%",
+      "new": "12.7%",
+      "context": "Riel added, \u201cFor the first quarter of 2020, period end loan balances grew 3.9% over December 31, 2019, and total deposits increased by 11.3%.",
+      "checkable": true
+    },
+    {
+      "start": 7093,
+      "end": 7098,
+      "old": "$47.0",
+      "new": "$47.7",
+      "context": "At March 31, 2020, the Company\u2019s nonperforming loans amounted to $47.0 million (0.60% of total loans) as compared to $40.3 million (0.56% of total loans) at March 31, 2019 and $48.7 million (0.65% of total loans) at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 7107,
+      "end": 7113,
+      "old": "(0.60%",
+      "new": "(0.61%",
+      "context": "At March 31, 2020, the Company\u2019s nonperforming loans amounted to $47.0 million (0.60% of total loans) as compared to $40.3 million (0.56% of total loans) at March 31, 2019 and $48.7 million (0.65% of total loans) at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 7296,
+      "end": 7301,
+      "old": "$55.3",
+      "new": "$56.0",
+      "context": "Nonperforming assets amounted to $55.3 million (0.55% of total assets) at March 31, 2020 compared to $41.7 million (0.56% of total assets) at March 31, 2019 and $50.2 million (0.50% of total assets) at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 7310,
+      "end": 7316,
+      "old": "(0.55%",
+      "new": "(0.56%",
+      "context": "Nonperforming assets amounted to $55.3 million (0.55% of total assets) at March 31, 2020 compared to $41.7 million (0.56% of total assets) at March 31, 2019 and $50.2 million (0.50% of total assets) at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 7378,
+      "end": 7384,
+      "old": "(0.56%",
+      "new": "(0.50%",
+      "context": "Nonperforming assets amounted to $55.3 million (0.55% of total assets) at March 31, 2020 compared to $41.7 million (0.56% of total assets) at March 31, 2019 and $50.2 million (0.50% of total assets) at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 7438,
+      "end": 7444,
+      "old": "(0.50%",
+      "new": "(0.56%",
+      "context": "Nonperforming assets amounted to $55.3 million (0.55% of total assets) at March 31, 2020 compared to $41.7 million (0.56% of total assets) at March 31, 2019 and $50.2 million (0.50% of total assets) at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 10498,
+      "end": 10503,
+      "old": "1.09%",
+      "new": "1.12%",
+      "context": "This adjustment increased the ratio of the allowance to total loans from 0.98% at December 31, 2019 to 1.09% at January 1, 2020.",
+      "checkable": true
+    },
+    {
+      "start": 11655,
+      "end": 11659,
+      "old": "205%",
+      "new": "202%",
+      "context": "The allowance for credit losses represented 205% of nonperforming loans at March 31, 2020, as compared to 174% at March 31, 2019 and 151% at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 18034,
+      "end": 18040,
+      "old": "$10.01",
+      "new": "$10.0",
+      "context": "Total assets at March 31, 2020 were $10.01 billion, a 19% increase as compared to $8.39 billion at March 31, 2019, and an increase of 11% as compared to $8.99 billion at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 19213,
+      "end": 19215,
+      "old": "3%",
+      "new": "1%",
+      "context": "Total shareholders\u2019 equity increased 3% to $1.18 billion at March 31, 2020 compared to $1.15 billion at March 31, 2019, and decreased by less than 1% from $1.19 billion at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 19219,
+      "end": 19224,
+      "old": "$1.18",
+      "new": "$1.16",
+      "context": "Total shareholders\u2019 equity increased 3% to $1.18 billion at March 31, 2020 compared to $1.15 billion at March 31, 2019, and decreased by less than 1% from $1.19 billion at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 19323,
+      "end": 19325,
+      "old": "1%",
+      "new": "2%",
+      "context": "Total shareholders\u2019 equity increased 3% to $1.18 billion at March 31, 2020 compared to $1.15 billion at March 31, 2019, and decreased by less than 1% from $1.19 billion at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 19800,
+      "end": 19806,
+      "old": "15.69%",
+      "new": "15.44%",
+      "context": "The Company\u2019s capital ratios remain substantially in excess of regulatory minimum and buffer requirements, with a total risk based capital ratio of 15.69% at March 31, 2020, as compared to 16.22% at March 31, 2019, and 16.20% at December 31, 2019, both common equity tier 1 (\u201cCET1\u201d) risk based capital and tier 1 risk based capital ratios of 12.40% at March 31, 2020, as compared to 12.69% at March 31, 2019, and 12.87% at December 31, 2019, a tier 1 leverage ratio of 11.58% at March 31, 2020, as compared to 12.49% at March 31, 2019, and 11.62% at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 19994,
+      "end": 20000,
+      "old": "12.40%",
+      "new": "12.14%",
+      "context": "The Company\u2019s capital ratios remain substantially in excess of regulatory minimum and buffer requirements, with a total risk based capital ratio of 15.69% at March 31, 2020, as compared to 16.22% at March 31, 2019, and 16.20% at December 31, 2019, both common equity tier 1 (\u201cCET1\u201d) risk based capital and tier 1 risk based capital ratios of 12.40% at March 31, 2020, as compared to 12.69% at March 31, 2019, and 12.87% at December 31, 2019, a tier 1 leverage ratio of 11.58% at March 31, 2020, as compared to 12.49% at March 31, 2019, and 11.62% at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 20121,
+      "end": 20127,
+      "old": "11.58%",
+      "new": "11.33%",
+      "context": "The Company\u2019s capital ratios remain substantially in excess of regulatory minimum and buffer requirements, with a total risk based capital ratio of 15.69% at March 31, 2020, as compared to 16.22% at March 31, 2019, and 16.20% at December 31, 2019, both common equity tier 1 (\u201cCET1\u201d) risk based capital and tier 1 risk based capital ratios of 12.40% at March 31, 2020, as compared to 12.69% at March 31, 2019, and 12.87% at December 31, 2019, a tier 1 leverage ratio of 11.58% at March 31, 2020, as compared to 12.49% at March 31, 2019, and 11.62% at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 20271,
+      "end": 20277,
+      "old": "10.90%",
+      "new": "10.70%",
+      "context": "In addition, the tangible common equity ratio was 10.90% at March 31, 2020, compared to 12.59% at March 31, 2019 and 12.22% at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 20401,
+      "end": 20407,
+      "old": "$33.54",
+      "new": "$32.86",
+      "context": "Tangible book value per share was $33.54 at March 31, 2020, an 11% increase over $30.20 for the same period in 2019.",
+      "checkable": true
+    },
+    {
+      "start": 20430,
+      "end": 20433,
+      "old": "11%",
+      "new": "9%",
+      "context": "Tangible book value per share was $33.54 at March 31, 2020, an 11% increase over $30.20 for the same period in 2019.",
+      "checkable": true
+    },
+    {
+      "start": 29862,
+      "end": 29868,
+      "old": "$36.79",
+      "new": "$36.11",
+      "context": "| Book value per common share at period end | $36.79 | $33.25 |",
+      "checkable": true
+    },
+    {
+      "start": 29939,
+      "end": 29945,
+      "old": "$33.54",
+      "new": "$32.86",
+      "context": "| Tangible book value per common share at period end (1) | $33.54 | $30.20 |",
+      "checkable": true
+    },
+    {
+      "start": 30124,
+      "end": 30129,
+      "old": "7.67%",
+      "new": "7.81%",
+      "context": "| Return on average common equity | 7.67% | 12.12% |",
+      "checkable": true
+    },
+    {
+      "start": 30186,
+      "end": 30191,
+      "old": "8.39%",
+      "new": "8.56%",
+      "context": "| Return on average tangible common equity | 8.39% | 13.38% |",
+      "checkable": true
+    },
+    {
+      "start": 30438,
+      "end": 30445,
+      "old": "204.83%",
+      "new": "201.80%",
+      "context": "| Allowance for credit losses to total nonperforming loans | 204.83% | 173.72% |",
+      "checkable": true
+    },
+    {
+      "start": 30501,
+      "end": 30506,
+      "old": "0.60%",
+      "new": "0.61%",
+      "context": "| Nonperforming loans to total loans (3) | 0.60% | 0.56% |",
+      "checkable": true
+    },
+    {
+      "start": 30558,
+      "end": 30563,
+      "old": "0.55%",
+      "new": "0.56%",
+      "context": "| Nonperforming assets to total assets | 0.55% | 0.50% |",
+      "checkable": true
+    },
+    {
+      "start": 30678,
+      "end": 30684,
+      "old": "11.83%",
+      "new": "11.64%",
+      "context": "| Common equity to total assets | 11.83% | 13.69% |",
+      "checkable": true
+    },
+    {
+      "start": 30735,
+      "end": 30741,
+      "old": "11.58%",
+      "new": "11.33%",
+      "context": "| Tier 1 capital (to average assets) | 11.58% | 12.49% |",
+      "checkable": true
+    },
+    {
+      "start": 30797,
+      "end": 30803,
+      "old": "15.69%",
+      "new": "15.44%",
+      "context": "| Total capital (to risk weighted assets) | 15.69% | 16.22% |",
+      "checkable": true
+    },
+    {
+      "start": 30874,
+      "end": 30880,
+      "old": "12.40%",
+      "new": "12.14%",
+      "context": "| Common equity tier 1 capital (to risk weighted assets) | 12.40% | 12.69% |",
+      "checkable": true
+    },
+    {
+      "start": 30929,
+      "end": 30935,
+      "old": "10.90%",
+      "new": "10.70%",
+      "context": "| Tangible common equity ratio (1) | 10.90% | 12.59% |",
+      "checkable": true
+    },
+    {
+      "start": 31504,
+      "end": 31514,
+      "old": "$9,469,285",
+      "new": "$9,447,663",
+      "context": "| Total assets | $9,469,285 | $8,455,680 |",
+      "checkable": true
+    },
+    {
+      "start": 31742,
+      "end": 31752,
+      "old": "$1,212,802",
+      "new": "$1,191,180",
+      "context": "| Total shareholders\u2019 equity | $1,212,802 | $1,128,869 |",
+      "checkable": true
+    },
+    {
+      "start": 31769,
+      "end": 31770,
+      "old": "1",
+      "new": "(1)",
+      "context": "1.",
+      "checkable": true
+    },
+    {
+      "start": 33508,
+      "end": 33518,
+      "old": "$1,184,640",
+      "new": "$1,162,778",
+      "context": "| Common shareholders' equity | $1,184,640 | $1,148,488 |",
+      "checkable": true
+    },
+    {
+      "start": 33613,
+      "end": 33623,
+      "old": "$1,079,945",
+      "new": "$1,058,083",
+      "context": "| Tangible common equity | $1,079,945 | $1,043,022 |",
+      "checkable": false
+    },
+    {
+      "start": 33671,
+      "end": 33677,
+      "old": "$36.79",
+      "new": "$36.11",
+      "context": "| Book value per common share | $36.79 | $33.25 |",
+      "checkable": true
+    },
+    {
+      "start": 33797,
+      "end": 33803,
+      "old": "$33.54",
+      "new": "$32.86",
+      "context": "| Tangible book value per common share | $33.54 | $30.20 |",
+      "checkable": true
+    },
+    {
+      "start": 33832,
+      "end": 33843,
+      "old": "$10,014,081",
+      "new": "$9,992,219",
+      "context": "| Total assets | $10,014,081 | $8,388,406 |",
+      "checkable": true
+    },
+    {
+      "start": 33931,
+      "end": 33941,
+      "old": "$9,909,386",
+      "new": "$9,887,524",
+      "context": "| Tangible assets | $9,909,386 | $8,282,940 |",
+      "checkable": true
+    },
+    {
+      "start": 33990,
+      "end": 33996,
+      "old": "10.90%",
+      "new": "10.70%",
+      "context": "| Tangible common equity ratio | 10.90% | 12.59% |",
+      "checkable": true
+    },
+    {
+      "start": 34048,
+      "end": 34058,
+      "old": "$1,212,802",
+      "new": "$1,191,180",
+      "context": "| Average common shareholders' equity | $1,212,802 | $1,128,869 |",
+      "checkable": true
+    },
+    {
+      "start": 34169,
+      "end": 34179,
+      "old": "$1,108,105",
+      "new": "$1,086,483",
+      "context": "| Average tangible common equity | $1,108,105 | $1,023,288 |",
+      "checkable": true
+    },
+    {
+      "start": 34298,
+      "end": 34307,
+      "old": "1,108,105",
+      "new": "$1,086,483",
+      "context": "| Average tangible common equity | 1,108,105 | 1,023,288 |",
+      "checkable": true
+    },
+    {
+      "start": 34378,
+      "end": 34383,
+      "old": "8.39%",
+      "new": "8.56%",
+      "context": "| Annualized Return on Average Tangible Common Equity | 8.39% | 13.38% |",
+      "checkable": true
+    },
+    {
+      "start": 34396,
+      "end": 34397,
+      "old": "1",
+      "new": "(2)",
+      "context": "1.",
+      "checkable": true
+    },
+    {
+      "start": 34578,
+      "end": 34579,
+      "old": "2",
+      "new": "(3)",
+      "context": "2.",
+      "checkable": true
+    },
+    {
+      "start": 35806,
+      "end": 35813,
+      "old": "112,211",
+      "new": "90,349",
+      "context": "| Other assets | 112,211 | 85,644 | 78,495 |",
+      "checkable": true
+    },
+    {
+      "start": 35851,
+      "end": 35862,
+      "old": "$10,014,081",
+      "new": "$9,992,219",
+      "context": "| Total Assets | $10,014,081 | $8,988,719 | $8,388,406 |",
+      "checkable": true
+    },
+    {
+      "start": 37023,
+      "end": 37030,
+      "old": "731,343",
+      "new": "710,072",
+      "context": "| Retained earnings | 731,343 | 705,105 | 618,243 |",
+      "checkable": true
+    },
+    {
+      "start": 37103,
+      "end": 37109,
+      "old": "13,656",
+      "new": "13,065",
+      "context": "| Accumulated other comprehensive income (loss) | 13,656 | 2,959 | (992) |",
+      "checkable": true
+    },
+    {
+      "start": 37159,
+      "end": 37168,
+      "old": "1,184,640",
+      "new": "1,162,778",
+      "context": "| Total Shareholders' Equity | 1,184,640 | 1,190,681 | 1,148,488 |",
+      "checkable": true
+    },
+    {
+      "start": 37242,
+      "end": 37253,
+      "old": "$10,014,081",
+      "new": "$9,992,219",
+      "context": "| Total Liabilities and Shareholders' Equity | $10,014,081 | $8,988,719 | $8,388,406 |",
+      "checkable": true
+    },
+    {
+      "start": 40294,
+      "end": 40301,
+      "old": "377,939",
+      "new": "356,317",
+      "context": "| Total noninterest earning assets | 377,939 |  |  | 339,420 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 40431,
+      "end": 40438,
+      "old": "293,111",
+      "new": "271,489",
+      "context": "| Total noninterest earning assets | 293,111 |  |  | 269,969 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 40480,
+      "end": 40490,
+      "old": "$9,469,285",
+      "new": "$9,447,663",
+      "context": "| TOTAL ASSETS | $9,469,285 |  |  | $8,455,680 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 41582,
+      "end": 41591,
+      "old": "1,212,802",
+      "new": "1,191,180",
+      "context": "| Shareholders\u2019 Equity | 1,212,802 |  |  | 1,128,869 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 41665,
+      "end": 41675,
+      "old": "$9,469,285",
+      "new": "$9,447,663",
+      "context": "| TOTAL LIABILITIES AND SHAREHOLDERS' EQUITY | $9,469,285 |  |  | $8,455,680 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 45206,
+      "end": 45212,
+      "old": "$36.79",
+      "new": "$36.11",
+      "context": "| Book value per common share at period end | $36.79 | $35.82 | $35.13 | $34.30 | $33.25 | $32.25 | $30.94 | $29.82 |",
+      "checkable": true
+    },
+    {
+      "start": 45337,
+      "end": 45343,
+      "old": "$33.54",
+      "new": "$32.86",
+      "context": "| Tangible book value per common share at period end (1) | $33.54 | $32.67 | $32.02 | $31.25 | $30.20 | $29.17 | $27.84 | $26.71 |",
+      "checkable": true
+    },
+    {
+      "start": 45681,
+      "end": 45686,
+      "old": "7.67%",
+      "new": "7.81%",
+      "context": "| Return on average common equity | 7.67% | 11.78% | 12.09% | 12.81% | 12.12% | 14.82% | 14.85% | 14.93% |",
+      "checkable": true
+    },
+    {
+      "start": 45797,
+      "end": 45802,
+      "old": "8.39%",
+      "new": "8.56%",
+      "context": "| Return on average tangible common equity | 8.39% | 12.91% | 13.25% | 14.08% | 13.38% | 16.43% | 16.54% | 16.71% |",
+      "checkable": true
+    },
+    {
+      "start": 46275,
+      "end": 46282,
+      "old": "204.83%",
+      "new": "201.80%",
+      "context": "| Allowance for credit losses to total nonperforming loans (4) | 204.83% | 151.16% | 127.87% | 192.70% | 173.72% | 429.72% | 452.28% | 612.42% |",
+      "checkable": true
+    },
+    {
+      "start": 46402,
+      "end": 46407,
+      "old": "0.60%",
+      "new": "0.61%",
+      "context": "| Nonperforming loans to total loans (3) (4) | 0.60% | 0.65% | 0.76% | 0.51% | 0.56% | 0.23% | 0.22% | 0.16% |",
+      "checkable": true
+    },
+    {
+      "start": 46511,
+      "end": 46516,
+      "old": "0.55%",
+      "new": "0.56%",
+      "context": "| Nonperforming assets to total assets (4) | 0.55% | 0.56% | 0.66% | 0.45% | 0.50% | 0.21% | 0.20% | 0.16% |",
+      "checkable": true
+    },
+    {
+      "start": 46732,
+      "end": 46738,
+      "old": "11.58%",
+      "new": "11.33%",
+      "context": "| Tier 1 capital (to average assets) | 11.58% | 11.62% | 12.19% | 12.66% | 12.49% | 12.08% | 12.13% | 11.97% |",
+      "checkable": true
+    },
+    {
+      "start": 46848,
+      "end": 46854,
+      "old": "15.69%",
+      "new": "15.44%",
+      "context": "| Total capital (to risk weighted assets) | 15.69% | 16.20% | 16.08% | 16.36% | 16.22% | 16.08% | 15.74% | 15.59% |",
+      "checkable": true
+    },
+    {
+      "start": 46979,
+      "end": 46985,
+      "old": "12.40%",
+      "new": "12.14%",
+      "context": "| Common equity tier 1 capital (to risk weighted assets) | 12.40% | 12.87% | 12.76% | 12.87% | 12.69% | 12.47% | 12.11% | 11.89% |",
+      "checkable": true
+    },
+    {
+      "start": 47088,
+      "end": 47094,
+      "old": "10.90%",
+      "new": "10.70%",
+      "context": "| Tangible common equity ratio (1) | 10.90% | 12.22% | 12.13% | 12.60% | 12.59% | 12.11% | 12.01% | 11.79% |",
+      "checkable": true
+    },
+    {
+      "start": 47238,
+      "end": 47248,
+      "old": "$9,469,285",
+      "new": "$9,447,663",
+      "context": "| Total assets | $9,469,285 | $9,426,220 | $8,923,406 | $8,595,523 | $8,455,680 | $8,415,480 | $8,023,535 | $7,789,564 |",
+      "checkable": true
+    },
+    {
+      "start": 47854,
+      "end": 47864,
+      "old": "$1,212,802",
+      "new": "$1,191,180",
+      "context": "| Total shareholders\u2019 equity | $1,212,802 | $1,194,337 | $1,197,513 | $1,166,487 | $1,128,869 | $1,079,622 | $1,040,826 | $1,002,091 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1017,
+  "share_changed": 0.0767,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 112.2, 705, 90.3",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

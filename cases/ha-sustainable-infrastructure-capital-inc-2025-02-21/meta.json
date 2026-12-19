@@ -1,0 +1,42 @@
+{
+  "case_id": "ha-sustainable-infrastructure-capital-inc-2025-02-21",
+  "company": "HA Sustainable Infrastructure Capital, Inc.",
+  "tickers": [
+    "HASI"
+  ],
+  "cik": 1561894,
+  "report_date": "2025-02-13",
+  "original": {
+    "adsh": "0001561894-25-000004",
+    "filed": "2025-02-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561894/000156189425000004/0001561894-25-000004.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q42024earningspressrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1561894/000156189425000004/q42024earningspressrelease.htm",
+    "sha256": "ff75e26d6aff173ccca53100d870af3f30b8e79adfdd732d8847958e1478eaa6"
+  },
+  "amendment": {
+    "adsh": "0001561894-25-000013",
+    "filed": "2025-02-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561894/000156189425000013/0001561894-25-000013.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q42024earningspressrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1561894/000156189425000013/q42024earningspressrelease.htm",
+    "sha256": "d1b0dd1c9e4deaa2e76c33dd7d3197a916f4d1b9e0ed36f7ff5cae1137e82960",
+    "main_filename": "hasi-20250213.htm"
+  },
+  "evidence": {
+    "adsh": "0001561894-25-000007",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-02-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561894/000156189425000007/0001561894-25-000007.txt",
+    "filename": "hasi-20241231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1561894/000156189425000007/hasi-20241231.htm",
+    "sha256": "3cd8a193b648677620f647be53ac91c96efb07244510e0e2d48b48440f741e82",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

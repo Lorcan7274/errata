@@ -1,0 +1,40 @@
+{
+  "case_id": "switch-inc-2019-03-18",
+  "company": "Switch, Inc.",
+  "tickers": [],
+  "cik": 1710583,
+  "report_date": "2019-03-12",
+  "original": {
+    "adsh": "0001628280-19-002814",
+    "filed": "2019-03-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1710583/000162828019002814/0001628280-19-002814.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991pressreleasedate.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1710583/000162828019002814/exhibit991pressreleasedate.htm",
+    "sha256": "fba7db6a65b96348814c032e774d615f107d49ebd5f51102efd92ea88d97b16c"
+  },
+  "amendment": {
+    "adsh": "0001710583-19-000009",
+    "filed": "2019-03-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1710583/000171058319000009/0001710583-19-000009.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991correctedpressre.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1710583/000171058319000009/exhibit991correctedpressre.htm",
+    "sha256": "beb2e5b349c014ebce5afc4dc2ab30cd06bd33febc971315c1c0079c1f141c28",
+    "main_filename": "swch8-kearningsrelease4q18.htm"
+  },
+  "evidence": {
+    "adsh": "0001710583-19-000010",
+    "form": "10-K",
+    "period": "2018-12-31",
+    "filed": "2019-03-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1710583/000171058319000010/0001710583-19-000010.txt",
+    "filename": "swch12311810-k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1710583/000171058319000010/swch12311810-k.htm",
+    "sha256": "1f79365b25cead2bea3c9e758e4953c099e2a3bc9bdf4dd0a3594c567a675b54",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

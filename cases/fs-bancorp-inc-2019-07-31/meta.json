@@ -1,0 +1,42 @@
+{
+  "case_id": "fs-bancorp-inc-2019-07-31",
+  "company": "FS Bancorp, Inc.",
+  "tickers": [
+    "FSBW"
+  ],
+  "cik": 1530249,
+  "report_date": "2019-07-25",
+  "original": {
+    "adsh": "0001558370-19-006371",
+    "filed": "2019-07-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1530249/000155837019006371/0001558370-19-006371.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex-99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1530249/000155837019006371/ex-99d1.htm",
+    "sha256": "02dd8803f50e0164b763945f646cc689c0647a3912a09bdefc68d26e6acfebe1"
+  },
+  "amendment": {
+    "adsh": "0001558370-19-006680",
+    "filed": "2019-07-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1530249/000155837019006680/0001558370-19-006680.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex-99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1530249/000155837019006680/ex-99d1.htm",
+    "sha256": "1c89412b0170a0c234fa95f7299ce933fe7979805de493024eb1cd3d93abb7d1",
+    "main_filename": "f8-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-19-007878",
+    "form": "10-Q",
+    "period": "2019-06-30",
+    "filed": "2019-08-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1530249/000155837019007878/0001558370-19-007878.txt",
+    "filename": "fsbw-20190630x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1530249/000155837019007878/fsbw-20190630x10q.htm",
+    "sha256": "30db41b4e91a9529cfa4ca11d41164e590953abae53aa1f88e2791f32838ccc1",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

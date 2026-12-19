@@ -1,0 +1,42 @@
+{
+  "case_id": "progress-software-corp-ma-2024-03-28",
+  "company": "PROGRESS SOFTWARE CORP /MA",
+  "tickers": [
+    "PRGS"
+  ],
+  "cik": 876167,
+  "report_date": "2024-03-26",
+  "original": {
+    "adsh": "0000876167-24-000057",
+    "filed": "2024-03-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616724000057/0000876167-24-000057.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-q12024earningsr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616724000057/exhibit991-q12024earningsr.htm",
+    "sha256": "d62684ec2f9069e9845faac7450dd8dbc78e9c6be7fd48f169b125b3976a8653"
+  },
+  "amendment": {
+    "adsh": "0000876167-24-000059",
+    "filed": "2024-03-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616724000059/0000876167-24-000059.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-q12024earningsr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616724000059/exhibit991-q12024earningsr.htm",
+    "sha256": "5c7de16c16432a4395cc1169535da7db77d0057f2f89408faec0924a545f8fb0",
+    "main_filename": "prgs-20240326.htm"
+  },
+  "evidence": {
+    "adsh": "0000876167-24-000080",
+    "form": "10-Q",
+    "period": "2024-02-29",
+    "filed": "2024-04-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/876167/000087616724000080/0000876167-24-000080.txt",
+    "filename": "prgs-20240229.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616724000080/prgs-20240229.htm",
+    "sha256": "4649403e330bc1ef70a18520562c2a445e16f6ea55555bd742324bb3260dd503",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

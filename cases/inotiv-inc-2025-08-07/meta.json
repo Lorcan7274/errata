@@ -1,0 +1,40 @@
+{
+  "case_id": "inotiv-inc-2025-08-07",
+  "company": "Inotiv, Inc.",
+  "tickers": [],
+  "cik": 720154,
+  "report_date": "2025-08-06",
+  "original": {
+    "adsh": "0001628280-25-038338",
+    "filed": "2025-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/720154/000162828025038338/0001628280-25-038338.txt",
+    "exhibit": "EX-99.1",
+    "filename": "notv-20250806xex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/720154/000162828025038338/notv-20250806xex991.htm",
+    "sha256": "63c3b993566f1112abbcdb14212fab35e008427d0ecf19547bab91960ae6b6f3"
+  },
+  "amendment": {
+    "adsh": "0001628280-25-038604",
+    "filed": "2025-08-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/720154/000162828025038604/0001628280-25-038604.txt",
+    "exhibit": "EX-99.1",
+    "filename": "notv-20250807xex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/720154/000162828025038604/notv-20250807xex991.htm",
+    "sha256": "d448ee1a77c233a867d436628e1f3827a44d2f8237194e14e655a8c24c4f524e",
+    "main_filename": "notv-20250806.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-25-039017",
+    "form": "10-Q",
+    "period": "2025-06-30",
+    "filed": "2025-08-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/720154/000162828025039017/0001628280-25-039017.txt",
+    "filename": "notv-20250630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/720154/000162828025039017/notv-20250630.htm",
+    "sha256": "b1325ca60428b098295490df86a07629d9e9a18c52d8ec9f89ebaec411493bcc",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

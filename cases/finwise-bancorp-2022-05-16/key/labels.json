@@ -1,0 +1,647 @@
+{
+  "entries": [
+    {
+      "start": 87,
+      "end": 92,
+      "old": "$10.3",
+      "new": "$9.4",
+      "context": "- Net Income of $10.3 Million -",
+      "checkable": true
+    },
+    {
+      "start": 136,
+      "end": 141,
+      "old": "$0.76",
+      "new": "$0.70",
+      "context": "- Diluted Earnings Per Share of $0.76 -",
+      "checkable": true
+    },
+    {
+      "start": 580,
+      "end": 585,
+      "old": "$14.1",
+      "new": "$13.0",
+      "context": "| \u2022 | Net interest income was $14.1 million, compared to $15.3 million for the quarter ended December 31, 2021 and $8.4 million in the prior year period |",
+      "checkable": true
+    },
+    {
+      "start": 741,
+      "end": 746,
+      "old": "$10.3",
+      "new": "$9.4",
+      "context": "| \u2022 | Net Income was $10.3 million, compared to $10.1 million for the quarter ended December 31, 2021 and $5.3 million in the prior year period |",
+      "checkable": true
+    },
+    {
+      "start": 927,
+      "end": 932,
+      "old": "$0.76",
+      "new": "$0.70",
+      "context": "| \u2022 | Diluted earnings per share (\u201cEPS\u201d) were $0.76 for the quarter, compared to $0.90 for the quarter ended December 31, 2021 and $0.59 for the prior year period |",
+      "checkable": true
+    },
+    {
+      "start": 1088,
+      "end": 1093,
+      "old": "35.1%",
+      "new": "36.7%",
+      "context": "| \u2022 | Efficiency ratio was 35.1%, compared to 34.3% for the quarter ended December 31, 2021 and 45.9% for the prior year period |",
+      "checkable": false
+    },
+    {
+      "start": 1299,
+      "end": 1304,
+      "old": "34.1%",
+      "new": "31.4%",
+      "context": "| \u2022 | Maintained industry-leading returns with annualized return on average equity (ROAE) of 34.1%, compared to 43.8% in the quarter ended December 31, 2021 and 43.1% in the prior year period |",
+      "checkable": true
+    },
+    {
+      "start": 2597,
+      "end": 2604,
+      "old": "$10,268",
+      "new": "$9,434",
+      "context": "| Net Income | $10,268 | $10,111 | $5,291 |",
+      "checkable": true
+    },
+    {
+      "start": 2642,
+      "end": 2647,
+      "old": "$0.76",
+      "new": "$0.70",
+      "context": "| Diluted EPS | $0.76 | $0.90 | $0.59 |",
+      "checkable": true
+    },
+    {
+      "start": 2695,
+      "end": 2700,
+      "old": "10.2%",
+      "new": "9.4%",
+      "context": "| Return on average assets | 10.2% | 11.3% | 6.5% |",
+      "checkable": true
+    },
+    {
+      "start": 2747,
+      "end": 2752,
+      "old": "34.1%",
+      "new": "31.4%",
+      "context": "| Return on average equity | 34.1% | 43.8% | 43.1% |",
+      "checkable": true
+    },
+    {
+      "start": 2790,
+      "end": 2795,
+      "old": "19.2%",
+      "new": "17.7%",
+      "context": "| Yield on loans | 19.2% | 21.6% | 13.6% |",
+      "checkable": true
+    },
+    {
+      "start": 2880,
+      "end": 2885,
+      "old": "14.5%",
+      "new": "13.4%",
+      "context": "| Net interest margin | 14.5% | 16.6% | 11.0% |",
+      "checkable": false
+    },
+    {
+      "start": 2925,
+      "end": 2930,
+      "old": "35.1%",
+      "new": "36.7%",
+      "context": "| Efficiency ratio | 35.1% | 34.3% | 45.9% |",
+      "checkable": false
+    },
+    {
+      "start": 2983,
+      "end": 2988,
+      "old": "$9.84",
+      "new": "$9.77",
+      "context": "| Tangible book value per share | $9.84 | $9.04 | $6.00 |",
+      "checkable": false
+    },
+    {
+      "start": 3064,
+      "end": 3069,
+      "old": "29.6%",
+      "new": "29.4%",
+      "context": "| Tangible shareholders\u2019 equity to tangible assets (1) | 29.6% | 30.4% | 15.8% |",
+      "checkable": true
+    },
+    {
+      "start": 3125,
+      "end": 3130,
+      "old": "19.3%",
+      "new": "19.1%",
+      "context": "| Leverage Ratio (Bank under CBLR) | 19.3% | 17.7% | 19.4% |",
+      "checkable": true
+    },
+    {
+      "start": 3681,
+      "end": 3686,
+      "old": "$10.3",
+      "new": "$9.4",
+      "context": "Net income was $10.3 million for the first quarter of 2022, compared to $10.1 million for the fourth quarter of 2021, and nearly double the net income for the first quarter",
+      "checkable": true
+    },
+    {
+      "start": 4315,
+      "end": 4320,
+      "old": "$14.1",
+      "new": "$13.0",
+      "context": "Net interest income was $14.1 million for the first quarter of 2022, compared to $15.3 million for the fourth quarter of 2021, and $8.4 million for the first quarter of 2021.",
+      "checkable": true
+    },
+    {
+      "start": 5063,
+      "end": 5068,
+      "old": "14.5%",
+      "new": "13.4%",
+      "context": "Net interest margin for the first quarter of 2022 was 14.5% compared to 16.6% for the fourth quarter of 2021 and 11.0% for the first quarter of 2021.",
+      "checkable": false
+    },
+    {
+      "start": 8713,
+      "end": 8718,
+      "old": "35.1%",
+      "new": "36.7%",
+      "context": "The Company\u2019s efficiency ratio was 35.1% for the first quarter of 2022 as compared to 34.3% for the fourth quarter of 2021 and 45.9% for the first quarter of 2021.",
+      "checkable": false
+    },
+    {
+      "start": 9079,
+      "end": 9085,
+      "old": "$425.6",
+      "new": "$424.5",
+      "context": "The Company\u2019s total assets were $425.6 million at March 31, 2022, an increase of 11.9% from $380.2 million at December 31, 2021, and an increase of 28.9% from $330.1 million",
+      "checkable": false
+    },
+    {
+      "start": 9128,
+      "end": 9133,
+      "old": "11.9%",
+      "new": "11.6%",
+      "context": "The Company\u2019s total assets were $425.6 million at March 31, 2022, an increase of 11.9% from $380.2 million at December 31, 2021, and an increase of 28.9% from $330.1 million",
+      "checkable": false
+    },
+    {
+      "start": 9195,
+      "end": 9200,
+      "old": "28.9%",
+      "new": "28.6%",
+      "context": "The Company\u2019s total assets were $425.6 million at March 31, 2022, an increase of 11.9% from $380.2 million at December 31, 2021, and an increase of 28.9% from $330.1 million",
+      "checkable": true
+    },
+    {
+      "start": 12708,
+      "end": 12713,
+      "old": "$10.4",
+      "new": "$9.6",
+      "context": "Total shareholders\u2019 equity increased $10.4 million, or 9.0%, to $125.8 million at March 31, 2022 from $115.4 million at December 31, 2021.",
+      "checkable": true
+    },
+    {
+      "start": 12726,
+      "end": 12730,
+      "old": "9.0%",
+      "new": "8.2%",
+      "context": "Total shareholders\u2019 equity increased $10.4 million, or 9.0%, to $125.8 million at March 31, 2022 from $115.4 million at December 31, 2021.",
+      "checkable": true
+    },
+    {
+      "start": 12735,
+      "end": 12741,
+      "old": "$125.8",
+      "new": "$125.0",
+      "context": "Total shareholders\u2019 equity increased $10.4 million, or 9.0%, to $125.8 million at March 31, 2022 from $115.4 million at December 31, 2021.",
+      "checkable": true
+    },
+    {
+      "start": 12887,
+      "end": 12892,
+      "old": "$73.5",
+      "new": "$72.7",
+      "context": "31, 2021, shareholder\u2019s equity increased $73.5 million, or more than doubled from $52.3 million.",
+      "checkable": false
+    },
+    {
+      "start": 13539,
+      "end": 13544,
+      "old": "19.3%",
+      "new": "19.1%",
+      "context": "| Leverage Ratio (Bank under CBLR) | 19.3% | 17.7% | 9.0% | 8.5% |",
+      "checkable": true
+    },
+    {
+      "start": 28313,
+      "end": 28320,
+      "old": "190,668",
+      "new": "189,549",
+      "context": "| Loans receivable, net | 190,668 | 198,102 | 201,136 |",
+      "checkable": true
+    },
+    {
+      "start": 28920,
+      "end": 28928,
+      "old": "$425,603",
+      "new": "$424,484",
+      "context": "| Total assets | $425,603 | $380,214 | $330,053 |",
+      "checkable": true
+    },
+    {
+      "start": 29281,
+      "end": 29286,
+      "old": "3,696",
+      "new": "3,411",
+      "context": "| Income taxes payable, net | 3,696 | 233 | 2,847 |",
+      "checkable": true
+    },
+    {
+      "start": 29471,
+      "end": 29478,
+      "old": "299,814",
+      "new": "299,529",
+      "context": "| Total liabilities | 299,814 | 264,772 | 277,743 |",
+      "checkable": true
+    },
+    {
+      "start": 29646,
+      "end": 29652,
+      "old": "70,861",
+      "new": "70,027",
+      "context": "| Retained earnings | 70,861 | 60,593 | 34,301 |",
+      "checkable": true
+    },
+    {
+      "start": 29704,
+      "end": 29711,
+      "old": "125,789",
+      "new": "124,955",
+      "context": "| Total shareholders' equity | 125,789 | 115,442 | 52,310 |",
+      "checkable": true
+    },
+    {
+      "start": 29780,
+      "end": 29788,
+      "old": "$425,603",
+      "new": "$424,484",
+      "context": "| Total liabilities and shareholders' equity | $425,603 | $380,214 | $330,053 |",
+      "checkable": true
+    },
+    {
+      "start": 30152,
+      "end": 30159,
+      "old": "$14,275",
+      "new": "$13,156",
+      "context": "| Interest and fees on loans | $14,275 | $15,500 | $8,790 |",
+      "checkable": true
+    },
+    {
+      "start": 30289,
+      "end": 30295,
+      "old": "14,342",
+      "new": "13,223",
+      "context": "| Total interest income | 14,342 | 15,553 | 8,806 |",
+      "checkable": true
+    },
+    {
+      "start": 30509,
+      "end": 30515,
+      "old": "14,080",
+      "new": "12,961",
+      "context": "| Net interest income | 14,080 | 15,272 | 8,434 |",
+      "checkable": true
+    },
+    {
+      "start": 30643,
+      "end": 30649,
+      "old": "11,133",
+      "new": "10,014",
+      "context": "| Net interest income after provision for loan losses | 11,133 | 12,769 | 7,801 |",
+      "checkable": true
+    },
+    {
+      "start": 31375,
+      "end": 31381,
+      "old": "13,767",
+      "new": "12,648",
+      "context": "| Income before income tax expense | 13,767 | 13,527 | 7,217 |",
+      "checkable": true
+    },
+    {
+      "start": 31432,
+      "end": 31437,
+      "old": "3,499",
+      "new": "3,214",
+      "context": "| Provision for income taxes | 3,499 | 3,416 | 1,926 |",
+      "checkable": true
+    },
+    {
+      "start": 31471,
+      "end": 31478,
+      "old": "$10,268",
+      "new": "$9,434",
+      "context": "| Net income | $10,268 | $10,111 | $5,291 |",
+      "checkable": true
+    },
+    {
+      "start": 31530,
+      "end": 31535,
+      "old": "$0.80",
+      "new": "$0.74",
+      "context": "| Earnings per share, basic | $0.80 | $0.95 | $0.61 |",
+      "checkable": true
+    },
+    {
+      "start": 31586,
+      "end": 31591,
+      "old": "$0.76",
+      "new": "$0.70",
+      "context": "| Earnings per share, diluted | $0.76 | $0.90 | $0.59 |",
+      "checkable": true
+    },
+    {
+      "start": 32840,
+      "end": 32845,
+      "old": "7,510",
+      "new": "6,391",
+      "context": "| Loans held for investment | 202,052 | 7,510 | 14.87% | 199,609 | 7,947 | 15.93% | 223,728 | 5,224 | 9.34% |",
+      "checkable": true
+    },
+    {
+      "start": 32848,
+      "end": 32854,
+      "old": "14.87%",
+      "new": "12.65%",
+      "context": "| Loans held for investment | 202,052 | 7,510 | 14.87% | 199,609 | 7,947 | 15.93% | 223,728 | 5,224 | 9.34% |",
+      "checkable": true
+    },
+    {
+      "start": 32954,
+      "end": 32960,
+      "old": "14,342",
+      "new": "13,223",
+      "context": "| Total interest earning assets | 387,780 | 14,342 | 14.79% | 367,589 | 15,553 | 16.92% | 307,712 | 8,806 | 11.45% |",
+      "checkable": true
+    },
+    {
+      "start": 32963,
+      "end": 32969,
+      "old": "14.79%",
+      "new": "13.64%",
+      "context": "| Total interest earning assets | 387,780 | 14,342 | 14.79% | 367,589 | 15,553 | 16.92% | 307,712 | 8,806 | 11.45% |",
+      "checkable": true
+    },
+    {
+      "start": 33144,
+      "end": 33150,
+      "old": "25,096",
+      "new": "24,160",
+      "context": "| Non-interest earning assets | 25,096 |  |  | 24,379 |  |  | 11,354 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 33206,
+      "end": 33214,
+      "old": "$402,510",
+      "new": "$401,574",
+      "context": "| Total assets | $402,510 |  |  | $382,518 |  |  | $312,778 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 34060,
+      "end": 34066,
+      "old": "11,791",
+      "new": "11,553",
+      "context": "| Non-interest bearing liabilities | 11,791 |  |  | 16,315 |  |  | 6,586 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 34075,
+      "end": 34081,
+      "old": "16,315",
+      "new": "16,314",
+      "context": "| Non-interest bearing liabilities | 11,791 |  |  | 16,315 |  |  | 6,586 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 34129,
+      "end": 34136,
+      "old": "119,447",
+      "new": "118,749",
+      "context": "| Shareholders\u2019 equity | 119,447 |  |  | 89,199 |  |  | 48,060 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 34222,
+      "end": 34230,
+      "old": "$402,510",
+      "new": "$401,574",
+      "context": "| Total liabilities and shareholders\u2019 equity | $402,510 |  |  | $382,519 |  |  | $312,778 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 34239,
+      "end": 34247,
+      "old": "$382,519",
+      "new": "$382,518",
+      "context": "| Total liabilities and shareholders\u2019 equity | $402,510 |  |  | $382,519 |  |  | $312,778 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 34325,
+      "end": 34332,
+      "old": "$14,080",
+      "new": "$12,961",
+      "context": "| Net interest income and interest rate spread |  | $14,080 | 14.01% |  | $15,272 | 16.17% |  | $8,434 | 10.57% |",
+      "checkable": true
+    },
+    {
+      "start": 34335,
+      "end": 34341,
+      "old": "14.01%",
+      "new": "12.85%",
+      "context": "| Net interest income and interest rate spread |  | $14,080 | 14.01% |  | $15,272 | 16.17% |  | $8,434 | 10.57% |",
+      "checkable": true
+    },
+    {
+      "start": 34417,
+      "end": 34423,
+      "old": "14.52%",
+      "new": "13.37%",
+      "context": "| Net interest margin |  |  | 14.52% |  |  | 16.62% |  |  | 10.96% |",
+      "checkable": true
+    },
+    {
+      "start": 35252,
+      "end": 35259,
+      "old": "$14,342",
+      "new": "$13,223",
+      "context": "| Interest income | $14,342 | $15,553 | $8,806 |",
+      "checkable": true
+    },
+    {
+      "start": 35344,
+      "end": 35350,
+      "old": "14,080",
+      "new": "12,961",
+      "context": "| Net interest income | 14,080 | 15,272 | 8,434 |",
+      "checkable": true
+    },
+    {
+      "start": 35478,
+      "end": 35484,
+      "old": "11,133",
+      "new": "10,014",
+      "context": "| Net interest income after provision for loan losses | 11,133 | 12,769 | 7,801 |",
+      "checkable": true
+    },
+    {
+      "start": 35633,
+      "end": 35638,
+      "old": "3,499",
+      "new": "3,214",
+      "context": "| Provision for income taxes | 3,499 | 3,416 | 1,926 |",
+      "checkable": true
+    },
+    {
+      "start": 35672,
+      "end": 35678,
+      "old": "10,268",
+      "new": "9,434",
+      "context": "| Net income | 10,268 | 10,111 | 5,291 |",
+      "checkable": true
+    },
+    {
+      "start": 35756,
+      "end": 35764,
+      "old": "$425,603",
+      "new": "$424,484",
+      "context": "| Total Assets | $425,603 | $380,214 | $330,053 |",
+      "checkable": true
+    },
+    {
+      "start": 35951,
+      "end": 35958,
+      "old": "190,668",
+      "new": "189,549",
+      "context": "| Loans receivable, net | 190,668 | 198,102 | 201,136 |",
+      "checkable": true
+    },
+    {
+      "start": 36339,
+      "end": 36346,
+      "old": "125,789",
+      "new": "124,955",
+      "context": "| Total shareholders' equity | 125,789 | 115,442 | 52,310 |",
+      "checkable": true
+    },
+    {
+      "start": 36406,
+      "end": 36413,
+      "old": "125,789",
+      "new": "124,955",
+      "context": "| Tangible shareholders\u2019 equity (1) | 125,789 | 115,442 | 52,310 |",
+      "checkable": true
+    },
+    {
+      "start": 36504,
+      "end": 36509,
+      "old": "$0.80",
+      "new": "$0.74",
+      "context": "| Earnings per share - basic | $0.80 | $0.95 | $0.61 |",
+      "checkable": true
+    },
+    {
+      "start": 36561,
+      "end": 36566,
+      "old": "$0.76",
+      "new": "$0.70",
+      "context": "| Earnings per share - diluted | $0.76 | $0.90 | $0.59 |",
+      "checkable": true
+    },
+    {
+      "start": 36610,
+      "end": 36615,
+      "old": "$9.84",
+      "new": "$9.77",
+      "context": "| Book value per share | $9.84 | $9.04 | $6.00 |",
+      "checkable": false
+    },
+    {
+      "start": 36668,
+      "end": 36673,
+      "old": "$9.84",
+      "new": "$9.77",
+      "context": "| Tangible book value per share | $9.84 | $9.04 | $6.00 |",
+      "checkable": false
+    },
+    {
+      "start": 37392,
+      "end": 37397,
+      "old": "29.6%",
+      "new": "29.4%",
+      "context": "| Total shareholders' equity to total assets | 29.6% | 30.4% | 15.8% |",
+      "checkable": true
+    },
+    {
+      "start": 37473,
+      "end": 37478,
+      "old": "29.6%",
+      "new": "29.4%",
+      "context": "| Tangible shareholders\u2019 equity to tangible assets (1) | 29.6% | 30.4% | 15.8% |",
+      "checkable": true
+    },
+    {
+      "start": 37534,
+      "end": 37539,
+      "old": "19.3%",
+      "new": "19.1%",
+      "context": "| Leverage Ratio (Bank under CBLR) | 19.3% | 17.7% | 19.4% |",
+      "checkable": true
+    },
+    {
+      "start": 38373,
+      "end": 38379,
+      "old": "14,080",
+      "new": "12,961",
+      "context": "| Net interest income | 14,080 | 15,272 | 8,434 |",
+      "checkable": true
+    },
+    {
+      "start": 38485,
+      "end": 38492,
+      "old": "$25,762",
+      "new": "$24,643",
+      "context": "| Adjusted operating revenue | $25,762 | $24,401 | $14,513 |",
+      "checkable": false
+    },
+    {
+      "start": 38536,
+      "end": 38541,
+      "old": "35.1%",
+      "new": "36.7%",
+      "context": "| Efficiency ratio | 35.1% | 34.3% | 45.9% |",
+      "checkable": false
+    },
+    {
+      "start": 39255,
+      "end": 39263,
+      "old": "$425,603",
+      "new": "$424,484",
+      "context": "| Total Assets | $425,603 | $380,214 | $330,053 |",
+      "checkable": true
+    },
+    {
+      "start": 39357,
+      "end": 39365,
+      "old": "$424,612",
+      "new": "$423,493",
+      "context": "| Total Assets less PPP Loans | $424,612 | $379,123 | $264,195 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 792,
+  "share_changed": 0.101,
+  "review_reasons": []
+}

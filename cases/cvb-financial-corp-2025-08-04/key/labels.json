@@ -1,0 +1,135 @@
+{
+  "entries": [
+    {
+      "start": 258,
+      "end": 263,
+      "old": "$0.36",
+      "new": "$0.37",
+      "context": "Net Earnings of $50.6 million, or $0.36 per share",
+      "checkable": true
+    },
+    {
+      "start": 788,
+      "end": 793,
+      "old": "$0.36",
+      "new": "$0.37",
+      "context": "Diluted earnings per share were $0.36 for the second quarter, compared to $0.36 for the prior quarter and $0.36 for the same period last year.",
+      "checkable": true
+    },
+    {
+      "start": 2958,
+      "end": 2963,
+      "old": "$0.36",
+      "new": "$0.37",
+      "context": "| Basic | $0.36 | $0.37 | $0.36 | $0.72 | $0.71 |",
+      "checkable": true
+    },
+    {
+      "start": 2982,
+      "end": 2987,
+      "old": "$0.72",
+      "new": "$0.73",
+      "context": "| Basic | $0.36 | $0.37 | $0.36 | $0.72 | $0.71 |",
+      "checkable": true
+    },
+    {
+      "start": 3010,
+      "end": 3015,
+      "old": "$0.36",
+      "new": "$0.37",
+      "context": "| Diluted | $0.36 | $0.36 | $0.36 | $0.72 | $0.71 |",
+      "checkable": true
+    },
+    {
+      "start": 3034,
+      "end": 3039,
+      "old": "$0.72",
+      "new": "$0.73",
+      "context": "| Diluted | $0.36 | $0.36 | $0.36 | $0.72 | $0.71 |",
+      "checkable": true
+    },
+    {
+      "start": 38442,
+      "end": 38447,
+      "old": "$0.36",
+      "new": "$0.37",
+      "context": "| Basic earnings per common share | $0.36 | $0.37 | $0.36 | $0.72 | $0.71 |",
+      "checkable": true
+    },
+    {
+      "start": 38466,
+      "end": 38471,
+      "old": "$0.72",
+      "new": "$0.73",
+      "context": "| Basic earnings per common share | $0.36 | $0.37 | $0.36 | $0.72 | $0.71 |",
+      "checkable": true
+    },
+    {
+      "start": 38520,
+      "end": 38525,
+      "old": "$0.36",
+      "new": "$0.37",
+      "context": "| Diluted earnings per common share | $0.36 | $0.36 | $0.36 | $0.72 | $0.71 |",
+      "checkable": true
+    },
+    {
+      "start": 38544,
+      "end": 38549,
+      "old": "$0.72",
+      "new": "$0.73",
+      "context": "| Diluted earnings per common share | $0.36 | $0.36 | $0.36 | $0.72 | $0.71 |",
+      "checkable": true
+    },
+    {
+      "start": 40509,
+      "end": 40520,
+      "old": "139,297,604",
+      "new": "136,999,451",
+      "context": "| Basic | 139,297,604 | 138,973,996 | 138,583,510 | 139,824,075 | 138,419,379 |",
+      "checkable": false
+    },
+    {
+      "start": 40551,
+      "end": 40562,
+      "old": "139,824,075",
+      "new": "137,614,679",
+      "context": "| Basic | 139,297,604 | 138,973,996 | 138,583,510 | 139,824,075 | 138,419,379 |",
+      "checkable": false
+    },
+    {
+      "start": 40591,
+      "end": 40602,
+      "old": "139,471,147",
+      "new": "137,172,994",
+      "context": "| Diluted | 139,471,147 | 139,294,401 | 138,669,058 | 140,098,174 | 138,561,481 |",
+      "checkable": false
+    },
+    {
+      "start": 40633,
+      "end": 40644,
+      "old": "140,098,174",
+      "new": "137,888,778",
+      "context": "| Diluted | 139,471,147 | 139,294,401 | 138,669,058 | 140,098,174 | 138,561,481 |",
+      "checkable": false
+    },
+    {
+      "start": 46301,
+      "end": 46306,
+      "old": "$0.36",
+      "new": "$0.37",
+      "context": "| Basic earnings per common share |  | $0.36 | $0.37 | $0.36 | $0.37 | $0.36 |",
+      "checkable": true
+    },
+    {
+      "start": 46382,
+      "end": 46387,
+      "old": "$0.36",
+      "new": "$0.37",
+      "context": "| Diluted earnings per common share |  | $0.36 | $0.36 | $0.36 | $0.37 | $0.36 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1452,
+  "share_changed": 0.011,
+  "review_reasons": []
+}

@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 18553,
+      "end": 18558,
+      "old": "$0.47",
+      "new": "$0.94",
+      "context": "| DIVIDENDS DECLARED PER SHARE | $0.47 | $0.47 | \u2014 | % | $0.47 | $0.47 | \u2014 | % |",
+      "checkable": true
+    },
+    {
+      "start": 18561,
+      "end": 18566,
+      "old": "$0.47",
+      "new": "$0.94",
+      "context": "| DIVIDENDS DECLARED PER SHARE | $0.47 | $0.47 | \u2014 | % | $0.47 | $0.47 | \u2014 | % |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1006,
+  "share_changed": 0.002,
+  "review_reasons": []
+}

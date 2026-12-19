@@ -1,0 +1,42 @@
+{
+  "case_id": "twilio-inc-2019-11-04",
+  "company": "TWILIO INC",
+  "tickers": [
+    "TWLO"
+  ],
+  "cik": 1447669,
+  "report_date": "2019-10-30",
+  "original": {
+    "adsh": "0001447669-19-000024",
+    "filed": "2019-10-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766919000024/0001447669-19-000024.txt",
+    "exhibit": "EX-99.1",
+    "filename": "twloq319ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766919000024/twloq319ex991.htm",
+    "sha256": "2987861a8d66abc5cf5ec9b1301104a11fd0c498df12c78895ee3ce69197602f"
+  },
+  "amendment": {
+    "adsh": "0001447669-19-000030",
+    "filed": "2019-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766919000030/0001447669-19-000030.txt",
+    "exhibit": "EX-99.1",
+    "filename": "twloq319ex9911.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766919000030/twloq319ex9911.htm",
+    "sha256": "1ae7e828967e9c576c12e37e8e5aeaadf488f56f9848d64120822b97be431cdf",
+    "main_filename": "twloq3198-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001447669-19-000028",
+    "form": "10-Q",
+    "period": "2019-09-30",
+    "filed": "2019-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766919000028/0001447669-19-000028.txt",
+    "filename": "twlo-20190930x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1447669/000144766919000028/twlo-20190930x10q.htm",
+    "sha256": "17aac894462c9671e9ec30f70a43a51fa68f0eba01cfe1b7df6d29c795564a76",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

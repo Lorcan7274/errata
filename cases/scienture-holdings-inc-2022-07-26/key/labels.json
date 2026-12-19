@@ -1,0 +1,57 @@
+{
+  "entries": [
+    {
+      "start": 21305,
+      "end": 21310,
+      "old": "9,470",
+      "new": "20,198",
+      "context": "| Depreciation and amortization | 9,470 | 1,750 | 9,470 | 3,500 |",
+      "checkable": false
+    },
+    {
+      "start": 21321,
+      "end": 21326,
+      "old": "9,470",
+      "new": "24,170",
+      "context": "| Depreciation and amortization | 9,470 | 1,750 | 9,470 | 3,500 |",
+      "checkable": false
+    },
+    {
+      "start": 21348,
+      "end": 21360,
+      "old": "$(1,093,636)",
+      "new": "$(1,082,908)",
+      "context": "| EBITDA | $(1,093,636) | $(2,567,838) | $(2,058,108) | $(3,210,343) |",
+      "checkable": false
+    },
+    {
+      "start": 21378,
+      "end": 21390,
+      "old": "$(2,058,108)",
+      "new": "$(2,043,408)",
+      "context": "| EBITDA | $(1,093,636) | $(2,567,838) | $(2,058,108) | $(3,210,343) |",
+      "checkable": false
+    },
+    {
+      "start": 21638,
+      "end": 21650,
+      "old": "$(1,064,420)",
+      "new": "$(1,053,692)",
+      "context": "| Adjusted EBITDA * | $(1,064,420) | $(1,180,889) | $(1,739,026) | $(1,649,409) |",
+      "checkable": false
+    },
+    {
+      "start": 21668,
+      "end": 21680,
+      "old": "$(1,739,026)",
+      "new": "$(1,724,326)",
+      "context": "| Adjusted EBITDA * | $(1,064,420) | $(1,180,889) | $(1,739,026) | $(1,649,409) |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 280,
+  "share_changed": 0.0214,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 10728, 99.2"
+  ]
+}

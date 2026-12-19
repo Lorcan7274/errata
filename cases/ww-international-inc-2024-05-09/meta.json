@@ -1,0 +1,44 @@
+{
+  "case_id": "ww-international-inc-2024-05-09",
+  "company": "WW INTERNATIONAL, INC.",
+  "tickers": [
+    "WW"
+  ],
+  "cik": 105319,
+  "report_date": "2024-05-02",
+  "original": {
+    "adsh": "0001193125-24-129351",
+    "filed": "2024-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/105319/000119312524129351/0001193125-24-129351.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d787506dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/105319/000119312524129351/d787506dex991.htm",
+    "sha256": "d7ae1284422ad274e7661b8be46304fec2d183e0d28ab385a6f6b4d25014a171"
+  },
+  "amendment": {
+    "adsh": "0001193125-24-135310",
+    "filed": "2024-05-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/105319/000119312524135310/0001193125-24-135310.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d808697dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/105319/000119312524135310/d808697dex991.htm",
+    "sha256": "a107e5c967ac5a86bee01f559bf7eb9d2761253dac98b9401467e70c94e53ccd",
+    "main_filename": "d808697d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-24-052105",
+    "form": "10-Q",
+    "period": "2024-03-30",
+    "filed": "2024-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/105319/000095017024052105/0000950170-24-052105.txt",
+    "filename": "ww-20240330.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/105319/000095017024052105/ww-20240330.htm",
+    "sha256": "3d3347cfeffb57e3a85b7abfad20668f78a00ec241e05350a777b70e4dff0b3f",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 17210, 3991"
+  ]
+}

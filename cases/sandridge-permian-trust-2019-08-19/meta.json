@@ -1,0 +1,40 @@
+{
+  "case_id": "sandridge-permian-trust-2019-08-19",
+  "company": "SandRidge Permian Trust",
+  "tickers": [],
+  "cik": 1521168,
+  "report_date": "2019-07-25",
+  "original": {
+    "adsh": "0001104659-19-041846",
+    "filed": "2019-07-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1521168/000110465919041846/0001104659-19-041846.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a19-13298_1ex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1521168/000110465919041846/a19-13298_1ex99d1.htm",
+    "sha256": "b6787f2cd0c87565f1e0fad642ce844836f63bdc3b5108b6a41169c45ad4cda5"
+  },
+  "amendment": {
+    "adsh": "0001104659-19-046524",
+    "filed": "2019-08-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/1521168/000110465919046524/0001104659-19-046524.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a19-17313_1ex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1521168/000110465919046524/a19-17313_1ex99d1.htm",
+    "sha256": "5f2bfec27067935f81fbac5e05cf557b5f0fe4f31f4e061b7c3f129d37e5e35a",
+    "main_filename": "a19-17313_18ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001104659-19-044936",
+    "form": "10-Q",
+    "period": "2019-06-30",
+    "filed": "2019-08-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1521168/000110465919044936/0001104659-19-044936.txt",
+    "filename": "a19-10403_110q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1521168/000110465919044936/a19-10403_110q.htm",
+    "sha256": "187ac8ddbe14417117f506e4d0ade69b9de2e46128d13009d411f529ed9dcede",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

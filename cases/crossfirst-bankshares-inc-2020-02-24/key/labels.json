@@ -1,0 +1,993 @@
+{
+  "entries": [
+    {
+      "start": 1551,
+      "end": 1556,
+      "old": "$11.4",
+      "new": "$10.3",
+      "context": "| \u2022 | Record quarterly net income of $11.4 million , an increase of 10% from the fourth quarter of 2018 |",
+      "checkable": true
+    },
+    {
+      "start": 1582,
+      "end": 1585,
+      "old": "10%",
+      "new": null,
+      "context": "| \u2022 | Record quarterly net income of $11.4 million , an increase of 10% from the fourth quarter of 2018 |",
+      "checkable": false
+    },
+    {
+      "start": 1672,
+      "end": 1677,
+      "old": "$40.6",
+      "new": "$28.5",
+      "context": "| \u2022 | Record full-year net income of $40.6 million , a year-over-year increase of 107% |",
+      "checkable": true
+    },
+    {
+      "start": 1717,
+      "end": 1721,
+      "old": "107%",
+      "new": "45%",
+      "context": "| \u2022 | Record full-year net income of $40.6 million , a year-over-year increase of 107% |",
+      "checkable": true
+    },
+    {
+      "start": 1760,
+      "end": 1765,
+      "old": "$0.83",
+      "new": "$0.58",
+      "context": "| \u2022 | Diluted EPS of $0.83 for full-year 2019, a year-over-year increase of 77% |",
+      "checkable": true
+    },
+    {
+      "start": 1815,
+      "end": 1818,
+      "old": "77%",
+      "new": "23%",
+      "context": "| \u2022 | Diluted EPS of $0.83 for full-year 2019, a year-over-year increase of 77% |",
+      "checkable": true
+    },
+    {
+      "start": 2233,
+      "end": 2239,
+      "old": "$11.80",
+      "new": "$11.58",
+      "context": "| \u2022 | Book value per share of $11.80 at December 31, 2019 compared to $10.21 at December 31, 2018 |",
+      "checkable": true
+    },
+    {
+      "start": 2611,
+      "end": 2616,
+      "old": "$11.4",
+      "new": "$(0.7)",
+      "context": "| Net income | $10.3 | $11.4 | $19.6 | $40.6 |",
+      "checkable": false
+    },
+    {
+      "start": 2627,
+      "end": 2632,
+      "old": "$40.6",
+      "new": "$28.5",
+      "context": "| Net income | $10.3 | $11.4 | $19.6 | $40.6 |",
+      "checkable": true
+    },
+    {
+      "start": 2659,
+      "end": 2664,
+      "old": "$0.22",
+      "new": "$(0.01)",
+      "context": "| Diluted EPS | $0.22 | $0.22 | $0.47 | $0.83 |",
+      "checkable": true
+    },
+    {
+      "start": 2675,
+      "end": 2680,
+      "old": "$0.83",
+      "new": "$0.58",
+      "context": "| Diluted EPS | $0.22 | $0.22 | $0.47 | $0.83 |",
+      "checkable": true
+    },
+    {
+      "start": 2720,
+      "end": 2725,
+      "old": "0.94%",
+      "new": "(0.06)%",
+      "context": "| Return on average assets | 1.06% | 0.94% | 0.56% | 0.90% |",
+      "checkable": false
+    },
+    {
+      "start": 2736,
+      "end": 2741,
+      "old": "0.90%",
+      "new": "0.63%",
+      "context": "| Return on average assets | 1.06% | 0.94% | 0.56% | 0.90% |",
+      "checkable": true
+    },
+    {
+      "start": 2809,
+      "end": 2814,
+      "old": "0.94%",
+      "new": "(0.06)%",
+      "context": "| Non-GAAP core operating return on average assets (2) | 0.67% | 0.94% | 0.57% | 0.88% |",
+      "checkable": false
+    },
+    {
+      "start": 2825,
+      "end": 2830,
+      "old": "0.88%",
+      "new": "0.61%",
+      "context": "| Non-GAAP core operating return on average assets (2) | 0.67% | 0.94% | 0.57% | 0.88% |",
+      "checkable": true
+    },
+    {
+      "start": 2877,
+      "end": 2882,
+      "old": "7.45%",
+      "new": "(0.46)%",
+      "context": "| Return on average common equity | 9.03% | 7.45% | 5.34% | 7.67% |",
+      "checkable": false
+    },
+    {
+      "start": 2893,
+      "end": 2898,
+      "old": "7.67%",
+      "new": "5.38%",
+      "context": "| Return on average common equity | 9.03% | 7.45% | 5.34% | 7.67% |",
+      "checkable": true
+    },
+    {
+      "start": 2967,
+      "end": 2972,
+      "old": "7.55%",
+      "new": "(0.46)%",
+      "context": "| Non-GAAP return on average tangible common equity (2) | 9.20% | 7.55% | 5.47% | 7.79% |",
+      "checkable": false
+    },
+    {
+      "start": 2983,
+      "end": 2988,
+      "old": "7.79%",
+      "new": "5.46%",
+      "context": "| Non-GAAP return on average tangible common equity (2) | 9.20% | 7.55% | 5.47% | 7.79% |",
+      "checkable": true
+    },
+    {
+      "start": 7944,
+      "end": 7949,
+      "old": "16.6%",
+      "new": "12.7%",
+      "context": "CrossFirst\u2019s effective tax rate for the twelve months ended December 31, 2019 was 16.6% as compared to (13.9)% for the twelve months ended December 31, 2018.",
+      "checkable": true
+    },
+    {
+      "start": 8389,
+      "end": 8394,
+      "old": "19.4%",
+      "new": null,
+      "context": "The effective tax rate for the fourth quarter of 2019 was 19.4% compared to (16.8)% for the fourth quarter of 2018.",
+      "checkable": false
+    },
+    {
+      "start": 8728,
+      "end": 8732,
+      "old": "$292",
+      "new": "$280",
+      "context": "During the fourth quarter of 2019, total assets increased by $292 million or 6% compared to September 30, 2019 with both strong loan and deposit growth.",
+      "checkable": false
+    },
+    {
+      "start": 8852,
+      "end": 8856,
+      "old": "$836",
+      "new": "$824",
+      "context": "Asset growth for CrossFirst was $836 million or 20% year-over-year.",
+      "checkable": true
+    },
+    {
+      "start": 13105,
+      "end": 13109,
+      "old": "$3.4",
+      "new": "$19.4",
+      "context": "The Company continued to add to the allowance for loan loss in order to support loan growth and changes in relative risk for the overall portfolio, recording a provision expense of $3.4 million for the fourth quarter.",
+      "checkable": false
+    },
+    {
+      "start": 13956,
+      "end": 13959,
+      "old": "4.5",
+      "new": "6.8",
+      "context": "| Loans 30 - 89 days past due | 3.7 | 31.1 | 23.6 | 64.7 | 4.5 |",
+      "checkable": false
+    },
+    {
+      "start": 14280,
+      "end": 14284,
+      "old": "1.06",
+      "new": "1.48",
+      "context": "| Allowance for loan loss to total loans | 1.23 | 1.22 | 1.24 | 1.18 | 1.06 |",
+      "checkable": true
+    },
+    {
+      "start": 14361,
+      "end": 14363,
+      "old": "92",
+      "new": "129",
+      "context": "| Allowance for loan loss to non-performing loans | 212 | 307 | 85 | 97 | 92 |",
+      "checkable": false
+    },
+    {
+      "start": 14515,
+      "end": 14519,
+      "old": "0.09",
+      "new": "2.05",
+      "context": "| Provision to average loans (1) | 0.61 | 0.36 | 0.34 | 0.54 | 0.09 |",
+      "checkable": false
+    },
+    {
+      "start": 14643,
+      "end": 14647,
+      "old": "$613",
+      "new": "$602",
+      "context": "At December 31, 2019, stockholders\u2019 equity totaled $613 million, or $11.80 per share, compared to $602 million, or $11.59 per share, at September 30, 2019.",
+      "checkable": false
+    },
+    {
+      "start": 14660,
+      "end": 14666,
+      "old": "$11.80",
+      "new": "$11.58",
+      "context": "At December 31, 2019, stockholders\u2019 equity totaled $613 million, or $11.80 per share, compared to $602 million, or $11.59 per share, at September 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 14789,
+      "end": 14793,
+      "old": "$606",
+      "new": "$594",
+      "context": "Tangible common stockholders' equity was $606 million and tangible book value per share was $11.66 at December 31, 2019.",
+      "checkable": false
+    },
+    {
+      "start": 14840,
+      "end": 14846,
+      "old": "$11.66",
+      "new": "$11.43",
+      "context": "Tangible common stockholders' equity was $606 million and tangible book value per share was $11.66 at December 31, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 15256,
+      "end": 15260,
+      "old": "$613",
+      "new": "$602",
+      "context": "| Total Stockholders' Equity | $490 | $481 | $499 | $602 | $613 |",
+      "checkable": false
+    },
+    {
+      "start": 15324,
+      "end": 15330,
+      "old": "$11.80",
+      "new": "$11.58",
+      "context": "| Book value per share | $10.21 | $10.63 | $11.00 | $11.59 | $11.80 |",
+      "checkable": true
+    },
+    {
+      "start": 15407,
+      "end": 15413,
+      "old": "$11.66",
+      "new": "$11.43",
+      "context": "| Tangible book value per share (1) | $10.04 | $10.46 | $10.83 | $11.44 | $11.66 |",
+      "checkable": true
+    },
+    {
+      "start": 15491,
+      "end": 15497,
+      "old": "12.19%",
+      "new": "12.20%",
+      "context": "| Common equity tier 1 capital ratio | 11.75% | 11.23% | 11.02% | 12.91% | 12.19% |",
+      "checkable": true
+    },
+    {
+      "start": 15557,
+      "end": 15562,
+      "old": "12.21",
+      "new": "12.22",
+      "context": "| Tier 1 capital ratio | 12.53 | 11.23 | 11.04 | 12.93 | 12.21 |",
+      "checkable": true
+    },
+    {
+      "start": 15621,
+      "end": 15626,
+      "old": "13.08",
+      "new": "13.43",
+      "context": "| Total capital ratio | 13.51 | 12.20 | 12.04 | 13.90 | 13.08 |",
+      "checkable": true
+    },
+    {
+      "start": 15680,
+      "end": 15685,
+      "old": "12.08",
+      "new": "12.06",
+      "context": "| Leverage ratio | 12.43 | 11.15 | 10.87 | 12.57 | 12.08 |",
+      "checkable": true
+    },
+    {
+      "start": 16625,
+      "end": 16626,
+      "old": "4",
+      "new": null,
+      "context": "CrossFirst will hold a conference call and webcast to discuss fourth quarter 2019 and year end results on Thursday, January 23, 2020 at 4 p.m.",
+      "checkable": false
+    },
+    {
+      "start": 16638,
+      "end": 16639,
+      "old": "5",
+      "new": null,
+      "context": "CDT / 5 p.m.",
+      "checkable": false
+    },
+    {
+      "start": 17119,
+      "end": 17126,
+      "old": "5624769",
+      "new": null,
+      "context": "Participants may dial into the call toll-free at (877) 621-5851 from anywhere in the U.S. or (470) 495-9492 internationally, using conference ID no. 5624769.",
+      "checkable": false
+    },
+    {
+      "start": 17214,
+      "end": 17216,
+      "old": "10",
+      "new": null,
+      "context": "Participants are encouraged to dial into the call or access the webcast approximately 10 minutes prior to the start time.",
+      "checkable": false
+    },
+    {
+      "start": 17487,
+      "end": 17494,
+      "old": "5624769",
+      "new": null,
+      "context": "A replay of the conference call will be available two hours following the close of the call until January 30, 2020, accessible at (855) 859-2056 with conference ID no. 5624769.",
+      "checkable": false
+    },
+    {
+      "start": 21231,
+      "end": 21238,
+      "old": "$40,896",
+      "new": "$56,896",
+      "context": "| Loans, net of allowance for loan losses of $40,896 and $37,826 at December 31, 2019 and 2018, respectively | 3,022,921 | 3,811,348 |",
+      "checkable": true
+    },
+    {
+      "start": 21309,
+      "end": 21318,
+      "old": "3,811,348",
+      "new": "3,795,348",
+      "context": "| Loans, net of allowance for loan losses of $40,896 and $37,826 at December 31, 2019 and 2018, respectively | 3,022,921 | 3,811,348 |",
+      "checkable": true
+    },
+    {
+      "start": 21544,
+      "end": 21549,
+      "old": "9,560",
+      "new": "13,782",
+      "context": "| Deferred tax asset | 16,316 | 9,560 |",
+      "checkable": true
+    },
+    {
+      "start": 21719,
+      "end": 21729,
+      "old": "$4,943,011",
+      "new": "$4,931,233",
+      "context": "| Total assets | $4,107,215 | $4,943,011 |",
+      "checkable": true
+    },
+    {
+      "start": 22734,
+      "end": 22740,
+      "old": "76,666",
+      "new": "64,888",
+      "context": "| Retained earnings | 38,567 | 76,666 |",
+      "checkable": true
+    },
+    {
+      "start": 22878,
+      "end": 22885,
+      "old": "613,422",
+      "new": "601,644",
+      "context": "| Total stockholders\u2019 equity | 490,336 | 613,422 |",
+      "checkable": true
+    },
+    {
+      "start": 22948,
+      "end": 22958,
+      "old": "$4,943,011",
+      "new": "$4,931,233",
+      "context": "| Total liabilities and stockholders\u2019 equity | $4,107,215 | $4,943,011 |",
+      "checkable": true
+    },
+    {
+      "start": 24203,
+      "end": 24208,
+      "old": "3,350",
+      "new": "19,350",
+      "context": "| Provision for Loan Losses | 4,500 | 3,350 | 13,500 | 13,900 |",
+      "checkable": true
+    },
+    {
+      "start": 24220,
+      "end": 24226,
+      "old": "13,900",
+      "new": "29,900",
+      "context": "| Provision for Loan Losses | 4,500 | 3,350 | 13,500 | 13,900 |",
+      "checkable": true
+    },
+    {
+      "start": 24294,
+      "end": 24300,
+      "old": "33,829",
+      "new": "17,829",
+      "context": "| Net Interest Income after Provision for Loan Losses | 27,815 | 33,829 | 96,868 | 127,544 |",
+      "checkable": false
+    },
+    {
+      "start": 24312,
+      "end": 24319,
+      "old": "127,544",
+      "new": "111,544",
+      "context": "| Net Interest Income after Provision for Loan Losses | 27,815 | 33,829 | 96,868 | 127,544 |",
+      "checkable": true
+    },
+    {
+      "start": 25538,
+      "end": 25544,
+      "old": "14,130",
+      "new": "(1,870)",
+      "context": "| Net Income Before Taxes | 8,844 | 14,130 | 17,196 | 48,611 |",
+      "checkable": true
+    },
+    {
+      "start": 25556,
+      "end": 25562,
+      "old": "48,611",
+      "new": "32,611",
+      "context": "| Net Income Before Taxes | 8,844 | 14,130 | 17,196 | 48,611 |",
+      "checkable": true
+    },
+    {
+      "start": 25608,
+      "end": 25613,
+      "old": "2,746",
+      "new": "(1,170)",
+      "context": "| Income tax expense (benefit) | (1,490) | 2,746 | (2,394) | 8,054 |",
+      "checkable": true
+    },
+    {
+      "start": 25626,
+      "end": 25631,
+      "old": "8,054",
+      "new": "4,138",
+      "context": "| Income tax expense (benefit) | (1,490) | 2,746 | (2,394) | 8,054 |",
+      "checkable": true
+    },
+    {
+      "start": 25659,
+      "end": 25666,
+      "old": "$11,384",
+      "new": "$(700)",
+      "context": "| Net Income | $10,334 | $11,384 | $19,590 | $40,557 |",
+      "checkable": true
+    },
+    {
+      "start": 25679,
+      "end": 25686,
+      "old": "$40,557",
+      "new": "$28,473",
+      "context": "| Net Income | $10,334 | $11,384 | $19,590 | $40,557 |",
+      "checkable": true
+    },
+    {
+      "start": 25726,
+      "end": 25731,
+      "old": "$0.22",
+      "new": "$(0.01)",
+      "context": "| Basic Earnings Per Share | $0.22 | $0.22 | $0.48 | $0.85 |",
+      "checkable": true
+    },
+    {
+      "start": 25742,
+      "end": 25747,
+      "old": "$0.85",
+      "new": "$0.59",
+      "context": "| Basic Earnings Per Share | $0.22 | $0.22 | $0.48 | $0.85 |",
+      "checkable": true
+    },
+    {
+      "start": 25789,
+      "end": 25794,
+      "old": "$0.22",
+      "new": "$(0.01)",
+      "context": "| Diluted Earnings Per Share | $0.22 | $0.22 | $0.47 | $0.83 |",
+      "checkable": true
+    },
+    {
+      "start": 25805,
+      "end": 25810,
+      "old": "$0.83",
+      "new": "$0.58",
+      "context": "| Diluted Earnings Per Share | $0.22 | $0.22 | $0.47 | $0.83 |",
+      "checkable": true
+    },
+    {
+      "start": 26901,
+      "end": 26909,
+      "old": "(41,971)",
+      "new": "(42,015)",
+      "context": "| Allowance for loan losses | (30,921) |  |  | (41,971) |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 26972,
+      "end": 26979,
+      "old": "197,963",
+      "new": "198,008",
+      "context": "| Other non-interest-earning assets | 173,556 |  |  | 197,963 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 27024,
+      "end": 27034,
+      "old": "$4,499,763",
+      "new": "$4,499,764",
+      "context": "| Total assets | $3,494,655 |  |  | $4,499,763 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 27858,
+      "end": 27865,
+      "old": "528,607",
+      "new": "528,608",
+      "context": "| Stockholders\u2019 equity | 357,446 |  |  | 528,607 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 27940,
+      "end": 27950,
+      "old": "$4,499,763",
+      "new": "$4,499,764",
+      "context": "| Total liabilities and stockholders' equity | $3,494,655 |  |  | $4,499,763 |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 31236,
+      "end": 31244,
+      "old": "(43,877)",
+      "new": "(44,051)",
+      "context": "| Allowance for loan losses | (34,818) |  |  | (43,877) |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 31307,
+      "end": 31314,
+      "old": "201,117",
+      "new": "201,294",
+      "context": "| Other non-interest-earning assets | 194,010 |  |  | 201,117 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 31359,
+      "end": 31369,
+      "old": "$4,809,576",
+      "new": "$4,809,579",
+      "context": "| Total assets | $3,884,642 |  |  | $4,809,576 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 32190,
+      "end": 32197,
+      "old": "605,957",
+      "new": "605,960",
+      "context": "| Total stockholders' equity | 460,881 |  |  | 605,957 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 32272,
+      "end": 32282,
+      "old": "$4,809,576",
+      "new": "$4,809,579",
+      "context": "| Total liabilities and stockholders' equity | $3,884,642 |  |  | $4,809,576 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 35538,
+      "end": 35546,
+      "old": "(43,877)",
+      "new": "(44,051)",
+      "context": "| Allowance for loan losses | (43,327) |  |  | (43,877) |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 35609,
+      "end": 35616,
+      "old": "201,117",
+      "new": "201,294",
+      "context": "| Other non-interest-earning assets | 197,661 |  |  | 201,117 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 35661,
+      "end": 35671,
+      "old": "$4,809,576",
+      "new": "$4,809,579",
+      "context": "| Total assets | $4,610,958 |  |  | $4,809,576 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 36496,
+      "end": 36503,
+      "old": "605,957",
+      "new": "605,960",
+      "context": "| Total stockholders' equity | 543,827 |  |  | 605,957 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 36578,
+      "end": 36588,
+      "old": "$4,809,576",
+      "new": "$4,809,579",
+      "context": "| Total liabilities and stockholders' equity | $4,610,958 |  |  | $4,809,576 |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 43685,
+      "end": 43692,
+      "old": "$11,384",
+      "new": "$(700)",
+      "context": "| Net income available to common stockholders | $9,809 | $9,175 | $9,439 | $10,384 | $11,384 | $17,490 | $40,382 |",
+      "checkable": true
+    },
+    {
+      "start": 43705,
+      "end": 43712,
+      "old": "$40,382",
+      "new": "$28,298",
+      "context": "| Net income available to common stockholders | $9,809 | $9,175 | $9,439 | $10,384 | $11,384 | $17,490 | $40,382 |",
+      "checkable": true
+    },
+    {
+      "start": 43781,
+      "end": 43788,
+      "old": "605,957",
+      "new": "605,960",
+      "context": "| Average common equity | 430,881 | 466,506 | 486,880 | 543,827 | 605,957 | 327,446 | 526,224 |",
+      "checkable": false
+    },
+    {
+      "start": 43801,
+      "end": 43808,
+      "old": "526,224",
+      "new": "526,225",
+      "context": "| Average common equity | 430,881 | 466,506 | 486,880 | 543,827 | 605,957 | 327,446 | 526,224 |",
+      "checkable": true
+    },
+    {
+      "start": 43985,
+      "end": 43992,
+      "old": "598,249",
+      "new": "598,252",
+      "context": "| Average tangible common equity | 423,071 | 458,722 | 479,121 | 536,094 | 598,249 | 319,599 | 518,478 |",
+      "checkable": false
+    },
+    {
+      "start": 44005,
+      "end": 44012,
+      "old": "518,478",
+      "new": "518,479",
+      "context": "| Average tangible common equity | 423,071 | 458,722 | 479,121 | 536,094 | 598,249 | 319,599 | 518,478 |",
+      "checkable": false
+    },
+    {
+      "start": 44083,
+      "end": 44088,
+      "old": "7.45%",
+      "new": "(0.46)%",
+      "context": "| Return on average common equity | 9.03% | 7.98% | 7.78% | 7.58% | 7.45% | 5.34% | 7.67% |",
+      "checkable": false
+    },
+    {
+      "start": 44099,
+      "end": 44104,
+      "old": "7.67%",
+      "new": "5.38%",
+      "context": "| Return on average common equity | 9.03% | 7.98% | 7.78% | 7.58% | 7.45% | 5.34% | 7.67% |",
+      "checkable": true
+    },
+    {
+      "start": 44193,
+      "end": 44198,
+      "old": "7.55%",
+      "new": "(0.46)%",
+      "context": "| Non-GAAP Return on average tangible common equity | 9.20% | 8.11% | 7.90% | 7.68% | 7.55% | 5.47% | 7.79% |",
+      "checkable": false
+    },
+    {
+      "start": 44209,
+      "end": 44214,
+      "old": "7.79%",
+      "new": "5.46%",
+      "context": "| Non-GAAP Return on average tangible common equity | 9.20% | 8.11% | 7.90% | 7.68% | 7.55% | 5.47% | 7.79% |",
+      "checkable": true
+    },
+    {
+      "start": 44580,
+      "end": 44587,
+      "old": "$11,384",
+      "new": "$(700)",
+      "context": "| Net Income | $10,334 | $9,350 | $9,439 | $10,384 | $11,384 | $19,590 | $40,557 |",
+      "checkable": true
+    },
+    {
+      "start": 44600,
+      "end": 44607,
+      "old": "$40,557",
+      "new": "$28,473",
+      "context": "| Net Income | $10,334 | $9,350 | $9,439 | $10,384 | $11,384 | $19,590 | $40,557 |",
+      "checkable": true
+    },
+    {
+      "start": 45165,
+      "end": 45172,
+      "old": "$11,384",
+      "new": "$(700)",
+      "context": "| Non-GAAP core operating income | $6,600 | $7,989 | $9,754 | $10,384 | $11,384 | $19,940 | $39,511 |",
+      "checkable": true
+    },
+    {
+      "start": 45185,
+      "end": 45192,
+      "old": "$39,511",
+      "new": "$27,427",
+      "context": "| Non-GAAP core operating income | $6,600 | $7,989 | $9,754 | $10,384 | $11,384 | $19,940 | $39,511 |",
+      "checkable": true
+    },
+    {
+      "start": 45719,
+      "end": 45725,
+      "old": "11,384",
+      "new": "(700)",
+      "context": "| Net income | 10,334 | 9,350 | 9,439 | 10,384 | 11,384 | 19,590 | 40,557 |",
+      "checkable": true
+    },
+    {
+      "start": 45737,
+      "end": 45743,
+      "old": "40,557",
+      "new": "28,473",
+      "context": "| Net income | 10,334 | 9,350 | 9,439 | 10,384 | 11,384 | 19,590 | 40,557 |",
+      "checkable": true
+    },
+    {
+      "start": 45814,
+      "end": 45820,
+      "old": "11,384",
+      "new": "(700)",
+      "context": "| Non-GAAP core operating income | 6,600 | 7,989 | 9,754 | 10,384 | 11,384 | 19,940 | 39,511 |",
+      "checkable": true
+    },
+    {
+      "start": 45832,
+      "end": 45838,
+      "old": "39,511",
+      "new": "27,427",
+      "context": "| Non-GAAP core operating income | 6,600 | 7,989 | 9,754 | 10,384 | 11,384 | 19,940 | 39,511 |",
+      "checkable": true
+    },
+    {
+      "start": 45908,
+      "end": 45917,
+      "old": "4,809,576",
+      "new": "4,809,579",
+      "context": "| Average assets | 3,884,642 | 4,168,243 | 4,402,002 | 4,610,958 | 4,809,576 | 3,494,655 | 4,499,763 |",
+      "checkable": false
+    },
+    {
+      "start": 45932,
+      "end": 45941,
+      "old": "4,499,763",
+      "new": "4,499,764",
+      "context": "| Average assets | 3,884,642 | 4,168,243 | 4,402,002 | 4,610,958 | 4,809,576 | 3,494,655 | 4,499,763 |",
+      "checkable": true
+    },
+    {
+      "start": 46005,
+      "end": 46010,
+      "old": "0.94%",
+      "new": "(0.06)%",
+      "context": "| Return on average assets | 1.06% | 0.91% | 0.86% | 0.89% | 0.94% | 0.56% | 0.90% |",
+      "checkable": false
+    },
+    {
+      "start": 46021,
+      "end": 46026,
+      "old": "0.90%",
+      "new": "0.63%",
+      "context": "| Return on average assets | 1.06% | 0.91% | 0.86% | 0.89% | 0.94% | 0.56% | 0.90% |",
+      "checkable": true
+    },
+    {
+      "start": 46114,
+      "end": 46119,
+      "old": "0.94%",
+      "new": "(0.06)%",
+      "context": "| Non-GAAP core operating return on average assets | 0.67% | 0.78% | 0.89% | 0.89% | 0.94% | 0.57% | 0.88% |",
+      "checkable": false
+    },
+    {
+      "start": 46130,
+      "end": 46135,
+      "old": "0.88%",
+      "new": "0.61%",
+      "context": "| Non-GAAP core operating return on average assets | 0.67% | 0.78% | 0.89% | 0.89% | 0.94% | 0.57% | 0.88% |",
+      "checkable": true
+    },
+    {
+      "start": 46556,
+      "end": 46563,
+      "old": "$11,384",
+      "new": "$(700)",
+      "context": "| Net income | $10,334 | $9,350 | $9,439 | $10,384 | $11,384 | $19,590 | $40,557 |",
+      "checkable": true
+    },
+    {
+      "start": 46576,
+      "end": 46583,
+      "old": "$40,557",
+      "new": "$28,473",
+      "context": "| Net income | $10,334 | $9,350 | $9,439 | $10,384 | $11,384 | $19,590 | $40,557 |",
+      "checkable": true
+    },
+    {
+      "start": 46654,
+      "end": 46660,
+      "old": "11,384",
+      "new": "(700)",
+      "context": "| Non-GAAP core operating income | 6,600 | 7,989 | 9,754 | 10,384 | 11,384 | 19,940 | 39,511 |",
+      "checkable": true
+    },
+    {
+      "start": 46672,
+      "end": 46678,
+      "old": "39,511",
+      "new": "27,427",
+      "context": "| Non-GAAP core operating income | 6,600 | 7,989 | 9,754 | 10,384 | 11,384 | 19,940 | 39,511 |",
+      "checkable": true
+    },
+    {
+      "start": 46836,
+      "end": 46842,
+      "old": "11,384",
+      "new": "(700)",
+      "context": "| Net income available to common stockholders | 9,809 | 9,175 | 9,439 | 10,384 | 11,384 | 17,490 | 40,382 |",
+      "checkable": true
+    },
+    {
+      "start": 46854,
+      "end": 46860,
+      "old": "40,382",
+      "new": "28,298",
+      "context": "| Net income available to common stockholders | 9,809 | 9,175 | 9,439 | 10,384 | 11,384 | 17,490 | 40,382 |",
+      "checkable": true
+    },
+    {
+      "start": 46964,
+      "end": 46970,
+      "old": "11,384",
+      "new": "(700)",
+      "context": "| Non-GAAP core operating income available to common stockholders | 6,075 | 7,814 | 9,754 | 10,384 | 11,384 | 17,840 | 39,336 |",
+      "checkable": true
+    },
+    {
+      "start": 46982,
+      "end": 46988,
+      "old": "39,336",
+      "new": "27,252",
+      "context": "| Non-GAAP core operating income available to common stockholders | 6,075 | 7,814 | 9,754 | 10,384 | 11,384 | 17,840 | 39,336 |",
+      "checkable": true
+    },
+    {
+      "start": 47061,
+      "end": 47069,
+      "old": "$605,957",
+      "new": "$605,960",
+      "context": "| Average common equity | $430,881 | $466,506 | $486,880 | $543,827 | $605,957 | $327,446 | $526,224 |",
+      "checkable": false
+    },
+    {
+      "start": 47083,
+      "end": 47091,
+      "old": "$526,224",
+      "new": "$526,225",
+      "context": "| Average common equity | $430,881 | $466,506 | $486,880 | $543,827 | $605,957 | $327,446 | $526,224 |",
+      "checkable": true
+    },
+    {
+      "start": 47167,
+      "end": 47172,
+      "old": "7.45%",
+      "new": "(0.46)%",
+      "context": "| GAAP return on average common equity | 9.03% | 7.98% | 7.78% | 7.58% | 7.45% | 5.34% | 7.67% |",
+      "checkable": false
+    },
+    {
+      "start": 47183,
+      "end": 47188,
+      "old": "7.67%",
+      "new": "5.38%",
+      "context": "| GAAP return on average common equity | 9.03% | 7.98% | 7.78% | 7.58% | 7.45% | 5.34% | 7.67% |",
+      "checkable": true
+    },
+    {
+      "start": 47275,
+      "end": 47280,
+      "old": "7.45%",
+      "new": "(0.46)%",
+      "context": "| Non-GAAP core operating return on common equity | 5.59% | 6.79% | 8.04% | 7.58% | 7.45% | 5.45% | 7.48% |",
+      "checkable": false
+    },
+    {
+      "start": 47291,
+      "end": 47296,
+      "old": "7.48%",
+      "new": "5.18%",
+      "context": "| Non-GAAP core operating return on common equity | 5.59% | 6.79% | 8.04% | 7.58% | 7.45% | 5.45% | 7.48% |",
+      "checkable": true
+    },
+    {
+      "start": 47637,
+      "end": 47645,
+      "old": "$613,422",
+      "new": "$601,644",
+      "context": "| Total stockholders' equity | $490,336 | $480,514 | $499,195 | $602,435 | $613,422 |",
+      "checkable": true
+    },
+    {
+      "start": 47871,
+      "end": 47879,
+      "old": "$605,728",
+      "new": "$593,950",
+      "context": "| Tangible common stockholders' equity | $452,540 | $472,744 | $491,450 | $594,715 | $605,728 |",
+      "checkable": true
+    },
+    {
+      "start": 48017,
+      "end": 48025,
+      "old": "$605,728",
+      "new": "$593,950",
+      "context": "| Tangible common stockholders' equity | $452,540 | $472,744 | $491,450 | $594,715 | $605,728 |",
+      "checkable": true
+    },
+    {
+      "start": 48194,
+      "end": 48200,
+      "old": "$11.80",
+      "new": "$11.58",
+      "context": "| Book value per share | $10.21 | $10.63 | $11.00 | $11.59 | $11.80 |",
+      "checkable": true
+    },
+    {
+      "start": 48273,
+      "end": 48279,
+      "old": "$11.66",
+      "new": "$11.43",
+      "context": "| Tangible book value per share | $10.04 | $10.46 | $10.83 | $11.44 | $11.66 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1435,
+  "share_changed": 0.0857,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

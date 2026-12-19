@@ -1,0 +1,45 @@
+{
+  "case_id": "presurance-holdings-inc-2025-05-16",
+  "company": "Presurance Holdings, Inc.",
+  "tickers": [
+    "PRHI",
+    "PRHIZ"
+  ],
+  "cik": 1502292,
+  "report_date": "2025-05-14",
+  "original": {
+    "adsh": "0000950170-25-071337",
+    "filed": "2025-05-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1502292/000095017025071337/0000950170-25-071337.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cnfr-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1502292/000095017025071337/cnfr-ex99_1.htm",
+    "sha256": "afcd73db899b61d827d31df11ad10e2f904aff0096011903ff120f15860cee58"
+  },
+  "amendment": {
+    "adsh": "0000950170-25-073291",
+    "filed": "2025-05-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1502292/000095017025073291/0000950170-25-073291.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cnfr-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1502292/000095017025073291/cnfr-ex99_1.htm",
+    "sha256": "0849fbb93f2591f80c452fc7d6c37db382ba5c39cce6c55cdbe43554fb47d2ce",
+    "main_filename": "cnfr-20250514.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-25-071392",
+    "form": "10-Q",
+    "period": "2025-03-31",
+    "filed": "2025-05-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1502292/000095017025071392/0000950170-25-071392.txt",
+    "filename": "cnfr-20250331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1502292/000095017025071392/cnfr-20250331.htm",
+    "sha256": "b5e1764054cdc128e2a93ee7d884624c0bf9b808e9531290cb685469853c7865",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

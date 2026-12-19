@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 5567,
+      "end": 5569,
+      "old": "$3",
+      "new": "($3)",
+      "context": "2Third quarter GAAP income (loss) from operations is expected to be $3 million or better, assuming stock-based compensation and amortization of intangibles between $2.8 million and $3 million for the quarter.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 312,
+  "share_changed": 0.0032,
+  "review_reasons": []
+}

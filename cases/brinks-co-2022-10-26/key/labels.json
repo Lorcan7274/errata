@@ -1,0 +1,17 @@
+{
+  "entries": [
+    {
+      "start": 15682,
+      "end": 15683,
+      "old": "1",
+      "new": null,
+      "context": "EBITDA WC, Cash Restructuring & Deferred Payments Cash Taxes Cash Interest Cash CapEx Free Cash Flow before Dividends before CapEx & Other Actions 1 = Change vs.",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 674,
+  "share_changed": 0.0015,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

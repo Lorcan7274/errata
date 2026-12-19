@@ -1,0 +1,42 @@
+{
+  "case_id": "progyny-inc-2025-02-28",
+  "company": "Progyny, Inc.",
+  "tickers": [
+    "PGNY"
+  ],
+  "cik": 1551306,
+  "report_date": "2025-02-27",
+  "original": {
+    "adsh": "0001551306-25-000022",
+    "filed": "2025-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1551306/000155130625000022/0001551306-25-000022.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-annualfy24.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1551306/000155130625000022/exhibit991-annualfy24.htm",
+    "sha256": "d3dd7543c83ccac360c8c1e83227b52cdb6ca5b1414bd4941a0e7b3baf136ca1"
+  },
+  "amendment": {
+    "adsh": "0001551306-25-000025",
+    "filed": "2025-02-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1551306/000155130625000025/0001551306-25-000025.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-annualfy24.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1551306/000155130625000025/exhibit991-annualfy24.htm",
+    "sha256": "3e5da6449e3b385df491c1a5bb25ef0fdfe3b964e463c7e3c9555222a21fb963",
+    "main_filename": "pgny-20250227.htm"
+  },
+  "evidence": {
+    "adsh": "0001551306-25-000040",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-03-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1551306/000155130625000040/0001551306-25-000040.txt",
+    "filename": "pgny-20241231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1551306/000155130625000040/pgny-20241231.htm",
+    "sha256": "1abb6828614a63dba0ad490139ded923f27b11afae770990702d5dcf6bb7da25",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,40 @@
+{
+  "case_id": "navient-llc-2024-04-25",
+  "company": "Navient LLC",
+  "tickers": [],
+  "cik": 1593538,
+  "report_date": "2024-04-24",
+  "original": {
+    "adsh": "0001193125-24-107378",
+    "filed": "2024-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1593538/000119312524107378/0001193125-24-107378.txt",
+    "exhibit": "EX-99.2",
+    "filename": "d809944dex992.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1593538/000119312524107378/d809944dex992.htm",
+    "sha256": "f417cc31701eab5aad61038a7eab012880ddc47c222257abed9d1bff970d3eaf"
+  },
+  "amendment": {
+    "adsh": "0001193125-24-111390",
+    "filed": "2024-04-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1593538/000119312524111390/0001193125-24-111390.txt",
+    "exhibit": "EX-99.2",
+    "filename": "d747872dex992.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1593538/000119312524111390/d747872dex992.htm",
+    "sha256": "73916d293e40e976f5cd4fb7310c08b1fe21fe48153a89aabc904d78f669a12a",
+    "main_filename": "d747872d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-24-047619",
+    "form": "10-Q",
+    "period": "2024-03-31",
+    "filed": "2024-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1593538/000095017024047619/0000950170-24-047619.txt",
+    "filename": "navi-20240331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1593538/000095017024047619/navi-20240331.htm",
+    "sha256": "f47233051e7753b12703e22202b47821baf171d460915ea4f3a95be451621082",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

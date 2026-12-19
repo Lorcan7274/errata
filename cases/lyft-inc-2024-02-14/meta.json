@@ -1,0 +1,42 @@
+{
+  "case_id": "lyft-inc-2024-02-14",
+  "company": "Lyft, Inc.",
+  "tickers": [
+    "LYFT"
+  ],
+  "cik": 1759509,
+  "report_date": "2024-02-13",
+  "original": {
+    "adsh": "0001759509-24-000011",
+    "filed": "2024-02-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1759509/000175950924000011/0001759509-24-000011.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lyft-2023x12x31pressreleas.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1759509/000175950924000011/lyft-2023x12x31pressreleas.htm",
+    "sha256": "2832951663c28f7bd4ed70f7d4939518637f8f69116fb9830e3de074ed66af60"
+  },
+  "amendment": {
+    "adsh": "0001759509-24-000015",
+    "filed": "2024-02-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1759509/000175950924000015/0001759509-24-000015.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lyft-2023x12x31pressreleas.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1759509/000175950924000015/lyft-2023x12x31pressreleas.htm",
+    "sha256": "97085577c673fc9b79c27beaf0b3883c8765ea307fdf73df546573bbb646a4ed",
+    "main_filename": "lyft-20240213.htm"
+  },
+  "evidence": {
+    "adsh": "0001759509-24-000019",
+    "form": "10-K",
+    "period": "2023-12-31",
+    "filed": "2024-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1759509/000175950924000019/0001759509-24-000019.txt",
+    "filename": "lyft-20231231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1759509/000175950924000019/lyft-20231231.htm",
+    "sha256": "24e120e7c4351cabb0fcb450f5f0d058dc816467590fe16c4143def01ac14c11",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

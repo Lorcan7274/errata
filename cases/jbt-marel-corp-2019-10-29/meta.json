@@ -1,0 +1,44 @@
+{
+  "case_id": "jbt-marel-corp-2019-10-29",
+  "company": "JBT MAREL Corp",
+  "tickers": [
+    "JBTM"
+  ],
+  "cik": 1433660,
+  "report_date": "2019-10-28",
+  "original": {
+    "adsh": "0001433660-19-000028",
+    "filed": "2019-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1433660/000143366019000028/0001433660-19-000028.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a2019q3earningsexhibit.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1433660/000143366019000028/a2019q3earningsexhibit.htm",
+    "sha256": "58585316ae78a8270caac195d0715040ce164cdcd6b37d92f1a5e6a0bb8916a8"
+  },
+  "amendment": {
+    "adsh": "0001433660-19-000031",
+    "filed": "2019-10-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1433660/000143366019000031/0001433660-19-000031.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a2019q3earningsexhibit.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1433660/000143366019000031/a2019q3earningsexhibit.htm",
+    "sha256": "e39534bc4cda4b142aac9d22e5a26fccc69db2adc753c8b8474900d02ca4a663",
+    "main_filename": "a2019q3pressreleaseear.htm"
+  },
+  "evidence": {
+    "adsh": "0001433660-19-000034",
+    "form": "10-Q",
+    "period": "2019-09-30",
+    "filed": "2019-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1433660/000143366019000034/0001433660-19-000034.txt",
+    "filename": "a93019-jbt10xq.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1433660/000143366019000034/a93019-jbt10xq.htm",
+    "sha256": "0fbfc7032da5161d270ce9a001987b5822b0214990aa131a878b633c06e249bf",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

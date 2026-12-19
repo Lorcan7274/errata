@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "start": 18663,
+      "end": 18668,
+      "old": "4,340",
+      "new": "55",
+      "context": "| Other non-current liabilities | 4,340 | 4,060 |",
+      "checkable": true
+    },
+    {
+      "start": 18671,
+      "end": 18676,
+      "old": "4,060",
+      "new": "38",
+      "context": "| Other non-current liabilities | 4,340 | 4,060 |",
+      "checkable": true
+    },
+    {
+      "start": 21858,
+      "end": 21863,
+      "old": "$0.01",
+      "new": "$(0.08)",
+      "context": "| Gain on extinguishment/modification of debt | (25) | (19) | $0.01 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 858,
+  "share_changed": 0.0035,
+  "review_reasons": []
+}

@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 3955,
+      "end": 3961,
+      "old": "$500.0",
+      "new": "$550.0",
+      "context": "\u2022Adjusted EBITDA for 2022 is expected to be a loss of between $500.0 million and $700.0 million\u2020.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 469,
+  "share_changed": 0.0021,
+  "review_reasons": []
+}

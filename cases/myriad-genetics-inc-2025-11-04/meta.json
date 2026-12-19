@@ -1,0 +1,42 @@
+{
+  "case_id": "myriad-genetics-inc-2025-11-04",
+  "company": "MYRIAD GENETICS INC",
+  "tickers": [
+    "MYGN"
+  ],
+  "cik": 899923,
+  "report_date": "2025-11-03",
+  "original": {
+    "adsh": "0000899923-25-000103",
+    "filed": "2025-11-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/899923/000089992325000103/0000899923-25-000103.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991mygn-xearningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/899923/000089992325000103/ex991mygn-xearningsrelease.htm",
+    "sha256": "a5a0b6da702dbe51509eb75aff9dba1d01c47325e813cb3235c7df5182942e05"
+  },
+  "amendment": {
+    "adsh": "0000899923-25-000109",
+    "filed": "2025-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/899923/000089992325000109/0000899923-25-000109.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991mygn-xearningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/899923/000089992325000109/ex991mygn-xearningsrelease.htm",
+    "sha256": "7705a77d3b34fe4745826dd076b02923e3c3f4ab756d6ab75eed168de53bd63c",
+    "main_filename": "mygn-20251103.htm"
+  },
+  "evidence": {
+    "adsh": "0000899923-25-000112",
+    "form": "10-Q",
+    "period": "2025-09-30",
+    "filed": "2025-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/899923/000089992325000112/0000899923-25-000112.txt",
+    "filename": "mygn-20250930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/899923/000089992325000112/mygn-20250930.htm",
+    "sha256": "90cdff96d4f778269d33798101a07f2dd3c2c5fa4d46b30e8d295bf531fd790e",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

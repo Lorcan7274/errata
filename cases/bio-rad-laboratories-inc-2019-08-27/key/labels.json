@@ -1,0 +1,786 @@
+{
+  "entries": [
+    {
+      "start": 3738,
+      "end": 3743,
+      "old": "11.7%",
+      "new": "11.1%",
+      "context": "| Operating Margin | 11.7% | 10.0% |",
+      "checkable": true
+    },
+    {
+      "start": 3780,
+      "end": 3785,
+      "old": "$47.4",
+      "new": "$44.8",
+      "context": "| Net Income (Millions) | $47.4 | $49.5 |",
+      "checkable": false
+    },
+    {
+      "start": 3825,
+      "end": 3830,
+      "old": "$1.57",
+      "new": "$1.49",
+      "context": "| Income per Diluted Share | $1.57 | $1.64 |",
+      "checkable": false
+    },
+    {
+      "start": 4652,
+      "end": 4657,
+      "old": "$47.4",
+      "new": "$44.8",
+      "context": "Non-GAAP net income for the second quarter of 2019 was $47.4 million, or $1.57 per share on a diluted basis, compared to $49.5 million, or $1.64 per share on a diluted basis, during the same period in 2018.",
+      "checkable": false
+    },
+    {
+      "start": 4670,
+      "end": 4675,
+      "old": "$1.57",
+      "new": "$1.49",
+      "context": "Non-GAAP net income for the second quarter of 2019 was $47.4 million, or $1.57 per share on a diluted basis, compared to $49.5 million, or $1.64 per share on a diluted basis, during the same period in 2018.",
+      "checkable": false
+    },
+    {
+      "start": 4871,
+      "end": 4875,
+      "old": "26.4",
+      "new": "26.5",
+      "context": "The non-GAAP effective tax rate for the second quarter of 2019 was 26.4 percent compared to 27.1 percent for the same period in 2018.",
+      "checkable": false
+    },
+    {
+      "start": 5487,
+      "end": 5492,
+      "old": "5,422",
+      "new": "2,053",
+      "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
+      "checkable": false
+    },
+    {
+      "start": 5503,
+      "end": 5508,
+      "old": "9,862",
+      "new": "6,493",
+      "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
+      "checkable": false
+    },
+    {
+      "start": 5919,
+      "end": 5926,
+      "old": "153,798",
+      "new": "154,598",
+      "context": "| Income tax effect on non-GAAP adjustments | 153,798 | 53,647 | 396,130 | 247,398 |",
+      "checkable": false
+    },
+    {
+      "start": 5938,
+      "end": 5945,
+      "old": "396,130",
+      "new": "396,930",
+      "context": "| Income tax effect on non-GAAP adjustments | 153,798 | 53,647 | 396,130 | 247,398 |",
+      "checkable": false
+    },
+    {
+      "start": 5982,
+      "end": 5989,
+      "old": "$47,374",
+      "new": "$44,805",
+      "context": "| Non-GAAP net income | $47,374 | $49,540 | $97,014 | 84,899 |",
+      "checkable": false
+    },
+    {
+      "start": 6002,
+      "end": 6009,
+      "old": "$97,014",
+      "new": "$94,445",
+      "context": "| Non-GAAP net income | $47,374 | $49,540 | $97,014 | 84,899 |",
+      "checkable": false
+    },
+    {
+      "start": 6128,
+      "end": 6133,
+      "old": "$1.57",
+      "new": "$1.49",
+      "context": "| Non-GAAP diluted income per share | $1.57 | $1.64 | $3.22 | $2.81 |",
+      "checkable": false
+    },
+    {
+      "start": 6144,
+      "end": 6149,
+      "old": "$3.22",
+      "new": "$3.14",
+      "context": "| Non-GAAP diluted income per share | $1.57 | $1.64 | $3.22 | $2.81 |",
+      "checkable": false
+    },
+    {
+      "start": 25072,
+      "end": 25079,
+      "old": "(5,422)",
+      "new": "(2,053)",
+      "context": "| Legal matters | (5,422) | (5,110) | (9,862) | (8,789) |",
+      "checkable": false
+    },
+    {
+      "start": 25092,
+      "end": 25099,
+      "old": "(9,862)",
+      "new": "(6,493)",
+      "context": "| Legal matters | (5,422) | (5,110) | (9,862) | (8,789) |",
+      "checkable": false
+    },
+    {
+      "start": 25306,
+      "end": 25314,
+      "old": "$194,108",
+      "new": "$197,477",
+      "context": "| Non-GAAP selling, general and administrative expense | $194,108 | $202,241 | $395,942 | $406,902 |",
+      "checkable": false
+    },
+    {
+      "start": 25328,
+      "end": 25336,
+      "old": "$395,942",
+      "new": "$399,311",
+      "context": "| Non-GAAP selling, general and administrative expense | $194,108 | $202,241 | $395,942 | $406,902 |",
+      "checkable": false
+    },
+    {
+      "start": 25514,
+      "end": 25515,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Acquisition related benefits (costs) (1) | \u2014 | \u2014 | \u2014 | (512) |",
+      "checkable": false
+    },
+    {
+      "start": 25939,
+      "end": 25944,
+      "old": "5,422",
+      "new": "2,053",
+      "context": "| Legal matters | 5,422 |  | 5,110 |  | 9,862 |  | 8,789 |  |",
+      "checkable": false
+    },
+    {
+      "start": 25961,
+      "end": 25966,
+      "old": "9,862",
+      "new": "6,493",
+      "context": "| Legal matters | 5,422 |  | 5,110 |  | 9,862 |  | 8,789 |  |",
+      "checkable": false
+    },
+    {
+      "start": 26183,
+      "end": 26190,
+      "old": "$67,201",
+      "new": "$63,832",
+      "context": "| Non-GAAP income from operations | $67,201 | 11.7% | $57,635 | 10.0% | $125,592 | 11.1% | $111,259 | 9.9% |",
+      "checkable": false
+    },
+    {
+      "start": 26193,
+      "end": 26198,
+      "old": "11.7%",
+      "new": "11.1%",
+      "context": "| Non-GAAP income from operations | $67,201 | 11.7% | $57,635 | 10.0% | $125,592 | 11.1% | $111,259 | 9.9% |",
+      "checkable": true
+    },
+    {
+      "start": 26219,
+      "end": 26227,
+      "old": "$125,592",
+      "new": "$122,223",
+      "context": "| Non-GAAP income from operations | $67,201 | 11.7% | $57,635 | 10.0% | $125,592 | 11.1% | $111,259 | 9.9% |",
+      "checkable": false
+    },
+    {
+      "start": 26230,
+      "end": 26235,
+      "old": "11.1%",
+      "new": "10.8%",
+      "context": "| Non-GAAP income from operations | $67,201 | 11.7% | $57,635 | 10.0% | $125,592 | 11.1% | $111,259 | 9.9% |",
+      "checkable": true
+    },
+    {
+      "start": 26566,
+      "end": 26568,
+      "old": "$\u2014",
+      "new": null,
+      "context": "| Non-GAAP change in fair market value of equity securities | $\u2014 | $\u2014 | $\u2014 | $\u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 27087,
+      "end": 27092,
+      "old": "5,354",
+      "new": null,
+      "context": "| Amortization of purchased intangibles | 5,354 | 6,771 | 10,681 | 13,650 |",
+      "checkable": false
+    },
+    {
+      "start": 27095,
+      "end": 27100,
+      "old": "6,771",
+      "new": null,
+      "context": "| Amortization of purchased intangibles | 5,354 | 6,771 | 10,681 | 13,650 |",
+      "checkable": false
+    },
+    {
+      "start": 27103,
+      "end": 27109,
+      "old": "10,681",
+      "new": null,
+      "context": "| Amortization of purchased intangibles | 5,354 | 6,771 | 10,681 | 13,650 |",
+      "checkable": false
+    },
+    {
+      "start": 27112,
+      "end": 27118,
+      "old": "13,650",
+      "new": null,
+      "context": "| Amortization of purchased intangibles | 5,354 | 6,771 | 10,681 | 13,650 |",
+      "checkable": false
+    },
+    {
+      "start": 27139,
+      "end": 27144,
+      "old": "5,422",
+      "new": null,
+      "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
+      "checkable": false
+    },
+    {
+      "start": 27147,
+      "end": 27152,
+      "old": "5,110",
+      "new": null,
+      "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
+      "checkable": false
+    },
+    {
+      "start": 27155,
+      "end": 27160,
+      "old": "9,862",
+      "new": null,
+      "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
+      "checkable": false
+    },
+    {
+      "start": 27163,
+      "end": 27168,
+      "old": "8,789",
+      "new": null,
+      "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
+      "checkable": false
+    },
+    {
+      "start": 27210,
+      "end": 27213,
+      "old": "(1)",
+      "new": null,
+      "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
+      "checkable": false
+    },
+    {
+      "start": 27216,
+      "end": 27220,
+      "old": "(10)",
+      "new": null,
+      "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
+      "checkable": false
+    },
+    {
+      "start": 27223,
+      "end": 27228,
+      "old": "1,512",
+      "new": null,
+      "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
+      "checkable": false
+    },
+    {
+      "start": 27231,
+      "end": 27238,
+      "old": "(7,768)",
+      "new": null,
+      "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
+      "checkable": false
+    },
+    {
+      "start": 27241,
+      "end": 27246,
+      "old": "(106)",
+      "new": null,
+      "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
+      "checkable": false
+    },
+    {
+      "start": 27284,
+      "end": 27286,
+      "old": "45",
+      "new": null,
+      "context": "| Restructuring (benefits) costs | 45 | 450 | (179) | 1,488 |",
+      "checkable": false
+    },
+    {
+      "start": 27289,
+      "end": 27292,
+      "old": "450",
+      "new": null,
+      "context": "| Restructuring (benefits) costs | 45 | 450 | (179) | 1,488 |",
+      "checkable": false
+    },
+    {
+      "start": 27295,
+      "end": 27300,
+      "old": "(179)",
+      "new": null,
+      "context": "| Restructuring (benefits) costs | 45 | 450 | (179) | 1,488 |",
+      "checkable": false
+    },
+    {
+      "start": 27303,
+      "end": 27308,
+      "old": "1,488",
+      "new": null,
+      "context": "| Restructuring (benefits) costs | 45 | 450 | (179) | 1,488 |",
+      "checkable": false
+    },
+    {
+      "start": 27357,
+      "end": 27360,
+      "old": "(2)",
+      "new": null,
+      "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
+      "checkable": false
+    },
+    {
+      "start": 27363,
+      "end": 27372,
+      "old": "(716,389)",
+      "new": null,
+      "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
+      "checkable": false
+    },
+    {
+      "start": 27375,
+      "end": 27384,
+      "old": "(286,398)",
+      "new": null,
+      "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
+      "checkable": false
+    },
+    {
+      "start": 27387,
+      "end": 27398,
+      "old": "(1,775,619)",
+      "new": null,
+      "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
+      "checkable": false
+    },
+    {
+      "start": 27401,
+      "end": 27412,
+      "old": "(1,102,332)",
+      "new": null,
+      "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
+      "checkable": false
+    },
+    {
+      "start": 27460,
+      "end": 27463,
+      "old": "344",
+      "new": null,
+      "context": "| Loss (gain) on equity-method investments | 344 | 405 | 661 | 403 |",
+      "checkable": false
+    },
+    {
+      "start": 27466,
+      "end": 27469,
+      "old": "405",
+      "new": null,
+      "context": "| Loss (gain) on equity-method investments | 344 | 405 | 661 | 403 |",
+      "checkable": false
+    },
+    {
+      "start": 27472,
+      "end": 27475,
+      "old": "661",
+      "new": null,
+      "context": "| Loss (gain) on equity-method investments | 344 | 405 | 661 | 403 |",
+      "checkable": false
+    },
+    {
+      "start": 27478,
+      "end": 27481,
+      "old": "403",
+      "new": null,
+      "context": "| Loss (gain) on equity-method investments | 344 | 405 | 661 | 403 |",
+      "checkable": false
+    },
+    {
+      "start": 27512,
+      "end": 27515,
+      "old": "(3)",
+      "new": null,
+      "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
+      "checkable": false
+    },
+    {
+      "start": 27518,
+      "end": 27519,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
+      "checkable": false
+    },
+    {
+      "start": 27522,
+      "end": 27523,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
+      "checkable": false
+    },
+    {
+      "start": 27526,
+      "end": 27531,
+      "old": "(759)",
+      "new": null,
+      "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
+      "checkable": false
+    },
+    {
+      "start": 27534,
+      "end": 27541,
+      "old": "(9,208)",
+      "new": null,
+      "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
+      "checkable": false
+    },
+    {
+      "start": 27584,
+      "end": 27591,
+      "old": "$64,367",
+      "new": null,
+      "context": "| Non-GAAP income before income taxes | $64,367 | $67,936 | $133,746 | $116,459 |",
+      "checkable": false
+    },
+    {
+      "start": 27594,
+      "end": 27601,
+      "old": "$67,936",
+      "new": null,
+      "context": "| Non-GAAP income before income taxes | $64,367 | $67,936 | $133,746 | $116,459 |",
+      "checkable": false
+    },
+    {
+      "start": 27604,
+      "end": 27612,
+      "old": "$133,746",
+      "new": null,
+      "context": "| Non-GAAP income before income taxes | $64,367 | $67,936 | $133,746 | $116,459 |",
+      "checkable": false
+    },
+    {
+      "start": 27615,
+      "end": 27623,
+      "old": "$116,459",
+      "new": null,
+      "context": "| Non-GAAP income before income taxes | $64,367 | $67,936 | $133,746 | $116,459 |",
+      "checkable": false
+    },
+    {
+      "start": 27663,
+      "end": 27673,
+      "old": "$(170,791)",
+      "new": null,
+      "context": "| GAAP provision for income taxes | $(170,791) | $(72,043) | $(432,862) | $(278,958) |",
+      "checkable": false
+    },
+    {
+      "start": 27676,
+      "end": 27685,
+      "old": "$(72,043)",
+      "new": null,
+      "context": "| GAAP provision for income taxes | $(170,791) | $(72,043) | $(432,862) | $(278,958) |",
+      "checkable": false
+    },
+    {
+      "start": 27688,
+      "end": 27698,
+      "old": "$(432,862)",
+      "new": null,
+      "context": "| GAAP provision for income taxes | $(170,791) | $(72,043) | $(432,862) | $(278,958) |",
+      "checkable": false
+    },
+    {
+      "start": 27701,
+      "end": 27711,
+      "old": "$(278,958)",
+      "new": null,
+      "context": "| GAAP provision for income taxes | $(170,791) | $(72,043) | $(432,862) | $(278,958) |",
+      "checkable": false
+    },
+    {
+      "start": 27790,
+      "end": 27793,
+      "old": "(4)",
+      "new": null,
+      "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
+      "checkable": false
+    },
+    {
+      "start": 27796,
+      "end": 27803,
+      "old": "153,798",
+      "new": null,
+      "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
+      "checkable": false
+    },
+    {
+      "start": 27806,
+      "end": 27812,
+      "old": "53,647",
+      "new": null,
+      "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
+      "checkable": false
+    },
+    {
+      "start": 27815,
+      "end": 27822,
+      "old": "396,130",
+      "new": null,
+      "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
+      "checkable": false
+    },
+    {
+      "start": 27825,
+      "end": 27832,
+      "old": "247,398",
+      "new": null,
+      "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
+      "checkable": false
+    },
+    {
+      "start": 27875,
+      "end": 27884,
+      "old": "$(16,993)",
+      "new": null,
+      "context": "| Non-GAAP provision for income taxes | $(16,993) | $(18,396) | $(36,732) | $(31,560) |",
+      "checkable": false
+    },
+    {
+      "start": 27887,
+      "end": 27896,
+      "old": "$(18,396)",
+      "new": null,
+      "context": "| Non-GAAP provision for income taxes | $(16,993) | $(18,396) | $(36,732) | $(31,560) |",
+      "checkable": false
+    },
+    {
+      "start": 27899,
+      "end": 27908,
+      "old": "$(36,732)",
+      "new": null,
+      "context": "| Non-GAAP provision for income taxes | $(16,993) | $(18,396) | $(36,732) | $(31,560) |",
+      "checkable": false
+    },
+    {
+      "start": 27911,
+      "end": 27920,
+      "old": "$(31,560)",
+      "new": null,
+      "context": "| Non-GAAP provision for income taxes | $(16,993) | $(18,396) | $(36,732) | $(31,560) |",
+      "checkable": false
+    },
+    {
+      "start": 27944,
+      "end": 27952,
+      "old": "$598,810",
+      "new": null,
+      "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
+      "checkable": false
+    },
+    {
+      "start": 27955,
+      "end": 27961,
+      "old": "104.6%",
+      "new": null,
+      "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
+      "checkable": false
+    },
+    {
+      "start": 27964,
+      "end": 27972,
+      "old": "$268,043",
+      "new": null,
+      "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
+      "checkable": false
+    },
+    {
+      "start": 27975,
+      "end": 27980,
+      "old": "46.5%",
+      "new": null,
+      "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
+      "checkable": false
+    },
+    {
+      "start": 27983,
+      "end": 27993,
+      "old": "$1,464,005",
+      "new": null,
+      "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
+      "checkable": false
+    },
+    {
+      "start": 27996,
+      "end": 28002,
+      "old": "129.9%",
+      "new": null,
+      "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
+      "checkable": false
+    },
+    {
+      "start": 28005,
+      "end": 28013,
+      "old": "$924,817",
+      "new": null,
+      "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
+      "checkable": false
+    },
+    {
+      "start": 28016,
+      "end": 28021,
+      "old": "82.0%",
+      "new": null,
+      "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
+      "checkable": false
+    },
+    {
+      "start": 28186,
+      "end": 28191,
+      "old": "5,422",
+      "new": "2,053",
+      "context": "| Legal matters | 5,422 |  | 5,110 |  | 9,862 |  | 8,789 |  |",
+      "checkable": false
+    },
+    {
+      "start": 28208,
+      "end": 28213,
+      "old": "9,862",
+      "new": null,
+      "context": "| Legal matters | 5,422 |  | 5,110 |  | 9,862 |  | 8,789 |  |",
+      "checkable": false
+    },
+    {
+      "start": 28713,
+      "end": 28720,
+      "old": "153,798",
+      "new": "154,598",
+      "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 |  | 53,647 |  | 396,130 |  | 247,398 |  |",
+      "checkable": false
+    },
+    {
+      "start": 28738,
+      "end": 28745,
+      "old": "396,130",
+      "new": "396,930",
+      "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 |  | 53,647 |  | 396,130 |  | 247,398 |  |",
+      "checkable": false
+    },
+    {
+      "start": 28788,
+      "end": 28795,
+      "old": "$47,374",
+      "new": "$44,805",
+      "context": "| Non-GAAP net income | $47,374 | 8.3% | $49,540 | 8.6% | $97,014 | 8.6% | $84,899 | 7.5% |",
+      "checkable": false
+    },
+    {
+      "start": 28798,
+      "end": 28802,
+      "old": "8.3%",
+      "new": "7.8%",
+      "context": "| Non-GAAP net income | $47,374 | 8.3% | $49,540 | 8.6% | $97,014 | 8.6% | $84,899 | 7.5% |",
+      "checkable": false
+    },
+    {
+      "start": 28822,
+      "end": 28829,
+      "old": "$97,014",
+      "new": "$94,445",
+      "context": "| Non-GAAP net income | $47,374 | 8.3% | $49,540 | 8.6% | $97,014 | 8.6% | $84,899 | 7.5% |",
+      "checkable": false
+    },
+    {
+      "start": 28832,
+      "end": 28836,
+      "old": "8.6%",
+      "new": "8.4%",
+      "context": "| Non-GAAP net income | $47,374 | 8.3% | $49,540 | 8.6% | $97,014 | 8.6% | $84,899 | 7.5% |",
+      "checkable": true
+    },
+    {
+      "start": 29055,
+      "end": 29059,
+      "old": "0.18",
+      "new": "0.07",
+      "context": "| Legal matters | 0.18 | 0.17 | 0.33 | 0.29 |",
+      "checkable": false
+    },
+    {
+      "start": 29069,
+      "end": 29073,
+      "old": "0.33",
+      "new": "0.22",
+      "context": "| Legal matters | 0.18 | 0.17 | 0.33 | 0.29 |",
+      "checkable": false
+    },
+    {
+      "start": 29488,
+      "end": 29492,
+      "old": "5.10",
+      "new": "5.13",
+      "context": "| Income tax effect of non-GAAP adjustments (4) | 5.10 | 1.79 | 13.16 | 8.18 |",
+      "checkable": false
+    },
+    {
+      "start": 29502,
+      "end": 29507,
+      "old": "13.16",
+      "new": "13.19",
+      "context": "| Income tax effect of non-GAAP adjustments (4) | 5.10 | 1.79 | 13.16 | 8.18 |",
+      "checkable": false
+    },
+    {
+      "start": 29555,
+      "end": 29560,
+      "old": "$1.57",
+      "new": "$1.49",
+      "context": "| Non-GAAP diluted income per share | $1.57 | $1.64 | $3.22 | $2.81 |",
+      "checkable": false
+    },
+    {
+      "start": 29571,
+      "end": 29576,
+      "old": "$3.22",
+      "new": "$3.14",
+      "context": "| Non-GAAP diluted income per share | $1.57 | $1.64 | $3.22 | $2.81 |",
+      "checkable": false
+    },
+    {
+      "start": 29864,
+      "end": 29865,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Shares included in non-GAAP net income per share, but excluded from GAAP net loss per share as they would have been anti-dilutive | \u2014 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 600,
+  "share_changed": 0.1617,
+  "review_reasons": [
+    "16% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

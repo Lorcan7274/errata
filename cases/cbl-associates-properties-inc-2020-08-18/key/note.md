@@ -1,0 +1,1 @@
+This Amendment No. 1 to the Current Report on Form 8-K (“Amendment”) is being furnished to amend Items 2.02 and 9.01 of the Current Report on Form 8-K furnished on August 6, 2020 reporting the Company’s results for the second quarter ended June 30, 2020.  Dollar amounts in thousands, except as otherwise noted.

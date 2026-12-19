@@ -1,0 +1,42 @@
+{
+  "case_id": "cadence-design-systems-inc-2025-02-20",
+  "company": "CADENCE DESIGN SYSTEMS INC",
+  "tickers": [
+    "CDNS"
+  ],
+  "cik": 813672,
+  "report_date": "2025-02-18",
+  "original": {
+    "adsh": "0000813672-25-000016",
+    "filed": "2025-02-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000016/0000813672-25-000016.txt",
+    "exhibit": "EX-99.2",
+    "filename": "cfocommentary2182025ex9902.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000016/cfocommentary2182025ex9902.htm",
+    "sha256": "ad72590925eb67e0caba79a848d5f9df6a575feb32595d7839110153f0c580c5"
+  },
+  "amendment": {
+    "adsh": "0000813672-25-000018",
+    "filed": "2025-02-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000018/0000813672-25-000018.txt",
+    "exhibit": "EX-99.2",
+    "filename": "cfocommentary2182025ex9902.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000018/cfocommentary2182025ex9902.htm",
+    "sha256": "2471b1cdd59017b5b6d6499c1717c4e2612985d31d70aa5dd54e5a64ab39fa59",
+    "main_filename": "cdns-20250218.htm"
+  },
+  "evidence": {
+    "adsh": "0000813672-25-000024",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-02-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000024/0000813672-25-000024.txt",
+    "filename": "cdns-20241231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/813672/000081367225000024/cdns-20241231.htm",
+    "sha256": "109363d7248d656ffef59ae50de730bacc978661aa29cc85c236e8a87266e744",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

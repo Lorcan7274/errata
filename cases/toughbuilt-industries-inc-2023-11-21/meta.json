@@ -1,0 +1,43 @@
+{
+  "case_id": "toughbuilt-industries-inc-2023-11-21",
+  "company": "Toughbuilt Industries, Inc",
+  "tickers": [],
+  "cik": 1668370,
+  "report_date": "2023-11-14",
+  "original": {
+    "adsh": "0001575872-23-001768",
+    "filed": "2023-11-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1668370/000157587223001768/0001575872-23-001768.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cm460_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1668370/000157587223001768/cm460_ex991.htm",
+    "sha256": "f0ed7d0d59d6e4bc99c74e61840687c86bb13e7e7bd9fe4c0d75b21feffc2e74"
+  },
+  "amendment": {
+    "adsh": "0001575872-23-001814",
+    "filed": "2023-11-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1668370/000157587223001814/0001575872-23-001814.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cm463_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1668370/000157587223001814/cm463_ex99-1.htm",
+    "sha256": "89c0ecd042aa43b239c63cc10b1b4428dfe00c7073eaab77aa119e72b8abc33d",
+    "main_filename": "tblt-20231114.htm"
+  },
+  "evidence": {
+    "adsh": "0001575872-23-001805",
+    "form": "10-Q",
+    "period": "2023-09-30",
+    "filed": "2023-11-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/1668370/000157587223001805/0001575872-23-001805.txt",
+    "filename": "tblt-20230930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1668370/000157587223001805/tblt-20230930.htm",
+    "sha256": "78e33594f07bd04677769ca2ca99b532e06df63e68c2327acc3905c5e431506c",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "18% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

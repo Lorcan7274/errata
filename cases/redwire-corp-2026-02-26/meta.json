@@ -1,0 +1,42 @@
+{
+  "case_id": "redwire-corp-2026-02-26",
+  "company": "Redwire Corp",
+  "tickers": [
+    "RDW"
+  ],
+  "cik": 1819810,
+  "report_date": "2026-02-20",
+  "original": {
+    "adsh": "0001819810-26-000017",
+    "filed": "2026-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000017/0001819810-26-000017.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991redwire12312025e.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000017/exhibit991redwire12312025e.htm",
+    "sha256": "8f2b1d6c0b5b1ae8ea81b16967770a04d6c07bcdf4aa9324a9e0362f7aaabc90"
+  },
+  "amendment": {
+    "adsh": "0001819810-26-000019",
+    "filed": "2026-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000019/0001819810-26-000019.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991redwire12312025e.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000019/exhibit991redwire12312025e.htm",
+    "sha256": "e408cf002cdece45394a4dfb7b99efcc78626a9952a4cb57fd269df1bdf2de58",
+    "main_filename": "rdw-20260220.htm"
+  },
+  "evidence": {
+    "adsh": "0001819810-26-000029",
+    "form": "10-K",
+    "period": "2025-12-31",
+    "filed": "2026-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000029/0001819810-26-000029.txt",
+    "filename": "rdw-20251231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1819810/000181981026000029/rdw-20251231.htm",
+    "sha256": "cbf44f0b0150a21512bca1d27d8162ee4c64fdf5051e2ee8e78bd038ccc59934",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

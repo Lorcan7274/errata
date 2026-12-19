@@ -1,0 +1,231 @@
+{
+  "entries": [
+    {
+      "start": 11413,
+      "end": 11420,
+      "old": "$112.46",
+      "new": "$0.11",
+      "context": "| Earnings (loss) from continuing operations per share - basic | $112.46 | $(52.80) |",
+      "checkable": true
+    },
+    {
+      "start": 11423,
+      "end": 11431,
+      "old": "$(52.80)",
+      "new": "$(0.05)",
+      "context": "| Earnings (loss) from continuing operations per share - basic | $112.46 | $(52.80) |",
+      "checkable": true
+    },
+    {
+      "start": 11501,
+      "end": 11508,
+      "old": "$112.42",
+      "new": "$0.11",
+      "context": "| Earnings (loss) from continuing operations per share - diluted | $112.42 | $(52.80) |",
+      "checkable": true
+    },
+    {
+      "start": 11511,
+      "end": 11519,
+      "old": "$(52.80)",
+      "new": "$(0.05)",
+      "context": "| Earnings (loss) from continuing operations per share - diluted | $112.42 | $(52.80) |",
+      "checkable": true
+    },
+    {
+      "start": 11589,
+      "end": 11597,
+      "old": "$(31.35)",
+      "new": "$(0.03)",
+      "context": "| (Loss) earnings from discontinued operations per share - basic | $(31.35) | $28.24 |",
+      "checkable": true
+    },
+    {
+      "start": 11600,
+      "end": 11606,
+      "old": "$28.24",
+      "new": "$0.03",
+      "context": "| (Loss) earnings from discontinued operations per share - basic | $(31.35) | $28.24 |",
+      "checkable": true
+    },
+    {
+      "start": 11678,
+      "end": 11686,
+      "old": "$(31.34)",
+      "new": "$(0.03)",
+      "context": "| (Loss) earnings from discontinued operations per share - diluted | $(31.34) | $28.24 |",
+      "checkable": true
+    },
+    {
+      "start": 11689,
+      "end": 11695,
+      "old": "$28.24",
+      "new": "$0.03",
+      "context": "| (Loss) earnings from discontinued operations per share - diluted | $(31.34) | $28.24 |",
+      "checkable": true
+    },
+    {
+      "start": 11745,
+      "end": 11751,
+      "old": "$81.10",
+      "new": "$0.08",
+      "context": "| Earnings (loss) earnings per share - basic | $81.10 | $(24.56) |",
+      "checkable": true
+    },
+    {
+      "start": 11754,
+      "end": 11762,
+      "old": "$(24.56)",
+      "new": "$(0.02)",
+      "context": "| Earnings (loss) earnings per share - basic | $81.10 | $(24.56) |",
+      "checkable": true
+    },
+    {
+      "start": 11805,
+      "end": 11811,
+      "old": "$81.08",
+      "new": "$0.08",
+      "context": "| Earnings (loss) per share - diluted | $81.08 | $(24.56) |",
+      "checkable": true
+    },
+    {
+      "start": 11814,
+      "end": 11822,
+      "old": "$(24.56)",
+      "new": "$(0.02)",
+      "context": "| Earnings (loss) per share - diluted | $81.08 | $(24.56) |",
+      "checkable": true
+    },
+    {
+      "start": 11882,
+      "end": 11892,
+      "old": "42,932.024",
+      "new": "42,932,024",
+      "context": "| Basic | 42,932.024 | 42,879.874 |",
+      "checkable": true
+    },
+    {
+      "start": 11895,
+      "end": 11905,
+      "old": "42,879.874",
+      "new": "42,879,874",
+      "context": "| Basic | 42,932.024 | 42,879.874 |",
+      "checkable": true
+    },
+    {
+      "start": 11920,
+      "end": 11930,
+      "old": "42,944.829",
+      "new": "42,944,829",
+      "context": "| Diluted | 42,944.829 | 42,879.874 |",
+      "checkable": true
+    },
+    {
+      "start": 11933,
+      "end": 11943,
+      "old": "42,879.874",
+      "new": "42,879,874",
+      "context": "| Diluted | 42,944.829 | 42,879.874 |",
+      "checkable": true
+    },
+    {
+      "start": 26299,
+      "end": 26306,
+      "old": "$112.46",
+      "new": "$0.11",
+      "context": "| Basic | $112.46 | $(52.80) |",
+      "checkable": true
+    },
+    {
+      "start": 26309,
+      "end": 26317,
+      "old": "$(52.80)",
+      "new": "$(0.05)",
+      "context": "| Basic | $112.46 | $(52.80) |",
+      "checkable": true
+    },
+    {
+      "start": 26332,
+      "end": 26339,
+      "old": "$112.42",
+      "new": "$0.11",
+      "context": "| Diluted | $112.42 | $(52.80) |",
+      "checkable": true
+    },
+    {
+      "start": 26342,
+      "end": 26350,
+      "old": "$(52.80)",
+      "new": "$(0.05)",
+      "context": "| Diluted | $112.42 | $(52.80) |",
+      "checkable": true
+    },
+    {
+      "start": 26417,
+      "end": 26424,
+      "old": "$141.32",
+      "new": "$0.14",
+      "context": "| Basic | $141.32 | $(25.14) |",
+      "checkable": false
+    },
+    {
+      "start": 26427,
+      "end": 26435,
+      "old": "$(25.14)",
+      "new": "$(0.03)",
+      "context": "| Basic | $141.32 | $(25.14) |",
+      "checkable": true
+    },
+    {
+      "start": 26450,
+      "end": 26457,
+      "old": "$141.27",
+      "new": "$0.14",
+      "context": "| Diluted | $141.27 | $(25.14) |",
+      "checkable": false
+    },
+    {
+      "start": 26460,
+      "end": 26468,
+      "old": "$(25.14)",
+      "new": "$(0.03)",
+      "context": "| Diluted | $141.27 | $(25.14) |",
+      "checkable": true
+    },
+    {
+      "start": 26528,
+      "end": 26538,
+      "old": "42,932.024",
+      "new": "42,932,024",
+      "context": "| Basic | 42,932.024 | 42,879.874 |",
+      "checkable": true
+    },
+    {
+      "start": 26541,
+      "end": 26551,
+      "old": "42,879.874",
+      "new": "42,879,874",
+      "context": "| Basic | 42,932.024 | 42,879.874 |",
+      "checkable": true
+    },
+    {
+      "start": 26566,
+      "end": 26576,
+      "old": "42,944.829",
+      "new": "42,944,829",
+      "context": "| Diluted | 42,944.829 | 42,879.874 |",
+      "checkable": true
+    },
+    {
+      "start": 26579,
+      "end": 26589,
+      "old": "42,879.874",
+      "new": "42,879,874",
+      "context": "| Diluted | 42,944.829 | 42,879.874 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 460,
+  "share_changed": 0.0609,
+  "review_reasons": []
+}

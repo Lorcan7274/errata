@@ -1,0 +1,42 @@
+{
+  "case_id": "johnson-controls-international-plc-2026-05-07",
+  "company": "Johnson Controls International plc",
+  "tickers": [
+    "JCI"
+  ],
+  "cik": 833444,
+  "report_date": "2026-05-06",
+  "original": {
+    "adsh": "0000833444-26-000047",
+    "filed": "2026-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000047/0000833444-26-000047.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q2ex991xq2fy26earningsrele.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000047/q2ex991xq2fy26earningsrele.htm",
+    "sha256": "6750638b919cb54e2268ce1ca69c877ecc104343f15b799c97a419b4fd089050"
+  },
+  "amendment": {
+    "adsh": "0000833444-26-000054",
+    "filed": "2026-05-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000054/0000833444-26-000054.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q2aex991xrevisedq2fy26earn.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000054/q2aex991xrevisedq2fy26earn.htm",
+    "sha256": "e0a15dce9298252d9f66426829e940104e6600341c46fc26e7b0cdb79b7db851",
+    "main_filename": "jci-20260506.htm"
+  },
+  "evidence": {
+    "adsh": "0000833444-26-000050",
+    "form": "10-Q",
+    "period": "2026-03-31",
+    "filed": "2026-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000050/0000833444-26-000050.txt",
+    "filename": "jci-20260331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000050/jci-20260331.htm",
+    "sha256": "fcd77005a10f64f5f28992a3c6acc70b58fdaf20029c2bf1d49fa4c55abcebc5",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

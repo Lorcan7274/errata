@@ -1,0 +1,40 @@
+{
+  "case_id": "mcdermott-international-inc-2019-07-30",
+  "company": "MCDERMOTT INTERNATIONAL INC",
+  "tickers": [],
+  "cik": 708819,
+  "report_date": "2019-07-29",
+  "original": {
+    "adsh": "0001193125-19-205432",
+    "filed": "2019-07-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/708819/000119312519205432/0001193125-19-205432.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d755079dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/708819/000119312519205432/d755079dex991.htm",
+    "sha256": "8cb1d3afc14b113b8890a1549c12b4d53253e84900ee45872f412f605020e1ac"
+  },
+  "amendment": {
+    "adsh": "0001193125-19-207225",
+    "filed": "2019-07-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/708819/000119312519207225/0001193125-19-207225.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d781097dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/708819/000119312519207225/d781097dex991.htm",
+    "sha256": "8f8975b8bec79b45c318b70663da37dfcab1f719d4a541c56b6e2f5c8c80e80c",
+    "main_filename": "d781097d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-19-026613",
+    "form": "10-Q",
+    "period": "2019-06-30",
+    "filed": "2019-07-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/708819/000156459019026613/0001564590-19-026613.txt",
+    "filename": "mdr-10q_20190630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/708819/000156459019026613/mdr-10q_20190630.htm",
+    "sha256": "1fec79714e463e5f73bdf8924a16c66c3e37d917567b26d60b46818dd502b413",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

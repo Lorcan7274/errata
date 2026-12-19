@@ -1,0 +1,40 @@
+{
+  "case_id": "first-financial-northwest-inc-2024-01-29",
+  "company": "First Financial Northwest, Inc.",
+  "tickers": [],
+  "cik": 1401564,
+  "report_date": "2024-01-25",
+  "original": {
+    "adsh": "0000939057-24-000012",
+    "filed": "2024-01-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1401564/000093905724000012/0000939057-24-000012.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ffnw8k12524exh991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1401564/000093905724000012/ffnw8k12524exh991.htm",
+    "sha256": "9a9a40552fe0d62e10863aaf38f8e7200c3b819d7fa170fe9fe23af10be87eb4"
+  },
+  "amendment": {
+    "adsh": "0000939057-24-000022",
+    "filed": "2024-01-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1401564/000093905724000022/0000939057-24-000022.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ffnw8ka12524exh991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1401564/000093905724000022/ffnw8ka12524exh991.htm",
+    "sha256": "970063f3feae0936b7410770cac8f13a878a4feddf3cfa1a11b07444b92622f0",
+    "main_filename": "ffnw8ka12524.htm"
+  },
+  "evidence": {
+    "adsh": "0000939057-24-000074",
+    "form": "10-K",
+    "period": "2023-12-31",
+    "filed": "2024-03-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1401564/000093905724000074/0000939057-24-000074.txt",
+    "filename": "ffnw-20231231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1401564/000093905724000074/ffnw-20231231.htm",
+    "sha256": "75437bf7ad542dc22e25947905adde65508911ac4387109d4d835b569a945bf4",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

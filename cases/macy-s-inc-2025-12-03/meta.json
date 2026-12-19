@@ -1,0 +1,42 @@
+{
+  "case_id": "macy-s-inc-2025-12-03",
+  "company": "Macy's, Inc.",
+  "tickers": [
+    "M"
+  ],
+  "cik": 794367,
+  "report_date": "2025-12-03",
+  "original": {
+    "adsh": "0001628280-25-054900",
+    "filed": "2025-12-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828025054900/0001628280-25-054900.txt",
+    "exhibit": "EX-99.1",
+    "filename": "m-20251203xexx991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828025054900/m-20251203xexx991.htm",
+    "sha256": "9ad3dcbeeada79e0ec8ebf05bfaddbb00b6132157fae92966a7b360452b7fc8d"
+  },
+  "amendment": {
+    "adsh": "0000794367-25-000165",
+    "filed": "2025-12-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/794367/000079436725000165/0000794367-25-000165.txt",
+    "exhibit": "EX-99.1",
+    "filename": "m-20251203xexx9911.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/794367/000079436725000165/m-20251203xexx9911.htm",
+    "sha256": "466d7bbfe86ec6be37b4791bf70a8fa760db5b82415d78eda8d9fa92f6d93b25",
+    "main_filename": "n-20251203.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-25-056323",
+    "form": "10-Q",
+    "period": "2025-11-01",
+    "filed": "2025-12-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828025056323/0001628280-25-056323.txt",
+    "filename": "m-20251101.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828025056323/m-20251101.htm",
+    "sha256": "697f2129b7dfff873d1a5ef540d50300792f439f419a67419e1945d7d741062b",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

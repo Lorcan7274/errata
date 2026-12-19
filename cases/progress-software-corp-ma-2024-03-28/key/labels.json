@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 30518,
+      "end": 30522,
+      "old": "0.05",
+      "new": "0.53",
+      "context": "| Amortization of acquired intangibles | 0.05 | 0.05 |",
+      "checkable": true
+    },
+    {
+      "start": 30525,
+      "end": 30529,
+      "old": "0.05",
+      "new": "0.53",
+      "context": "| Amortization of acquired intangibles | 0.05 | 0.05 |",
+      "checkable": true
+    },
+    {
+      "start": 30592,
+      "end": 30596,
+      "old": "0.53",
+      "new": "0.05",
+      "context": "| Cyber incident and vulnerability response expenses, net | 0.53 | 0.53 |",
+      "checkable": false
+    },
+    {
+      "start": 30599,
+      "end": 30603,
+      "old": "0.53",
+      "new": "0.05",
+      "context": "| Cyber incident and vulnerability response expenses, net | 0.53 | 0.53 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 478,
+  "share_changed": 0.0084,
+  "review_reasons": []
+}

@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "start": 103345,
+      "end": 103353,
+      "old": "$790,320",
+      "new": "$79,032",
+      "context": "| Net income available to common stockholders | $100,426 | $790,320 | $110,815 | $92,395 | $74,476 |",
+      "checkable": false
+    },
+    {
+      "start": 103869,
+      "end": 103874,
+      "old": "2,000",
+      "new": "20,004",
+      "context": "| Impairment and other (1) | 5,823 | 2,000 | 1,355 | 1,515 | 3,046 |",
+      "checkable": false
+    },
+    {
+      "start": 104292,
+      "end": 104297,
+      "old": "8,490",
+      "new": "849",
+      "context": "| Loss from investments in unconsolidated joint ventures | 3,736 | 8,490 | 2,701 | 2,320 | 2,110 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 3360,
+  "share_changed": 0.0009,
+  "review_reasons": []
+}

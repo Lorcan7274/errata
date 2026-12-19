@@ -1,0 +1,183 @@
+{
+  "entries": [
+    {
+      "start": 11810,
+      "end": 11818,
+      "old": "$116,176",
+      "new": "$30,972",
+      "context": "| Revenues |  | $116,176 | $33,858 | $116,176 | $120,774 |",
+      "checkable": true
+    },
+    {
+      "start": 11877,
+      "end": 11883,
+      "old": "51,854",
+      "new": "13,738",
+      "context": "| Cost of revenues |  | 51,854 | 15,118 | 51,854 | 57,593 |",
+      "checkable": true
+    },
+    {
+      "start": 11933,
+      "end": 11939,
+      "old": "64,322",
+      "new": "17,234",
+      "context": "|  | Gross profit | 64,322 | 18,740 | 64,322 | 63,181 |",
+      "checkable": true
+    },
+    {
+      "start": 12005,
+      "end": 12011,
+      "old": "23,264",
+      "new": "5,894",
+      "context": "| Sales and marketing expenses |  | 23,264 | 6,467 | 23,264 | 24,443 |",
+      "checkable": false
+    },
+    {
+      "start": 12083,
+      "end": 12089,
+      "old": "22,760",
+      "new": "5,545",
+      "context": "| General and administrative expenses |  | 22,760 | 6,085 | 22,760 | 21,382 |",
+      "checkable": false
+    },
+    {
+      "start": 12159,
+      "end": 12165,
+      "old": "10,715",
+      "new": "2,645",
+      "context": "| Research and development expenses |  | 10,715 | 3,045 | 10,715 | 10,988 |",
+      "checkable": false
+    },
+    {
+      "start": 12235,
+      "end": 12240,
+      "old": "5,746",
+      "new": "1,457",
+      "context": "| Amortization of intangible assets |  | 5,746 | 1,401 | 5,746 | 5,384 |",
+      "checkable": false
+    },
+    {
+      "start": 12293,
+      "end": 12298,
+      "old": "1,460",
+      "new": "59",
+      "context": "| Impairment charges |  | 1,460 | - | 1,460 | - |",
+      "checkable": true
+    },
+    {
+      "start": 12349,
+      "end": 12355,
+      "old": "63,945",
+      "new": "15,600",
+      "context": "|  | Total operating expenses | 63,945 | 16,998 | 63,945 | 62,197 |",
+      "checkable": false
+    },
+    {
+      "start": 12409,
+      "end": 12412,
+      "old": "377",
+      "new": "1,634",
+      "context": "| Operating income |  | 377 | 1,742 | 377 | 984 |",
+      "checkable": false
+    },
+    {
+      "start": 12493,
+      "end": 12498,
+      "old": "(104)",
+      "new": "(136)",
+      "context": "|  | Foreign exchange | (104) | 176 | (104) | 148 |",
+      "checkable": true
+    },
+    {
+      "start": 12550,
+      "end": 12557,
+      "old": "(5,410)",
+      "new": "(1,281)",
+      "context": "|  | Interest expense, net | (5,410) | (1,532) | (5,410) | (5,367) |",
+      "checkable": false
+    },
+    {
+      "start": 12616,
+      "end": 12621,
+      "old": "(365)",
+      "new": "(119)",
+      "context": "|  | Other expense, net | (365) | (341) | (365) | (3,740) |",
+      "checkable": true
+    },
+    {
+      "start": 12676,
+      "end": 12683,
+      "old": "(5,879)",
+      "new": "(1,536)",
+      "context": "| Other expense, net |  | (5,879) | (1,697) | (5,879) | (8,959) |",
+      "checkable": false
+    },
+    {
+      "start": 12784,
+      "end": 12791,
+      "old": "(5,502)",
+      "new": "98",
+      "context": "| Income (loss) from continuing operations before income taxes |  | (5,502) | 45 | (5,502) | (7,975) |",
+      "checkable": true
+    },
+    {
+      "start": 12845,
+      "end": 12850,
+      "old": "(815)",
+      "new": "(452)",
+      "context": "| Income tax benefit |  | (815) | (3,260) | (815) | (3,676) |",
+      "checkable": true
+    },
+    {
+      "start": 12929,
+      "end": 12936,
+      "old": "(4,687)",
+      "new": "550",
+      "context": "| Income (loss) from continuing operations |  | (4,687) | 3,305 | (4,687) | (4,299) |",
+      "checkable": true
+    },
+    {
+      "start": 13223,
+      "end": 13231,
+      "old": "$(4,687)",
+      "new": "$550",
+      "context": "| Net income (loss) |  | $(4,687) | $2,863 | $(4,687) | $(2,922) |",
+      "checkable": true
+    },
+    {
+      "start": 13391,
+      "end": 13398,
+      "old": "$(0.12)",
+      "new": "$0.01",
+      "context": "|  | Basic earnings (loss) per common share from continuing operations | $(0.12) | $0.09 | $(0.12) | $(0.12) |",
+      "checkable": true
+    },
+    {
+      "start": 13530,
+      "end": 13537,
+      "old": "$(0.12)",
+      "new": "$0.01",
+      "context": "|  | Basic earnings (loss) per common share | $(0.12) | $0.08 | $(0.12) | $(0.08) |",
+      "checkable": true
+    },
+    {
+      "start": 13643,
+      "end": 13650,
+      "old": "$(0.12)",
+      "new": "$0.01",
+      "context": "|  | Diluted earnings (loss) per common share from continuing operations | $(0.12) | $0.09 | $(0.12) | $(0.12) |",
+      "checkable": true
+    },
+    {
+      "start": 13784,
+      "end": 13791,
+      "old": "$(0.12)",
+      "new": "$0.01",
+      "context": "|  | Diluted earnings (loss) per common share | $(0.12) | $0.08 | $(0.12) | $(0.08) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 395,
+  "share_changed": 0.0557,
+  "review_reasons": []
+}

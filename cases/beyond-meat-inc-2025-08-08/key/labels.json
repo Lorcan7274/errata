@@ -1,0 +1,650 @@
+{
+  "entries": [
+    {
+      "start": 785,
+      "end": 790,
+      "old": "$38.8",
+      "new": "$34.9",
+      "context": "\u2022Loss from operations was $38.8 million, or operating margin of -51.8%, compared to loss from operations of $33.9 million, or operating margin of -36.4%, in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 823,
+      "end": 829,
+      "old": "-51.8%",
+      "new": "-46.6%",
+      "context": "\u2022Loss from operations was $38.8 million, or operating margin of -51.8%, compared to loss from operations of $33.9 million, or operating margin of -36.4%, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 1023,
+      "end": 1027,
+      "old": "$4.5",
+      "new": null,
+      "context": "\u25e6Loss from operations included the following charges recorded in operating expenses: $4.5 million in certain non-routine SG&A expenses; $2.5 million in incremental legal expenses associated with arbitration proceedings related to a previously-disclosed contractual dispute with a former co-manufacturer; and $0.5 million in costs related to a partial lease termination of a portion of the Company\u2019s campus headquarters building in El Segundo, California (the \u201cCampus Headquarters\u201d).",
+      "checkable": false
+    },
+    {
+      "start": 1246,
+      "end": 1250,
+      "old": "$0.5",
+      "new": null,
+      "context": "\u25e6Loss from operations included the following charges recorded in operating expenses: $4.5 million in certain non-routine SG&A expenses; $2.5 million in incremental legal expenses associated with arbitration proceedings related to a previously-disclosed contractual dispute with a former co-manufacturer; and $0.5 million in costs related to a partial lease termination of a portion of the Company\u2019s campus headquarters building in El Segundo, California (the \u201cCampus Headquarters\u201d).",
+      "checkable": false
+    },
+    {
+      "start": 1436,
+      "end": 1441,
+      "old": "$33.2",
+      "new": null,
+      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 1454,
+      "end": 1459,
+      "old": "$0.43",
+      "new": null,
+      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 1502,
+      "end": 1507,
+      "old": "$34.5",
+      "new": null,
+      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 1520,
+      "end": 1525,
+      "old": "$0.53",
+      "new": null,
+      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 1601,
+      "end": 1605,
+      "old": "$9.2",
+      "new": null,
+      "context": "\u25e6Net loss in aggregate included $9.2 million in expenses related to the suspension and substantial cessation of the Company\u2019s operational activities in China, certain non-routine SG&A expenses, incremental arbitration-related legal expenses, and costs",
+      "checkable": false
+    },
+    {
+      "start": 2225,
+      "end": 2230,
+      "old": "$26.0",
+      "new": "$22.1",
+      "context": "\u2022Adjusted EBITDA was a loss of $26.0 million, or -34.7% of net revenues, compared to an Adjusted EBITDA loss of $23.0 million, or -24.7% of net revenues, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 2243,
+      "end": 2249,
+      "old": "-34.7%",
+      "new": "-29.5%",
+      "context": "\u2022Adjusted EBITDA was a loss of $26.0 million, or -34.7% of net revenues, compared to an Adjusted EBITDA loss of $23.0 million, or -24.7% of net revenues, in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 12179,
+      "end": 12184,
+      "old": "$47.4",
+      "new": "$43.5",
+      "context": "Operating expenses were $47.4 million in the second quarter of 2025, compared to $47.6 million in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 12332,
+      "end": 12336,
+      "old": "$4.5",
+      "new": null,
+      "context": "Operating expenses in the second quarter of 2025 included $4.5 million in certain non-routine SG&A expenses, $2.5 million in incremental legal expenses associated with arbitration proceedings related to a contractual dispute with a former co-manufacturer and $0.5 million in costs related to the partial lease termination of a portion of the Company\u2019s Campus Headquarters.",
+      "checkable": false
+    },
+    {
+      "start": 12881,
+      "end": 12886,
+      "old": "$38.8",
+      "new": "$34.9",
+      "context": "Loss from operations in the second quarter of 2025 was $38.8 million, compared to $33.9 million in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 13572,
+      "end": 13578,
+      "old": "$4,478",
+      "new": null,
+      "context": "| Certain non-routine SG&A expenses | $4,478 |",
+      "checkable": false
+    },
+    {
+      "start": 13889,
+      "end": 13894,
+      "old": "7,543",
+      "new": "3,624",
+      "context": "| Total charges recorded in operating expenses | $ 7,543 |",
+      "checkable": false
+    },
+    {
+      "start": 13909,
+      "end": 13914,
+      "old": "9,246",
+      "new": "5,327",
+      "context": "| Total | $ 9,246 |",
+      "checkable": false
+    },
+    {
+      "start": 14229,
+      "end": 14234,
+      "old": "$33.2",
+      "new": "$29.2",
+      "context": "Net loss was $33.2 million in the second quarter of 2025, compared to $34.5 million in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 14354,
+      "end": 14359,
+      "old": "$0.43",
+      "new": "$0.38",
+      "context": "Net loss per common share was $0.43 in the second quarter of 2025, compared to $0.53 in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 14643,
+      "end": 14648,
+      "old": "$26.0",
+      "new": "$22.1",
+      "context": "Adjusted EBITDA was a loss of $26.0 million, or -34.7% of net revenues, in the second quarter of 2025, compared to an Adjusted EBITDA loss of $23.0 million, or -24.7% of net revenues, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 14661,
+      "end": 14667,
+      "old": "-34.7%",
+      "new": "-29.5%",
+      "context": "Adjusted EBITDA was a loss of $26.0 million, or -34.7% of net revenues, in the second quarter of 2025, compared to an Adjusted EBITDA loss of $23.0 million, or -24.7% of net revenues, in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 41913,
+      "end": 41919,
+      "old": "41,616",
+      "new": "37,696",
+      "context": "| Selling, general and administrative expenses | 41,616 | 42,163 | 89,288 | 89,445 |",
+      "checkable": true
+    },
+    {
+      "start": 41931,
+      "end": 41937,
+      "old": "89,288",
+      "new": "85,368",
+      "context": "| Selling, general and administrative expenses | 41,616 | 42,163 | 89,288 | 89,445 |",
+      "checkable": true
+    },
+    {
+      "start": 41978,
+      "end": 41984,
+      "old": "47,423",
+      "new": "43,503",
+      "context": "| Total operating expenses | 47,423 | 47,648 | 102,557 | 104,790 |",
+      "checkable": true
+    },
+    {
+      "start": 41996,
+      "end": 42003,
+      "old": "102,557",
+      "new": "98,637",
+      "context": "| Total operating expenses | 47,423 | 47,648 | 102,557 | 104,790 |",
+      "checkable": true
+    },
+    {
+      "start": 42041,
+      "end": 42049,
+      "old": "(38,832)",
+      "new": "(34,912)",
+      "context": "| Loss from operations | (38,832) | (33,931) | (95,031) | (87,405) |",
+      "checkable": true
+    },
+    {
+      "start": 42063,
+      "end": 42071,
+      "old": "(95,031)",
+      "new": "(91,111)",
+      "context": "| Loss from operations | (38,832) | (33,931) | (95,031) | (87,405) |",
+      "checkable": true
+    },
+    {
+      "start": 42329,
+      "end": 42337,
+      "old": "(33,103)",
+      "new": "(29,183)",
+      "context": "| Loss before taxes | (33,103) | (34,483) | (86,008) | (88,849) |",
+      "checkable": true
+    },
+    {
+      "start": 42351,
+      "end": 42359,
+      "old": "(86,008)",
+      "new": "(82,088)",
+      "context": "| Loss before taxes | (33,103) | (34,483) | (86,008) | (88,849) |",
+      "checkable": true
+    },
+    {
+      "start": 42504,
+      "end": 42513,
+      "old": "$(33,162)",
+      "new": "(29,242)",
+      "context": "| Net loss | $(33,162) | $(34,479) | $(86,078) | $(88,840) |",
+      "checkable": true
+    },
+    {
+      "start": 42528,
+      "end": 42537,
+      "old": "$(86,078)",
+      "new": "(82,158)",
+      "context": "| Net loss | $(33,162) | $(34,479) | $(86,078) | $(88,840) |",
+      "checkable": true
+    },
+    {
+      "start": 42626,
+      "end": 42633,
+      "old": "$(0.43)",
+      "new": "(0.38)",
+      "context": "| Net loss per share available to common stockholders\u2014basic and diluted | $(0.43) | $(0.53) | $(1.13) | $(1.37) |",
+      "checkable": true
+    },
+    {
+      "start": 42646,
+      "end": 42653,
+      "old": "$(1.13)",
+      "new": "(1.08)",
+      "context": "| Net loss per share available to common stockholders\u2014basic and diluted | $(0.43) | $(0.53) | $(1.13) | $(1.37) |",
+      "checkable": true
+    },
+    {
+      "start": 43290,
+      "end": 43296,
+      "old": "38,676",
+      "new": "42,596",
+      "context": "| Prepaid expenses and other current assets | 38,676 | 11,332 |",
+      "checkable": true
+    },
+    {
+      "start": 43374,
+      "end": 43381,
+      "old": "293,215",
+      "new": "297,135",
+      "context": "| Total current assets | 293,215 | 286,456 |",
+      "checkable": true
+    },
+    {
+      "start": 43743,
+      "end": 43751,
+      "old": "$687,821",
+      "new": "691,741",
+      "context": "| Total assets | $687,821 | $678,146 |",
+      "checkable": true
+    },
+    {
+      "start": 45273,
+      "end": 45284,
+      "old": "(1,327,609)",
+      "new": "(1,323,689)",
+      "context": "| Accumulated deficit | (1,327,609) | (1,241,531) |",
+      "checkable": true
+    },
+    {
+      "start": 45394,
+      "end": 45404,
+      "old": "$(680,943)",
+      "new": "(677,023)",
+      "context": "| Total stockholders\u2019 deficit | $(680,943) | $(601,208) |",
+      "checkable": true
+    },
+    {
+      "start": 45468,
+      "end": 45476,
+      "old": "$687,821",
+      "new": "691,741",
+      "context": "| Total liabilities and stockholders\u2019 deficit | $687,821 | $678,146 |",
+      "checkable": true
+    },
+    {
+      "start": 45791,
+      "end": 45800,
+      "old": "$(86,078)",
+      "new": "(82,158)",
+      "context": "| Net loss | $(86,078) | $(88,840) |",
+      "checkable": true
+    },
+    {
+      "start": 46535,
+      "end": 46542,
+      "old": "(4,553)",
+      "new": "(8,473)",
+      "context": "| Prepaid expenses and other current assets | (4,553) | (2,450) |",
+      "checkable": true
+    },
+    {
+      "start": 48303,
+      "end": 48305,
+      "old": "$\u2014",
+      "new": null,
+      "context": "| Interest | $\u2014 | $\u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 48308,
+      "end": 48310,
+      "old": "$\u2014",
+      "new": null,
+      "context": "| Interest | $\u2014 | $\u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 48323,
+      "end": 48325,
+      "old": "$2",
+      "new": null,
+      "context": "| Taxes | $2 | $16 |",
+      "checkable": false
+    },
+    {
+      "start": 48328,
+      "end": 48331,
+      "old": "$16",
+      "new": null,
+      "context": "| Taxes | $2 | $16 |",
+      "checkable": false
+    },
+    {
+      "start": 53533,
+      "end": 53542,
+      "old": "$(38,832)",
+      "new": "(34,912)",
+      "context": "| Loss from operations, as reported | $(38,832) | $(33,931) | $(95,031) | $(87,405) |",
+      "checkable": true
+    },
+    {
+      "start": 53557,
+      "end": 53566,
+      "old": "$(95,031)",
+      "new": "(91,111)",
+      "context": "| Loss from operations, as reported | $(38,832) | $(33,931) | $(95,031) | $(87,405) |",
+      "checkable": true
+    },
+    {
+      "start": 53870,
+      "end": 53879,
+      "old": "$(36,594)",
+      "new": "(32,674)",
+      "context": "| Adjusted loss from operations | $(36,594) | $(33,931) | $(90,710) | $(79,905) |",
+      "checkable": false
+    },
+    {
+      "start": 53894,
+      "end": 53903,
+      "old": "$(90,710)",
+      "new": "(86,790)",
+      "context": "| Adjusted loss from operations | $(36,594) | $(33,931) | $(90,710) | $(79,905) |",
+      "checkable": false
+    },
+    {
+      "start": 53966,
+      "end": 53973,
+      "old": "(51.8)%",
+      "new": "(46.6)",
+      "context": "| Loss from operations as a % of net revenues | (51.8)% | (36.4)% | (66.1)% | (51.8)% |",
+      "checkable": false
+    },
+    {
+      "start": 53986,
+      "end": 53993,
+      "old": "(66.1)%",
+      "new": "(63.4)",
+      "context": "| Loss from operations as a % of net revenues | (51.8)% | (36.4)% | (66.1)% | (51.8)% |",
+      "checkable": true
+    },
+    {
+      "start": 54036,
+      "end": 54043,
+      "old": "(48.8)%",
+      "new": "(43.6)",
+      "context": "| Adjusted operating margin | (48.8)% | (36.4)% | (63.1)% | (47.3)% |",
+      "checkable": false
+    },
+    {
+      "start": 54056,
+      "end": 54063,
+      "old": "(63.1)%",
+      "new": "(60.4)",
+      "context": "| Adjusted operating margin | (48.8)% | (36.4)% | (63.1)% | (47.3)% |",
+      "checkable": false
+    },
+    {
+      "start": 54269,
+      "end": 54278,
+      "old": "$(33,162)",
+      "new": "(29,242)",
+      "context": "| Net loss, as reported | $(33,162) | $(34,479) | $(86,078) | $(88,840) |",
+      "checkable": true
+    },
+    {
+      "start": 54293,
+      "end": 54302,
+      "old": "$(86,078)",
+      "new": "(82,158)",
+      "context": "| Net loss, as reported | $(33,162) | $(34,479) | $(86,078) | $(88,840) |",
+      "checkable": true
+    },
+    {
+      "start": 54594,
+      "end": 54603,
+      "old": "$(30,924)",
+      "new": "(27,004)",
+      "context": "| Adjusted net loss | $(30,924) | $(34,479) | $(81,757) | $(81,340) |",
+      "checkable": false
+    },
+    {
+      "start": 54618,
+      "end": 54627,
+      "old": "$(81,757)",
+      "new": "(77,837)",
+      "context": "| Adjusted net loss | $(30,924) | $(34,479) | $(81,757) | $(81,340) |",
+      "checkable": false
+    },
+    {
+      "start": 54898,
+      "end": 54907,
+      "old": "$(33,162)",
+      "new": "(29,242)",
+      "context": "| Net loss, as reported | $(33,162) | $(34,479) | $(86,078) | $(88,840) |",
+      "checkable": true
+    },
+    {
+      "start": 54922,
+      "end": 54931,
+      "old": "$(86,078)",
+      "new": "(82,158)",
+      "context": "| Net loss, as reported | $(33,162) | $(34,479) | $(86,078) | $(88,840) |",
+      "checkable": true
+    },
+    {
+      "start": 55284,
+      "end": 55293,
+      "old": "$(30,924)",
+      "new": "(27,004)",
+      "context": "| Adjusted net loss used in computing Adjusted net loss per diluted common share | $(30,924) | $(34,479) | $(81,757) | $(81,340) |",
+      "checkable": false
+    },
+    {
+      "start": 55308,
+      "end": 55317,
+      "old": "$(81,757)",
+      "new": "(77,837)",
+      "context": "| Adjusted net loss used in computing Adjusted net loss per diluted common share | $(30,924) | $(34,479) | $(81,757) | $(81,340) |",
+      "checkable": false
+    },
+    {
+      "start": 55541,
+      "end": 55548,
+      "old": "$(0.40)",
+      "new": "(0.35)",
+      "context": "| Adjusted net loss per diluted common share | $(0.40) | $(0.53) | $(1.07) | $(1.26) |",
+      "checkable": true
+    },
+    {
+      "start": 55561,
+      "end": 55568,
+      "old": "$(1.07)",
+      "new": "(1.02)",
+      "context": "| Adjusted net loss per diluted common share | $(0.40) | $(0.53) | $(1.07) | $(1.26) |",
+      "checkable": false
+    },
+    {
+      "start": 55826,
+      "end": 55833,
+      "old": "$(0.43)",
+      "new": "(0.38)",
+      "context": "| Net loss per share available to common stockholders\u2014basic and diluted, as reported | $(0.43) | $(0.53) | $(1.13) | $(1.37) |",
+      "checkable": true
+    },
+    {
+      "start": 55846,
+      "end": 55853,
+      "old": "$(1.13)",
+      "new": "(1.08)",
+      "context": "| Net loss per share available to common stockholders\u2014basic and diluted, as reported | $(0.43) | $(0.53) | $(1.13) | $(1.37) |",
+      "checkable": true
+    },
+    {
+      "start": 56167,
+      "end": 56174,
+      "old": "$(0.40)",
+      "new": "(0.35)",
+      "context": "| Adjusted net loss per diluted common share | $(0.40) | $(0.53) | $(1.07) | $(1.26) |",
+      "checkable": true
+    },
+    {
+      "start": 56187,
+      "end": 56194,
+      "old": "$(1.07)",
+      "new": "(1.02)",
+      "context": "| Adjusted net loss per diluted common share | $(0.40) | $(0.53) | $(1.07) | $(1.26) |",
+      "checkable": false
+    },
+    {
+      "start": 56545,
+      "end": 56554,
+      "old": "$(33,162)",
+      "new": "(29,242)",
+      "context": "| Net loss, as reported | $(33,162) | $(34,479) | $(86,078) | $(88,840) |",
+      "checkable": true
+    },
+    {
+      "start": 56569,
+      "end": 56578,
+      "old": "$(86,078)",
+      "new": "(82,158)",
+      "context": "| Net loss, as reported | $(33,162) | $(34,479) | $(86,078) | $(88,840) |",
+      "checkable": true
+    },
+    {
+      "start": 57223,
+      "end": 57232,
+      "old": "$(26,043)",
+      "new": "(22,123)",
+      "context": "| Adjusted EBITDA | $(26,043) | $(22,975) | $(68,371) | $(55,898) |",
+      "checkable": true
+    },
+    {
+      "start": 57247,
+      "end": 57256,
+      "old": "$(68,371)",
+      "new": "(64,451)",
+      "context": "| Adjusted EBITDA | $(26,043) | $(22,975) | $(68,371) | $(55,898) |",
+      "checkable": true
+    },
+    {
+      "start": 57307,
+      "end": 57314,
+      "old": "(44.2)%",
+      "new": "(39.0)",
+      "context": "| Net loss as a % of net revenues | (44.2)% | (37.0)% | (59.9)% | (52.6)% |",
+      "checkable": true
+    },
+    {
+      "start": 57327,
+      "end": 57334,
+      "old": "(59.9)%",
+      "new": "(57.2)",
+      "context": "| Net loss as a % of net revenues | (44.2)% | (37.0)% | (59.9)% | (52.6)% |",
+      "checkable": true
+    },
+    {
+      "start": 57390,
+      "end": 57397,
+      "old": "(34.7)%",
+      "new": "(29.5)",
+      "context": "| Adjusted EBITDA as a % of net revenues | (34.7)% | (24.7)% | (47.6)% | (33.1)% |",
+      "checkable": true
+    },
+    {
+      "start": 57410,
+      "end": 57417,
+      "old": "(47.6)%",
+      "new": "(44.9)",
+      "context": "| Adjusted EBITDA as a % of net revenues | (34.7)% | (24.7)% | (47.6)% | (33.1)% |",
+      "checkable": true
+    },
+    {
+      "start": 57447,
+      "end": 57450,
+      "old": "(1)",
+      "new": "(1",
+      "context": "| (1) | Excludes $1.7 million and $3.2 million in accelerated depreciation related to suspension and substantial cessation of operational activities in China in the three and six months ended June 28, 2025, respectively. |",
+      "checkable": true
+    },
+    {
+      "start": 57684,
+      "end": 57687,
+      "old": "(2)",
+      "new": "(2",
+      "context": "| (2) | Includes $1.7 million and $3.2 million in accelerated depreciation related to suspension and substantial cessation of operational activities in China in the three and six months ended June 28, 2025, respectively, and $0 and $0.6 million in inventory and asset write-offs related to suspension and substantial cessation of operational activities in China in the three and six months ended June 28, 2025, respectively. |",
+      "checkable": true
+    },
+    {
+      "start": 58111,
+      "end": 58114,
+      "old": "(3)",
+      "new": "(3",
+      "context": "| (3) | Includes $0.3 million in lease termination costs apportioned for the three and six months ended June 28, 2025. No such costs were incurred in the three and six months ended June 29, 2024. |",
+      "checkable": true
+    },
+    {
+      "start": 58309,
+      "end": 58312,
+      "old": "(4)",
+      "new": "(4",
+      "context": "| (4) | Includes $7.5 million and $(1.2) million in net realized and unrealized foreign currency transaction gains (losses) in the three months ended June 28, 2025 and June 29, 2024, respectively. Includes $11.0 million and $(3.5) million in net realized and unrealized foreign currency transaction gains (losses) in the six months ended June 28, 2025 and June 29, 2024, respectively. |",
+      "checkable": true
+    },
+    {
+      "start": 58696,
+      "end": 58699,
+      "old": "(5)",
+      "new": "(5",
+      "context": "| (5) | Includes $0.5 million and $1.7 million in interest income in the three months ended June 28, 2025 and June 29, 2024, respectively. Includes $1.4 million and $3.7 million in interest income in the six months ended June 28, 2025 and June 29, 2024, respectively. Includes $0.5 million in subsidies received from the Jiaxing Economic Development Zone Finance Bureau related to our investment in BYND JX in the six months ended June 29, 2024. |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 584,
+  "share_changed": 0.137,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 12, 24",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

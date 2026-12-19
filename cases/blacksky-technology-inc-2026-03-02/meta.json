@@ -1,0 +1,42 @@
+{
+  "case_id": "blacksky-technology-inc-2026-03-02",
+  "company": "BlackSky Technology Inc.",
+  "tickers": [
+    "BKSY"
+  ],
+  "cik": 1753539,
+  "report_date": "2026-02-26",
+  "original": {
+    "adsh": "0001753539-26-000009",
+    "filed": "2026-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000009/0001753539-26-000009.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-blackskyq42025e.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000009/exhibit991-blackskyq42025e.htm",
+    "sha256": "fb274a862a81c2cde3d28b512f640c32e37337760deb459cd5a3f6ea099cceef"
+  },
+  "amendment": {
+    "adsh": "0001753539-26-000014",
+    "filed": "2026-03-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000014/0001753539-26-000014.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-blackskyq42025e.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000014/exhibit991-blackskyq42025e.htm",
+    "sha256": "2b0a5f72ba295b86d23e53011a9a8d5af99455f6191d608202af3f5e4d47d5eb",
+    "main_filename": "bksy-20260226.htm"
+  },
+  "evidence": {
+    "adsh": "0001753539-26-000032",
+    "form": "10-K",
+    "period": "2025-12-31",
+    "filed": "2026-03-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000032/0001753539-26-000032.txt",
+    "filename": "bksy-20251231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1753539/000175353926000032/bksy-20251231.htm",
+    "sha256": "62f883cc493e8d3633a0b5733b6a9b88264ced7d52ac359fd5d49cf7870cbf1d",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

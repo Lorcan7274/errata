@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "start": 2651,
+      "end": 2659,
+      "old": "$702,000",
+      "new": "$696,007",
+      "context": "| Total |  | $702,000 | $18,298,000 |",
+      "checkable": false
+    },
+    {
+      "start": 2662,
+      "end": 2673,
+      "old": "$18,298,000",
+      "new": "$18,304,000",
+      "context": "| Total |  | $702,000 | $18,298,000 |",
+      "checkable": false
+    },
+    {
+      "start": 2874,
+      "end": 2875,
+      "old": "1",
+      "new": null,
+      "context": "| 1 | Estimated |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 34,
+  "share_changed": 0.0882,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

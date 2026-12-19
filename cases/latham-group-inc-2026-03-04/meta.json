@@ -1,0 +1,42 @@
+{
+  "case_id": "latham-group-inc-2026-03-04",
+  "company": "Latham Group, Inc.",
+  "tickers": [
+    "SWIM"
+  ],
+  "cik": 1833197,
+  "report_date": "2026-03-03",
+  "original": {
+    "adsh": "0001104659-26-022841",
+    "filed": "2026-03-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1833197/000110465926022841/0001104659-26-022841.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm267795d1_ex99.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1833197/000110465926022841/tm267795d1_ex99.htm",
+    "sha256": "5d35e8bd1936a0aaa2ecdb7403baa8b73f6c9ea7ce4cb3d7e2b510337dc9231d"
+  },
+  "amendment": {
+    "adsh": "0001104659-26-023572",
+    "filed": "2026-03-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1833197/000110465926023572/0001104659-26-023572.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm268040d1_ex99.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1833197/000110465926023572/tm268040d1_ex99.htm",
+    "sha256": "045a65c21f30838f147aef57dba401fc8266d1557cf67a001574adbdc3407a7b",
+    "main_filename": "tm268040d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001833197-26-000017",
+    "form": "10-K",
+    "period": "2025-12-31",
+    "filed": "2026-03-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1833197/000183319726000017/0001833197-26-000017.txt",
+    "filename": "swim-20251231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1833197/000183319726000017/swim-20251231.htm",
+    "sha256": "4803c547941f3517daa66e2336df2269ebfc09ce00f1846102b6730cab7179a8",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

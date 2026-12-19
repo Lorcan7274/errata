@@ -1,0 +1,44 @@
+{
+  "case_id": "gap-inc-2019-11-08",
+  "company": "GAP INC",
+  "tickers": [
+    "GAP"
+  ],
+  "cik": 39911,
+  "report_date": "2019-11-04",
+  "original": {
+    "adsh": "0000039911-19-000129",
+    "filed": "2019-11-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/39911/000003991119000129/0000039911-19-000129.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991pressrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/39911/000003991119000129/ex991pressrelease.htm",
+    "sha256": "bdad024490d0f4b2d5e36a6fda2b8dbfb3e190ec33863f1f3d9ccae7d655ef42"
+  },
+  "amendment": {
+    "adsh": "0000039911-19-000131",
+    "filed": "2019-11-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/39911/000003991119000131/0000039911-19-000131.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991pressrelease1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/39911/000003991119000131/ex991pressrelease1.htm",
+    "sha256": "4b9072dd27ea651b40534c3f6b1129e7edf99a06bac847da5c67361ecb2af51e",
+    "main_filename": "a8ka-11x7x19.htm"
+  },
+  "evidence": {
+    "adsh": "0000039911-19-000142",
+    "form": "10-Q",
+    "period": "2019-11-02",
+    "filed": "2019-11-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/39911/000003991119000142/0000039911-19-000142.txt",
+    "filename": "q3201910-qdocument.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/39911/000003991119000142/q3201910-qdocument.htm",
+    "sha256": "ce8e3081274cdc099b0fa7684bf389c40af9dcc9bbce5d9c9d277e56665cfc1f",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

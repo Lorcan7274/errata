@@ -1,0 +1,45 @@
+{
+  "case_id": "kopin-corp-2021-05-05",
+  "company": "KOPIN CORP",
+  "tickers": [
+    "KOPN"
+  ],
+  "cik": 771266,
+  "report_date": "2021-05-04",
+  "original": {
+    "adsh": "0001157523-21-000574",
+    "filed": "2021-05-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/771266/000115752321000574/0001157523-21-000574.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a52422726ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/771266/000115752321000574/a52422726ex99_1.htm",
+    "sha256": "2145c0a8601be79650b1a18e844a5552b15af128aabd647af9d3c87cba8dcbae"
+  },
+  "amendment": {
+    "adsh": "0001157523-21-000600",
+    "filed": "2021-05-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/771266/000115752321000600/0001157523-21-000600.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a52424051ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/771266/000115752321000600/a52424051ex991.htm",
+    "sha256": "ac5edecf49a835ce5c8ec04da33e5b3a4a7151b36a554697faae838b1a8e4446",
+    "main_filename": "a52424051.htm"
+  },
+  "evidence": {
+    "adsh": "0001493152-21-010615",
+    "form": "10-Q",
+    "period": "2021-03-27",
+    "filed": "2021-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/771266/000149315221010615/0001493152-21-010615.txt",
+    "filename": "form10-q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/771266/000149315221010615/form10-q.htm",
+    "sha256": "39b4acc2a0e8678e1d8e0fcd544adce360a16ced2ecb32f2e743f8afbea8e8f0",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "18% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

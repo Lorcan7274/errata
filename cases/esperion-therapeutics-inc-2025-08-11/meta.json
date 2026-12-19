@@ -1,0 +1,40 @@
+{
+  "case_id": "esperion-therapeutics-inc-2025-08-11",
+  "company": "Esperion Therapeutics, Inc.",
+  "tickers": [],
+  "cik": 1434868,
+  "report_date": "2025-08-05",
+  "original": {
+    "adsh": "0001628280-25-037601",
+    "filed": "2025-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1434868/000162828025037601/0001628280-25-037601.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a991q22025earningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1434868/000162828025037601/a991q22025earningsrelease.htm",
+    "sha256": "e0ed6d3b197f49d3217d2bf06123ed56175c091ca7b8b84b01f6b08e90bb5733"
+  },
+  "amendment": {
+    "adsh": "0001628280-25-039392",
+    "filed": "2025-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1434868/000162828025039392/0001628280-25-039392.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a991q22025earningsreleasea.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1434868/000162828025039392/a991q22025earningsreleasea.htm",
+    "sha256": "e84552aa0ae17ea0d23321f0f8c30e30911c94693ce4851a1b7975007ae70655",
+    "main_filename": "espr-20250805.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-25-040139",
+    "form": "10-Q",
+    "period": "2025-06-30",
+    "filed": "2025-08-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1434868/000162828025040139/0001628280-25-040139.txt",
+    "filename": "espr-20250630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1434868/000162828025040139/espr-20250630.htm",
+    "sha256": "04ca1210a255cce07151491b7a4c9bfabf11478e69a944f0ae58156fa070fdce",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

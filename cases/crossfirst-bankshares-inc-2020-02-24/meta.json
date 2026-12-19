@@ -1,0 +1,42 @@
+{
+  "case_id": "crossfirst-bankshares-inc-2020-02-24",
+  "company": "CROSSFIRST BANKSHARES, INC.",
+  "tickers": [],
+  "cik": 1458412,
+  "report_date": "2020-01-23",
+  "original": {
+    "adsh": "0001458412-20-000005",
+    "filed": "2020-01-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1458412/000145841220000005/0001458412-20-000005.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q42019earningsrelease-.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1458412/000145841220000005/q42019earningsrelease-.htm",
+    "sha256": "8b4576bd5da85ae466ffb08c358a156b316b7ceacab3337757d89871fd4484f6"
+  },
+  "amendment": {
+    "adsh": "0001458412-20-000008",
+    "filed": "2020-02-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1458412/000145841220000008/0001458412-20-000008.txt",
+    "exhibit": "EX-99.1",
+    "filename": "amendedq42019earningsrelea.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1458412/000145841220000008/amendedq42019earningsrelea.htm",
+    "sha256": "8882274398993296b5407e65e4972ba8ae85b5d5d270a827595a0fa20f95c676",
+    "main_filename": "q42019crossfirst8kaform.htm"
+  },
+  "evidence": {
+    "adsh": "0001458412-20-000016",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-03-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1458412/000145841220000016/0001458412-20-000016.txt",
+    "filename": "a201910-kcrossfirstban.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1458412/000145841220000016/a201910-kcrossfirstban.htm",
+    "sha256": "29ae98c98cde6da927bad8d470f4fedcaaabeb80553281671d176c5aec547523",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

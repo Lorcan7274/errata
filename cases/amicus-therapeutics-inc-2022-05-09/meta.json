@@ -1,0 +1,40 @@
+{
+  "case_id": "amicus-therapeutics-inc-2022-05-09",
+  "company": "AMICUS THERAPEUTICS, INC.",
+  "tickers": [],
+  "cik": 1178879,
+  "report_date": "2022-05-09",
+  "original": {
+    "adsh": "0001104659-22-057212",
+    "filed": "2022-05-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1178879/000110465922057212/0001104659-22-057212.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2214785d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1178879/000110465922057212/tm2214785d1_ex99-1.htm",
+    "sha256": "30327fa8c0b6fa06158899dc75040630c605c8d3ed37e0032eb9770ec3a56f89"
+  },
+  "amendment": {
+    "adsh": "0001104659-22-057365",
+    "filed": "2022-05-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1178879/000110465922057365/0001104659-22-057365.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2214785d2_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1178879/000110465922057365/tm2214785d2_ex99-1.htm",
+    "sha256": "bcf4a66a19597e02e5b482e105fd3176a5398f6f0704407118ec4c15c9ebcdec",
+    "main_filename": "tm2214785d2_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001178879-22-000011",
+    "form": "10-Q",
+    "period": "2022-03-31",
+    "filed": "2022-05-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1178879/000117887922000011/0001178879-22-000011.txt",
+    "filename": "fold-20220331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1178879/000117887922000011/fold-20220331.htm",
+    "sha256": "0e974d132af1888c4c52d7d074733caf1c77c45962880ecf22988d9902236a45",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

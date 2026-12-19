@@ -1,6 +1,7 @@
 """Answer key: numeric tokens of the original release that the revised release changed."""
 
 import re
+from decimal import Decimal
 from difflib import SequenceMatcher
 
 from errata.numbers import Token, magnitude, numbers, tokens
@@ -10,7 +11,12 @@ DATE = re.compile(
     r"(January|February|March|April|May|June|July|August|September|October|November|December)"
     r"\s+\d{1,2},?\s+\d{4}"
 )
-FORM_REF = re.compile(r"(Item|Exhibit|Rule|Section|No\.)\s+[\d.]+|\b(19|20)\d\d\b", re.I)
+FORM_REF = re.compile(
+    r"\b(Items?|Exhibits?|Rules?|Sections?|No\.|Pages?|Slides?|Footnotes?|Notes?)"
+    r"\s+[\d.]+(\s*(,|and|or|through|-)\s*[\d.]+)*|\b(19|20)\d\d\b",
+    re.I,
+)
+SCALES = (1, 10**3, 10**6, 10**9)
 
 
 def context(text: str, start: int) -> str:
@@ -54,6 +60,14 @@ def note_numbers(note: str) -> set[str]:
     return {magnitude(t.key) for t in numbers(note)}
 
 
+def scaled_in(value: str, values: set[str]) -> bool:
+    """True if value, or value in thousands, millions or billions, is among values."""
+    d = Decimal(value)
+    return any(format((d * k).normalize(), "f") in values for k in SCALES) or any(
+        format((d / k).normalize(), "f") in values for k in SCALES
+    )
+
+
 def label(orig: str, rev: str, evidence: str, note: str) -> dict:
     evidence_values = {magnitude(t.key) for t in numbers(evidence)}
     entries = []
@@ -71,14 +85,17 @@ def label(orig: str, rev: str, evidence: str, note: str) -> dict:
     n_numeric = len(numbers(orig))
     share = len(entries) / n_numeric if n_numeric else 0.0
     seen = {magnitude(t.key) for e in entries for t in numbers(e["old"] + " " + (e["new"] or ""))}
-    unexplained = sorted(note_numbers(note) - seen)
+    seen |= {magnitude(t.key) for t in numbers(rev)}
+    unexplained = sorted(n for n in note_numbers(note) if not scaled_in(n, seen))
     reasons = []
     if share > REVIEW_SHARE:
         reasons.append(f"{share:.0%} of numeric tokens changed")
     if not note.strip():
         reasons.append("no explanatory note found")
     if unexplained:
-        reasons.append("note mentions numbers absent from the diff: " + ", ".join(unexplained))
+        reasons.append(
+            "note mentions numbers in neither the diff nor the revision: " + ", ".join(unexplained)
+        )
     if any(e["new"] is None for e in entries):
         reasons.append("some changed numbers have no single counterpart in the revision")
     return {
@@ -90,10 +107,11 @@ def label(orig: str, rev: str, evidence: str, note: str) -> dict:
 
 
 def explanatory_note(main_md: str) -> str:
-    """Text after an "Explanatory Note" heading up to the next Item heading."""
+    """Text after an "Explanatory Note" heading, else the Item 2.02 body, up to the next Item."""
     m = re.search(r"explanatory\s+note", main_md, re.I)
+    m = m or re.search(r"^\W*Item\s+2\.02\b[^\n]*", main_md, re.I | re.M)
     if not m:
         return ""
     rest = main_md[m.end() :]
     stop = re.search(r"^\W*Item\s+\d", rest, re.I | re.M)
-    return rest[: stop.start() if stop else len(rest)].strip(" :*#\n")
+    return rest[: stop.start() if stop else len(rest)].strip(" :*#|-\n")

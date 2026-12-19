@@ -1,0 +1,42 @@
+{
+  "case_id": "harvard-bioscience-inc-2020-02-26",
+  "company": "HARVARD BIOSCIENCE INC",
+  "tickers": [
+    "HBIO"
+  ],
+  "cik": 1123494,
+  "report_date": "2020-02-26",
+  "original": {
+    "adsh": "0001171843-20-001256",
+    "filed": "2020-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1123494/000117184320001256/0001171843-20-001256.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1123494/000117184320001256/exh_991.htm",
+    "sha256": "842c44b661df3c78e9e69462514f48e47307768765cda69f2188e0f5cf58df23"
+  },
+  "amendment": {
+    "adsh": "0001171843-20-001295",
+    "filed": "2020-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1123494/000117184320001295/0001171843-20-001295.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1123494/000117184320001295/exh_991.htm",
+    "sha256": "4617042f003b7f192bbf5ac2ca2ca7ef3db023b75d6c962ab261d1e5eaf467ff",
+    "main_filename": "f8ka_022620.htm"
+  },
+  "evidence": {
+    "adsh": "0001171843-20-001755",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-03-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1123494/000117184320001755/0001171843-20-001755.txt",
+    "filename": "f10k_031320p.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1123494/000117184320001755/f10k_031320p.htm",
+    "sha256": "a8ebd93c8c1fd8d7f81fec65b8557001594af23c22451fbef29029c034a943a9",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

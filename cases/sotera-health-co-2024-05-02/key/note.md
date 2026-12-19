@@ -1,0 +1,3 @@
+.
+
+This Amendment to Current Report on Form 8-K (the “Amendment”) is being filed as an amendment to the Current Report on Form 8-K filed by Sotera Health Company (the “Company”) with the United States Securities and Exchange Commission on May 2, 2024 (the “Original Form 8-K”). The Company is filing this Amendment solely to correct a typographical error in the Exhibit 99.1, page 6, Consolidated Statements of Operations, which erroneously included the line "Impairment of long-lived assets." The error had no impact on "Total operating expenses," "Income before income taxes," or "Net income" for the three months ended March 31, 2024.

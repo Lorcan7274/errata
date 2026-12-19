@@ -1,0 +1,42 @@
+{
+  "case_id": "ehealth-inc-2022-03-02",
+  "company": "eHealth, Inc.",
+  "tickers": [
+    "EHTH"
+  ],
+  "cik": 1333493,
+  "report_date": "2022-03-01",
+  "original": {
+    "adsh": "0001333493-22-000021",
+    "filed": "2022-03-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349322000021/0001333493-22-000021.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit9912021q4earningsre.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349322000021/exhibit9912021q4earningsre.htm",
+    "sha256": "f956341b0348b169dd51e85f653fcdc1f3fd08b47efe44eb08a329e86c997fd9"
+  },
+  "amendment": {
+    "adsh": "0001333493-22-000028",
+    "filed": "2022-03-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349322000028/0001333493-22-000028.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit9912021q4earningsre.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349322000028/exhibit9912021q4earningsre.htm",
+    "sha256": "450288e49700d4bbeca8d462b3eeeb3dd56139c9e73c7d196b929cfe5e131e5f",
+    "main_filename": "ehth-20220301.htm"
+  },
+  "evidence": {
+    "adsh": "0001333493-22-000023",
+    "form": "10-K",
+    "period": "2021-12-31",
+    "filed": "2022-03-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349322000023/0001333493-22-000023.txt",
+    "filename": "ehth-20211231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1333493/000133349322000023/ehth-20211231.htm",
+    "sha256": "c34121dee64af4f4fe37b198cbb4b4f7b7e03096f4d29a7a44c762af4a7c70e1",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

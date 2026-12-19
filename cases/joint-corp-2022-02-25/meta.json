@@ -1,0 +1,45 @@
+{
+  "case_id": "joint-corp-2022-02-25",
+  "company": "JOINT Corp",
+  "tickers": [
+    "JYNT"
+  ],
+  "cik": 1612630,
+  "report_date": "2022-02-24",
+  "original": {
+    "adsh": "0001171843-22-001324",
+    "filed": "2022-02-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612630/000117184322001324/0001171843-22-001324.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1612630/000117184322001324/exh_991.htm",
+    "sha256": "ab04ad138afed1c7e35bba703039a82b4d1e8d87d225f3556dbf889f46a3a37e"
+  },
+  "amendment": {
+    "adsh": "0001171843-22-001345",
+    "filed": "2022-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612630/000117184322001345/0001171843-22-001345.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1612630/000117184322001345/exh_991.htm",
+    "sha256": "dc2f78d2e3daad6ace8b8b925a645a53f6bb8d050d7229ba7faae33fd6fb144d",
+    "main_filename": "f8ka_022522.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-22-005982",
+    "form": "10-K",
+    "period": "2021-12-31",
+    "filed": "2022-03-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1612630/000162828022005982/0001628280-22-005982.txt",
+    "filename": "jynt-20211231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1612630/000162828022005982/jynt-20211231.htm",
+    "sha256": "4e1338569916ece40fe0396bdf424e53e5b6bbcd77b120e7ca6d19fbbe0f7c4c",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 140",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entries": [
+    {
+      "start": 4459,
+      "end": 4462,
+      "old": "26%",
+      "new": "25%",
+      "context": "| Broadband Segment Gross Margin (1) | 26% | -29% | +55% |",
+      "checkable": true
+    },
+    {
+      "start": 4473,
+      "end": 4476,
+      "old": "55%",
+      "new": "54%",
+      "context": "| Broadband Segment Gross Margin (1) | 26% | -29% | +55% |",
+      "checkable": false
+    },
+    {
+      "start": 18129,
+      "end": 18135,
+      "old": "$7,493",
+      "new": "$7,474",
+      "context": "| Gross Profit | $7,493 | $(232) |",
+      "checkable": true
+    },
+    {
+      "start": 18464,
+      "end": 18470,
+      "old": "$7,646",
+      "new": "$7,627",
+      "context": "| Non-GAAP Gross Profit | $7,646 | $4,635 |",
+      "checkable": false
+    },
+    {
+      "start": 21616,
+      "end": 21622,
+      "old": "$3,005",
+      "new": "$2,987",
+      "context": "| Gross Profit | $4,488 | $2,788 | Gross Profit | $3,005 | $(3,020) |",
+      "checkable": false
+    },
+    {
+      "start": 22258,
+      "end": 22264,
+      "old": "$3,066",
+      "new": "$3,048",
+      "context": "| Non-GAAP Gross Profit | $4,580 | $2,880 | Non-GAAP Gross Profit | $3,066 | $1,754 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 345,
+  "share_changed": 0.0174,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 2.3, 2.4, 2.5"
+  ]
+}

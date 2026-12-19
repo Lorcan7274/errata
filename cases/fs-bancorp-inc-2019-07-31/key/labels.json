@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 43594,
+      "end": 43599,
+      "old": "$1.15",
+      "new": "$0.98",
+      "context": "| Diluted earnings per share (GAAP) | $1.15 | $2.35 |",
+      "checkable": true
+    },
+    {
+      "start": 43602,
+      "end": 43607,
+      "old": "$2.35",
+      "new": "$2.12",
+      "context": "| Diluted earnings per share (GAAP) | $1.15 | $2.35 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1162,
+  "share_changed": 0.0017,
+  "review_reasons": []
+}

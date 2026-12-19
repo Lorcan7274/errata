@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 8266,
+      "end": 8269,
+      "old": "5.9",
+      "new": "4.2",
+      "context": "Upon completion of certification, this RNG is anticipated to generate approximately 5.9 million RINs and 0.1 million LCFS credits.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 239,
+  "share_changed": 0.0042,
+  "review_reasons": []
+}

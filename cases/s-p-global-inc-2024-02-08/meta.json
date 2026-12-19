@@ -1,0 +1,42 @@
+{
+  "case_id": "s-p-global-inc-2024-02-08",
+  "company": "S&P Global Inc.",
+  "tickers": [
+    "SPGI"
+  ],
+  "cik": 64040,
+  "report_date": "2024-02-08",
+  "original": {
+    "adsh": "0000064040-24-000061",
+    "filed": "2024-02-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000061/0000064040-24-000061.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a4q2023earningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000061/a4q2023earningsrelease.htm",
+    "sha256": "4b70f61eb65ebb8c4170d305c218c95c2b85a8b9e046d09dc674ce284c885c13"
+  },
+  "amendment": {
+    "adsh": "0000064040-24-000067",
+    "filed": "2024-02-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000067/0000064040-24-000067.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a4q2023earningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000067/a4q2023earningsrelease.htm",
+    "sha256": "f4c4722d661fd65a85b89eb0875c83ef24fee11e918bac12091fd2abd6288a35",
+    "main_filename": "spgi-20240208.htm"
+  },
+  "evidence": {
+    "adsh": "0000064040-24-000071",
+    "form": "10-K",
+    "period": "2023-12-31",
+    "filed": "2024-02-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000071/0000064040-24-000071.txt",
+    "filename": "spgi-20231231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/64040/000006404024000071/spgi-20231231.htm",
+    "sha256": "6786318eb5ab0a1ce3e7a4d7112c2f3d973b76f56bc0b9afe74862b1a3a7cd41",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

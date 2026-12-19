@@ -1,0 +1,40 @@
+{
+  "case_id": "treehouse-foods-inc-2019-05-02",
+  "company": "TreeHouse Foods, Inc.",
+  "tickers": [],
+  "cik": 1320695,
+  "report_date": "2019-05-02",
+  "original": {
+    "adsh": "0001320695-19-000082",
+    "filed": "2019-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1320695/000132069519000082/0001320695-19-000082.txt",
+    "exhibit": "EX-99.1",
+    "filename": "thsq12019ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1320695/000132069519000082/thsq12019ex991.htm",
+    "sha256": "5712a99b3f43a3f6d02f2f1a004fb1967c911b91d0369c08c96de3d47eaf2601"
+  },
+  "amendment": {
+    "adsh": "0001320695-19-000085",
+    "filed": "2019-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1320695/000132069519000085/0001320695-19-000085.txt",
+    "exhibit": "EX-99.1",
+    "filename": "thsq12019ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1320695/000132069519000085/thsq12019ex991.htm",
+    "sha256": "624fa56189b8edf1bc53bbce4520a7824a9dd8ff7646faa19a6b68493ffdafac",
+    "main_filename": "q120198ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001320695-19-000088",
+    "form": "10-Q",
+    "period": "2019-03-31",
+    "filed": "2019-05-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1320695/000132069519000088/0001320695-19-000088.txt",
+    "filename": "thsq1201910q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1320695/000132069519000088/thsq1201910q.htm",
+    "sha256": "15325cdea9dcbc894bc13cc194494841c97d371bba714a40087c176e00153cfd",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

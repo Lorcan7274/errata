@@ -1,0 +1,44 @@
+{
+  "case_id": "verano-holdings-corp-2022-11-14",
+  "company": "Verano Holdings Corp.",
+  "tickers": [
+    "VRNO"
+  ],
+  "cik": 1848416,
+  "report_date": "2022-11-14",
+  "original": {
+    "adsh": "0001628280-22-029590",
+    "filed": "2022-11-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1848416/000162828022029590/0001628280-22-029590.txt",
+    "exhibit": "EX-99.1",
+    "filename": "vrnof-20220930xexx991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1848416/000162828022029590/vrnof-20220930xexx991.htm",
+    "sha256": "671d90b6cdc213b6c3041b86b633ab837aa3bb4addb2fb7f2f2a5c8b97f67a6a"
+  },
+  "amendment": {
+    "adsh": "0001628280-22-029721",
+    "filed": "2022-11-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1848416/000162828022029721/0001628280-22-029721.txt",
+    "exhibit": "EX-99.1",
+    "filename": "vrnof-20220930xexx991new.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1848416/000162828022029721/vrnof-20220930xexx991new.htm",
+    "sha256": "6abecda7bf43fe1cd3d2e285ed1b910083923503dd0b4b12b419a1aad77d02b5",
+    "main_filename": "vrnof-20221114.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-22-029620",
+    "form": "10-Q",
+    "period": "2022-09-30",
+    "filed": "2022-11-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1848416/000162828022029620/0001628280-22-029620.txt",
+    "filename": "vrnof-20220930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1848416/000162828022029620/vrnof-20220930.htm",
+    "sha256": "1e48786b1d78134906bd7b78e735f4be5e5578445923c248a1cdea9029cde6de",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 8"
+  ]
+}

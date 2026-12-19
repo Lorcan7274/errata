@@ -1,0 +1,45 @@
+{
+  "case_id": "first-keystone-corp-2026-03-31",
+  "company": "FIRST KEYSTONE CORP",
+  "tickers": [
+    "FKYS"
+  ],
+  "cik": 737875,
+  "report_date": "2026-01-30",
+  "original": {
+    "adsh": "0000737875-26-000003",
+    "filed": "2026-01-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/737875/000073787526000003/0000737875-26-000003.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fkys-20260130xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/737875/000073787526000003/fkys-20260130xex99d1.htm",
+    "sha256": "6b1baf5a57ea21074b48f3d5111786567b669766feb8de715a8a37bbb7530907"
+  },
+  "amendment": {
+    "adsh": "0000737875-26-000013",
+    "filed": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/737875/000073787526000013/0000737875-26-000013.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fkys-20260130xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/737875/000073787526000013/fkys-20260130xex99d1.htm",
+    "sha256": "06bce0ef95f6a13d0e0caa27113d3d753ae60f25ace62236f9c25fc39949025e",
+    "main_filename": "fkys-20260130x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000737875-26-000009",
+    "form": "10-K",
+    "period": "2025-12-31",
+    "filed": "2026-03-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/737875/000073787526000009/0000737875-26-000009.txt",
+    "filename": "fkys-20251231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/737875/000073787526000009/fkys-20251231x10k.htm",
+    "sha256": "c1e9e85836ac6dde7882d5a6d86e044663457055a06e37595434d51aa3816c6c",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "31% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

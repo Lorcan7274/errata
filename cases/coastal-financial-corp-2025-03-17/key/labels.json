@@ -1,0 +1,4322 @@
+{
+  "entries": [
+    {
+      "start": 1168,
+      "end": 1173,
+      "old": "$67.7",
+      "new": "$72.7",
+      "context": "\u201c2024 was highlighted by the completion of our $98.0 million capital raise during the fourth quarter, which we will utilize to support growth of the Bank including in our CCBX segment,\u201d said CEO Eric Sprink. \u201cWe saw high quality net loan growth of $67.7 million despite selling $845.5 million in loans during the fourth quarter, and our CCBX program fee income continued to increase which was up 56.9% for full-year 2024 relative to the prior year.",
+      "checkable": false
+    },
+    {
+      "start": 1316,
+      "end": 1321,
+      "old": "56.9%",
+      "new": "51.6%",
+      "context": "\u201c2024 was highlighted by the completion of our $98.0 million capital raise during the fourth quarter, which we will utilize to support growth of the Bank including in our CCBX segment,\u201d said CEO Eric Sprink. \u201cWe saw high quality net loan growth of $67.7 million despite selling $845.5 million in loans during the fourth quarter, and our CCBX program fee income continued to increase which was up 56.9% for full-year 2024 relative to the prior year.",
+      "checkable": true
+    },
+    {
+      "start": 2217,
+      "end": 2222,
+      "old": "$25.6",
+      "new": "$20.1",
+      "context": "Total BaaS program fee income was $25.6 million for the year ended December 31, 2024, an increase of $9.3 million, or 56.9%, from the year ended December 31, 2023, and is representative of growth in partner transaction activity and expanded product offerings within our CCBX operating segment.",
+      "checkable": true
+    },
+    {
+      "start": 2284,
+      "end": 2288,
+      "old": "$9.3",
+      "new": "$6.8",
+      "context": "Total BaaS program fee income was $25.6 million for the year ended December 31, 2024, an increase of $9.3 million, or 56.9%, from the year ended December 31, 2023, and is representative of growth in partner transaction activity and expanded product offerings within our CCBX operating segment.",
+      "checkable": true
+    },
+    {
+      "start": 2301,
+      "end": 2306,
+      "old": "56.9%",
+      "new": "51.6%",
+      "context": "Total BaaS program fee income was $25.6 million for the year ended December 31, 2024, an increase of $9.3 million, or 56.9%, from the year ended December 31, 2023, and is representative of growth in partner transaction activity and expanded product offerings within our CCBX operating segment.",
+      "checkable": true
+    },
+    {
+      "start": 2577,
+      "end": 2581,
+      "old": "$8.2",
+      "new": "$5.6",
+      "context": "Trends in CCBX noninterest income were also positive during the quarter, with total program fees of $8.2 million for the three months ended December 31, 2024, an increase of $1.8 million, or 27.6%, from the three months ended September 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 2651,
+      "end": 2655,
+      "old": "$1.8",
+      "new": "$396,000",
+      "context": "Trends in CCBX noninterest income were also positive during the quarter, with total program fees of $8.2 million for the three months ended December 31, 2024, an increase of $1.8 million, or 27.6%, from the three months ended September 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 2668,
+      "end": 2673,
+      "old": "27.6%",
+      "new": "7.7%",
+      "context": "Trends in CCBX noninterest income were also positive during the quarter, with total program fees of $8.2 million for the three months ended December 31, 2024, an increase of $1.8 million, or 27.6%, from the three months ended September 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 2789,
+      "end": 2794,
+      "old": "$64.2",
+      "new": "$67.4",
+      "context": "Total non-interest expense of $64.2 million was down $1.4 million, or 2.1%, as compared to $65.6 million in the third quarter of 2024, mainly driven by lower BaaS loan expense, partially offset by higher salaries and employee benefits, point of sale expense, and legal and professional expenses.",
+      "checkable": false
+    },
+    {
+      "start": 2812,
+      "end": 2816,
+      "old": "$1.4",
+      "new": "$3.0",
+      "context": "Total non-interest expense of $64.2 million was down $1.4 million, or 2.1%, as compared to $65.6 million in the third quarter of 2024, mainly driven by lower BaaS loan expense, partially offset by higher salaries and employee benefits, point of sale expense, and legal and professional expenses.",
+      "checkable": true
+    },
+    {
+      "start": 2829,
+      "end": 2833,
+      "old": "2.1%",
+      "new": "4.6%",
+      "context": "Total non-interest expense of $64.2 million was down $1.4 million, or 2.1%, as compared to $65.6 million in the third quarter of 2024, mainly driven by lower BaaS loan expense, partially offset by higher salaries and employee benefits, point of sale expense, and legal and professional expenses.",
+      "checkable": true
+    },
+    {
+      "start": 2850,
+      "end": 2855,
+      "old": "$65.6",
+      "new": "$64.4",
+      "context": "Total non-interest expense of $64.2 million was down $1.4 million, or 2.1%, as compared to $65.6 million in the third quarter of 2024, mainly driven by lower BaaS loan expense, partially offset by higher salaries and employee benefits, point of sale expense, and legal and professional expenses.",
+      "checkable": false
+    },
+    {
+      "start": 4387,
+      "end": 4394,
+      "old": "$96,587",
+      "new": "$102,448",
+      "context": "| Interest and dividend income | $96,587 | $105,079 | $97,487 | $90,472 | $88,243 |",
+      "checkable": false
+    },
+    {
+      "start": 4397,
+      "end": 4405,
+      "old": "$105,079",
+      "new": "$105,165",
+      "context": "| Interest and dividend income | $96,587 | $105,079 | $97,487 | $90,472 | $88,243 |",
+      "checkable": true
+    },
+    {
+      "start": 4408,
+      "end": 4415,
+      "old": "$97,487",
+      "new": "$97,422",
+      "context": "| Interest and dividend income | $96,587 | $105,079 | $97,487 | $90,472 | $88,243 |",
+      "checkable": true
+    },
+    {
+      "start": 4418,
+      "end": 4425,
+      "old": "$90,472",
+      "new": "$91,742",
+      "context": "| Interest and dividend income | $96,587 | $105,079 | $97,487 | $90,472 | $88,243 |",
+      "checkable": true
+    },
+    {
+      "start": 4428,
+      "end": 4435,
+      "old": "$88,243",
+      "new": "$85,059",
+      "context": "| Interest and dividend income | $96,587 | $105,079 | $97,487 | $90,472 | $88,243 |",
+      "checkable": false
+    },
+    {
+      "start": 4528,
+      "end": 4534,
+      "old": "66,516",
+      "new": "72,377",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": false
+    },
+    {
+      "start": 4537,
+      "end": 4543,
+      "old": "72,187",
+      "new": "72,273",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": true
+    },
+    {
+      "start": 4546,
+      "end": 4552,
+      "old": "66,237",
+      "new": "66,172",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": true
+    },
+    {
+      "start": 4555,
+      "end": 4561,
+      "old": "60,936",
+      "new": "62,206",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": true
+    },
+    {
+      "start": 4564,
+      "end": 4570,
+      "old": "59,657",
+      "new": "56,473",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": false
+    },
+    {
+      "start": 4719,
+      "end": 4724,
+      "old": "4,649",
+      "new": "10,510",
+      "context": "| Net interest (expense)/ income after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": false
+    },
+    {
+      "start": 4727,
+      "end": 4732,
+      "old": "1,930",
+      "new": "2,016",
+      "context": "| Net interest (expense)/ income after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": true
+    },
+    {
+      "start": 4735,
+      "end": 4740,
+      "old": "3,912",
+      "new": "3,847",
+      "context": "| Net interest (expense)/ income after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": true
+    },
+    {
+      "start": 4743,
+      "end": 4751,
+      "old": "(22,222)",
+      "new": "(20,952)",
+      "context": "| Net interest (expense)/ income after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": true
+    },
+    {
+      "start": 4754,
+      "end": 4761,
+      "old": "(1,132)",
+      "new": "(4,316)",
+      "context": "| Net interest (expense)/ income after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": false
+    },
+    {
+      "start": 4787,
+      "end": 4793,
+      "old": "76,756",
+      "new": "74,100",
+      "context": "| Noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": false
+    },
+    {
+      "start": 4796,
+      "end": 4802,
+      "old": "80,068",
+      "new": "78,790",
+      "context": "| Noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": true
+    },
+    {
+      "start": 4805,
+      "end": 4811,
+      "old": "69,918",
+      "new": "69,138",
+      "context": "| Noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": true
+    },
+    {
+      "start": 4814,
+      "end": 4820,
+      "old": "86,955",
+      "new": "86,176",
+      "context": "| Noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": true
+    },
+    {
+      "start": 4823,
+      "end": 4829,
+      "old": "64,694",
+      "new": "63,884",
+      "context": "| Noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": false
+    },
+    {
+      "start": 4856,
+      "end": 4862,
+      "old": "64,206",
+      "new": "67,411",
+      "context": "| Noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": false
+    },
+    {
+      "start": 4865,
+      "end": 4871,
+      "old": "65,616",
+      "new": "64,424",
+      "context": "| Noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": true
+    },
+    {
+      "start": 4874,
+      "end": 4880,
+      "old": "58,809",
+      "new": "57,964",
+      "context": "| Noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": true
+    },
+    {
+      "start": 4883,
+      "end": 4889,
+      "old": "56,018",
+      "new": "56,509",
+      "context": "| Noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": true
+    },
+    {
+      "start": 4892,
+      "end": 4898,
+      "old": "51,703",
+      "new": "47,709",
+      "context": "| Noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": false
+    },
+    {
+      "start": 5467,
+      "end": 5476,
+      "old": "3,418,832",
+      "new": "3,413,894",
+      "context": "| Loans receivable | 3,486,565 | 3,418,832 | 3,326,460 | 3,199,554 | 3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 5479,
+      "end": 5488,
+      "old": "3,326,460",
+      "new": "3,321,813",
+      "context": "| Loans receivable | 3,486,565 | 3,418,832 | 3,326,460 | 3,199,554 | 3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 5491,
+      "end": 5500,
+      "old": "3,199,554",
+      "new": "3,195,101",
+      "context": "| Loans receivable | 3,486,565 | 3,418,832 | 3,326,460 | 3,199,554 | 3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 5503,
+      "end": 5512,
+      "old": "3,026,092",
+      "new": "3,021,542",
+      "context": "| Loans receivable | 3,486,565 | 3,418,832 | 3,326,460 | 3,199,554 | 3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 5559,
+      "end": 5568,
+      "old": "(170,263)",
+      "new": "(171,674)",
+      "context": "| Allowance for credit losses | (176,994) | (170,263) | (147,914) | (139,258) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 5571,
+      "end": 5580,
+      "old": "(147,914)",
+      "new": "(148,878)",
+      "context": "| Allowance for credit losses | (176,994) | (170,263) | (147,914) | (139,258) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 5583,
+      "end": 5592,
+      "old": "(139,258)",
+      "new": "(139,941)",
+      "context": "| Allowance for credit losses | (176,994) | (170,263) | (147,914) | (139,258) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 5595,
+      "end": 5604,
+      "old": "(116,958)",
+      "new": "(117,381)",
+      "context": "| Allowance for credit losses | (176,994) | (170,263) | (147,914) | (139,258) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 5636,
+      "end": 5645,
+      "old": "4,065,821",
+      "new": "4,064,472",
+      "context": "| Total assets | 4,121,208 | 4,065,821 | 3,961,546 | 3,865,258 | 3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 5648,
+      "end": 5657,
+      "old": "3,961,546",
+      "new": "3,959,549",
+      "context": "| Total assets | 4,121,208 | 4,065,821 | 3,961,546 | 3,865,258 | 3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 5660,
+      "end": 5669,
+      "old": "3,865,258",
+      "new": "3,863,062",
+      "context": "| Total assets | 4,121,208 | 4,065,821 | 3,961,546 | 3,865,258 | 3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 5672,
+      "end": 5681,
+      "old": "3,753,366",
+      "new": "3,750,005",
+      "context": "| Total assets | 4,121,208 | 4,065,821 | 3,961,546 | 3,865,258 | 3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 7345,
+      "end": 7350,
+      "old": "1.43%",
+      "new": "1.44%",
+      "context": "| Nonperforming assets (5) to total assets | 1.52% | 1.63% | 1.34% | 1.42% | 1.43% |",
+      "checkable": true
+    },
+    {
+      "start": 7435,
+      "end": 7440,
+      "old": "1.71%",
+      "new": "1.72%",
+      "context": "| Nonperforming assets (5) to loans receivable and OREO | 1.80% | 1.94% | 1.60% | 1.71% | 1.78% |",
+      "checkable": false
+    },
+    {
+      "start": 7529,
+      "end": 7534,
+      "old": "1.71%",
+      "new": "1.72%",
+      "context": "| Nonperforming loans (5) to total loans receivable | 1.80% | 1.94% | 1.60% | 1.71% | 1.78% |",
+      "checkable": false
+    },
+    {
+      "start": 7609,
+      "end": 7615,
+      "old": "256.5%",
+      "new": "257.2%",
+      "context": "| Allowance for credit losses to nonperforming loans | 282.5% | 256.5% | 278.1% | 253.8% | 217.2% |",
+      "checkable": false
+    },
+    {
+      "start": 7618,
+      "end": 7624,
+      "old": "278.1%",
+      "new": "278.6%",
+      "context": "| Allowance for credit losses to nonperforming loans | 282.5% | 256.5% | 278.1% | 253.8% | 217.2% |",
+      "checkable": false
+    },
+    {
+      "start": 7627,
+      "end": 7633,
+      "old": "253.8%",
+      "new": "254.3%",
+      "context": "| Allowance for credit losses to nonperforming loans | 282.5% | 256.5% | 278.1% | 253.8% | 217.2% |",
+      "checkable": false
+    },
+    {
+      "start": 7636,
+      "end": 7642,
+      "old": "217.2%",
+      "new": "217.8%",
+      "context": "| Allowance for credit losses to nonperforming loans | 282.5% | 256.5% | 278.1% | 253.8% | 217.2% |",
+      "checkable": false
+    },
+    {
+      "start": 7711,
+      "end": 7716,
+      "old": "4.98%",
+      "new": "5.03%",
+      "context": "| Allowance for credit losses to total loans receivable | 5.08% | 4.98% | 4.45% | 4.35% | 3.86% |",
+      "checkable": false
+    },
+    {
+      "start": 7735,
+      "end": 7740,
+      "old": "3.86%",
+      "new": "3.88%",
+      "context": "| Allowance for credit losses to total loans receivable | 5.08% | 4.98% | 4.45% | 4.35% | 3.86% |",
+      "checkable": true
+    },
+    {
+      "start": 7836,
+      "end": 7842,
+      "old": "$5,646",
+      "new": "$5,223",
+      "context": "| Gross recoveries | $5,646 | $4,069 | $1,973 | $1,776 | $2,781 |",
+      "checkable": false
+    },
+    {
+      "start": 7845,
+      "end": 7851,
+      "old": "$4,069",
+      "new": "$4,516",
+      "context": "| Gross recoveries | $5,646 | $4,069 | $1,973 | $1,776 | $2,781 |",
+      "checkable": false
+    },
+    {
+      "start": 7854,
+      "end": 7860,
+      "old": "$1,973",
+      "new": "$2,254",
+      "context": "| Gross recoveries | $5,646 | $4,069 | $1,973 | $1,776 | $2,781 |",
+      "checkable": false
+    },
+    {
+      "start": 7863,
+      "end": 7869,
+      "old": "$1,776",
+      "new": "$2,036",
+      "context": "| Gross recoveries | $5,646 | $4,069 | $1,973 | $1,776 | $2,781 |",
+      "checkable": false
+    },
+    {
+      "start": 7872,
+      "end": 7878,
+      "old": "$2,781",
+      "new": "$3,094",
+      "context": "| Gross recoveries | $5,646 | $4,069 | $1,973 | $1,776 | $2,781 |",
+      "checkable": false
+    },
+    {
+      "start": 7922,
+      "end": 7927,
+      "old": "6.51%",
+      "new": "6.56%",
+      "context": "| Net charge-offs to average loans (6) | 6.51% | 5.65% | 6.57% | 7.34% | 5.92% |",
+      "checkable": false
+    },
+    {
+      "start": 7930,
+      "end": 7935,
+      "old": "5.65%",
+      "new": "5.60%",
+      "context": "| Net charge-offs to average loans (6) | 6.51% | 5.65% | 6.57% | 7.34% | 5.92% |",
+      "checkable": true
+    },
+    {
+      "start": 7938,
+      "end": 7943,
+      "old": "6.57%",
+      "new": "6.54%",
+      "context": "| Net charge-offs to average loans (6) | 6.51% | 5.65% | 6.57% | 7.34% | 5.92% |",
+      "checkable": true
+    },
+    {
+      "start": 7946,
+      "end": 7951,
+      "old": "7.34%",
+      "new": "7.30%",
+      "context": "| Net charge-offs to average loans (6) | 6.51% | 5.65% | 6.57% | 7.34% | 5.92% |",
+      "checkable": true
+    },
+    {
+      "start": 7954,
+      "end": 7959,
+      "old": "5.92%",
+      "new": "5.88%",
+      "context": "| Net charge-offs to average loans (6) | 6.51% | 5.65% | 6.57% | 7.34% | 5.92% |",
+      "checkable": true
+    },
+    {
+      "start": 10724,
+      "end": 10729,
+      "old": "1.14%",
+      "new": "0.56%",
+      "context": "Yield on earning assets and yield on loans receivable decreased 1.14% and 0.99%, respectively, for the quarter ended December 31, 2024 compared to the quarter ended September 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 10734,
+      "end": 10739,
+      "old": "0.99%",
+      "new": "0.32%",
+      "context": "Yield on earning assets and yield on loans receivable decreased 1.14% and 0.99%, respectively, for the quarter ended December 31, 2024 compared to the quarter ended September 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 12111,
+      "end": 12116,
+      "old": "9.65%",
+      "new": "10.24%",
+      "context": "| Yield on earnings assets (1) | 9.65% | 10.79% | 10.49% | 10.07% | 9.77% | 10.25% | 9.82% |",
+      "checkable": false
+    },
+    {
+      "start": 12137,
+      "end": 12143,
+      "old": "10.07%",
+      "new": "10.21%",
+      "context": "| Yield on earnings assets (1) | 9.65% | 10.79% | 10.49% | 10.07% | 9.77% | 10.25% | 9.82% |",
+      "checkable": false
+    },
+    {
+      "start": 12146,
+      "end": 12151,
+      "old": "9.77%",
+      "new": "9.42%",
+      "context": "| Yield on earnings assets (1) | 9.65% | 10.79% | 10.49% | 10.07% | 9.77% | 10.25% | 9.82% |",
+      "checkable": false
+    },
+    {
+      "start": 12154,
+      "end": 12160,
+      "old": "10.25%",
+      "new": "10.44%",
+      "context": "| Yield on earnings assets (1) | 9.65% | 10.79% | 10.49% | 10.07% | 9.77% | 10.25% | 9.82% |",
+      "checkable": true
+    },
+    {
+      "start": 12163,
+      "end": 12168,
+      "old": "9.82%",
+      "new": "9.61%",
+      "context": "| Yield on earnings assets (1) | 9.65% | 10.79% | 10.49% | 10.07% | 9.77% | 10.25% | 9.82% |",
+      "checkable": true
+    },
+    {
+      "start": 12205,
+      "end": 12211,
+      "old": "10.44%",
+      "new": "11.12%",
+      "context": "| Yield on loans receivable (1) | 10.44% | 11.43% | 11.23% | 10.85% | 10.71% | 10.99% | 10.60% |",
+      "checkable": false
+    },
+    {
+      "start": 12214,
+      "end": 12220,
+      "old": "11.43%",
+      "new": "11.44%",
+      "context": "| Yield on loans receivable (1) | 10.44% | 11.43% | 11.23% | 10.85% | 10.71% | 10.99% | 10.60% |",
+      "checkable": true
+    },
+    {
+      "start": 12223,
+      "end": 12229,
+      "old": "11.23%",
+      "new": "11.22%",
+      "context": "| Yield on loans receivable (1) | 10.44% | 11.43% | 11.23% | 10.85% | 10.71% | 10.99% | 10.60% |",
+      "checkable": false
+    },
+    {
+      "start": 12232,
+      "end": 12238,
+      "old": "10.85%",
+      "new": "11.01%",
+      "context": "| Yield on loans receivable (1) | 10.44% | 11.43% | 11.23% | 10.85% | 10.71% | 10.99% | 10.60% |",
+      "checkable": false
+    },
+    {
+      "start": 12241,
+      "end": 12247,
+      "old": "10.71%",
+      "new": "10.29%",
+      "context": "| Yield on loans receivable (1) | 10.44% | 11.43% | 11.23% | 10.85% | 10.71% | 10.99% | 10.60% |",
+      "checkable": false
+    },
+    {
+      "start": 12250,
+      "end": 12256,
+      "old": "10.99%",
+      "new": "11.20%",
+      "context": "| Yield on loans receivable (1) | 10.44% | 11.43% | 11.23% | 10.85% | 10.71% | 10.99% | 10.60% |",
+      "checkable": true
+    },
+    {
+      "start": 12259,
+      "end": 12265,
+      "old": "10.60%",
+      "new": "10.36%",
+      "context": "| Yield on loans receivable (1) | 10.44% | 11.43% | 11.23% | 10.85% | 10.71% | 10.99% | 10.60% |",
+      "checkable": true
+    },
+    {
+      "start": 12455,
+      "end": 12460,
+      "old": "6.65%",
+      "new": "7.23%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 7.13% | 6.78% | 6.61% | 6.99% | 7.10% |",
+      "checkable": false
+    },
+    {
+      "start": 12463,
+      "end": 12468,
+      "old": "7.41%",
+      "new": "7.42%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 7.13% | 6.78% | 6.61% | 6.99% | 7.10% |",
+      "checkable": false
+    },
+    {
+      "start": 12471,
+      "end": 12476,
+      "old": "7.13%",
+      "new": "7.12%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 7.13% | 6.78% | 6.61% | 6.99% | 7.10% |",
+      "checkable": false
+    },
+    {
+      "start": 12479,
+      "end": 12484,
+      "old": "6.78%",
+      "new": "6.92%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 7.13% | 6.78% | 6.61% | 6.99% | 7.10% |",
+      "checkable": false
+    },
+    {
+      "start": 12487,
+      "end": 12492,
+      "old": "6.61%",
+      "new": "6.26%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 7.13% | 6.78% | 6.61% | 6.99% | 7.10% |",
+      "checkable": false
+    },
+    {
+      "start": 12495,
+      "end": 12500,
+      "old": "6.99%",
+      "new": "7.18%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 7.13% | 6.78% | 6.61% | 6.99% | 7.10% |",
+      "checkable": true
+    },
+    {
+      "start": 12503,
+      "end": 12508,
+      "old": "7.10%",
+      "new": "6.88%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 7.13% | 6.78% | 6.61% | 6.99% | 7.10% |",
+      "checkable": true
+    },
+    {
+      "start": 12557,
+      "end": 12562,
+      "old": "6.23%",
+      "new": null,
+      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |",
+      "checkable": false
+    },
+    {
+      "start": 12573,
+      "end": 12578,
+      "old": "6.14%",
+      "new": "6.42%",
+      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |",
+      "checkable": false
+    },
+    {
+      "start": 12581,
+      "end": 12586,
+      "old": "6.04%",
+      "new": "6.05%",
+      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |",
+      "checkable": false
+    },
+    {
+      "start": 12589,
+      "end": 12594,
+      "old": "5.56%",
+      "new": "6.10%",
+      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |",
+      "checkable": true
+    },
+    {
+      "start": 12597,
+      "end": 12602,
+      "old": "6.24%",
+      "new": "5.13%",
+      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |",
+      "checkable": false
+    },
+    {
+      "start": 12605,
+      "end": 12610,
+      "old": "5.90%",
+      "new": null,
+      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |",
+      "checkable": false
+    },
+    {
+      "start": 12658,
+      "end": 12663,
+      "old": "7.45%",
+      "new": "7.19%",
+      "context": "| Noninterest income to average assets (1) | 7.45% | 7.98% | 7.30% | 9.38% | 6.95% | 8.00% | 5.97% |",
+      "checkable": false
+    },
+    {
+      "start": 12666,
+      "end": 12671,
+      "old": "7.98%",
+      "new": "7.85%",
+      "context": "| Noninterest income to average assets (1) | 7.45% | 7.98% | 7.30% | 9.38% | 6.95% | 8.00% | 5.97% |",
+      "checkable": false
+    },
+    {
+      "start": 12674,
+      "end": 12679,
+      "old": "7.30%",
+      "new": "7.22%",
+      "context": "| Noninterest income to average assets (1) | 7.45% | 7.98% | 7.30% | 9.38% | 6.95% | 8.00% | 5.97% |",
+      "checkable": false
+    },
+    {
+      "start": 12682,
+      "end": 12687,
+      "old": "9.38%",
+      "new": "9.30%",
+      "context": "| Noninterest income to average assets (1) | 7.45% | 7.98% | 7.30% | 9.38% | 6.95% | 8.00% | 5.97% |",
+      "checkable": true
+    },
+    {
+      "start": 12690,
+      "end": 12695,
+      "old": "6.95%",
+      "new": "6.87%",
+      "context": "| Noninterest income to average assets (1) | 7.45% | 7.98% | 7.30% | 9.38% | 6.95% | 8.00% | 5.97% |",
+      "checkable": false
+    },
+    {
+      "start": 12698,
+      "end": 12703,
+      "old": "8.00%",
+      "new": "7.86%",
+      "context": "| Noninterest income to average assets (1) | 7.45% | 7.98% | 7.30% | 9.38% | 6.95% | 8.00% | 5.97% |",
+      "checkable": true
+    },
+    {
+      "start": 12706,
+      "end": 12711,
+      "old": "5.97%",
+      "new": "5.88%",
+      "context": "| Noninterest income to average assets (1) | 7.45% | 7.98% | 7.30% | 9.38% | 6.95% | 8.00% | 5.97% |",
+      "checkable": true
+    },
+    {
+      "start": 12735,
+      "end": 12741,
+      "old": "44.81%",
+      "new": "46.02%",
+      "context": "| Efficiency ratio | 44.81% | 43.10% | 43.19% | 37.88% | 41.58% | 42.21% | 45.92% |",
+      "checkable": false
+    },
+    {
+      "start": 12744,
+      "end": 12750,
+      "old": "43.10%",
+      "new": "42.65%",
+      "context": "| Efficiency ratio | 44.81% | 43.10% | 43.19% | 37.88% | 41.58% | 42.21% | 45.92% |",
+      "checkable": false
+    },
+    {
+      "start": 12753,
+      "end": 12759,
+      "old": "43.19%",
+      "new": "42.84%",
+      "context": "| Efficiency ratio | 44.81% | 43.10% | 43.19% | 37.88% | 41.58% | 42.21% | 45.92% |",
+      "checkable": false
+    },
+    {
+      "start": 12762,
+      "end": 12768,
+      "old": "37.88%",
+      "new": "38.08%",
+      "context": "| Efficiency ratio | 44.81% | 43.10% | 43.19% | 37.88% | 41.58% | 42.21% | 45.92% |",
+      "checkable": false
+    },
+    {
+      "start": 12771,
+      "end": 12777,
+      "old": "41.58%",
+      "new": "39.64%",
+      "context": "| Efficiency ratio | 44.81% | 43.10% | 43.19% | 37.88% | 41.58% | 42.21% | 45.92% |",
+      "checkable": false
+    },
+    {
+      "start": 12780,
+      "end": 12786,
+      "old": "42.21%",
+      "new": "42.38%",
+      "context": "| Efficiency ratio | 44.81% | 43.10% | 43.19% | 37.88% | 41.58% | 42.21% | 45.92% |",
+      "checkable": true
+    },
+    {
+      "start": 12789,
+      "end": 12795,
+      "old": "45.92%",
+      "new": "44.66%",
+      "context": "| Efficiency ratio | 44.81% | 43.10% | 43.19% | 37.88% | 41.58% | 42.21% | 45.92% |",
+      "checkable": true
+    },
+    {
+      "start": 12844,
+      "end": 12850,
+      "old": "94.46%",
+      "new": "94.33%",
+      "context": "| Loans receivable to deposits (2) | 97.82% | 94.46% | 93.88% | 92.42% | 90.05% | 97.8% | 90.1% |",
+      "checkable": false
+    },
+    {
+      "start": 12853,
+      "end": 12859,
+      "old": "93.88%",
+      "new": "93.75%",
+      "context": "| Loans receivable to deposits (2) | 97.82% | 94.46% | 93.88% | 92.42% | 90.05% | 97.8% | 90.1% |",
+      "checkable": false
+    },
+    {
+      "start": 12862,
+      "end": 12868,
+      "old": "92.42%",
+      "new": "92.29%",
+      "context": "| Loans receivable to deposits (2) | 97.82% | 94.46% | 93.88% | 92.42% | 90.05% | 97.8% | 90.1% |",
+      "checkable": false
+    },
+    {
+      "start": 12871,
+      "end": 12877,
+      "old": "90.05%",
+      "new": "89.92%",
+      "context": "| Loans receivable to deposits (2) | 97.82% | 94.46% | 93.88% | 92.42% | 90.05% | 97.8% | 90.1% |",
+      "checkable": false
+    },
+    {
+      "start": 12888,
+      "end": 12893,
+      "old": "90.1%",
+      "new": "89.9%",
+      "context": "| Loans receivable to deposits (2) | 97.82% | 94.46% | 93.88% | 92.42% | 90.05% | 97.8% | 90.1% |",
+      "checkable": true
+    },
+    {
+      "start": 16439,
+      "end": 16444,
+      "old": "$82.3",
+      "new": "$87.2",
+      "context": "CCBX loans increased $82.3 million, or 5.4%, to $1.60 billion despite selling $845.5 million loans during the three months ended December 31, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 16457,
+      "end": 16461,
+      "old": "5.4%",
+      "new": "5.8%",
+      "context": "CCBX loans increased $82.3 million, or 5.4%, to $1.60 billion despite selling $845.5 million loans during the three months ended December 31, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 17283,
+      "end": 17287,
+      "old": "6.8%",
+      "new": "6.9%",
+      "context": "| Capital call lines | $109,017 | 6.8% | $103,924 | 6.8% | $87,494 | 7.3% |",
+      "checkable": false
+    },
+    {
+      "start": 17366,
+      "end": 17372,
+      "old": "36,494",
+      "new": "36,501",
+      "context": "| All other commercial & industrial loans | 33,961 | 2.1 | 36,494 | 2.4 | 54,298 | 4.5 |",
+      "checkable": false
+    },
+    {
+      "start": 17381,
+      "end": 17387,
+      "old": "54,298",
+      "new": "54,295",
+      "context": "| All other commercial & industrial loans | 33,961 | 2.1 | 36,494 | 2.4 | 54,298 | 4.5 |",
+      "checkable": true
+    },
+    {
+      "start": 17390,
+      "end": 17393,
+      "old": "4.5",
+      "new": "4.6",
+      "context": "| All other commercial & industrial loans | 33,961 | 2.1 | 36,494 | 2.4 | 54,298 | 4.5 |",
+      "checkable": true
+    },
+    {
+      "start": 17515,
+      "end": 17519,
+      "old": "19.9",
+      "new": "20.0",
+      "context": "| Residential real estate loans | 267,707 | 16.7 | 265,402 | 17.5 | 238,035 | 19.9 |",
+      "checkable": true
+    },
+    {
+      "start": 17614,
+      "end": 17618,
+      "old": "41.6",
+      "new": "41.7",
+      "context": "| Credit cards | 528,554 | 33.0 | 633,691 | 41.6 | 505,837 | 42.3 |",
+      "checkable": false
+    },
+    {
+      "start": 17631,
+      "end": 17635,
+      "old": "42.3",
+      "new": "42.4",
+      "context": "| Credit cards | 528,554 | 33.0 | 633,691 | 41.6 | 505,837 | 42.3 |",
+      "checkable": true
+    },
+    {
+      "start": 17673,
+      "end": 17680,
+      "old": "664,780",
+      "new": null,
+      "context": "| Other consumer and other loans | 664,780 | 41.4 | 482,228 | 31.7 | 310,574 | 26.0 |",
+      "checkable": false
+    },
+    {
+      "start": 17690,
+      "end": 17697,
+      "old": "482,228",
+      "new": "477,283",
+      "context": "| Other consumer and other loans | 664,780 | 41.4 | 482,228 | 31.7 | 310,574 | 26.0 |",
+      "checkable": false
+    },
+    {
+      "start": 17700,
+      "end": 17704,
+      "old": "31.7",
+      "new": "31.5",
+      "context": "| Other consumer and other loans | 664,780 | 41.4 | 482,228 | 31.7 | 310,574 | 26.0 |",
+      "checkable": false
+    },
+    {
+      "start": 17707,
+      "end": 17714,
+      "old": "310,574",
+      "new": "306,027",
+      "context": "| Other consumer and other loans | 664,780 | 41.4 | 482,228 | 31.7 | 310,574 | 26.0 |",
+      "checkable": true
+    },
+    {
+      "start": 17717,
+      "end": 17721,
+      "old": "26.0",
+      "new": "25.7",
+      "context": "| Other consumer and other loans | 664,780 | 41.4 | 482,228 | 31.7 | 310,574 | 26.0 |",
+      "checkable": true
+    },
+    {
+      "start": 17777,
+      "end": 17786,
+      "old": "1,521,739",
+      "new": "1,516,801",
+      "context": "| Gross CCBX loans receivable | 1,604,019 | 100.0% | 1,521,739 | 100.0% | 1,196,238 | 100.0% |",
+      "checkable": false
+    },
+    {
+      "start": 17798,
+      "end": 17807,
+      "old": "1,196,238",
+      "new": "1,191,688",
+      "context": "| Gross CCBX loans receivable | 1,604,019 | 100.0% | 1,521,739 | 100.0% | 1,196,238 | 100.0% |",
+      "checkable": true
+    },
+    {
+      "start": 17931,
+      "end": 17941,
+      "old": "$1,521,292",
+      "new": "$1,516,354",
+      "context": "| Loans receivable | $1,603,577 |  | $1,521,292 |  | $1,195,938 |  |",
+      "checkable": false
+    },
+    {
+      "start": 17947,
+      "end": 17957,
+      "old": "$1,195,938",
+      "new": "$1,191,388",
+      "context": "| Loans receivable | $1,603,577 |  | $1,521,292 |  | $1,195,938 |  |",
+      "checkable": true
+    },
+    {
+      "start": 17992,
+      "end": 17998,
+      "old": "15.28%",
+      "new": "16.81%",
+      "context": "| Loan Yield - CCBX (1)(2) | 15.28% |  | 17.35% |  | 17.36% |  |",
+      "checkable": false
+    },
+    {
+      "start": 18004,
+      "end": 18010,
+      "old": "17.35%",
+      "new": "17.37%",
+      "context": "| Loan Yield - CCBX (1)(2) | 15.28% |  | 17.35% |  | 17.36% |  |",
+      "checkable": false
+    },
+    {
+      "start": 18016,
+      "end": 18022,
+      "old": "17.36%",
+      "new": "16.30%",
+      "context": "| Loan Yield - CCBX (1)(2) | 15.28% |  | 17.35% |  | 17.36% |  |",
+      "checkable": true
+    },
+    {
+      "start": 18591,
+      "end": 18596,
+      "old": "$77.4",
+      "new": "$82.4",
+      "context": "The increase in CCBX loans in the quarter ended December 31, 2024, includes an increase of $77.4 million or 6.9%, in consumer and other loans, an increase of $5.1 million, or 4.9%, in capital call lines as a result of normal balance fluctuations and business activities, and an increase of $2.3 million, or 0.9%, in residential real estate loans.",
+      "checkable": false
+    },
+    {
+      "start": 18608,
+      "end": 18612,
+      "old": "6.9%",
+      "new": "7.4%",
+      "context": "The increase in CCBX loans in the quarter ended December 31, 2024, includes an increase of $77.4 million or 6.9%, in consumer and other loans, an increase of $5.1 million, or 4.9%, in capital call lines as a result of normal balance fluctuations and business activities, and an increase of $2.3 million, or 0.9%, in residential real estate loans.",
+      "checkable": true
+    },
+    {
+      "start": 19263,
+      "end": 19268,
+      "old": "2.06%",
+      "new": "0.56%",
+      "context": "CCBX loan yield decreased 2.06% for the quarter ended December 31, 2024 compared to the quarter ended September 30, 2024 as a result of our widening the scope of loans that we are moving to nonaccrual, which decreased loan interest income in the quarter ended December 31, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 25454,
+      "end": 25459,
+      "old": "$66.5",
+      "new": "$72.4",
+      "context": "Net interest income was $66.5 million for the quarter ended December 31, 2024, a decrease of $5.7 million, or 7.9%, from $72.2 million for the quarter ended September 30, 2024, and an increase of $6.9 million, or 11.5%, from $59.7 million for the quarter ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 25523,
+      "end": 25527,
+      "old": "$5.7",
+      "new": "$104,000",
+      "context": "Net interest income was $66.5 million for the quarter ended December 31, 2024, a decrease of $5.7 million, or 7.9%, from $72.2 million for the quarter ended September 30, 2024, and an increase of $6.9 million, or 11.5%, from $59.7 million for the quarter ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 25540,
+      "end": 25544,
+      "old": "7.9%",
+      "new": "0.1%",
+      "context": "Net interest income was $66.5 million for the quarter ended December 31, 2024, a decrease of $5.7 million, or 7.9%, from $72.2 million for the quarter ended September 30, 2024, and an increase of $6.9 million, or 11.5%, from $59.7 million for the quarter ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 25551,
+      "end": 25556,
+      "old": "$72.2",
+      "new": "$72.3",
+      "context": "Net interest income was $66.5 million for the quarter ended December 31, 2024, a decrease of $5.7 million, or 7.9%, from $72.2 million for the quarter ended September 30, 2024, and an increase of $6.9 million, or 11.5%, from $59.7 million for the quarter ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 25626,
+      "end": 25630,
+      "old": "$6.9",
+      "new": "$15.9",
+      "context": "Net interest income was $66.5 million for the quarter ended December 31, 2024, a decrease of $5.7 million, or 7.9%, from $72.2 million for the quarter ended September 30, 2024, and an increase of $6.9 million, or 11.5%, from $59.7 million for the quarter ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 25643,
+      "end": 25648,
+      "old": "11.5%",
+      "new": "28.2%",
+      "context": "Net interest income was $66.5 million for the quarter ended December 31, 2024, a decrease of $5.7 million, or 7.9%, from $72.2 million for the quarter ended September 30, 2024, and an increase of $6.9 million, or 11.5%, from $59.7 million for the quarter ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 25655,
+      "end": 25660,
+      "old": "$59.7",
+      "new": "$56.5",
+      "context": "Net interest income was $66.5 million for the quarter ended December 31, 2024, a decrease of $5.7 million, or 7.9%, from $72.2 million for the quarter ended September 30, 2024, and an increase of $6.9 million, or 11.5%, from $59.7 million for the quarter ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 26435,
+      "end": 26440,
+      "old": "6.65%",
+      "new": "7.23%",
+      "context": "Net interest margin was 6.65% for the three months ended December 31, 2024, compared to 7.41% for the three months ended September 30, 2024, largely due to lower loan yield.",
+      "checkable": false
+    },
+    {
+      "start": 26499,
+      "end": 26504,
+      "old": "7.41%",
+      "new": "7.42%",
+      "context": "Net interest margin was 6.65% for the three months ended December 31, 2024, compared to 7.41% for the three months ended September 30, 2024, largely due to lower loan yield.",
+      "checkable": false
+    },
+    {
+      "start": 26905,
+      "end": 26910,
+      "old": "6.61%",
+      "new": "6.26%",
+      "context": "Net interest margin was 6.61% for the three months ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 27257,
+      "end": 27261,
+      "old": "$9.9",
+      "new": "$4.1",
+      "context": "Interest and fees on loans receivable decreased $9.9 million, or 9.9%, to $89.7 million for the three months ended December 31, 2024, compared to $99.6 million for the three months ended September 30, 2024, as a result of loan sales and a decrease in the Fed funds interest rate.",
+      "checkable": true
+    },
+    {
+      "start": 27274,
+      "end": 27278,
+      "old": "9.9%",
+      "new": "4.1%",
+      "context": "Interest and fees on loans receivable decreased $9.9 million, or 9.9%, to $89.7 million for the three months ended December 31, 2024, compared to $99.6 million for the three months ended September 30, 2024, as a result of loan sales and a decrease in the Fed funds interest rate.",
+      "checkable": true
+    },
+    {
+      "start": 27283,
+      "end": 27288,
+      "old": "$89.7",
+      "new": "$95.6",
+      "context": "Interest and fees on loans receivable decreased $9.9 million, or 9.9%, to $89.7 million for the three months ended December 31, 2024, compared to $99.6 million for the three months ended September 30, 2024, as a result of loan sales and a decrease in the Fed funds interest rate.",
+      "checkable": false
+    },
+    {
+      "start": 27355,
+      "end": 27360,
+      "old": "$99.6",
+      "new": "$99.7",
+      "context": "Interest and fees on loans receivable decreased $9.9 million, or 9.9%, to $89.7 million for the three months ended December 31, 2024, compared to $99.6 million for the three months ended September 30, 2024, as a result of loan sales and a decrease in the Fed funds interest rate.",
+      "checkable": false
+    },
+    {
+      "start": 27916,
+      "end": 27920,
+      "old": "$8.6",
+      "new": "$17.6",
+      "context": "Interest and fees on loans receivable increased $8.6 million, or 10.5%, compared to $81.2 million for the three months ended December 31, 2023, due to an increase in outstanding balances and higher interest rates.",
+      "checkable": false
+    },
+    {
+      "start": 27933,
+      "end": 27938,
+      "old": "10.5%",
+      "new": "22.6%",
+      "context": "Interest and fees on loans receivable increased $8.6 million, or 10.5%, compared to $81.2 million for the three months ended December 31, 2023, due to an increase in outstanding balances and higher interest rates.",
+      "checkable": false
+    },
+    {
+      "start": 27952,
+      "end": 27957,
+      "old": "$81.2",
+      "new": "$78.0",
+      "context": "Interest and fees on loans receivable increased $8.6 million, or 10.5%, compared to $81.2 million for the three months ended December 31, 2023, due to an increase in outstanding balances and higher interest rates.",
+      "checkable": true
+    },
+    {
+      "start": 28973,
+      "end": 28978,
+      "old": "6.65%",
+      "new": "7.23%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": false
+    },
+    {
+      "start": 28981,
+      "end": 28986,
+      "old": "7.41%",
+      "new": "7.42%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": false
+    },
+    {
+      "start": 28989,
+      "end": 28994,
+      "old": "6.61%",
+      "new": "6.26%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": false
+    },
+    {
+      "start": 29000,
+      "end": 29005,
+      "old": "6.99%",
+      "new": "7.18%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": true
+    },
+    {
+      "start": 29011,
+      "end": 29016,
+      "old": "7.10%",
+      "new": "6.88%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": true
+    },
+    {
+      "start": 29141,
+      "end": 29147,
+      "old": "66,516",
+      "new": "72,377",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": false
+    },
+    {
+      "start": 29150,
+      "end": 29156,
+      "old": "72,187",
+      "new": "72,273",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": true
+    },
+    {
+      "start": 29159,
+      "end": 29165,
+      "old": "59,657",
+      "new": "56,473",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": false
+    },
+    {
+      "start": 29171,
+      "end": 29178,
+      "old": "265,876",
+      "new": "273,028",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": true
+    },
+    {
+      "start": 29184,
+      "end": 29191,
+      "old": "238,727",
+      "new": "231,575",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": true
+    },
+    {
+      "start": 29225,
+      "end": 29233,
+      "old": "(24,859)",
+      "new": "(30,720)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 29236,
+      "end": 29244,
+      "old": "(32,612)",
+      "new": "(32,698)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 29250,
+      "end": 29258,
+      "old": "(24,310)",
+      "new": "(21,126)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 29264,
+      "end": 29273,
+      "old": "(111,384)",
+      "new": "(118,536)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 29279,
+      "end": 29287,
+      "old": "(86,900)",
+      "new": "(79,748)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 29628,
+      "end": 29634,
+      "old": "10.44%",
+      "new": "11.12%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": false
+    },
+    {
+      "start": 29637,
+      "end": 29643,
+      "old": "11.43%",
+      "new": "11.44%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": true
+    },
+    {
+      "start": 29646,
+      "end": 29652,
+      "old": "10.71%",
+      "new": "10.29%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": false
+    },
+    {
+      "start": 29658,
+      "end": 29664,
+      "old": "10.99%",
+      "new": "11.20%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": true
+    },
+    {
+      "start": 29670,
+      "end": 29676,
+      "old": "10.60%",
+      "new": "10.36%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": true
+    },
+    {
+      "start": 29842,
+      "end": 29848,
+      "old": "89,714",
+      "new": "95,575",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": false
+    },
+    {
+      "start": 29851,
+      "end": 29857,
+      "old": "99,590",
+      "new": "99,676",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": true
+    },
+    {
+      "start": 29860,
+      "end": 29866,
+      "old": "81,159",
+      "new": "77,975",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": false
+    },
+    {
+      "start": 29872,
+      "end": 29879,
+      "old": "364,869",
+      "new": "372,021",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": true
+    },
+    {
+      "start": 29885,
+      "end": 29892,
+      "old": "311,441",
+      "new": "304,289",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": true
+    },
+    {
+      "start": 29920,
+      "end": 29928,
+      "old": "(24,859)",
+      "new": "(30,720)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 29931,
+      "end": 29939,
+      "old": "(32,612)",
+      "new": "(32,698)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 29942,
+      "end": 29950,
+      "old": "(24,310)",
+      "new": "(21,126)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 29959,
+      "end": 29968,
+      "old": "(111,384)",
+      "new": "(118,536)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 29974,
+      "end": 29982,
+      "old": "(86,900)",
+      "new": "(79,748)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 31641,
+      "end": 31647,
+      "old": "15.28%",
+      "new": "16.81%",
+      "context": "| CCBX (1) | 15.28% | 4.19% | 17.35% | 4.82% | 17.36% | 4.90% |",
+      "checkable": false
+    },
+    {
+      "start": 31658,
+      "end": 31664,
+      "old": "17.35%",
+      "new": "17.37%",
+      "context": "| CCBX (1) | 15.28% | 4.19% | 17.35% | 4.82% | 17.36% | 4.90% |",
+      "checkable": false
+    },
+    {
+      "start": 31675,
+      "end": 31681,
+      "old": "17.36%",
+      "new": "16.30%",
+      "context": "| CCBX (1) | 15.28% | 4.19% | 17.35% | 4.82% | 17.36% | 4.90% |",
+      "checkable": true
+    },
+    {
+      "start": 31709,
+      "end": 31715,
+      "old": "10.44%",
+      "new": "11.12%",
+      "context": "| Consolidated | 10.44% | 3.21% | 11.43% | 3.59% | 10.71% | 3.36% |",
+      "checkable": false
+    },
+    {
+      "start": 31726,
+      "end": 31732,
+      "old": "11.43%",
+      "new": "11.44%",
+      "context": "| Consolidated | 10.44% | 3.21% | 11.43% | 3.59% | 10.71% | 3.36% |",
+      "checkable": true
+    },
+    {
+      "start": 31743,
+      "end": 31749,
+      "old": "10.71%",
+      "new": "10.29%",
+      "context": "| Consolidated | 10.44% | 3.21% | 11.43% | 3.59% | 10.71% | 3.36% |",
+      "checkable": false
+    },
+    {
+      "start": 32940,
+      "end": 32947,
+      "old": "$58,671",
+      "new": "$64,532",
+      "context": "| BaaS loan interest income | $58,671 | 15.28% | $67,692 | 17.35% | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 32950,
+      "end": 32956,
+      "old": "15.28%",
+      "new": "16.81%",
+      "context": "| BaaS loan interest income | $58,671 | 15.28% | $67,692 | 17.35% | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 32959,
+      "end": 32966,
+      "old": "$67,692",
+      "new": "$67,778",
+      "context": "| BaaS loan interest income | $58,671 | 15.28% | $67,692 | 17.35% | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 32969,
+      "end": 32975,
+      "old": "17.35%",
+      "new": "17.37%",
+      "context": "| BaaS loan interest income | $58,671 | 15.28% | $67,692 | 17.35% | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 32978,
+      "end": 32985,
+      "old": "$52,327",
+      "new": "$49,143",
+      "context": "| BaaS loan interest income | $58,671 | 15.28% | $67,692 | 17.35% | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 32988,
+      "end": 32994,
+      "old": "17.36%",
+      "new": "16.30%",
+      "context": "| BaaS loan interest income | $58,671 | 15.28% | $67,692 | 17.35% | $52,327 | 17.36% |",
+      "checkable": true
+    },
+    {
+      "start": 33025,
+      "end": 33031,
+      "old": "24,859",
+      "new": "30,720",
+      "context": "| Less: BaaS loan expense | 24,859 | 6.48% | 32,612 | 8.36% | 24,310 | 8.06% |",
+      "checkable": false
+    },
+    {
+      "start": 33034,
+      "end": 33039,
+      "old": "6.48%",
+      "new": "8.00%",
+      "context": "| Less: BaaS loan expense | 24,859 | 6.48% | 32,612 | 8.36% | 24,310 | 8.06% |",
+      "checkable": true
+    },
+    {
+      "start": 33042,
+      "end": 33048,
+      "old": "32,612",
+      "new": "32,698",
+      "context": "| Less: BaaS loan expense | 24,859 | 6.48% | 32,612 | 8.36% | 24,310 | 8.06% |",
+      "checkable": true
+    },
+    {
+      "start": 33051,
+      "end": 33056,
+      "old": "8.36%",
+      "new": "8.38%",
+      "context": "| Less: BaaS loan expense | 24,859 | 6.48% | 32,612 | 8.36% | 24,310 | 8.06% |",
+      "checkable": false
+    },
+    {
+      "start": 33059,
+      "end": 33065,
+      "old": "24,310",
+      "new": "21,126",
+      "context": "| Less: BaaS loan expense | 24,859 | 6.48% | 32,612 | 8.36% | 24,310 | 8.06% |",
+      "checkable": false
+    },
+    {
+      "start": 33068,
+      "end": 33073,
+      "old": "8.06%",
+      "new": "7.01%",
+      "context": "| Less: BaaS loan expense | 24,859 | 6.48% | 32,612 | 8.36% | 24,310 | 8.06% |",
+      "checkable": false
+    },
+    {
+      "start": 33151,
+      "end": 33156,
+      "old": "9.30%",
+      "new": "9.29%",
+      "context": "| Net BaaS loan income (1) | $33,812 | 8.81% | $35,080 | 8.99% | $28,017 | 9.30% |",
+      "checkable": false
+    },
+    {
+      "start": 33490,
+      "end": 33495,
+      "old": "$76.8",
+      "new": "$74.1",
+      "context": "Noninterest income was $76.8 million for the three months ended December 31, 2024, a decrease of $3.3 million from $80.1 million for the three months ended September 30, 2024, and an increase of $12.1 million from $64.7 million for the three months ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 33564,
+      "end": 33568,
+      "old": "$3.3",
+      "new": "$4.7",
+      "context": "Noninterest income was $76.8 million for the three months ended December 31, 2024, a decrease of $3.3 million from $80.1 million for the three months ended September 30, 2024, and an increase of $12.1 million from $64.7 million for the three months ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 33582,
+      "end": 33587,
+      "old": "$80.1",
+      "new": "$78.8",
+      "context": "Noninterest income was $76.8 million for the three months ended December 31, 2024, a decrease of $3.3 million from $80.1 million for the three months ended September 30, 2024, and an increase of $12.1 million from $64.7 million for the three months ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 33662,
+      "end": 33667,
+      "old": "$12.1",
+      "new": "$10.2",
+      "context": "Noninterest income was $76.8 million for the three months ended December 31, 2024, a decrease of $3.3 million from $80.1 million for the three months ended September 30, 2024, and an increase of $12.1 million from $64.7 million for the three months ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 33681,
+      "end": 33686,
+      "old": "$64.7",
+      "new": "$63.9",
+      "context": "Noninterest income was $76.8 million for the three months ended December 31, 2024, a decrease of $3.3 million from $80.1 million for the three months ended September 30, 2024, and an increase of $12.1 million from $64.7 million for the three months ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 33904,
+      "end": 33908,
+      "old": "$3.3",
+      "new": "$4.7",
+      "context": "The decrease in noninterest income for the quarter ended December 31, 2024 as compared to the quarter ended September 30, 2024 was primarily due to a decrease of $3.3 million in total BaaS income.",
+      "checkable": true
+    },
+    {
+      "start": 33944,
+      "end": 33948,
+      "old": "$3.3",
+      "new": "$4.7",
+      "context": "The $3.3 million decrease in total BaaS income included an $8.0 million decrease in BaaS credit enhancements related to the provision for credit losses, partially offset by a a $3.0 million increase in BaaS fraud enhancements and an increase of $1.8 million in BaaS program income.",
+      "checkable": true
+    },
+    {
+      "start": 34185,
+      "end": 34189,
+      "old": "$1.8",
+      "new": "$396,000",
+      "context": "The $3.3 million decrease in total BaaS income included an $8.0 million decrease in BaaS credit enhancements related to the provision for credit losses, partially offset by a a $3.0 million increase in BaaS fraud enhancements and an increase of $1.8 million in BaaS program income.",
+      "checkable": false
+    },
+    {
+      "start": 34226,
+      "end": 34230,
+      "old": "$1.8",
+      "new": "$396,000",
+      "context": "The $1.8 million increase in BaaS program income is largely due to higher reimbursement of expenses as well as an increase in transaction fees and interchange fees, our primary BaaS source for recurring fee income, as well as higher reimbursement of expenses (see \u201cAppendix B\u201d for more information on the accounting for BaaS allowance for credit losses and credit and fraud enhancements).",
+      "checkable": false
+    },
+    {
+      "start": 34616,
+      "end": 34621,
+      "old": "$12.1",
+      "new": "$10.2",
+      "context": "The $12.1 million increase in noninterest income over the quarter ended December 31, 2023 was primarily due to a $7.9 million increase in BaaS credit and fraud enhancements and an increase of $3.8 million in BaaS program income.",
+      "checkable": true
+    },
+    {
+      "start": 34804,
+      "end": 34808,
+      "old": "$3.8",
+      "new": "$2.0",
+      "context": "The $12.1 million increase in noninterest income over the quarter ended December 31, 2023 was primarily due to a $7.9 million increase in BaaS credit and fraud enhancements and an increase of $3.8 million in BaaS program income.",
+      "checkable": true
+    },
+    {
+      "start": 34910,
+      "end": 34914,
+      "old": "$1.4",
+      "new": "$3.0",
+      "context": "Total noninterest expense decreased $1.4 million to $64.2 million for the three months ended December 31, 2024, compared to $65.6 million for the three months ended September 30, 2024, and increased $12.5 million from $51.7 million for the three months ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 34926,
+      "end": 34931,
+      "old": "$64.2",
+      "new": "$67.4",
+      "context": "Total noninterest expense decreased $1.4 million to $64.2 million for the three months ended December 31, 2024, compared to $65.6 million for the three months ended September 30, 2024, and increased $12.5 million from $51.7 million for the three months ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 34998,
+      "end": 35003,
+      "old": "$65.6",
+      "new": "$64.4",
+      "context": "Total noninterest expense decreased $1.4 million to $64.2 million for the three months ended December 31, 2024, compared to $65.6 million for the three months ended September 30, 2024, and increased $12.5 million from $51.7 million for the three months ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 35073,
+      "end": 35078,
+      "old": "$12.5",
+      "new": "$19.7",
+      "context": "Total noninterest expense decreased $1.4 million to $64.2 million for the three months ended December 31, 2024, compared to $65.6 million for the three months ended September 30, 2024, and increased $12.5 million from $51.7 million for the three months ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 35092,
+      "end": 35097,
+      "old": "$51.7",
+      "new": "$47.7",
+      "context": "Total noninterest expense decreased $1.4 million to $64.2 million for the three months ended December 31, 2024, compared to $65.6 million for the three months ended September 30, 2024, and increased $12.5 million from $51.7 million for the three months ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 35305,
+      "end": 35309,
+      "old": "$4.8",
+      "new": "$1.0",
+      "context": "The decrease in noninterest expense for the quarter ended December 31, 2024, as compared to the quarter ended September 30, 2024, was primarily due to a $4.8 million decrease in BaaS expense from a $7.8 million decrease in BaaS loan expense, partially offset by a $3.0 million increase in BaaS fraud expense.",
+      "checkable": true
+    },
+    {
+      "start": 35350,
+      "end": 35354,
+      "old": "$7.8",
+      "new": "$3.0",
+      "context": "The decrease in noninterest expense for the quarter ended December 31, 2024, as compared to the quarter ended September 30, 2024, was primarily due to a $4.8 million decrease in BaaS expense from a $7.8 million decrease in BaaS loan expense, partially offset by a $3.0 million increase in BaaS fraud expense.",
+      "checkable": true
+    },
+    {
+      "start": 35416,
+      "end": 35420,
+      "old": "$3.0",
+      "new": "$2.0",
+      "context": "The decrease in noninterest expense for the quarter ended December 31, 2024, as compared to the quarter ended September 30, 2024, was primarily due to a $4.8 million decrease in BaaS expense from a $7.8 million decrease in BaaS loan expense, partially offset by a $3.0 million increase in BaaS fraud expense.",
+      "checkable": true
+    },
+    {
+      "start": 35988,
+      "end": 35992,
+      "old": "$1.4",
+      "new": null,
+      "context": "Other variances that partially offset the net decrease in noninterest expense include an increase of $1.4 million in point of sale expenses as a result of increased partner transaction activity, an increase of $893,000 in salaries and employee benefits and an increase of $1.0 million in legal and professional fees as part of our continued investments in technology and risk management.",
+      "checkable": false
+    },
+    {
+      "start": 36435,
+      "end": 36439,
+      "old": "$4.8",
+      "new": "$13.9",
+      "context": "The increase in noninterest expenses for the quarter ended December 31, 2024 compared to the quarter ended December 31, 2023 was largely due to an increase of $4.8 million in BaaS partner expense primarily from a $4.3 million increase in BaaS fraud expense, a $549,000 increase in BaaS loan expense, a $2.0 million increase in legal and professional expenses, a $1.8 million increase in point of sale expenses, a $1.5 million increase in salary and employee benefits, and a $1.2 million increase in data processing and software licenses due to enhancements in technology.",
+      "checkable": true
+    },
+    {
+      "start": 36536,
+      "end": 36544,
+      "old": "$549,000",
+      "new": "$9.6",
+      "context": "The increase in noninterest expenses for the quarter ended December 31, 2024 compared to the quarter ended December 31, 2023 was largely due to an increase of $4.8 million in BaaS partner expense primarily from a $4.3 million increase in BaaS fraud expense, a $549,000 increase in BaaS loan expense, a $2.0 million increase in legal and professional expenses, a $1.8 million increase in point of sale expenses, a $1.5 million increase in salary and employee benefits, and a $1.2 million increase in data processing and software licenses due to enhancements in technology.",
+      "checkable": true
+    },
+    {
+      "start": 36638,
+      "end": 36642,
+      "old": "$1.8",
+      "new": null,
+      "context": "The increase in noninterest expenses for the quarter ended December 31, 2024 compared to the quarter ended December 31, 2023 was largely due to an increase of $4.8 million in BaaS partner expense primarily from a $4.3 million increase in BaaS fraud expense, a $549,000 increase in BaaS loan expense, a $2.0 million increase in legal and professional expenses, a $1.8 million increase in point of sale expenses, a $1.5 million increase in salary and employee benefits, and a $1.2 million increase in data processing and software licenses due to enhancements in technology.",
+      "checkable": false
+    },
+    {
+      "start": 37521,
+      "end": 37528,
+      "old": "$64,206",
+      "new": "$67,411",
+      "context": "| Total noninterest expense (GAAP) | $64,206 | $65,616 | $51,703 |",
+      "checkable": false
+    },
+    {
+      "start": 37531,
+      "end": 37538,
+      "old": "$65,616",
+      "new": "$64,424",
+      "context": "| Total noninterest expense (GAAP) | $64,206 | $65,616 | $51,703 |",
+      "checkable": true
+    },
+    {
+      "start": 37541,
+      "end": 37548,
+      "old": "$51,703",
+      "new": "$47,709",
+      "context": "| Total noninterest expense (GAAP) | $64,206 | $65,616 | $51,703 |",
+      "checkable": false
+    },
+    {
+      "start": 37579,
+      "end": 37585,
+      "old": "24,859",
+      "new": "30,720",
+      "context": "| Less: BaaS loan expense | 24,859 | 32,612 | 24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 37588,
+      "end": 37594,
+      "old": "32,612",
+      "new": "32,698",
+      "context": "| Less: BaaS loan expense | 24,859 | 32,612 | 24,310 |",
+      "checkable": true
+    },
+    {
+      "start": 37597,
+      "end": 37603,
+      "old": "24,310",
+      "new": "21,126",
+      "context": "| Less: BaaS loan expense | 24,859 | 32,612 | 24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 37700,
+      "end": 37705,
+      "old": "3,468",
+      "new": "812",
+      "context": "| Less: Reimbursement of expenses (Baas) | 3,468 | 1,843 | 1,076 |",
+      "checkable": false
+    },
+    {
+      "start": 37708,
+      "end": 37713,
+      "old": "1,843",
+      "new": "565",
+      "context": "| Less: Reimbursement of expenses (Baas) | 3,468 | 1,843 | 1,076 |",
+      "checkable": true
+    },
+    {
+      "start": 37716,
+      "end": 37721,
+      "old": "1,076",
+      "new": "266",
+      "context": "| Less: Reimbursement of expenses (Baas) | 3,468 | 1,843 | 1,076 |",
+      "checkable": false
+    },
+    {
+      "start": 39210,
+      "end": 39215,
+      "old": "$55.4",
+      "new": "$56.7",
+      "context": "Total assets increased $55.4 million, or 1.4%, to $4.12 billion at December 31, 2024 compared to $4.07 billion at September 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 39284,
+      "end": 39289,
+      "old": "$4.07",
+      "new": "$4.06",
+      "context": "Total assets increased $55.4 million, or 1.4%, to $4.12 billion at December 31, 2024 compared to $4.07 billion at September 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 39451,
+      "end": 39456,
+      "old": "$67.7",
+      "new": "$72.7",
+      "context": "Total loans receivable increased $67.7 million to $3.49 billion at December 31, 2024, from $3.42 billion at September 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 39509,
+      "end": 39514,
+      "old": "$3.42",
+      "new": "$3.41",
+      "context": "Total loans receivable increased $67.7 million to $3.49 billion at December 31, 2024, from $3.42 billion at September 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 41919,
+      "end": 41925,
+      "old": "$170.3",
+      "new": "$171.7",
+      "context": "The total allowance for credit losses was $177.0 million and 5.08% of loans receivable at December 31, 2024 compared to $170.3 million and 4.98% at September 30, 2024 and $117.0 million and 3.86% at December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 41938,
+      "end": 41943,
+      "old": "4.98%",
+      "new": "5.03%",
+      "context": "The total allowance for credit losses was $177.0 million and 5.08% of loans receivable at December 31, 2024 compared to $170.3 million and 4.98% at September 30, 2024 and $117.0 million and 3.86% at December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 41970,
+      "end": 41976,
+      "old": "$117.0",
+      "new": "$117.4",
+      "context": "The total allowance for credit losses was $177.0 million and 5.08% of loans receivable at December 31, 2024 compared to $170.3 million and 4.98% at September 30, 2024 and $117.0 million and 3.86% at December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 41989,
+      "end": 41994,
+      "old": "3.86%",
+      "new": "3.88%",
+      "context": "The total allowance for credit losses was $177.0 million and 5.08% of loans receivable at December 31, 2024 compared to $170.3 million and 4.98% at September 30, 2024 and $117.0 million and 3.86% at December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 42763,
+      "end": 42773,
+      "old": "$1,521,292",
+      "new": "$1,516,354",
+      "context": "| Loans receivable | $1,882,988 | $1,603,577 | $3,486,565 | $1,897,540 | $1,521,292 | $3,418,832 | $1,830,154 | $1,195,938 | $3,026,092 |",
+      "checkable": false
+    },
+    {
+      "start": 42776,
+      "end": 42786,
+      "old": "$3,418,832",
+      "new": "$3,413,894",
+      "context": "| Loans receivable | $1,882,988 | $1,603,577 | $3,486,565 | $1,897,540 | $1,521,292 | $3,418,832 | $1,830,154 | $1,195,938 | $3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 42802,
+      "end": 42812,
+      "old": "$1,195,938",
+      "new": "$1,191,388",
+      "context": "| Loans receivable | $1,882,988 | $1,603,577 | $3,486,565 | $1,897,540 | $1,521,292 | $3,418,832 | $1,830,154 | $1,195,938 | $3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 42815,
+      "end": 42825,
+      "old": "$3,026,092",
+      "new": "$3,021,542",
+      "context": "| Loans receivable | $1,882,988 | $1,603,577 | $3,486,565 | $1,897,540 | $1,521,292 | $3,418,832 | $1,830,154 | $1,195,938 | $3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 42906,
+      "end": 42915,
+      "old": "(150,131)",
+      "new": "(151,542)",
+      "context": "| Allowance for credit losses | (18,924) | (158,070) | (176,994) | (20,132) | (150,131) | (170,263) | (21,595) | (95,363) | (116,958) |",
+      "checkable": false
+    },
+    {
+      "start": 42918,
+      "end": 42927,
+      "old": "(170,263)",
+      "new": "(171,674)",
+      "context": "| Allowance for credit losses | (18,924) | (158,070) | (176,994) | (20,132) | (150,131) | (170,263) | (21,595) | (95,363) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 42941,
+      "end": 42949,
+      "old": "(95,363)",
+      "new": "(95,786)",
+      "context": "| Allowance for credit losses | (18,924) | (158,070) | (176,994) | (20,132) | (150,131) | (170,263) | (21,595) | (95,363) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 42952,
+      "end": 42961,
+      "old": "(116,958)",
+      "new": "(117,381)",
+      "context": "| Allowance for credit losses | (18,924) | (158,070) | (176,994) | (20,132) | (150,131) | (170,263) | (21,595) | (95,363) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 43054,
+      "end": 43059,
+      "old": "9.87%",
+      "new": "9.99%",
+      "context": "| Allowance for credit losses to total loans receivable | 1.00% | 9.86% | 5.08% | 1.06% | 9.87% | 4.98% | 1.18% | 7.97% | 3.86% |",
+      "checkable": false
+    },
+    {
+      "start": 43062,
+      "end": 43067,
+      "old": "4.98%",
+      "new": "5.03%",
+      "context": "| Allowance for credit losses to total loans receivable | 1.00% | 9.86% | 5.08% | 1.06% | 9.87% | 4.98% | 1.18% | 7.97% | 3.86% |",
+      "checkable": false
+    },
+    {
+      "start": 43078,
+      "end": 43083,
+      "old": "7.97%",
+      "new": "8.04%",
+      "context": "| Allowance for credit losses to total loans receivable | 1.00% | 9.86% | 5.08% | 1.06% | 9.87% | 4.98% | 1.18% | 7.97% | 3.86% |",
+      "checkable": true
+    },
+    {
+      "start": 43086,
+      "end": 43091,
+      "old": "3.86%",
+      "new": "3.88%",
+      "context": "| Allowance for credit losses to total loans receivable | 1.00% | 9.86% | 5.08% | 1.06% | 9.87% | 4.98% | 1.18% | 7.97% | 3.86% |",
+      "checkable": true
+    },
+    {
+      "start": 43119,
+      "end": 43124,
+      "old": "$55.9",
+      "new": "$56.4",
+      "context": "Net charge-offs totaled $55.9 million for the quarter ended December 31, 2024, compared to $49.2 million for the quarter ended September 30, 2024 and $44.9 million for the quarter ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 43186,
+      "end": 43191,
+      "old": "$49.2",
+      "new": "$48.8",
+      "context": "Net charge-offs totaled $55.9 million for the quarter ended December 31, 2024, compared to $49.2 million for the quarter ended September 30, 2024 and $44.9 million for the quarter ended December 31, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 43245,
+      "end": 43250,
+      "old": "$44.9",
+      "new": "$44.6",
+      "context": "Net charge-offs totaled $55.9 million for the quarter ended December 31, 2024, compared to $49.2 million for the quarter ended September 30, 2024 and $44.9 million for the quarter ended December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 43359,
+      "end": 43364,
+      "old": "6.51%",
+      "new": "6.56%",
+      "context": "Net charge-offs as a percent of average loans increased to 6.51% for the quarter ended December 31, 2024 compared to 5.65% for the quarter ended September 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 43417,
+      "end": 43422,
+      "old": "5.65%",
+      "new": "5.60%",
+      "context": "Net charge-offs as a percent of average loans increased to 6.51% for the quarter ended December 31, 2024 compared to 5.65% for the quarter ended September 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 44723,
+      "end": 44730,
+      "old": "(5,643)",
+      "new": "(5,220)",
+      "context": "| Gross recoveries | (3) | (5,643) | (5,646) | (3) | (4,066) | (4,069) | (4) | (2,777) | (2,781) |",
+      "checkable": false
+    },
+    {
+      "start": 44733,
+      "end": 44740,
+      "old": "(5,646)",
+      "new": "(5,223)",
+      "context": "| Gross recoveries | (3) | (5,643) | (5,646) | (3) | (4,066) | (4,069) | (4) | (2,777) | (2,781) |",
+      "checkable": false
+    },
+    {
+      "start": 44749,
+      "end": 44756,
+      "old": "(4,066)",
+      "new": "(4,513)",
+      "context": "| Gross recoveries | (3) | (5,643) | (5,646) | (3) | (4,066) | (4,069) | (4) | (2,777) | (2,781) |",
+      "checkable": false
+    },
+    {
+      "start": 44759,
+      "end": 44766,
+      "old": "(4,069)",
+      "new": "(4,516)",
+      "context": "| Gross recoveries | (3) | (5,643) | (5,646) | (3) | (4,066) | (4,069) | (4) | (2,777) | (2,781) |",
+      "checkable": false
+    },
+    {
+      "start": 44775,
+      "end": 44782,
+      "old": "(2,777)",
+      "new": "(3,090)",
+      "context": "| Gross recoveries | (3) | (5,643) | (5,646) | (3) | (4,066) | (4,069) | (4) | (2,777) | (2,781) |",
+      "checkable": true
+    },
+    {
+      "start": 44785,
+      "end": 44792,
+      "old": "(2,781)",
+      "new": "(3,094)",
+      "context": "| Gross recoveries | (3) | (5,643) | (5,646) | (3) | (4,066) | (4,069) | (4) | (2,777) | (2,781) |",
+      "checkable": false
+    },
+    {
+      "start": 44822,
+      "end": 44829,
+      "old": "$55,803",
+      "new": "$56,226",
+      "context": "| Net charge-offs | $136 | $55,803 | $55,939 | $395 | $48,841 | $49,236 | $(2) | $44,873 | $44,871 |",
+      "checkable": false
+    },
+    {
+      "start": 44832,
+      "end": 44839,
+      "old": "$55,939",
+      "new": "$56,362",
+      "context": "| Net charge-offs | $136 | $55,803 | $55,939 | $395 | $48,841 | $49,236 | $(2) | $44,873 | $44,871 |",
+      "checkable": false
+    },
+    {
+      "start": 44849,
+      "end": 44856,
+      "old": "$48,841",
+      "new": "$48,394",
+      "context": "| Net charge-offs | $136 | $55,803 | $55,939 | $395 | $48,841 | $49,236 | $(2) | $44,873 | $44,871 |",
+      "checkable": false
+    },
+    {
+      "start": 44859,
+      "end": 44866,
+      "old": "$49,236",
+      "new": "$48,789",
+      "context": "| Net charge-offs | $136 | $55,803 | $55,939 | $395 | $48,841 | $49,236 | $(2) | $44,873 | $44,871 |",
+      "checkable": false
+    },
+    {
+      "start": 44876,
+      "end": 44883,
+      "old": "$44,873",
+      "new": "$44,560",
+      "context": "| Net charge-offs | $136 | $55,803 | $55,939 | $395 | $48,841 | $49,236 | $(2) | $44,873 | $44,871 |",
+      "checkable": false
+    },
+    {
+      "start": 44886,
+      "end": 44893,
+      "old": "$44,871",
+      "new": "$44,558",
+      "context": "| Net charge-offs | $136 | $55,803 | $55,939 | $395 | $48,841 | $49,236 | $(2) | $44,873 | $44,871 |",
+      "checkable": false
+    },
+    {
+      "start": 44945,
+      "end": 44951,
+      "old": "14.54%",
+      "new": "14.65%",
+      "context": "| Net charge-offs to average loans (1) | 0.03% | 14.54% | 6.51% | 0.08% | 12.52% | 5.65% | 0.00% | 14.88% | 5.92% |",
+      "checkable": false
+    },
+    {
+      "start": 44954,
+      "end": 44959,
+      "old": "6.51%",
+      "new": "6.56%",
+      "context": "| Net charge-offs to average loans (1) | 0.03% | 14.54% | 6.51% | 0.08% | 12.52% | 5.65% | 0.00% | 14.88% | 5.92% |",
+      "checkable": false
+    },
+    {
+      "start": 44970,
+      "end": 44976,
+      "old": "12.52%",
+      "new": "12.40%",
+      "context": "| Net charge-offs to average loans (1) | 0.03% | 14.54% | 6.51% | 0.08% | 12.52% | 5.65% | 0.00% | 14.88% | 5.92% |",
+      "checkable": true
+    },
+    {
+      "start": 44979,
+      "end": 44984,
+      "old": "5.65%",
+      "new": "5.60%",
+      "context": "| Net charge-offs to average loans (1) | 0.03% | 14.54% | 6.51% | 0.08% | 12.52% | 5.65% | 0.00% | 14.88% | 5.92% |",
+      "checkable": true
+    },
+    {
+      "start": 44995,
+      "end": 45001,
+      "old": "14.88%",
+      "new": "14.78%",
+      "context": "| Net charge-offs to average loans (1) | 0.03% | 14.54% | 6.51% | 0.08% | 12.52% | 5.65% | 0.00% | 14.88% | 5.92% |",
+      "checkable": false
+    },
+    {
+      "start": 45004,
+      "end": 45009,
+      "old": "5.92%",
+      "new": "5.88%",
+      "context": "| Net charge-offs to average loans (1) | 0.03% | 14.54% | 6.51% | 0.08% | 12.52% | 5.65% | 0.00% | 14.88% | 5.92% |",
+      "checkable": true
+    },
+    {
+      "start": 45479,
+      "end": 45485,
+      "old": "$150.1",
+      "new": "$151.5",
+      "context": "During the quarter ended December 31, 2024, a $63.7 million provision for credit losses was recorded for CCBX partner loans, compared to the $72.1 million provision for credit losses was recorded for CCBX partner loans for the quarter ended September 30, 2024, the provision was based on management's analysis, bringing the CCBX allowance for credit losses to $158.1 million at December 31, 2024 compared to $150.1 million at  September 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 48102,
+      "end": 48107,
+      "old": "1.43%",
+      "new": "1.44%",
+      "context": "At December 31, 2024, our nonperforming assets were $62.7 million, or 1.52%, of total assets, compared to $66.4 million, or 1.63%, of total assets, at September 30, 2024, and $53.8 million, or 1.43%, of total assets, at December 31, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 50139,
+      "end": 50144,
+      "old": "$55.8",
+      "new": "$56.2",
+      "context": "For the quarter ended December 31, 2024, there were $136,000 community bank net charge-offs and $55.8 million in net charge-offs were recorded on CCBX loans.",
+      "checkable": false
+    },
+    {
+      "start": 51815,
+      "end": 51820,
+      "old": "1.43%",
+      "new": "1.44%",
+      "context": "| Total nonperforming assets to total assets | 1.52% | 1.63% | 1.43% |",
+      "checkable": true
+    },
+    {
+      "start": 53950,
+      "end": 53955,
+      "old": "0.19%",
+      "new": "0.20%",
+      "context": "| Total community bank nonperforming assets to total consolidated assets | < 0.01% | 0.03% | 0.19% |",
+      "checkable": true
+    },
+    {
+      "start": 58132,
+      "end": 58141,
+      "old": "3,418,832",
+      "new": "3,413,894",
+      "context": "| Loans receivable | 3,486,565 | 3,418,832 | 3,326,460 | 3,199,554 | 3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 58144,
+      "end": 58153,
+      "old": "3,326,460",
+      "new": "3,321,813",
+      "context": "| Loans receivable | 3,486,565 | 3,418,832 | 3,326,460 | 3,199,554 | 3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 58156,
+      "end": 58165,
+      "old": "3,199,554",
+      "new": "3,195,101",
+      "context": "| Loans receivable | 3,486,565 | 3,418,832 | 3,326,460 | 3,199,554 | 3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 58168,
+      "end": 58177,
+      "old": "3,026,092",
+      "new": "3,021,542",
+      "context": "| Loans receivable | 3,486,565 | 3,418,832 | 3,326,460 | 3,199,554 | 3,026,092 |",
+      "checkable": true
+    },
+    {
+      "start": 58224,
+      "end": 58233,
+      "old": "(170,263)",
+      "new": "(171,674)",
+      "context": "| Allowance for credit losses | (176,994) | (170,263) | (147,914) | (139,258) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 58236,
+      "end": 58245,
+      "old": "(147,914)",
+      "new": "(148,878)",
+      "context": "| Allowance for credit losses | (176,994) | (170,263) | (147,914) | (139,258) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 58248,
+      "end": 58257,
+      "old": "(139,258)",
+      "new": "(139,941)",
+      "context": "| Allowance for credit losses | (176,994) | (170,263) | (147,914) | (139,258) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 58260,
+      "end": 58269,
+      "old": "(116,958)",
+      "new": "(117,381)",
+      "context": "| Allowance for credit losses | (176,994) | (170,263) | (147,914) | (139,258) | (116,958) |",
+      "checkable": true
+    },
+    {
+      "start": 58316,
+      "end": 58325,
+      "old": "3,248,569",
+      "new": "3,242,220",
+      "context": "| Total loans receivable, net | 3,309,571 | 3,248,569 | 3,178,546 | 3,060,296 | 2,909,134 |",
+      "checkable": true
+    },
+    {
+      "start": 58328,
+      "end": 58337,
+      "old": "3,178,546",
+      "new": "3,172,935",
+      "context": "| Total loans receivable, net | 3,309,571 | 3,248,569 | 3,178,546 | 3,060,296 | 2,909,134 |",
+      "checkable": true
+    },
+    {
+      "start": 58340,
+      "end": 58349,
+      "old": "3,060,296",
+      "new": "3,055,160",
+      "context": "| Total loans receivable, net | 3,309,571 | 3,248,569 | 3,178,546 | 3,060,296 | 2,909,134 |",
+      "checkable": true
+    },
+    {
+      "start": 58352,
+      "end": 58361,
+      "old": "2,909,134",
+      "new": "2,904,161",
+      "context": "| Total loans receivable, net | 3,309,571 | 3,248,569 | 3,178,546 | 3,060,296 | 2,909,134 |",
+      "checkable": true
+    },
+    {
+      "start": 58408,
+      "end": 58415,
+      "old": "167,251",
+      "new": "173,600",
+      "context": "| CCBX credit enhancement asset | 181,890 | 167,251 | 143,485 | 137,276 | 107,921 |",
+      "checkable": true
+    },
+    {
+      "start": 58418,
+      "end": 58425,
+      "old": "143,485",
+      "new": "149,096",
+      "context": "| CCBX credit enhancement asset | 181,890 | 167,251 | 143,485 | 137,276 | 107,921 |",
+      "checkable": true
+    },
+    {
+      "start": 58428,
+      "end": 58435,
+      "old": "137,276",
+      "new": "142,412",
+      "context": "| CCBX credit enhancement asset | 181,890 | 167,251 | 143,485 | 137,276 | 107,921 |",
+      "checkable": true
+    },
+    {
+      "start": 58438,
+      "end": 58445,
+      "old": "107,921",
+      "new": "112,894",
+      "context": "| CCBX credit enhancement asset | 181,890 | 167,251 | 143,485 | 137,276 | 107,921 |",
+      "checkable": true
+    },
+    {
+      "start": 58700,
+      "end": 58706,
+      "old": "23,664",
+      "new": "22,315",
+      "context": "| Accrued interest receivable | 21,104 | 23,664 | 23,617 | 24,681 | 26,819 |",
+      "checkable": true
+    },
+    {
+      "start": 58709,
+      "end": 58715,
+      "old": "23,617",
+      "new": "21,620",
+      "context": "| Accrued interest receivable | 21,104 | 23,664 | 23,617 | 24,681 | 26,819 |",
+      "checkable": true
+    },
+    {
+      "start": 58718,
+      "end": 58724,
+      "old": "24,681",
+      "new": "22,485",
+      "context": "| Accrued interest receivable | 21,104 | 23,664 | 23,617 | 24,681 | 26,819 |",
+      "checkable": true
+    },
+    {
+      "start": 58727,
+      "end": 58733,
+      "old": "26,819",
+      "new": "23,458",
+      "context": "| Accrued interest receivable | 21,104 | 23,664 | 23,617 | 24,681 | 26,819 |",
+      "checkable": true
+    },
+    {
+      "start": 58976,
+      "end": 58986,
+      "old": "$4,065,821",
+      "new": "$4,064,472",
+      "context": "| Total assets | $4,121,208 | $4,065,821 | $3,961,546 | $3,865,258 | $3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 58989,
+      "end": 58999,
+      "old": "$3,961,546",
+      "new": "$3,959,549",
+      "context": "| Total assets | $4,121,208 | $4,065,821 | $3,961,546 | $3,865,258 | $3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 59002,
+      "end": 59012,
+      "old": "$3,865,258",
+      "new": "$3,863,062",
+      "context": "| Total assets | $4,121,208 | $4,065,821 | $3,961,546 | $3,865,258 | $3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 59015,
+      "end": 59025,
+      "old": "$3,753,366",
+      "new": "$3,750,005",
+      "context": "| Total assets | $4,121,208 | $4,065,821 | $3,961,546 | $3,865,258 | $3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 59552,
+      "end": 59558,
+      "old": "39,188",
+      "new": "37,839",
+      "context": "| CCBX payable | 29,171 | 39,188 | 34,536 | 33,095 | 33,651 |",
+      "checkable": true
+    },
+    {
+      "start": 59561,
+      "end": 59567,
+      "old": "34,536",
+      "new": "32,539",
+      "context": "| CCBX payable | 29,171 | 39,188 | 34,536 | 33,095 | 33,651 |",
+      "checkable": true
+    },
+    {
+      "start": 59570,
+      "end": 59576,
+      "old": "33,095",
+      "new": "30,899",
+      "context": "| CCBX payable | 29,171 | 39,188 | 34,536 | 33,095 | 33,651 |",
+      "checkable": true
+    },
+    {
+      "start": 59579,
+      "end": 59585,
+      "old": "33,651",
+      "new": "30,290",
+      "context": "| CCBX payable | 29,171 | 39,188 | 34,536 | 33,095 | 33,651 |",
+      "checkable": true
+    },
+    {
+      "start": 59688,
+      "end": 59697,
+      "old": "3,733,891",
+      "new": "3,732,542",
+      "context": "| Total liabilities | 3,682,504 | 3,733,891 | 3,644,853 | 3,561,549 | 3,458,388 |",
+      "checkable": true
+    },
+    {
+      "start": 59700,
+      "end": 59709,
+      "old": "3,644,853",
+      "new": "3,642,856",
+      "context": "| Total liabilities | 3,682,504 | 3,733,891 | 3,644,853 | 3,561,549 | 3,458,388 |",
+      "checkable": true
+    },
+    {
+      "start": 59712,
+      "end": 59721,
+      "old": "3,561,549",
+      "new": "3,559,353",
+      "context": "| Total liabilities | 3,682,504 | 3,733,891 | 3,644,853 | 3,561,549 | 3,458,388 |",
+      "checkable": true
+    },
+    {
+      "start": 59724,
+      "end": 59733,
+      "old": "3,458,388",
+      "new": "3,455,027",
+      "context": "| Total liabilities | 3,682,504 | 3,733,891 | 3,644,853 | 3,561,549 | 3,458,388 |",
+      "checkable": true
+    },
+    {
+      "start": 60141,
+      "end": 60151,
+      "old": "$4,065,821",
+      "new": "$4,064,472",
+      "context": "| Total liabilities and shareholders\u2019 equity | $4,121,208 | $4,065,821 | $3,961,546 | $3,865,258 | $3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 60154,
+      "end": 60164,
+      "old": "$3,961,546",
+      "new": "$3,959,549",
+      "context": "| Total liabilities and shareholders\u2019 equity | $4,121,208 | $4,065,821 | $3,961,546 | $3,865,258 | $3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 60167,
+      "end": 60177,
+      "old": "$3,865,258",
+      "new": "$3,863,062",
+      "context": "| Total liabilities and shareholders\u2019 equity | $4,121,208 | $4,065,821 | $3,961,546 | $3,865,258 | $3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 60180,
+      "end": 60190,
+      "old": "$3,753,366",
+      "new": "$3,750,005",
+      "context": "| Total liabilities and shareholders\u2019 equity | $4,121,208 | $4,065,821 | $3,961,546 | $3,865,258 | $3,753,366 |",
+      "checkable": true
+    },
+    {
+      "start": 60594,
+      "end": 60601,
+      "old": "$89,714",
+      "new": "$95,575",
+      "context": "| Interest and fees on loans | $89,714 | $99,590 | $90,944 | $84,621 | $81,159 |",
+      "checkable": false
+    },
+    {
+      "start": 60604,
+      "end": 60611,
+      "old": "$99,590",
+      "new": "$99,676",
+      "context": "| Interest and fees on loans | $89,714 | $99,590 | $90,944 | $84,621 | $81,159 |",
+      "checkable": true
+    },
+    {
+      "start": 60614,
+      "end": 60621,
+      "old": "$90,944",
+      "new": "$90,879",
+      "context": "| Interest and fees on loans | $89,714 | $99,590 | $90,944 | $84,621 | $81,159 |",
+      "checkable": true
+    },
+    {
+      "start": 60624,
+      "end": 60631,
+      "old": "$84,621",
+      "new": "$85,891",
+      "context": "| Interest and fees on loans | $89,714 | $99,590 | $90,944 | $84,621 | $81,159 |",
+      "checkable": true
+    },
+    {
+      "start": 60634,
+      "end": 60641,
+      "old": "$81,159",
+      "new": "$77,975",
+      "context": "| Interest and fees on loans | $89,714 | $99,590 | $90,944 | $84,621 | $81,159 |",
+      "checkable": false
+    },
+    {
+      "start": 60904,
+      "end": 60910,
+      "old": "96,587",
+      "new": "102,448",
+      "context": "| Total interest income | 96,587 | 105,079 | 97,487 | 90,472 | 88,243 |",
+      "checkable": false
+    },
+    {
+      "start": 60913,
+      "end": 60920,
+      "old": "105,079",
+      "new": "105,165",
+      "context": "| Total interest income | 96,587 | 105,079 | 97,487 | 90,472 | 88,243 |",
+      "checkable": true
+    },
+    {
+      "start": 60923,
+      "end": 60929,
+      "old": "97,487",
+      "new": "97,422",
+      "context": "| Total interest income | 96,587 | 105,079 | 97,487 | 90,472 | 88,243 |",
+      "checkable": true
+    },
+    {
+      "start": 60932,
+      "end": 60938,
+      "old": "90,472",
+      "new": "91,742",
+      "context": "| Total interest income | 96,587 | 105,079 | 97,487 | 90,472 | 88,243 |",
+      "checkable": true
+    },
+    {
+      "start": 60941,
+      "end": 60947,
+      "old": "88,243",
+      "new": "85,059",
+      "context": "| Total interest income | 96,587 | 105,079 | 97,487 | 90,472 | 88,243 |",
+      "checkable": false
+    },
+    {
+      "start": 61213,
+      "end": 61219,
+      "old": "66,516",
+      "new": "72,377",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": false
+    },
+    {
+      "start": 61222,
+      "end": 61228,
+      "old": "72,187",
+      "new": "72,273",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": true
+    },
+    {
+      "start": 61231,
+      "end": 61237,
+      "old": "66,237",
+      "new": "66,172",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": true
+    },
+    {
+      "start": 61240,
+      "end": 61246,
+      "old": "60,936",
+      "new": "62,206",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": true
+    },
+    {
+      "start": 61249,
+      "end": 61255,
+      "old": "59,657",
+      "new": "56,473",
+      "context": "| Net interest income | 66,516 | 72,187 | 66,237 | 60,936 | 59,657 |",
+      "checkable": false
+    },
+    {
+      "start": 61403,
+      "end": 61408,
+      "old": "4,649",
+      "new": "10,510",
+      "context": "| Net interest income/(expense) after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": false
+    },
+    {
+      "start": 61411,
+      "end": 61416,
+      "old": "1,930",
+      "new": "2,016",
+      "context": "| Net interest income/(expense) after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": true
+    },
+    {
+      "start": 61419,
+      "end": 61424,
+      "old": "3,912",
+      "new": "3,847",
+      "context": "| Net interest income/(expense) after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": true
+    },
+    {
+      "start": 61427,
+      "end": 61435,
+      "old": "(22,222)",
+      "new": "(20,952)",
+      "context": "| Net interest income/(expense) after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": true
+    },
+    {
+      "start": 61438,
+      "end": 61445,
+      "old": "(1,132)",
+      "new": "(4,316)",
+      "context": "| Net interest income/(expense) after provision for credit losses | 4,649 | 1,930 | 3,912 | (22,222) | (1,132) |",
+      "checkable": false
+    },
+    {
+      "start": 62063,
+      "end": 62068,
+      "old": "3,468",
+      "new": "812",
+      "context": "| Reimbursement of expenses | 3,468 | 1,843 | 1,637 | 1,033 | 1,076 |",
+      "checkable": false
+    },
+    {
+      "start": 62071,
+      "end": 62076,
+      "old": "1,843",
+      "new": "565",
+      "context": "| Reimbursement of expenses | 3,468 | 1,843 | 1,637 | 1,033 | 1,076 |",
+      "checkable": true
+    },
+    {
+      "start": 62079,
+      "end": 62084,
+      "old": "1,637",
+      "new": "857",
+      "context": "| Reimbursement of expenses | 3,468 | 1,843 | 1,637 | 1,033 | 1,076 |",
+      "checkable": true
+    },
+    {
+      "start": 62087,
+      "end": 62092,
+      "old": "1,033",
+      "new": "254",
+      "context": "| Reimbursement of expenses | 3,468 | 1,843 | 1,637 | 1,033 | 1,076 |",
+      "checkable": true
+    },
+    {
+      "start": 62095,
+      "end": 62100,
+      "old": "1,076",
+      "new": "266",
+      "context": "| Reimbursement of expenses | 3,468 | 1,843 | 1,637 | 1,033 | 1,076 |",
+      "checkable": false
+    },
+    {
+      "start": 62127,
+      "end": 62132,
+      "old": "8,210",
+      "new": "5,554",
+      "context": "| BaaS program income | 8,210 | 6,436 | 6,096 | 4,825 | 4,369 |",
+      "checkable": false
+    },
+    {
+      "start": 62135,
+      "end": 62140,
+      "old": "6,436",
+      "new": "5,158",
+      "context": "| BaaS program income | 8,210 | 6,436 | 6,096 | 4,825 | 4,369 |",
+      "checkable": true
+    },
+    {
+      "start": 62143,
+      "end": 62148,
+      "old": "6,096",
+      "new": "5,316",
+      "context": "| BaaS program income | 8,210 | 6,436 | 6,096 | 4,825 | 4,369 |",
+      "checkable": true
+    },
+    {
+      "start": 62151,
+      "end": 62156,
+      "old": "4,825",
+      "new": "4,046",
+      "context": "| BaaS program income | 8,210 | 6,436 | 6,096 | 4,825 | 4,369 |",
+      "checkable": true
+    },
+    {
+      "start": 62159,
+      "end": 62164,
+      "old": "4,369",
+      "new": "3,559",
+      "context": "| BaaS program income | 8,210 | 6,436 | 6,096 | 4,825 | 4,369 |",
+      "checkable": false
+    },
+    {
+      "start": 62411,
+      "end": 62417,
+      "old": "76,756",
+      "new": "74,100",
+      "context": "| Total noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": false
+    },
+    {
+      "start": 62420,
+      "end": 62426,
+      "old": "80,068",
+      "new": "78,790",
+      "context": "| Total noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": true
+    },
+    {
+      "start": 62429,
+      "end": 62435,
+      "old": "69,918",
+      "new": "69,138",
+      "context": "| Total noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": true
+    },
+    {
+      "start": 62438,
+      "end": 62444,
+      "old": "86,955",
+      "new": "86,176",
+      "context": "| Total noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": true
+    },
+    {
+      "start": 62447,
+      "end": 62453,
+      "old": "64,694",
+      "new": "63,884",
+      "context": "| Total noninterest income | 76,756 | 80,068 | 69,918 | 86,955 | 64,694 |",
+      "checkable": false
+    },
+    {
+      "start": 62805,
+      "end": 62810,
+      "old": "2,745",
+      "new": "89",
+      "context": "| Point of sale expense | 2,745 | 1,351 | 852 | 869 | 899 |",
+      "checkable": true
+    },
+    {
+      "start": 62813,
+      "end": 62818,
+      "old": "1,351",
+      "new": "73",
+      "context": "| Point of sale expense | 2,745 | 1,351 | 852 | 869 | 899 |",
+      "checkable": true
+    },
+    {
+      "start": 62821,
+      "end": 62824,
+      "old": "852",
+      "new": "72",
+      "context": "| Point of sale expense | 2,745 | 1,351 | 852 | 869 | 899 |",
+      "checkable": true
+    },
+    {
+      "start": 62827,
+      "end": 62830,
+      "old": "869",
+      "new": "90",
+      "context": "| Point of sale expense | 2,745 | 1,351 | 852 | 869 | 899 |",
+      "checkable": true
+    },
+    {
+      "start": 62833,
+      "end": 62836,
+      "old": "899",
+      "new": "89",
+      "context": "| Point of sale expense | 2,745 | 1,351 | 852 | 869 | 899 |",
+      "checkable": true
+    },
+    {
+      "start": 63209,
+      "end": 63215,
+      "old": "34,304",
+      "new": "31,648",
+      "context": "| Noninterest expense, excluding BaaS loan and BaaS fraud expense | 34,304 | 30,920 | 27,949 | 30,258 | 26,614 |",
+      "checkable": false
+    },
+    {
+      "start": 63218,
+      "end": 63224,
+      "old": "30,920",
+      "new": "29,642",
+      "context": "| Noninterest expense, excluding BaaS loan and BaaS fraud expense | 34,304 | 30,920 | 27,949 | 30,258 | 26,614 |",
+      "checkable": true
+    },
+    {
+      "start": 63227,
+      "end": 63233,
+      "old": "27,949",
+      "new": "27,169",
+      "context": "| Noninterest expense, excluding BaaS loan and BaaS fraud expense | 34,304 | 30,920 | 27,949 | 30,258 | 26,614 |",
+      "checkable": true
+    },
+    {
+      "start": 63236,
+      "end": 63242,
+      "old": "30,258",
+      "new": "29,479",
+      "context": "| Noninterest expense, excluding BaaS loan and BaaS fraud expense | 34,304 | 30,920 | 27,949 | 30,258 | 26,614 |",
+      "checkable": true
+    },
+    {
+      "start": 63245,
+      "end": 63251,
+      "old": "26,614",
+      "new": "25,804",
+      "context": "| Noninterest expense, excluding BaaS loan and BaaS fraud expense | 34,304 | 30,920 | 27,949 | 30,258 | 26,614 |",
+      "checkable": false
+    },
+    {
+      "start": 63286,
+      "end": 63292,
+      "old": "24,859",
+      "new": "30,720",
+      "context": "| BaaS loan expense | 24,859 | 32,612 | 29,076 | 24,837 | 24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 63295,
+      "end": 63301,
+      "old": "32,612",
+      "new": "32,698",
+      "context": "| BaaS loan expense | 24,859 | 32,612 | 29,076 | 24,837 | 24,310 |",
+      "checkable": true
+    },
+    {
+      "start": 63304,
+      "end": 63310,
+      "old": "29,076",
+      "new": "29,011",
+      "context": "| BaaS loan expense | 24,859 | 32,612 | 29,076 | 24,837 | 24,310 |",
+      "checkable": true
+    },
+    {
+      "start": 63313,
+      "end": 63319,
+      "old": "24,837",
+      "new": "26,107",
+      "context": "| BaaS loan expense | 24,859 | 32,612 | 29,076 | 24,837 | 24,310 |",
+      "checkable": true
+    },
+    {
+      "start": 63322,
+      "end": 63328,
+      "old": "24,310",
+      "new": "21,126",
+      "context": "| BaaS loan expense | 24,859 | 32,612 | 29,076 | 24,837 | 24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 63460,
+      "end": 63466,
+      "old": "29,902",
+      "new": "35,763",
+      "context": "| BaaS loan and fraud expense | 29,902 | 34,696 | 30,860 | 25,760 | 25,089 |",
+      "checkable": false
+    },
+    {
+      "start": 63469,
+      "end": 63475,
+      "old": "34,696",
+      "new": "34,782",
+      "context": "| BaaS loan and fraud expense | 29,902 | 34,696 | 30,860 | 25,760 | 25,089 |",
+      "checkable": true
+    },
+    {
+      "start": 63478,
+      "end": 63484,
+      "old": "30,860",
+      "new": "30,795",
+      "context": "| BaaS loan and fraud expense | 29,902 | 34,696 | 30,860 | 25,760 | 25,089 |",
+      "checkable": true
+    },
+    {
+      "start": 63487,
+      "end": 63493,
+      "old": "25,760",
+      "new": "27,030",
+      "context": "| BaaS loan and fraud expense | 29,902 | 34,696 | 30,860 | 25,760 | 25,089 |",
+      "checkable": true
+    },
+    {
+      "start": 63496,
+      "end": 63502,
+      "old": "25,089",
+      "new": "21,905",
+      "context": "| BaaS loan and fraud expense | 29,902 | 34,696 | 30,860 | 25,760 | 25,089 |",
+      "checkable": false
+    },
+    {
+      "start": 63535,
+      "end": 63541,
+      "old": "64,206",
+      "new": "67,411",
+      "context": "| Total noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": false
+    },
+    {
+      "start": 63544,
+      "end": 63550,
+      "old": "65,616",
+      "new": "64,424",
+      "context": "| Total noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": true
+    },
+    {
+      "start": 63553,
+      "end": 63559,
+      "old": "58,809",
+      "new": "57,964",
+      "context": "| Total noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": true
+    },
+    {
+      "start": 63562,
+      "end": 63568,
+      "old": "56,018",
+      "new": "56,509",
+      "context": "| Total noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": true
+    },
+    {
+      "start": 63571,
+      "end": 63577,
+      "old": "51,703",
+      "new": "47,709",
+      "context": "| Total noninterest expense | 64,206 | 65,616 | 58,809 | 56,018 | 51,703 |",
+      "checkable": false
+    },
+    {
+      "start": 65258,
+      "end": 65264,
+      "old": "89,714",
+      "new": "95,575",
+      "context": "| Loans receivable (3) | 3,419,476 | 89,714 | 10.44 | 3,464,871 | 99,590 | 11.43 | 3,007,289 | 81,159 | 10.71 |",
+      "checkable": false
+    },
+    {
+      "start": 65267,
+      "end": 65272,
+      "old": "10.44",
+      "new": "11.12",
+      "context": "| Loans receivable (3) | 3,419,476 | 89,714 | 10.44 | 3,464,871 | 99,590 | 11.43 | 3,007,289 | 81,159 | 10.71 |",
+      "checkable": false
+    },
+    {
+      "start": 65287,
+      "end": 65293,
+      "old": "99,590",
+      "new": "99,676",
+      "context": "| Loans receivable (3) | 3,419,476 | 89,714 | 10.44 | 3,464,871 | 99,590 | 11.43 | 3,007,289 | 81,159 | 10.71 |",
+      "checkable": true
+    },
+    {
+      "start": 65296,
+      "end": 65301,
+      "old": "11.43",
+      "new": "11.44",
+      "context": "| Loans receivable (3) | 3,419,476 | 89,714 | 10.44 | 3,464,871 | 99,590 | 11.43 | 3,007,289 | 81,159 | 10.71 |",
+      "checkable": true
+    },
+    {
+      "start": 65316,
+      "end": 65322,
+      "old": "81,159",
+      "new": "77,975",
+      "context": "| Loans receivable (3) | 3,419,476 | 89,714 | 10.44 | 3,464,871 | 99,590 | 11.43 | 3,007,289 | 81,159 | 10.71 |",
+      "checkable": false
+    },
+    {
+      "start": 65325,
+      "end": 65330,
+      "old": "10.71",
+      "new": "10.29",
+      "context": "| Loans receivable (3) | 3,419,476 | 89,714 | 10.44 | 3,464,871 | 99,590 | 11.43 | 3,007,289 | 81,159 | 10.71 |",
+      "checkable": false
+    },
+    {
+      "start": 65379,
+      "end": 65385,
+      "old": "96,587",
+      "new": "102,448",
+      "context": "| Total interest earning assets | 3,980,078 | 96,587 | 9.65 | 3,875,911 | 105,079 | 10.79 | 3,581,772 | 88,243 | 9.77 |",
+      "checkable": false
+    },
+    {
+      "start": 65388,
+      "end": 65392,
+      "old": "9.65",
+      "new": "10.24",
+      "context": "| Total interest earning assets | 3,980,078 | 96,587 | 9.65 | 3,875,911 | 105,079 | 10.79 | 3,581,772 | 88,243 | 9.77 |",
+      "checkable": false
+    },
+    {
+      "start": 65407,
+      "end": 65414,
+      "old": "105,079",
+      "new": "105,165",
+      "context": "| Total interest earning assets | 3,980,078 | 96,587 | 9.65 | 3,875,911 | 105,079 | 10.79 | 3,581,772 | 88,243 | 9.77 |",
+      "checkable": true
+    },
+    {
+      "start": 65437,
+      "end": 65443,
+      "old": "88,243",
+      "new": "85,059",
+      "context": "| Total interest earning assets | 3,980,078 | 96,587 | 9.65 | 3,875,911 | 105,079 | 10.79 | 3,581,772 | 88,243 | 9.77 |",
+      "checkable": false
+    },
+    {
+      "start": 65446,
+      "end": 65450,
+      "old": "9.77",
+      "new": "9.42",
+      "context": "| Total interest earning assets | 3,980,078 | 96,587 | 9.65 | 3,875,911 | 105,079 | 10.79 | 3,581,772 | 88,243 | 9.77 |",
+      "checkable": false
+    },
+    {
+      "start": 66756,
+      "end": 66763,
+      "old": "$66,516",
+      "new": "$72,377",
+      "context": "| Net interest income |  | $66,516 |  |  | $72,187 |  |  | $59,657 |  |",
+      "checkable": false
+    },
+    {
+      "start": 66772,
+      "end": 66779,
+      "old": "$72,187",
+      "new": "$72,273",
+      "context": "| Net interest income |  | $66,516 |  |  | $72,187 |  |  | $59,657 |  |",
+      "checkable": true
+    },
+    {
+      "start": 66788,
+      "end": 66795,
+      "old": "$59,657",
+      "new": "$56,473",
+      "context": "| Net interest income |  | $66,516 |  |  | $72,187 |  |  | $59,657 |  |",
+      "checkable": false
+    },
+    {
+      "start": 66832,
+      "end": 66837,
+      "old": "5.82%",
+      "new": "6.40%",
+      "context": "| Interest rate spread |  |  | 5.82% |  |  | 6.46% |  |  | 5.59% |",
+      "checkable": false
+    },
+    {
+      "start": 66846,
+      "end": 66851,
+      "old": "6.46%",
+      "new": "6.47%",
+      "context": "| Interest rate spread |  |  | 5.82% |  |  | 6.46% |  |  | 5.59% |",
+      "checkable": false
+    },
+    {
+      "start": 66860,
+      "end": 66865,
+      "old": "5.59%",
+      "new": "5.23%",
+      "context": "| Interest rate spread |  |  | 5.82% |  |  | 6.46% |  |  | 5.59% |",
+      "checkable": true
+    },
+    {
+      "start": 66902,
+      "end": 66907,
+      "old": "6.65%",
+      "new": "7.23%",
+      "context": "| Net interest margin (4) |  |  | 6.65% |  |  | 7.41% |  |  | 6.61% |",
+      "checkable": false
+    },
+    {
+      "start": 66916,
+      "end": 66921,
+      "old": "7.41%",
+      "new": "7.42%",
+      "context": "| Net interest margin (4) |  |  | 6.65% |  |  | 7.41% |  |  | 6.61% |",
+      "checkable": false
+    },
+    {
+      "start": 66930,
+      "end": 66935,
+      "old": "6.61%",
+      "new": "6.26%",
+      "context": "| Net interest margin (4) |  |  | 6.65% |  |  | 7.41% |  |  | 6.61% |",
+      "checkable": false
+    },
+    {
+      "start": 69126,
+      "end": 69133,
+      "old": "$58,671",
+      "new": "$64,532",
+      "context": "| Loans receivable (2)(4) | $1,527,178 | $58,671 | 15.28% | $1,552,443 | $67,692 | 17.35% | $1,196,137 | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 69136,
+      "end": 69142,
+      "old": "15.28%",
+      "new": "16.81%",
+      "context": "| Loans receivable (2)(4) | $1,527,178 | $58,671 | 15.28% | $1,552,443 | $67,692 | 17.35% | $1,196,137 | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 69158,
+      "end": 69165,
+      "old": "$67,692",
+      "new": "$67,778",
+      "context": "| Loans receivable (2)(4) | $1,527,178 | $58,671 | 15.28% | $1,552,443 | $67,692 | 17.35% | $1,196,137 | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 69168,
+      "end": 69174,
+      "old": "17.35%",
+      "new": "17.37%",
+      "context": "| Loans receivable (2)(4) | $1,527,178 | $58,671 | 15.28% | $1,552,443 | $67,692 | 17.35% | $1,196,137 | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 69190,
+      "end": 69197,
+      "old": "$52,327",
+      "new": "$49,143",
+      "context": "| Loans receivable (2)(4) | $1,527,178 | $58,671 | 15.28% | $1,552,443 | $67,692 | 17.35% | $1,196,137 | $52,327 | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 69200,
+      "end": 69206,
+      "old": "17.36%",
+      "new": "16.30%",
+      "context": "| Loans receivable (2)(4) | $1,527,178 | $58,671 | 15.28% | $1,552,443 | $67,692 | 17.35% | $1,196,137 | $52,327 | 17.36% |",
+      "checkable": true
+    },
+    {
+      "start": 69350,
+      "end": 69356,
+      "old": "65,678",
+      "new": "71,539",
+      "context": "| Total interest earning assets | 2,110,954 | 65,678 | 12.38 | 2,048,918 | 74,456 | 14.46 | 1,765,502 | 60,164 | 13.52 |",
+      "checkable": false
+    },
+    {
+      "start": 69359,
+      "end": 69364,
+      "old": "12.38",
+      "new": "13.48",
+      "context": "| Total interest earning assets | 2,110,954 | 65,678 | 12.38 | 2,048,918 | 74,456 | 14.46 | 1,765,502 | 60,164 | 13.52 |",
+      "checkable": false
+    },
+    {
+      "start": 69379,
+      "end": 69385,
+      "old": "74,456",
+      "new": "74,542",
+      "context": "| Total interest earning assets | 2,110,954 | 65,678 | 12.38 | 2,048,918 | 74,456 | 14.46 | 1,765,502 | 60,164 | 13.52 |",
+      "checkable": false
+    },
+    {
+      "start": 69388,
+      "end": 69393,
+      "old": "14.46",
+      "new": "14.47",
+      "context": "| Total interest earning assets | 2,110,954 | 65,678 | 12.38 | 2,048,918 | 74,456 | 14.46 | 1,765,502 | 60,164 | 13.52 |",
+      "checkable": false
+    },
+    {
+      "start": 69408,
+      "end": 69414,
+      "old": "60,164",
+      "new": "56,980",
+      "context": "| Total interest earning assets | 2,110,954 | 65,678 | 12.38 | 2,048,918 | 74,456 | 14.46 | 1,765,502 | 60,164 | 13.52 |",
+      "checkable": false
+    },
+    {
+      "start": 69417,
+      "end": 69422,
+      "old": "13.52",
+      "new": "12.80",
+      "context": "| Total interest earning assets | 2,110,954 | 65,678 | 12.38 | 2,048,918 | 74,456 | 14.46 | 1,765,502 | 60,164 | 13.52 |",
+      "checkable": false
+    },
+    {
+      "start": 69874,
+      "end": 69881,
+      "old": "$43,435",
+      "new": "$49,296",
+      "context": "| Net interest income |  | $43,435 |  |  | $49,637 |  |  | $38,338 |  |",
+      "checkable": false
+    },
+    {
+      "start": 69890,
+      "end": 69897,
+      "old": "$49,637",
+      "new": "$49,723",
+      "context": "| Net interest income |  | $43,435 |  |  | $49,637 |  |  | $38,338 |  |",
+      "checkable": false
+    },
+    {
+      "start": 69906,
+      "end": 69913,
+      "old": "$38,338",
+      "new": "$35,154",
+      "context": "| Net interest income |  | $43,435 |  |  | $49,637 |  |  | $38,338 |  |",
+      "checkable": false
+    },
+    {
+      "start": 69953,
+      "end": 69958,
+      "old": "8.19%",
+      "new": "9.29%",
+      "context": "| Net interest margin (3) |  |  | 8.19% |  |  | 9.64% |  |  | 8.62% |",
+      "checkable": false
+    },
+    {
+      "start": 69967,
+      "end": 69972,
+      "old": "9.64%",
+      "new": "9.65%",
+      "context": "| Net interest margin (3) |  |  | 8.19% |  |  | 9.64% |  |  | 8.62% |",
+      "checkable": false
+    },
+    {
+      "start": 69981,
+      "end": 69986,
+      "old": "8.62%",
+      "new": "7.90%",
+      "context": "| Net interest margin (3) |  |  | 8.19% |  |  | 9.64% |  |  | 8.62% |",
+      "checkable": true
+    },
+    {
+      "start": 75576,
+      "end": 75582,
+      "old": "15.28%",
+      "new": null,
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
+      "checkable": false
+    },
+    {
+      "start": 75585,
+      "end": 75591,
+      "old": "17.35%",
+      "new": null,
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
+      "checkable": false
+    },
+    {
+      "start": 75594,
+      "end": 75600,
+      "old": "17.36%",
+      "new": null,
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
+      "checkable": false
+    },
+    {
+      "start": 75603,
+      "end": 75609,
+      "old": "16.89%",
+      "new": null,
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
+      "checkable": false
+    },
+    {
+      "start": 75615,
+      "end": 75621,
+      "old": "16.89%",
+      "new": null,
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
+      "checkable": false
+    },
+    {
+      "start": 75794,
+      "end": 75800,
+      "old": "58,671",
+      "new": null,
+      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
+      "checkable": false
+    },
+    {
+      "start": 75803,
+      "end": 75809,
+      "old": "67,692",
+      "new": null,
+      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
+      "checkable": false
+    },
+    {
+      "start": 75812,
+      "end": 75818,
+      "old": "52,327",
+      "new": null,
+      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
+      "checkable": false
+    },
+    {
+      "start": 75821,
+      "end": 75828,
+      "old": "241,134",
+      "new": null,
+      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
+      "checkable": false
+    },
+    {
+      "start": 75834,
+      "end": 75841,
+      "old": "204,458",
+      "new": "67,778",
+      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
+      "checkable": false
+    },
+    {
+      "start": 75869,
+      "end": 75877,
+      "old": "(24,859)",
+      "new": null,
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 75880,
+      "end": 75888,
+      "old": "(32,612)",
+      "new": null,
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 75891,
+      "end": 75899,
+      "old": "(24,310)",
+      "new": null,
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 75905,
+      "end": 75914,
+      "old": "(111,384)",
+      "new": "(32,698)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 75920,
+      "end": 75928,
+      "old": "(86,900)",
+      "new": null,
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 76089,
+      "end": 76094,
+      "old": "9.30%",
+      "new": "9.29%",
+      "context": "| Net BaaS loan income divided by average CCBX loans (1) | 8.81% | 8.99% | 9.30% | 9.09% |  | 9.71% |  |",
+      "checkable": false
+    },
+    {
+      "start": 76229,
+      "end": 76234,
+      "old": "8.19%",
+      "new": null,
+      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |",
+      "checkable": false
+    },
+    {
+      "start": 76237,
+      "end": 76242,
+      "old": "9.64%",
+      "new": null,
+      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |",
+      "checkable": false
+    },
+    {
+      "start": 76245,
+      "end": 76250,
+      "old": "8.62%",
+      "new": null,
+      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |",
+      "checkable": false
+    },
+    {
+      "start": 76253,
+      "end": 76258,
+      "old": "8.87%",
+      "new": null,
+      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |",
+      "checkable": false
+    },
+    {
+      "start": 76396,
+      "end": 76402,
+      "old": "43,435",
+      "new": null,
+      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |",
+      "checkable": false
+    },
+    {
+      "start": 76405,
+      "end": 76411,
+      "old": "49,637",
+      "new": null,
+      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |",
+      "checkable": false
+    },
+    {
+      "start": 76414,
+      "end": 76420,
+      "old": "38,338",
+      "new": null,
+      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |",
+      "checkable": false
+    },
+    {
+      "start": 76423,
+      "end": 76430,
+      "old": "177,320",
+      "new": null,
+      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |",
+      "checkable": false
+    },
+    {
+      "start": 76436,
+      "end": 76443,
+      "old": "151,883",
+      "new": "49,723",
+      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |",
+      "checkable": false
+    },
+    {
+      "start": 76477,
+      "end": 76485,
+      "old": "(24,859)",
+      "new": null,
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 76488,
+      "end": 76496,
+      "old": "(32,612)",
+      "new": null,
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 76499,
+      "end": 76507,
+      "old": "(24,310)",
+      "new": null,
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 76513,
+      "end": 76522,
+      "old": "(111,384)",
+      "new": "(32,698)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 76528,
+      "end": 76536,
+      "old": "(86,900)",
+      "new": null,
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 77167,
+      "end": 77172,
+      "old": "6.65%",
+      "new": null,
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": false
+    },
+    {
+      "start": 77175,
+      "end": 77180,
+      "old": "7.41%",
+      "new": null,
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": false
+    },
+    {
+      "start": 77183,
+      "end": 77188,
+      "old": "6.61%",
+      "new": null,
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": false
+    },
+    {
+      "start": 77194,
+      "end": 77199,
+      "old": "6.99%",
+      "new": "7.42%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": false
+    },
+    {
+      "start": 77205,
+      "end": 77210,
+      "old": "7.10%",
+      "new": null,
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
+      "checkable": false
+    },
+    {
+      "start": 77335,
+      "end": 77341,
+      "old": "66,516",
+      "new": null,
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": false
+    },
+    {
+      "start": 77344,
+      "end": 77350,
+      "old": "72,187",
+      "new": null,
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": false
+    },
+    {
+      "start": 77353,
+      "end": 77359,
+      "old": "59,657",
+      "new": null,
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": false
+    },
+    {
+      "start": 77365,
+      "end": 77372,
+      "old": "265,876",
+      "new": "72,273",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": true
+    },
+    {
+      "start": 77378,
+      "end": 77385,
+      "old": "238,727",
+      "new": null,
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
+      "checkable": false
+    },
+    {
+      "start": 77419,
+      "end": 77427,
+      "old": "(24,859)",
+      "new": null,
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 77430,
+      "end": 77438,
+      "old": "(32,612)",
+      "new": "(30,720)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 77444,
+      "end": 77452,
+      "old": "(24,310)",
+      "new": "(32,698)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 77458,
+      "end": 77467,
+      "old": "(111,384)",
+      "new": "(21,126)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 77473,
+      "end": 77481,
+      "old": "(86,900)",
+      "new": null,
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 77815,
+      "end": 77821,
+      "old": "10.44%",
+      "new": null,
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": false
+    },
+    {
+      "start": 77824,
+      "end": 77830,
+      "old": "11.43%",
+      "new": null,
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": false
+    },
+    {
+      "start": 77833,
+      "end": 77839,
+      "old": "10.71%",
+      "new": null,
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": false
+    },
+    {
+      "start": 77845,
+      "end": 77851,
+      "old": "10.99%",
+      "new": "11.44%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": true
+    },
+    {
+      "start": 77857,
+      "end": 77863,
+      "old": "10.60%",
+      "new": null,
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
+      "checkable": false
+    },
+    {
+      "start": 78029,
+      "end": 78035,
+      "old": "89,714",
+      "new": null,
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": false
+    },
+    {
+      "start": 78038,
+      "end": 78044,
+      "old": "99,590",
+      "new": null,
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": false
+    },
+    {
+      "start": 78047,
+      "end": 78053,
+      "old": "81,159",
+      "new": null,
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": false
+    },
+    {
+      "start": 78059,
+      "end": 78066,
+      "old": "364,869",
+      "new": "99,676",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": true
+    },
+    {
+      "start": 78072,
+      "end": 78079,
+      "old": "311,441",
+      "new": null,
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
+      "checkable": false
+    },
+    {
+      "start": 78107,
+      "end": 78115,
+      "old": "(24,859)",
+      "new": null,
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 78118,
+      "end": 78126,
+      "old": "(32,612)",
+      "new": "(30,720)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 78129,
+      "end": 78137,
+      "old": "(24,310)",
+      "new": null,
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": false
+    },
+    {
+      "start": 78146,
+      "end": 78155,
+      "old": "(111,384)",
+      "new": "(118,536)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 78161,
+      "end": 78169,
+      "old": "(86,900)",
+      "new": "(79,748)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
+      "checkable": true
+    },
+    {
+      "start": 78945,
+      "end": 78952,
+      "old": "$64,206",
+      "new": "$67,411",
+      "context": "| Noninterest expense (GAAP) | $64,206 | $65,616 | $51,703 |",
+      "checkable": false
+    },
+    {
+      "start": 78955,
+      "end": 78962,
+      "old": "$65,616",
+      "new": "$64,424",
+      "context": "| Noninterest expense (GAAP) | $64,206 | $65,616 | $51,703 |",
+      "checkable": true
+    },
+    {
+      "start": 78965,
+      "end": 78972,
+      "old": "$51,703",
+      "new": "$47,709",
+      "context": "| Noninterest expense (GAAP) | $64,206 | $65,616 | $51,703 |",
+      "checkable": false
+    },
+    {
+      "start": 79003,
+      "end": 79009,
+      "old": "24,859",
+      "new": "30,720",
+      "context": "| Less: BaaS loan expense | 24,859 | 32,612 | 24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 79012,
+      "end": 79018,
+      "old": "32,612",
+      "new": "32,698",
+      "context": "| Less: BaaS loan expense | 24,859 | 32,612 | 24,310 |",
+      "checkable": true
+    },
+    {
+      "start": 79021,
+      "end": 79027,
+      "old": "24,310",
+      "new": "21,126",
+      "context": "| Less: BaaS loan expense | 24,859 | 32,612 | 24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 79117,
+      "end": 79122,
+      "old": "3,468",
+      "new": "812",
+      "context": "| Less: Reimbursement of expenses | 3,468 | 1,843 | 1,076 |",
+      "checkable": false
+    },
+    {
+      "start": 79125,
+      "end": 79130,
+      "old": "1,843",
+      "new": "565",
+      "context": "| Less: Reimbursement of expenses | 3,468 | 1,843 | 1,076 |",
+      "checkable": true
+    },
+    {
+      "start": 79133,
+      "end": 79138,
+      "old": "1,076",
+      "new": "266",
+      "context": "| Less: Reimbursement of expenses | 3,468 | 1,843 | 1,076 |",
+      "checkable": false
+    },
+    {
+      "start": 86079,
+      "end": 86085,
+      "old": "28,533",
+      "new": null,
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
+      "checkable": false
+    },
+    {
+      "start": 86088,
+      "end": 86093,
+      "old": "5,664",
+      "new": null,
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
+      "checkable": false
+    },
+    {
+      "start": 86096,
+      "end": 86102,
+      "old": "34,197",
+      "new": null,
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
+      "checkable": false
+    },
+    {
+      "start": 86105,
+      "end": 86108,
+      "old": "0.6",
+      "new": null,
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
+      "checkable": false
+    },
+    {
+      "start": 86111,
+      "end": 86113,
+      "old": "14",
+      "new": null,
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
+      "checkable": false
+    },
+    {
+      "start": 86116,
+      "end": 86121,
+      "old": "2,052",
+      "new": null,
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
+      "checkable": false
+    },
+    {
+      "start": 86142,
+      "end": 86147,
+      "old": "5,604",
+      "new": null,
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
+      "checkable": false
+    },
+    {
+      "start": 86150,
+      "end": 86155,
+      "old": "4,581",
+      "new": null,
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
+      "checkable": false
+    },
+    {
+      "start": 86158,
+      "end": 86164,
+      "old": "10,185",
+      "new": null,
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
+      "checkable": false
+    },
+    {
+      "start": 86167,
+      "end": 86170,
+      "old": "0.2",
+      "new": null,
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
+      "checkable": false
+    },
+    {
+      "start": 86173,
+      "end": 86176,
+      "old": "147",
+      "new": null,
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
+      "checkable": false
+    },
+    {
+      "start": 86179,
+      "end": 86181,
+      "old": "38",
+      "new": null,
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
+      "checkable": false
+    },
+    {
+      "start": 86287,
+      "end": 86293,
+      "old": "70,130",
+      "new": "64,703",
+      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |",
+      "checkable": true
+    },
+    {
+      "start": 86296,
+      "end": 86302,
+      "old": "45,360",
+      "new": "31,920",
+      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |",
+      "checkable": true
+    },
+    {
+      "start": 86305,
+      "end": 86312,
+      "old": "115,490",
+      "new": "96,623",
+      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |",
+      "checkable": true
+    },
+    {
+      "start": 86315,
+      "end": 86318,
+      "old": "2.1",
+      "new": null,
+      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |",
+      "checkable": false
+    },
+    {
+      "start": 86321,
+      "end": 86323,
+      "old": "55",
+      "new": "1.7",
+      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |",
+      "checkable": true
+    },
+    {
+      "start": 86326,
+      "end": 86331,
+      "old": "1,275",
+      "new": null,
+      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |",
+      "checkable": false
+    },
+    {
+      "start": 90444,
+      "end": 90451,
+      "old": "480,000",
+      "new": "480,069",
+      "context": "| All other commercial & industrial loans | 33,961 | 2.1 | 19,104 | 480,000 | 834 |",
+      "checkable": true
+    },
+    {
+      "start": 90793,
+      "end": 90800,
+      "old": "807,484",
+      "new": "820,000",
+      "context": "| Credit cards - total | 528,554 | 33.0 | 717,198 | 807,484 | 26,742 |",
+      "checkable": true
+    },
+    {
+      "start": 90996,
+      "end": 91005,
+      "old": "1,787,118",
+      "new": "1,774,533",
+      "context": "| Installment loans - total | 656,797 | 40.9 | 15,806 | 1,787,118 | 5,332 |",
+      "checkable": true
+    },
+    {
+      "start": 95713,
+      "end": 95719,
+      "old": "15.28%",
+      "new": "16.81%",
+      "context": "| Yield on loans (1) | 15.28% | 17.35% | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 95722,
+      "end": 95728,
+      "old": "17.35%",
+      "new": "17.37%",
+      "context": "| Yield on loans (1) | 15.28% | 17.35% | 17.36% |",
+      "checkable": false
+    },
+    {
+      "start": 95731,
+      "end": 95737,
+      "old": "17.36%",
+      "new": "16.30%",
+      "context": "| Yield on loans (1) | 15.28% | 17.35% | 17.36% |",
+      "checkable": true
+    },
+    {
+      "start": 95770,
+      "end": 95777,
+      "old": "$58,671",
+      "new": "$64,532",
+      "context": "| BaaS loan interest income | $58,671 | $67,692 | $52,327 |",
+      "checkable": false
+    },
+    {
+      "start": 95780,
+      "end": 95787,
+      "old": "$67,692",
+      "new": "$67,778",
+      "context": "| BaaS loan interest income | $58,671 | $67,692 | $52,327 |",
+      "checkable": false
+    },
+    {
+      "start": 95790,
+      "end": 95797,
+      "old": "$52,327",
+      "new": "$49,143",
+      "context": "| BaaS loan interest income | $58,671 | $67,692 | $52,327 |",
+      "checkable": false
+    },
+    {
+      "start": 95828,
+      "end": 95834,
+      "old": "24,859",
+      "new": "30,720",
+      "context": "| Less: BaaS loan expense | 24,859 | 32,612 | 24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 95837,
+      "end": 95843,
+      "old": "32,612",
+      "new": "32,698",
+      "context": "| Less: BaaS loan expense | 24,859 | 32,612 | 24,310 |",
+      "checkable": true
+    },
+    {
+      "start": 95846,
+      "end": 95852,
+      "old": "24,310",
+      "new": "21,126",
+      "context": "| Less: BaaS loan expense | 24,859 | 32,612 | 24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 95992,
+      "end": 95997,
+      "old": "9.30%",
+      "new": "9.29%",
+      "context": "| Net BaaS loan income divided by average BaaS loans (1)(2) | 8.81% | 8.99% | 9.30% |",
+      "checkable": false
+    },
+    {
+      "start": 97546,
+      "end": 97553,
+      "old": "$58,671",
+      "new": "$64,532",
+      "context": "| Loan interest income | $58,671 | $67,692 | $52,327 |",
+      "checkable": false
+    },
+    {
+      "start": 97556,
+      "end": 97563,
+      "old": "$67,692",
+      "new": "$67,778",
+      "context": "| Loan interest income | $58,671 | $67,692 | $52,327 |",
+      "checkable": false
+    },
+    {
+      "start": 97566,
+      "end": 97573,
+      "old": "$52,327",
+      "new": "$49,143",
+      "context": "| Loan interest income | $58,671 | $67,692 | $52,327 |",
+      "checkable": false
+    },
+    {
+      "start": 97607,
+      "end": 97614,
+      "old": "$58,671",
+      "new": "$64,532",
+      "context": "| Total BaaS interest income | $58,671 | $67,692 | $52,327 |",
+      "checkable": false
+    },
+    {
+      "start": 97617,
+      "end": 97624,
+      "old": "$67,692",
+      "new": "$67,778",
+      "context": "| Total BaaS interest income | $58,671 | $67,692 | $52,327 |",
+      "checkable": false
+    },
+    {
+      "start": 97627,
+      "end": 97634,
+      "old": "$52,327",
+      "new": "$49,143",
+      "context": "| Total BaaS interest income | $58,671 | $67,692 | $52,327 |",
+      "checkable": false
+    },
+    {
+      "start": 98313,
+      "end": 98318,
+      "old": "3,468",
+      "new": "812",
+      "context": "| Reimbursement of expenses | 3,468 | 1,843 | 1,076 |",
+      "checkable": false
+    },
+    {
+      "start": 98321,
+      "end": 98326,
+      "old": "1,843",
+      "new": "565",
+      "context": "| Reimbursement of expenses | 3,468 | 1,843 | 1,076 |",
+      "checkable": true
+    },
+    {
+      "start": 98329,
+      "end": 98334,
+      "old": "1,076",
+      "new": "266",
+      "context": "| Reimbursement of expenses | 3,468 | 1,843 | 1,076 |",
+      "checkable": false
+    },
+    {
+      "start": 98361,
+      "end": 98366,
+      "old": "8,210",
+      "new": "5,554",
+      "context": "| BaaS program income | 8,210 | 6,436 | 4,369 |",
+      "checkable": false
+    },
+    {
+      "start": 98369,
+      "end": 98374,
+      "old": "6,436",
+      "new": "5,158",
+      "context": "| BaaS program income | 8,210 | 6,436 | 4,369 |",
+      "checkable": true
+    },
+    {
+      "start": 98377,
+      "end": 98382,
+      "old": "4,369",
+      "new": "3,559",
+      "context": "| BaaS program income | 8,210 | 6,436 | 4,369 |",
+      "checkable": false
+    },
+    {
+      "start": 98626,
+      "end": 98633,
+      "old": "$75,350",
+      "new": "$72,694",
+      "context": "| Total noninterest BaaS income | $75,350 | $78,628 | $63,597 |",
+      "checkable": false
+    },
+    {
+      "start": 98636,
+      "end": 98643,
+      "old": "$78,628",
+      "new": "$77,350",
+      "context": "| Total noninterest BaaS income | $75,350 | $78,628 | $63,597 |",
+      "checkable": false
+    },
+    {
+      "start": 98646,
+      "end": 98653,
+      "old": "$63,597",
+      "new": "$62,787",
+      "context": "| Total noninterest BaaS income | $75,350 | $78,628 | $63,597 |",
+      "checkable": false
+    },
+    {
+      "start": 99439,
+      "end": 99446,
+      "old": "$24,859",
+      "new": "$30,720",
+      "context": "| BaaS loan expense | $24,859 | $32,612 | $24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 99449,
+      "end": 99456,
+      "old": "$32,612",
+      "new": "$32,698",
+      "context": "| BaaS loan expense | $24,859 | $32,612 | $24,310 |",
+      "checkable": true
+    },
+    {
+      "start": 99459,
+      "end": 99466,
+      "old": "$24,310",
+      "new": "$21,126",
+      "context": "| BaaS loan expense | $24,859 | $32,612 | $24,310 |",
+      "checkable": false
+    },
+    {
+      "start": 99552,
+      "end": 99559,
+      "old": "$29,902",
+      "new": "$35,763",
+      "context": "| Total BaaS loan and fraud expense | $29,902 | $34,696 | $25,089 |",
+      "checkable": false
+    },
+    {
+      "start": 99562,
+      "end": 99569,
+      "old": "$34,696",
+      "new": "$34,782",
+      "context": "| Total BaaS loan and fraud expense | $29,902 | $34,696 | $25,089 |",
+      "checkable": true
+    },
+    {
+      "start": 99572,
+      "end": 99579,
+      "old": "$25,089",
+      "new": "$21,905",
+      "context": "| Total BaaS loan and fraud expense | $29,902 | $34,696 | $25,089 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 2501,
+  "share_changed": 0.2155,
+  "review_reasons": [
+    "22% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

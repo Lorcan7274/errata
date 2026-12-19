@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 13261,
+      "end": 13267,
+      "old": "62,926",
+      "new": "62,296",
+      "context": "| Total liabilities | 44,044 | 62,926 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 119,
+  "share_changed": 0.0084,
+  "review_reasons": []
+}

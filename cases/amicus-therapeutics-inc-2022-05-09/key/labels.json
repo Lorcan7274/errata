@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 5231,
+      "end": 5237,
+      "old": "$147.1",
+      "new": "$146.5",
+      "context": "| \u00b7 | Total GAAP operating expenses of $147.1 million for the first quarter 2022 increased as compared to $112.9 million for the first quarter 2021. |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 192,
+  "share_changed": 0.0052,
+  "review_reasons": []
+}

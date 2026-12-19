@@ -1,0 +1,33 @@
+{
+  "entries": [
+    {
+      "start": 132,
+      "end": 137,
+      "old": "$25.5",
+      "new": null,
+      "context": "***Net Sales of $25.5 Million, an Increase of 123.4% Year-over-Year***",
+      "checkable": false
+    },
+    {
+      "start": 162,
+      "end": 168,
+      "old": "123.4%",
+      "new": null,
+      "context": "***Net Sales of $25.5 Million, an Increase of 123.4% Year-over-Year***",
+      "checkable": false
+    },
+    {
+      "start": 4166,
+      "end": 4169,
+      "old": "$11",
+      "new": "$23",
+      "context": "At this time, the Company expects approximately $43 million of the remaining backlog of N-95 face mask orders with request dates in 2020 to be fulfilled by the end of the year, and approximately $11 million of the orders will be fulfilled in 2021.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 272,
+  "share_changed": 0.011,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "entries": [
+    {
+      "start": 1529,
+      "end": 1536,
+      "old": "($1.60)",
+      "new": "($1.27)",
+      "context": "| Net loss on continuing operations per share, basic and diluted | ($1.60) | ($0.87) | -$0.73 |",
+      "checkable": true
+    },
+    {
+      "start": 1550,
+      "end": 1555,
+      "old": "$0.73",
+      "new": "$0.40",
+      "context": "| Net loss on continuing operations per share, basic and diluted | ($1.60) | ($0.87) | -$0.73 |",
+      "checkable": true
+    },
+    {
+      "start": 16077,
+      "end": 16078,
+      "old": "\u2014",
+      "new": "2,087",
+      "context": "| Other long-term liabilities | \u2014 |  | 8 |  |",
+      "checkable": true
+    },
+    {
+      "start": 16113,
+      "end": 16119,
+      "old": "54,089",
+      "new": "56,176",
+      "context": "| Total liabilities | 54,089 |  | 63,623 |  |",
+      "checkable": true
+    },
+    {
+      "start": 16424,
+      "end": 16431,
+      "old": "830,295",
+      "new": "825,226",
+      "context": "| Common stock, no par value, 100,000 shares authorized; 9,755 shares issued and 9,064 shares outstanding as of June 30, 2024; 8,401 shares issued and 7,711 shares outstanding as of September 30, 2023 | 830,295 |  | 825,119 |  |",
+      "checkable": true
+    },
+    {
+      "start": 16645,
+      "end": 16654,
+      "old": "(728,572)",
+      "new": "(725,590)",
+      "context": "| Accumulated deficit | (728,572) |  | (697,458) |  |",
+      "checkable": true
+    },
+    {
+      "start": 16706,
+      "end": 16712,
+      "old": "54,352",
+      "new": "52,265",
+      "context": "| Total shareholders\u2019 equity | 54,352 |  | 80,290 |  |",
+      "checkable": true
+    },
+    {
+      "start": 17765,
+      "end": 17772,
+      "old": "(5,069)",
+      "new": "(2,087)",
+      "context": "| Loss on extinguishment of debt | (5,069) | \u2014 | (5,069) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 17779,
+      "end": 17786,
+      "old": "(5,069)",
+      "new": "(2,087)",
+      "context": "| Loss on extinguishment of debt | (5,069) | \u2014 | (5,069) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 17926,
+      "end": 17933,
+      "old": "(5,264)",
+      "new": "(2,282)",
+      "context": "| Total other expense | (5,264) | (190) | (5,355) | (476) |",
+      "checkable": true
+    },
+    {
+      "start": 17944,
+      "end": 17951,
+      "old": "(5,355)",
+      "new": "(2,373)",
+      "context": "| Total other expense | (5,264) | (190) | (5,355) | (476) |",
+      "checkable": true
+    },
+    {
+      "start": 18024,
+      "end": 18032,
+      "old": "(14,527)",
+      "new": "(11,545)",
+      "context": "| Loss from continuing operations before income tax expense | (14,527) | (3,000) | (26,551) | (20,390) |",
+      "checkable": true
+    },
+    {
+      "start": 18045,
+      "end": 18053,
+      "old": "(26,551)",
+      "new": "(23,569)",
+      "context": "| Loss from continuing operations before income tax expense | (14,527) | (3,000) | (26,551) | (20,390) |",
+      "checkable": true
+    },
+    {
+      "start": 18184,
+      "end": 18193,
+      "old": "$(14,527)",
+      "new": "$(11,545)",
+      "context": "| Net loss from continuing operations | $(14,527) | $(3,028) | $(26,665) | $(20,566) |",
+      "checkable": true
+    },
+    {
+      "start": 18207,
+      "end": 18216,
+      "old": "$(26,665)",
+      "new": "$(23,683)",
+      "context": "| Net loss from continuing operations | $(14,527) | $(3,028) | $(26,665) | $(20,566) |",
+      "checkable": true
+    },
+    {
+      "start": 18327,
+      "end": 18336,
+      "old": "$(16,940)",
+      "new": "$(13,958)",
+      "context": "| Net loss | $(16,940) | $(9,857) | $(31,114) | $(33,778) |",
+      "checkable": true
+    },
+    {
+      "start": 18350,
+      "end": 18359,
+      "old": "$(31,114)",
+      "new": "$(28,132)",
+      "context": "| Net loss | $(16,940) | $(9,857) | $(31,114) | $(33,778) |",
+      "checkable": true
+    },
+    {
+      "start": 18473,
+      "end": 18480,
+      "old": "$(1.60)",
+      "new": "$(1.27)",
+      "context": "| Net loss on continuing operations per share, basic and diluted | $(1.60) | $(0.56) | $(2.96) | $(4.52) |",
+      "checkable": true
+    },
+    {
+      "start": 18493,
+      "end": 18500,
+      "old": "$(2.96)",
+      "new": "$(2.63)",
+      "context": "| Net loss on continuing operations per share, basic and diluted | $(1.60) | $(0.56) | $(2.96) | $(4.52) |",
+      "checkable": true
+    },
+    {
+      "start": 18664,
+      "end": 18671,
+      "old": "$(1.87)",
+      "new": "$(1.54)",
+      "context": "| Net loss per share, basic and diluted | $(1.87) | $(1.83) | $(3.45) | $(7.42) |",
+      "checkable": true
+    },
+    {
+      "start": 18684,
+      "end": 18691,
+      "old": "$(3.45)",
+      "new": "$(3.12)",
+      "context": "| Net loss per share, basic and diluted | $(1.87) | $(1.83) | $(3.45) | $(7.42) |",
+      "checkable": true
+    },
+    {
+      "start": 20118,
+      "end": 20127,
+      "old": "$(14,527)",
+      "new": "$(11,545)",
+      "context": "| Net loss from continuing operations | $(14,527) | $(7,775) |",
+      "checkable": true
+    },
+    {
+      "start": 20210,
+      "end": 20217,
+      "old": "$(1.60)",
+      "new": "$(1.27)",
+      "context": "| Net loss from continuing operations per share, basic and diluted | $(1.60) | $(0.87) |",
+      "checkable": true
+    },
+    {
+      "start": 20671,
+      "end": 20676,
+      "old": "5,069",
+      "new": "2,087",
+      "context": "| Loss on extinguishment of debt | 5,069 | \u2014 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 266,
+  "share_changed": 0.0902,
+  "review_reasons": []
+}

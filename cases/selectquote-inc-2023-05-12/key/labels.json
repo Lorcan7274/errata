@@ -1,0 +1,87 @@
+{
+  "entries": [
+    {
+      "start": 393,
+      "end": 396,
+      "old": "$68",
+      "new": "$73",
+      "context": "\u2022Net loss now expected in a range of $68 million to $48 million",
+      "checkable": true
+    },
+    {
+      "start": 408,
+      "end": 411,
+      "old": "$48",
+      "new": "$55",
+      "context": "\u2022Net loss now expected in a range of $68 million to $48 million",
+      "checkable": true
+    },
+    {
+      "start": 36313,
+      "end": 36322,
+      "old": "$(68,000)",
+      "new": "$(73,000)",
+      "context": "| Net loss | $(68,000) | $(48,000) |",
+      "checkable": false
+    },
+    {
+      "start": 36325,
+      "end": 36334,
+      "old": "$(48,000)",
+      "new": "$(55,000)",
+      "context": "| Net loss | $(68,000) | $(48,000) |",
+      "checkable": false
+    },
+    {
+      "start": 36360,
+      "end": 36369,
+      "old": "$(20,000)",
+      "new": "$(25,000)",
+      "context": "| Income tax benefit | $(20,000) | $(16,000) |",
+      "checkable": false
+    },
+    {
+      "start": 36372,
+      "end": 36381,
+      "old": "$(16,000)",
+      "new": "$(19,000)",
+      "context": "| Income tax benefit | $(20,000) | $(16,000) |",
+      "checkable": false
+    },
+    {
+      "start": 36410,
+      "end": 36417,
+      "old": "$74,000",
+      "new": "$80,000",
+      "context": "| Interest expense, net | $74,000 | $74,000 |",
+      "checkable": false
+    },
+    {
+      "start": 36420,
+      "end": 36427,
+      "old": "$74,000",
+      "new": "$80,000",
+      "context": "| Interest expense, net | $74,000 | $74,000 |",
+      "checkable": false
+    },
+    {
+      "start": 36464,
+      "end": 36471,
+      "old": "$24,000",
+      "new": "$28,000",
+      "context": "| Depreciation and amortization | $24,000 | $24,000 |",
+      "checkable": false
+    },
+    {
+      "start": 36474,
+      "end": 36481,
+      "old": "$24,000",
+      "new": "$28,000",
+      "context": "| Depreciation and amortization | $24,000 | $24,000 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 610,
+  "share_changed": 0.0164,
+  "review_reasons": []
+}

@@ -1,0 +1,169 @@
+{
+  "entries": [
+    {
+      "start": 4383,
+      "end": 4388,
+      "old": "$33.6",
+      "new": "$35.7",
+      "context": "Non-GAAP net income for the fourth quarter of 2018 was $33.6 million, or $1.61 non-GAAP net income per diluted share, compared to non-GAAP net income of $30.2 million, or $1.57 non-GAAP net income per diluted share, for the fourth quarter of 2017.",
+      "checkable": false
+    },
+    {
+      "start": 4401,
+      "end": 4406,
+      "old": "$1.61",
+      "new": "$1.72",
+      "context": "Non-GAAP net income for the fourth quarter of 2018 was $33.6 million, or $1.61 non-GAAP net income per diluted share, compared to non-GAAP net income of $30.2 million, or $1.57 non-GAAP net income per diluted share, for the fourth quarter of 2017.",
+      "checkable": false
+    },
+    {
+      "start": 14295,
+      "end": 14300,
+      "old": "$1.22",
+      "new": "$1.11",
+      "context": "| \u2022 | Non-GAAP net income per diluted share (a) is expected to be in the range of $1.22 to $1.33 per share. |",
+      "checkable": false
+    },
+    {
+      "start": 14304,
+      "end": 14309,
+      "old": "$1.33",
+      "new": "$1.25",
+      "context": "| \u2022 | Non-GAAP net income per diluted share (a) is expected to be in the range of $1.22 to $1.33 per share. |",
+      "checkable": true
+    },
+    {
+      "start": 44257,
+      "end": 44264,
+      "old": "(2,089)",
+      "new": "(23)",
+      "context": "| Provision (benefit) for income taxes (6) | (2,089) | (1,478) |",
+      "checkable": true
+    },
+    {
+      "start": 44301,
+      "end": 44308,
+      "old": "$33,593",
+      "new": "$35,659",
+      "context": "| Non-GAAP net income | $33,593 | $30,177 |",
+      "checkable": false
+    },
+    {
+      "start": 44666,
+      "end": 44672,
+      "old": "(0.11)",
+      "new": "\u2014",
+      "context": "| Provision (benefit) for income taxes (6) | (0.11) | (0.08) |",
+      "checkable": true
+    },
+    {
+      "start": 44726,
+      "end": 44731,
+      "old": "$1.61",
+      "new": "$1.72",
+      "context": "| Non-GAAP net income per diluted share | $1.61 | $1.57 |",
+      "checkable": false
+    },
+    {
+      "start": 71629,
+      "end": 71632,
+      "old": "3.5",
+      "new": null,
+      "context": "| Depreciation and amortization | 3.5 | 3.0 |",
+      "checkable": false
+    },
+    {
+      "start": 71635,
+      "end": 71638,
+      "old": "3.0",
+      "new": null,
+      "context": "| Depreciation and amortization | 3.5 | 3.0 |",
+      "checkable": false
+    },
+    {
+      "start": 71832,
+      "end": 71837,
+      "old": "(4.7)",
+      "new": "(3.9)",
+      "context": "| Provision (benefit) for income taxes | (4.7) | (4.0) |",
+      "checkable": true
+    },
+    {
+      "start": 71840,
+      "end": 71845,
+      "old": "(4.0)",
+      "new": "(3.4)",
+      "context": "| Provision (benefit) for income taxes | (4.7) | (4.0) |",
+      "checkable": true
+    },
+    {
+      "start": 71876,
+      "end": 71881,
+      "old": "$33.1",
+      "new": "$30.4",
+      "context": "| Non-GAAP net income (1) | $33.1 | $35.8 |",
+      "checkable": false
+    },
+    {
+      "start": 71884,
+      "end": 71889,
+      "old": "$35.8",
+      "new": "$33.4",
+      "context": "| Non-GAAP net income (1) | $33.1 | $35.8 |",
+      "checkable": false
+    },
+    {
+      "start": 72031,
+      "end": 72035,
+      "old": "0.13",
+      "new": null,
+      "context": "| Depreciation and amortization | 0.13 | 0.11 |",
+      "checkable": false
+    },
+    {
+      "start": 72038,
+      "end": 72042,
+      "old": "0.11",
+      "new": null,
+      "context": "| Depreciation and amortization | 0.13 | 0.11 |",
+      "checkable": false
+    },
+    {
+      "start": 72228,
+      "end": 72234,
+      "old": "(0.17)",
+      "new": "(0.15)",
+      "context": "| Provision for income taxes | (0.17) | (0.15) |",
+      "checkable": false
+    },
+    {
+      "start": 72237,
+      "end": 72243,
+      "old": "(0.15)",
+      "new": "(0.12)",
+      "context": "| Provision for income taxes | (0.17) | (0.15) |",
+      "checkable": true
+    },
+    {
+      "start": 72292,
+      "end": 72297,
+      "old": "$1.22",
+      "new": "$1.11",
+      "context": "| Non-GAAP net income per diluted share (2) | $1.22 | $1.33 |",
+      "checkable": false
+    },
+    {
+      "start": 72300,
+      "end": 72305,
+      "old": "$1.33",
+      "new": "$1.25",
+      "context": "| Non-GAAP net income per diluted share (2) | $1.22 | $1.33 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1340,
+  "share_changed": 0.0149,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

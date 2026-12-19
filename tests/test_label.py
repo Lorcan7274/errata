@@ -53,3 +53,20 @@ def test_note_numbers_ignore_dates_and_items():
 def test_explanatory_note():
     md = "# 8-K/A\n\n**EXPLANATORY NOTE**\n\nThis amends the release.\n\n**Item 2.02** Results"
     assert explanatory_note(md) == "This amends the release."
+
+
+def test_note_falls_back_to_item_202_body():
+    md = "8-K/A\n\nItem 2.02 | Results |\n| --- | --- |\n\nWe fixed a typo.\n\nItem 9.01 Other"
+    assert explanatory_note(md) == "We fixed a typo."
+
+
+def test_note_numbers_drop_page_and_plural_refs():
+    note = "Items 2.02 and 9.01, page 11 and Slide 12, exhibits 99.1 and 99.2: $3.37 million."
+    assert note_numbers(note) == {"3.37"}
+
+
+def test_scaled_note_numbers_match():
+    from errata.label import scaled_in
+
+    assert scaled_in("3.37", {"3370"}) and scaled_in("2496253000", {"2496253"})
+    assert not scaled_in("3.37", {"337"})

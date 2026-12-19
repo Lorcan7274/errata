@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 2941,
+      "end": 2946,
+      "old": "31.6%",
+      "new": "32.0%",
+      "context": "Adjusted EBITDA margin was 31.6% or 31.1% on a constant currency basis versus 31.3% from the year-ago comparable period.",
+      "checkable": true
+    },
+    {
+      "start": 23981,
+      "end": 23986,
+      "old": "31.6%",
+      "new": "32.0%",
+      "context": "| Adjusted EBITDA Margin % (3) | 31.6% | 31.3% |  |  |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 600,
+  "share_changed": 0.0033,
+  "review_reasons": []
+}

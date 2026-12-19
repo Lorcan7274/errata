@@ -19,12 +19,13 @@ MONTH = (
     r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?"
     r"|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?"
 )
-# Dates, clock times, phone numbers and bare years are not financial values.
+# Dates, clock times, phone numbers, page-number lines and bare years are not financial values.
 NOT_VALUE = re.compile(
     rf"\b{MONTH}\s+\d{{1,2}}(?:st|nd|rd|th)?(?:,?\s+\d{{4}})?\b"
     rf"|\b{MONTH},?\s+\d{{4}}\b"
     r"|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}/\d{2,4}\b"
-    r"|\b\d{1,2}:\d{2}\b"
+    r"|\b\d{1,2}:\d{2}(?!\d)"
+    r"|(?m:^[^\w\n|$%]*(?:Page\s+)?\d{1,3}[^\w\n|$%.,]*$)"
     r"|(?:\+?1[-. ])?\(?\b\d{3}\)?[-. ]\d{3}[-.]\d{4}\b"
     r"|(?<![$\d,.(\u2212])(?<![^\d]-)\b(?:19[89]\d|20[0-4]\d)\b(?![%\d]|[.,]\d|\))"
 )

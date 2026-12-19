@@ -1,0 +1,42 @@
+{
+  "case_id": "cvb-financial-corp-2025-08-04",
+  "company": "CVB FINANCIAL CORP",
+  "tickers": [
+    "CVBF"
+  ],
+  "cik": 354647,
+  "report_date": "2025-07-23",
+  "original": {
+    "adsh": "0000950170-25-098113",
+    "filed": "2025-07-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/354647/000095017025098113/0000950170-25-098113.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cvbf-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/354647/000095017025098113/cvbf-ex99_1.htm",
+    "sha256": "a2bd6531065f4ddec3fc0f27c6796c4a95a08a43ff7f935aae396d7b58cb6686"
+  },
+  "amendment": {
+    "adsh": "0001193125-25-172715",
+    "filed": "2025-08-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/354647/000119312525172715/0001193125-25-172715.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d18879dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/354647/000119312525172715/d18879dex991.htm",
+    "sha256": "1388b5d5bdd6aaff28f0312f96ce20178a866b4bbe3cd112cfb9e84b9d3c8bbb",
+    "main_filename": "d18879d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-25-105728",
+    "form": "10-Q",
+    "period": "2025-06-30",
+    "filed": "2025-08-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/354647/000095017025105728/0000950170-25-105728.txt",
+    "filename": "cvbf-20250630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/354647/000095017025105728/cvbf-20250630.htm",
+    "sha256": "151038c97c67afb7324c8e9e115e0fdd6a7998be5f8a73b6d78393f5277612d3",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

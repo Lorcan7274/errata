@@ -1,0 +1,753 @@
+{
+  "entries": [
+    {
+      "start": 439,
+      "end": 443,
+      "old": "$2.7",
+      "new": "$22.6",
+      "context": "\u201cBank\u201d), today reported net income available to common shareholders of $2.7 million, or $0.11 earnings per basic and diluted",
+      "checkable": true
+    },
+    {
+      "start": 456,
+      "end": 461,
+      "old": "$0.11",
+      "new": "$0.92",
+      "context": "\u201cBank\u201d), today reported net income available to common shareholders of $2.7 million, or $0.11 earnings per basic and diluted",
+      "checkable": false
+    },
+    {
+      "start": 10091,
+      "end": 10095,
+      "old": "$7.8",
+      "new": "$32.3",
+      "context": "Noninterest income was $7.8 million in the first",
+      "checkable": false
+    },
+    {
+      "start": 16424,
+      "end": 16430,
+      "old": "$14.38",
+      "new": "$15.19",
+      "context": "was $14.38, an increase of $0.15 from December 31, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 16447,
+      "end": 16452,
+      "old": "$0.15",
+      "new": "$0.96",
+      "context": "was $14.38, an increase of $0.15 from December 31, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 16561,
+      "end": 16567,
+      "old": "$10.59",
+      "new": "$11.40",
+      "context": "of 2025 was $10.59, an increase of $0.17 from December 31, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 16584,
+      "end": 16589,
+      "old": "$0.17",
+      "new": "$0.98",
+      "context": "of 2025 was $10.59, an increase of $0.17 from December 31, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 16647,
+      "end": 16651,
+      "old": "$356",
+      "new": "$376",
+      "context": "Common shareholders\u2019 equity was $356 million, or 9.67% of",
+      "checkable": true
+    },
+    {
+      "start": 16664,
+      "end": 16669,
+      "old": "9.67%",
+      "new": "10.16%",
+      "context": "Common shareholders\u2019 equity was $356 million, or 9.67% of",
+      "checkable": true
+    },
+    {
+      "start": 16754,
+      "end": 16758,
+      "old": "$262",
+      "new": "$282",
+      "context": "Tangible common equity(1) at March 31, 2025 was $262 million, or 7.31% of tangible assets(1).",
+      "checkable": false
+    },
+    {
+      "start": 16771,
+      "end": 16776,
+      "old": "7.31%",
+      "new": "7.82%",
+      "context": "Tangible common equity(1) at March 31, 2025 was $262 million, or 7.31% of tangible assets(1).",
+      "checkable": false
+    },
+    {
+      "start": 27132,
+      "end": 27137,
+      "old": "0.30%",
+      "new": "2.52%",
+      "context": "| Return on average assets | 0.30% | (2.43%) | 0.12% | 0.35% | 0.26% |",
+      "checkable": true
+    },
+    {
+      "start": 27314,
+      "end": 27319,
+      "old": "0.58%",
+      "new": "3.32%",
+      "context": "| Pre-tax pre-provision return on average assets (1) | 0.58% | 0.44% | 0.86% | 0.75% | 1.02% |",
+      "checkable": false
+    },
+    {
+      "start": 27495,
+      "end": 27500,
+      "old": "3.10%",
+      "new": "26.66%",
+      "context": "| Return on average common equity | 3.10% | (24.28%) | 1.31% | 3.69% | 2.59% |",
+      "checkable": false
+    },
+    {
+      "start": 27588,
+      "end": 27593,
+      "old": "4.14%",
+      "new": "4.21%",
+      "context": "| Operating return on average common equity (1) | 4.14% | (25.13%) | 2.15% | 4.81% | 2.95% |",
+      "checkable": false
+    },
+    {
+      "start": 27690,
+      "end": 27695,
+      "old": "5.65%",
+      "new": "5.78%",
+      "context": "| Operating return on average tangible common equity (1) | 5.65% | (33.33%) | 2.86% | 6.42% | 3.94% |",
+      "checkable": false
+    },
+    {
+      "start": 27751,
+      "end": 27756,
+      "old": "2.68%",
+      "new": "2.67%",
+      "context": "| Cost of funds | 2.68% | 2.97% | 3.25% | 3.16% | 2.97% |",
+      "checkable": false
+    },
+    {
+      "start": 27883,
+      "end": 27889,
+      "old": "96.33%",
+      "new": "96.04%",
+      "context": "| Gross loans to deposits | 96.33% | 91.06% | 89.94% | 98.95% | 97.37% |",
+      "checkable": false
+    },
+    {
+      "start": 27949,
+      "end": 27955,
+      "old": "95.30%",
+      "new": "55.39%",
+      "context": "| Efficiency ratio | 95.30% | 96.41% | 82.82% | 83.36% | 77.41% |",
+      "checkable": false
+    },
+    {
+      "start": 28154,
+      "end": 28159,
+      "old": "$0.11",
+      "new": "$0.92",
+      "context": "| Earnings per common share - Basic | $0.11 | $(0.94) | $0.05 | $0.14 | $0.10 |",
+      "checkable": false
+    },
+    {
+      "start": 28330,
+      "end": 28335,
+      "old": "$0.11",
+      "new": "$0.92",
+      "context": "| Earnings per common share - Diluted | $0.11 | $(0.94) | $0.05 | $0.14 | $0.10 |",
+      "checkable": false
+    },
+    {
+      "start": 28500,
+      "end": 28506,
+      "old": "$14.38",
+      "new": "$15.19",
+      "context": "| Book value per common share | $14.38 | $14.23 | $15.41 | $15.22 | $15.16 |",
+      "checkable": false
+    },
+    {
+      "start": 28590,
+      "end": 28596,
+      "old": "$10.59",
+      "new": "$11.40",
+      "context": "| Tangible book value per common share (1) | $10.59 | $10.42 | $11.59 | $11.38 | $11.31 |",
+      "checkable": false
+    },
+    {
+      "start": 29598,
+      "end": 29603,
+      "old": "9.67%",
+      "new": "10.16%",
+      "context": "| Common equity to assets | 9.67% | 9.53% | 9.47% | 9.48% | 9.63% |",
+      "checkable": true
+    },
+    {
+      "start": 29688,
+      "end": 29693,
+      "old": "7.31%",
+      "new": "7.82%",
+      "context": "| Tangible common equity to tangible assets (1) | 7.31% | 7.16% | 7.29% | 7.27% | 7.36% |",
+      "checkable": false
+    },
+    {
+      "start": 29751,
+      "end": 29756,
+      "old": "8.17%",
+      "new": "8.71%",
+      "context": "| Leverage ratio (2) | 8.17% | 7.76% | 8.20% | 8.25% | 8.38% |",
+      "checkable": false
+    },
+    {
+      "start": 29834,
+      "end": 29839,
+      "old": "8.88%",
+      "new": "9.35%",
+      "context": "| Common equity tier 1 capital ratio (2) | 8.88% | 8.74% | 8.23% | 8.85% | 8.98% |",
+      "checkable": false
+    },
+    {
+      "start": 29914,
+      "end": 29919,
+      "old": "9.20%",
+      "new": "9.66%",
+      "context": "| Tier 1 risk-based capital ratio (2) | 9.20% | 9.05% | 8.51% | 9.14% | 9.27% |",
+      "checkable": false
+    },
+    {
+      "start": 29993,
+      "end": 29999,
+      "old": "12.56%",
+      "new": "12.96%",
+      "context": "| Total risk-based capital ratio (2) | 12.56% | 12.53% | 11.68% | 12.45% | 12.62% |",
+      "checkable": false
+    },
+    {
+      "start": 31125,
+      "end": 31131,
+      "old": "12,982",
+      "new": "12,983",
+      "context": "| Stock in Federal Reserve Bank and Federal Home Loan Bank | 12,982 | 13,037 | 20,875 | 16,837 | 14,225 |",
+      "checkable": false
+    },
+    {
+      "start": 31207,
+      "end": 31213,
+      "old": "19,217",
+      "new": "19,210",
+      "context": "| Bank premises and equipment, net | 19,217 | 19,432 | 19,668 | 19,946 | 20,412 |",
+      "checkable": false
+    },
+    {
+      "start": 31597,
+      "end": 31603,
+      "old": "26,015",
+      "new": "21,399",
+      "context": "| Deferred tax assets, net | 26,015 | 26,466 | 25,582 | 25,232 | 24,513 |",
+      "checkable": false
+    },
+    {
+      "start": 31738,
+      "end": 31744,
+      "old": "62,004",
+      "new": "65,108",
+      "context": "| Other assets | 62,004 | 58,898 | 58,657 | 63,830 | 64,050 |",
+      "checkable": false
+    },
+    {
+      "start": 31800,
+      "end": 31810,
+      "old": "$3,677,601",
+      "new": "$3,697,310",
+      "context": "| Total assets | $3,677,601 | $3,690,115 | $4,024,347 | $3,966,018 | $3,889,979 |",
+      "checkable": false
+    },
+    {
+      "start": 31941,
+      "end": 31949,
+      "old": "$446,221",
+      "new": "$455,768",
+      "context": "| Demand deposits | $446,221 | $438,917 | $421,231 | $420,241 | $463,190 |",
+      "checkable": false
+    },
+    {
+      "start": 32297,
+      "end": 32306,
+      "old": "3,159,325",
+      "new": "3,168,872",
+      "context": "| Total deposits | 3,159,325 | 3,171,035 | 3,306,431 | 3,335,463 | 3,314,923 |",
+      "checkable": false
+    },
+    {
+      "start": 32710,
+      "end": 32716,
+      "old": "11,638",
+      "new": "11,639",
+      "context": "| Operating lease liabilities | 11,638 | 11,566 | 11,704 | 11,488 | 11,353 |",
+      "checkable": false
+    },
+    {
+      "start": 32777,
+      "end": 32783,
+      "old": "24,724",
+      "new": "24,539",
+      "context": "| Other liabilities | 24,724 | 25,541 | 27,169 | 24,777 | 24,102 |",
+      "checkable": false
+    },
+    {
+      "start": 32844,
+      "end": 32853,
+      "old": "3,312,384",
+      "new": "3,321,747",
+      "context": "| Total liabilities | 3,312,384 | 3,325,133 | 3,627,284 | 3,571,807 | 3,495,380 |",
+      "checkable": false
+    },
+    {
+      "start": 32949,
+      "end": 32956,
+      "old": "355,602",
+      "new": "375,563",
+      "context": "| Total Primis common stockholders' equity | 355,602 | 351,756 | 381,022 | 376,047 | 374,577 |",
+      "checkable": false
+    },
+    {
+      "start": 33027,
+      "end": 33032,
+      "old": "9,615",
+      "new": "-",
+      "context": "| Noncontrolling interest | 9,615 | 13,226 | 16,041 | 18,164 | 20,022 |",
+      "checkable": true
+    },
+    {
+      "start": 33102,
+      "end": 33109,
+      "old": "365,217",
+      "new": "375,563",
+      "context": "| Total stockholders' equity | 365,217 | 364,982 | 397,063 | 394,211 | 394,599 |",
+      "checkable": false
+    },
+    {
+      "start": 33199,
+      "end": 33209,
+      "old": "$3,677,601",
+      "new": "$3,697,310",
+      "context": "| Total liabilities and stockholders' equity | $3,677,601 | $3,690,115 | $4,024,347 | $3,966,018 | $3,889,979 |",
+      "checkable": false
+    },
+    {
+      "start": 33295,
+      "end": 33303,
+      "old": "$261,798",
+      "new": "$281,759",
+      "context": "| Tangible common equity (1) | $261,798 | $257,632 | $286,578 | $281,279 | $279,485 |",
+      "checkable": false
+    },
+    {
+      "start": 34575,
+      "end": 34580,
+      "old": "7,757",
+      "new": "32,335",
+      "context": "| Noninterest income | 7,757 | 13,175 | 8,930 | 10,728 | 10,307 |",
+      "checkable": false
+    },
+    {
+      "start": 34657,
+      "end": 34663,
+      "old": "17,390",
+      "new": "17,941",
+      "context": "| Employee compensation and benefits | 17,390 | 18,028 | 16,764 | 16,088 | 15,735 |",
+      "checkable": false
+    },
+    {
+      "start": 35132,
+      "end": 35137,
+      "old": "2,224",
+      "new": "2,225",
+      "context": "| Professional fees | 2,224 | 3,129 | 2,914 | 2,976 | 1,365 |",
+      "checkable": false
+    },
+    {
+      "start": 35338,
+      "end": 35343,
+      "old": "4,137",
+      "new": "3,585",
+      "context": "| Other expenses | 4,137 | 6,587 | 2,828 | 3,202 | 2,897 |",
+      "checkable": false
+    },
+    {
+      "start": 35485,
+      "end": 35486,
+      "old": "9",
+      "new": "24,587",
+      "context": "| Income (loss) before income taxes | 9 | (32,072) | (1,161) | 2,800 | 1,530 |",
+      "checkable": false
+    },
+    {
+      "start": 35559,
+      "end": 35562,
+      "old": "936",
+      "new": "5,553",
+      "context": "| Income tax expense (benefit) | 936 | (5,917) | (304) | 1,265 | 718 |",
+      "checkable": false
+    },
+    {
+      "start": 35619,
+      "end": 35624,
+      "old": "(927)",
+      "new": "19,034",
+      "context": "| Net Income (loss) | (927) | (26,155) | (857) | 1,535 | 812 |",
+      "checkable": false
+    },
+    {
+      "start": 35794,
+      "end": 35800,
+      "old": "$2,675",
+      "new": "$22,636",
+      "context": "| Net income (loss) attributable to Primis' common shareholders | $2,675 | $(23,335) | $1,228 | $3,436 | $2,466 |",
+      "checkable": false
+    },
+    {
+      "start": 40007,
+      "end": 40014,
+      "old": "238,592",
+      "new": "241,912",
+      "context": "| Other assets | 238,592 | 237,704 | 243,715 | 243,196 | 248,082 |",
+      "checkable": false
+    },
+    {
+      "start": 40074,
+      "end": 40084,
+      "old": "$3,638,277",
+      "new": "$3,641,597",
+      "context": "| Total assets | $3,638,277 | $3,815,013 | $3,992,018 | $3,912,241 | $3,832,112 |",
+      "checkable": false
+    },
+    {
+      "start": 40201,
+      "end": 40209,
+      "old": "$436,857",
+      "new": "$446,404",
+      "context": "| Demand deposits | $436,857 | $437,388 | $421,908 | $433,315 | $458,306 |",
+      "checkable": false
+    },
+    {
+      "start": 40623,
+      "end": 40632,
+      "old": "3,120,452",
+      "new": "3,129,999",
+      "context": "| Total Deposits | 3,120,452 | 3,217,099 | 3,321,711 | 3,324,688 | 3,278,064 |",
+      "checkable": false
+    },
+    {
+      "start": 40766,
+      "end": 40775,
+      "old": "3,237,407",
+      "new": "3,246,954",
+      "context": "| Total Funding | 3,237,407 | 3,377,985 | 3,560,705 | 3,483,607 | 3,398,252 |",
+      "checkable": false
+    },
+    {
+      "start": 40848,
+      "end": 40854,
+      "old": "38,465",
+      "new": "38,280",
+      "context": "| Other Liabilities | 38,465 | 39,566 | 36,527 | 34,494 | 34,900 |",
+      "checkable": false
+    },
+    {
+      "start": 40914,
+      "end": 40923,
+      "old": "3,275,872",
+      "new": "3,285,234",
+      "context": "| Total liabilites | 3,275,872 | 3,417,551 | 3,597,232 | 3,518,101 | 3,433,152 |",
+      "checkable": false
+    },
+    {
+      "start": 41013,
+      "end": 41020,
+      "old": "350,423",
+      "new": "344,381",
+      "context": "| Primis common stockholders' equity | 350,423 | 382,370 | 377,314 | 374,731 | 378,008 |",
+      "checkable": false
+    },
+    {
+      "start": 41167,
+      "end": 41174,
+      "old": "362,405",
+      "new": "356,363",
+      "context": "| Total stockholders' equity | 362,405 | 397,462 | 394,786 | 394,140 | 398,960 |",
+      "checkable": false
+    },
+    {
+      "start": 41264,
+      "end": 41274,
+      "old": "$3,638,277",
+      "new": "$3,641,597",
+      "context": "| Total liabilities and stockholders' equity | $3,638,277 | $3,815,013 | $3,992,018 | $3,912,241 | $3,832,112 |",
+      "checkable": false
+    },
+    {
+      "start": 43041,
+      "end": 43046,
+      "old": "2.68%",
+      "new": "2.67%",
+      "context": "| Total Cost of Funds | 2.68% | 2.97% | 3.25% | 3.16% | 2.97% |",
+      "checkable": false
+    },
+    {
+      "start": 43536,
+      "end": 43542,
+      "old": "$2,675",
+      "new": "$22,636",
+      "context": "| Net income (loss) attributable to Primis' common shareholders | $2,675 | $(23,335) | $1,228 | $3,436 | $2,466 |",
+      "checkable": false
+    },
+    {
+      "start": 44073,
+      "end": 44078,
+      "old": "(247)",
+      "new": "4,370",
+      "context": "| Income tax effect | (247) | 224 | (216) | (287) | (95) |",
+      "checkable": false
+    },
+    {
+      "start": 44336,
+      "end": 44342,
+      "old": "$2,675",
+      "new": "$22,636",
+      "context": "| Net income (loss) attributable to Primis' common shareholders | $2,675 | $(23,335) | $1,228 | $3,436 | $2,466 |",
+      "checkable": false
+    },
+    {
+      "start": 44417,
+      "end": 44420,
+      "old": "936",
+      "new": "5,553",
+      "context": "| Income tax expense (benefit) | 936 | (5,917) | (304) | 1,265 | 718 |",
+      "checkable": false
+    },
+    {
+      "start": 44599,
+      "end": 44605,
+      "old": "$5,220",
+      "new": "$29,798",
+      "context": "| Pre-tax pre-provision earnings | $5,220 | $4,225 | $8,531 | $7,274 | $9,690 |",
+      "checkable": false
+    },
+    {
+      "start": 44706,
+      "end": 44711,
+      "old": "1,144",
+      "new": "(23,434)",
+      "context": "| Effect of adjustment for nonrecurring income and expenses | 1,144 | (1,037) | 1,000 | 1,329 | 438 |",
+      "checkable": false
+    },
+    {
+      "start": 44866,
+      "end": 44871,
+      "old": "0.30%",
+      "new": "2.52%",
+      "context": "| Return on average assets | 0.30% | (2.43%) | 0.12% | 0.35% | 0.26% |",
+      "checkable": true
+    },
+    {
+      "start": 44970,
+      "end": 44975,
+      "old": "0.10%",
+      "new": "(2.12%)",
+      "context": "| Effect of adjustment for nonrecurring income and expenses | 0.10% | (0.08%) | 0.08% | 0.11% | 0.03% |",
+      "checkable": true
+    },
+    {
+      "start": 45122,
+      "end": 45127,
+      "old": "0.30%",
+      "new": "2.52%",
+      "context": "| Return on average assets | 0.30% | (2.43%) | 0.12% | 0.35% | 0.26% |",
+      "checkable": true
+    },
+    {
+      "start": 45190,
+      "end": 45195,
+      "old": "0.10%",
+      "new": "0.62%",
+      "context": "| Effect of tax expense | 0.10% | (0.62%) | (0.03%) | 0.13% | 0.08% |",
+      "checkable": false
+    },
+    {
+      "start": 45403,
+      "end": 45408,
+      "old": "0.58%",
+      "new": "3.32%",
+      "context": "| Pre-tax pre-provision return on average assets | 0.58% | 0.44% | 0.86% | 0.75% | 1.02% |",
+      "checkable": false
+    },
+    {
+      "start": 45518,
+      "end": 45523,
+      "old": "0.13%",
+      "new": "(2.61%)",
+      "context": "| Effect of adjustment for nonrecurring income and expenses and expenses | 0.13% | (0.11%) | 0.10% | 0.10% | 0.04% |",
+      "checkable": false
+    },
+    {
+      "start": 45697,
+      "end": 45702,
+      "old": "3.10%",
+      "new": "26.66%",
+      "context": "| Return on average common equity | 3.10% | (24.28%) | 1.31% | 3.69% | 2.59% |",
+      "checkable": false
+    },
+    {
+      "start": 45802,
+      "end": 45807,
+      "old": "1.04%",
+      "new": "(22.45%)",
+      "context": "| Effect of adjustment for nonrecurring income and expenses | 1.04% | (0.85%) | 0.84% | 1.12% | 0.36% |",
+      "checkable": false
+    },
+    {
+      "start": 45890,
+      "end": 45895,
+      "old": "4.14%",
+      "new": "4.21%",
+      "context": "| Operating return on average common equity | 4.14% | (25.13%) | 2.15% | 4.81% | 2.95% |",
+      "checkable": false
+    },
+    {
+      "start": 45984,
+      "end": 45989,
+      "old": "1.51%",
+      "new": "1.57%",
+      "context": "| Effect of goodwill and other intangible assets | 1.51% | (8.20%) | 0.71% | 1.61% | 0.99% |",
+      "checkable": false
+    },
+    {
+      "start": 46081,
+      "end": 46086,
+      "old": "5.65%",
+      "new": "5.78%",
+      "context": "| Operating return on average tangible common equity | 5.65% | (33.33%) | 2.86% | 6.42% | 3.94% |",
+      "checkable": false
+    },
+    {
+      "start": 46145,
+      "end": 46151,
+      "old": "95.30%",
+      "new": "55.39%",
+      "context": "| Efficiency ratio | 95.30% | 96.36% | 82.98% | 83.42% | 77.41% |",
+      "checkable": false
+    },
+    {
+      "start": 46252,
+      "end": 46259,
+      "old": "(3.33%)",
+      "new": "36.58%",
+      "context": "| Effect of adjustment for nonrecurring income and expenses | (3.33%) | 2.54% | (2.87%) | (3.79%) | (1.24%) |",
+      "checkable": false
+    },
+    {
+      "start": 46414,
+      "end": 46419,
+      "old": "$0.11",
+      "new": "$0.92",
+      "context": "| Earnings per common share - Basic | $0.11 | $(0.94) | $0.05 | $0.14 | $0.10 |",
+      "checkable": false
+    },
+    {
+      "start": 46518,
+      "end": 46522,
+      "old": "0.03",
+      "new": "(0.78)",
+      "context": "| Effect of adjustment for nonrecurring income and expenses | 0.03 | (0.04) | 0.03 | 0.04 | 0.01 |",
+      "checkable": false
+    },
+    {
+      "start": 46685,
+      "end": 46690,
+      "old": "$0.11",
+      "new": "$0.92",
+      "context": "| Earnings per common share - Diluted | $0.11 | $(0.94) | $0.05 | $0.14 | $0.10 |",
+      "checkable": false
+    },
+    {
+      "start": 46789,
+      "end": 46793,
+      "old": "0.03",
+      "new": "(0.78)",
+      "context": "| Effect of adjustment for nonrecurring income and expenses | 0.03 | (0.04) | 0.03 | 0.04 | 0.01 |",
+      "checkable": false
+    },
+    {
+      "start": 46950,
+      "end": 46956,
+      "old": "$14.38",
+      "new": "$15.19",
+      "context": "| Book value per common share | $14.38 | $14.23 | $15.41 | $15.22 | $15.16 |",
+      "checkable": false
+    },
+    {
+      "start": 47132,
+      "end": 47138,
+      "old": "$10.59",
+      "new": "$11.40",
+      "context": "| Tangible book value per common share | $10.59 | $10.42 | $11.59 | $11.38 | $11.31 |",
+      "checkable": false
+    },
+    {
+      "start": 47556,
+      "end": 47564,
+      "old": "$355,602",
+      "new": "$375,563",
+      "context": "| Total Primis common stockholders' equity | $355,602 | $351,756 | $381,022 | $376,047 | $374,577 |",
+      "checkable": false
+    },
+    {
+      "start": 47739,
+      "end": 47747,
+      "old": "$261,798",
+      "new": "$281,759",
+      "context": "| Tangible common equity | $261,798 | $257,632 | $286,578 | $281,279 | $279,485 |",
+      "checkable": false
+    },
+    {
+      "start": 47822,
+      "end": 47827,
+      "old": "9.67%",
+      "new": "10.16%",
+      "context": "| Common equity to assets | 9.67% | 9.53% | 9.47% | 9.48% | 9.63% |",
+      "checkable": true
+    },
+    {
+      "start": 47913,
+      "end": 47920,
+      "old": "(2.36%)",
+      "new": "(2.34%)",
+      "context": "| Effect of goodwill and other intangible assets | (2.36%) | (2.37%) | (2.18%) | (2.21%) | (2.27%) |",
+      "checkable": false
+    },
+    {
+      "start": 48009,
+      "end": 48014,
+      "old": "7.31%",
+      "new": "7.82%",
+      "context": "| Tangible common equity to tangible assets | 7.31% | 7.16% | 7.29% | 7.27% | 7.36% |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 1372,
+  "share_changed": 0.0678,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 19"
+  ]
+}

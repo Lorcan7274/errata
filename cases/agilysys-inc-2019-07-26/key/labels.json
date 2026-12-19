@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 13263,
+      "end": 13269,
+      "old": "22,095",
+      "new": "23,095",
+      "context": "| Weighted average shares outstanding | 23,212 | 22,095 |",
+      "checkable": true
+    },
+    {
+      "start": 13416,
+      "end": 13422,
+      "old": "22,095",
+      "new": "23,095",
+      "context": "| Weighted average shares outstanding - diluted | 23,212 | 22,095 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 260,
+  "share_changed": 0.0077,
+  "review_reasons": []
+}

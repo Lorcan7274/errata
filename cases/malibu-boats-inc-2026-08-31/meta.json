@@ -1,0 +1,44 @@
+{
+  "case_id": "malibu-boats-inc-2026-08-31",
+  "company": "MALIBU BOATS, INC.",
+  "tickers": [
+    "MBUU"
+  ],
+  "cik": 1590976,
+  "report_date": "2026-08-27",
+  "original": {
+    "adsh": "0001590976-26-000035",
+    "filed": "2026-08-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1590976/000159097626000035/0001590976-26-000035.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-4q2026earningre.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1590976/000159097626000035/exhibit991-4q2026earningre.htm",
+    "sha256": "a0b2e2845e56a523c684d27343e25cab4aa6ad35748c9aacff3ad839a8beaca7"
+  },
+  "amendment": {
+    "adsh": "0001590976-26-000042",
+    "filed": "2026-08-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1590976/000159097626000042/0001590976-26-000042.txt",
+    "exhibit": "EX-99.1",
+    "filename": "correctedex991-4q2026earni.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1590976/000159097626000042/correctedex991-4q2026earni.htm",
+    "sha256": "fcd55716e91888d3f2f0f03bc70ca0c21dd7eb7fb97e70a021492770d0f396e2",
+    "main_filename": "mbuu-20260827.htm"
+  },
+  "evidence": {
+    "adsh": "0001590976-26-000037",
+    "form": "10-K",
+    "period": "2026-06-30",
+    "filed": "2026-08-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1590976/000159097626000037/0001590976-26-000037.txt",
+    "filename": "mbuu-20260630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1590976/000159097626000037/mbuu-20260630.htm",
+    "sha256": "3d226fd8f77e6659ca63bd55fc3be843f1838ff47923e828755893fcc648fef2",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

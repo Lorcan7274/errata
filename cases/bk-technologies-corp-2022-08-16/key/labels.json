@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "start": 12600,
+      "end": 12606,
+      "old": "10,320",
+      "new": "10,321",
+      "context": "| Selling, general and administrative | 5,405 | 4,553 | 10,320 | 8,526 |",
+      "checkable": true
+    },
+    {
+      "start": 14648,
+      "end": 14651,
+      "old": "568",
+      "new": "551",
+      "context": "| Accrued warranty expense | 568 | 533 |",
+      "checkable": true
+    },
+    {
+      "start": 14717,
+      "end": 14720,
+      "old": "480",
+      "new": "417",
+      "context": "| Accrued other expenses and other current liabilities | 480 | 938 |",
+      "checkable": true
+    },
+    {
+      "start": 14826,
+      "end": 14831,
+      "old": "3,957",
+      "new": "3,958",
+      "context": "| Credit facility | 3,957 | 1,470 |",
+      "checkable": true
+    },
+    {
+      "start": 15094,
+      "end": 15099,
+      "old": "2,909",
+      "new": "2,894",
+      "context": "| Deferred revenue | 2,909 | 2,706 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 184,
+  "share_changed": 0.0272,
+  "review_reasons": []
+}

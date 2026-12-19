@@ -1,0 +1,44 @@
+{
+  "case_id": "six-flags-entertainment-corp-old-2023-08-11",
+  "company": "Six Flags Entertainment Corp/OLD",
+  "tickers": [
+    "SIX"
+  ],
+  "cik": 701374,
+  "report_date": "2023-08-10",
+  "original": {
+    "adsh": "0000701374-23-000033",
+    "filed": "2023-08-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/701374/000070137423000033/0000701374-23-000033.txt",
+    "exhibit": "EX-99.1",
+    "filename": "six-20230810xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/701374/000070137423000033/six-20230810xex99d1.htm",
+    "sha256": "ee6e414caf2175a28529d3c4b4114b7931451e2fd5f75412420f824356d2e92f"
+  },
+  "amendment": {
+    "adsh": "0000701374-23-000039",
+    "filed": "2023-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/701374/000070137423000039/0000701374-23-000039.txt",
+    "exhibit": "EX-99.1",
+    "filename": "six-20230810xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/701374/000070137423000039/six-20230810xex99d1.htm",
+    "sha256": "862c3f841dcad95c2c5bd120ac80a0cb47bd292a5ba563fc2e730577203ace8f",
+    "main_filename": "six-20230810x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-23-014657",
+    "form": "10-Q",
+    "period": "2023-07-02",
+    "filed": "2023-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/701374/000155837023014657/0001558370-23-014657.txt",
+    "filename": "six-20230702x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/701374/000155837023014657/six-20230702x10q.htm",
+    "sha256": "0f3fc50c6c02a98ce061ec98d549ecacbf4ba310af82e9c23fa64a59b1e81d6c",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 126, 260.1, 343.8, 383.3, 429.4, 467, 513.1, 79.9"
+  ]
+}

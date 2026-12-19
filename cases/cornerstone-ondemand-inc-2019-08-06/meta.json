@@ -1,0 +1,40 @@
+{
+  "case_id": "cornerstone-ondemand-inc-2019-08-06",
+  "company": "Cornerstone OnDemand Inc",
+  "tickers": [],
+  "cik": 1401680,
+  "report_date": "2019-08-05",
+  "original": {
+    "adsh": "0001401680-19-000011",
+    "filed": "2019-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1401680/000140168019000011/0001401680-19-000011.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991earningsrele.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1401680/000140168019000011/exhibit991earningsrele.htm",
+    "sha256": "7c2d748715461227e3a20246ee20cf9b2e8ee9a19fb1d2210cfab99fc66b2f76"
+  },
+  "amendment": {
+    "adsh": "0001401680-19-000015",
+    "filed": "2019-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1401680/000140168019000015/0001401680-19-000015.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991earningsrele.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1401680/000140168019000015/exhibit991earningsrele.htm",
+    "sha256": "287439f74a2d5d1cae1cf227221df4bb7f07b877747dd8ee2f4f0afb87b14d31",
+    "main_filename": "form8-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001401680-19-000013",
+    "form": "10-Q",
+    "period": "2019-06-30",
+    "filed": "2019-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1401680/000140168019000013/0001401680-19-000013.txt",
+    "filename": "csod201963010-qnewwss.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1401680/000140168019000013/csod201963010-qnewwss.htm",
+    "sha256": "955b297e1e16cfe7ae9f5e331163964d92fc6eecd315aba2848d6efc7a3471b5",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

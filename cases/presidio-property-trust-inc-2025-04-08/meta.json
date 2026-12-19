@@ -1,0 +1,44 @@
+{
+  "case_id": "presidio-property-trust-inc-2025-04-08",
+  "company": "Presidio Property Trust, Inc.",
+  "tickers": [
+    "SQFT",
+    "SQFTP",
+    "SQFTW"
+  ],
+  "cik": 1080657,
+  "report_date": "2025-03-31",
+  "original": {
+    "adsh": "0001641172-25-001902",
+    "filed": "2025-04-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1080657/000164117225001902/0001641172-25-001902.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1080657/000164117225001902/ex99-1.htm",
+    "sha256": "4002d981e31f94f54ef6963f220dc65599aeddcd54ea92a35cd1bb29d25dfea6"
+  },
+  "amendment": {
+    "adsh": "0001641172-25-003059",
+    "filed": "2025-04-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1080657/000164117225003059/0001641172-25-003059.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1080657/000164117225003059/ex99-1.htm",
+    "sha256": "2175603b8f957ef0c5b2a06d3e042bb9ba9facd183fcea85c84f1e2a9bf7c134",
+    "main_filename": "form8-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001437749-25-016828",
+    "form": "10-Q",
+    "period": "2025-03-31",
+    "filed": "2025-05-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1080657/000143774925016828/0001437749-25-016828.txt",
+    "filename": "sqft20250331_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1080657/000143774925016828/sqft20250331_10q.htm",
+    "sha256": "1448d34f0bcd039fae17273147ab993913a1f10079356bb994c6a7b09a7892e2",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

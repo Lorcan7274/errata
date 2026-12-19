@@ -1,0 +1,119 @@
+{
+  "entries": [
+    {
+      "start": 1088,
+      "end": 1092,
+      "old": "$534",
+      "new": "$60",
+      "context": "| Adjusted EBITDA | $534 | $102 | $767 | $357 |",
+      "checkable": true
+    },
+    {
+      "start": 1102,
+      "end": 1106,
+      "old": "$767",
+      "new": "$293",
+      "context": "| Adjusted EBITDA | $534 | $102 | $767 | $357 |",
+      "checkable": false
+    },
+    {
+      "start": 22976,
+      "end": 22979,
+      "old": "111",
+      "new": "112",
+      "context": "| Other non-operating income, net | (563) | 2,870 | 111 | 6,603 |",
+      "checkable": true
+    },
+    {
+      "start": 23044,
+      "end": 23053,
+      "old": "(881,486)",
+      "new": "(881,485)",
+      "context": "| Income before income taxes | (700,815) | (43,137) | (881,486) | (185,692) |",
+      "checkable": false
+    },
+    {
+      "start": 23173,
+      "end": 23183,
+      "old": "$(812,085)",
+      "new": "$(812,084)",
+      "context": "| Net loss | $(662,820) | $(21,589) | $(812,085) | $(135,561) |",
+      "checkable": false
+    },
+    {
+      "start": 25662,
+      "end": 25672,
+      "old": "$(812,085)",
+      "new": "$(812,084)",
+      "context": "| Net Loss | $(662,820) | $(21,589) | $(812,085) | $(135,561) |",
+      "checkable": false
+    },
+    {
+      "start": 35268,
+      "end": 35278,
+      "old": "$(812,085)",
+      "new": "$(812,084)",
+      "context": "| GAAP Net loss | $(662,820) |  | $(21,589) |  | $(812,085) | $(135,561) |  |",
+      "checkable": false
+    },
+    {
+      "start": 39317,
+      "end": 39327,
+      "old": "$(188,824)",
+      "new": "$(662,820)",
+      "context": "| GAAP Net loss | $(21,589) | $(44,871) | $(25,910) | $(78,483) | $(188,824) | $(338,088) |",
+      "checkable": false
+    },
+    {
+      "start": 39330,
+      "end": 39340,
+      "old": "$(338,088)",
+      "new": "$(812,084)",
+      "context": "| GAAP Net loss | $(21,589) | $(44,871) | $(25,910) | $(78,483) | $(188,824) | $(338,088) |",
+      "checkable": false
+    },
+    {
+      "start": 39372,
+      "end": 39379,
+      "old": "(7,577)",
+      "new": "(7,576)",
+      "context": "| Tax provision | (21,548) | (7,577) | (4,122) | (19,708) | (37,995) | (69,402) |",
+      "checkable": false
+    },
+    {
+      "start": 39414,
+      "end": 39422,
+      "old": "(69,402)",
+      "new": "(69,401)",
+      "context": "| Tax provision | (21,548) | (7,577) | (4,122) | (19,708) | (37,995) | (69,402) |",
+      "checkable": true
+    },
+    {
+      "start": 40244,
+      "end": 40251,
+      "old": "$98,165",
+      "new": "$98,166",
+      "context": "| Adjusted EBITDA | $102,391 | $98,165 | $92,701 | $42,780 | $533,538 | $767,184 |",
+      "checkable": false
+    },
+    {
+      "start": 40274,
+      "end": 40282,
+      "old": "$533,538",
+      "new": "$59,542",
+      "context": "| Adjusted EBITDA | $102,391 | $98,165 | $92,701 | $42,780 | $533,538 | $767,184 |",
+      "checkable": false
+    },
+    {
+      "start": 40285,
+      "end": 40293,
+      "old": "$767,184",
+      "new": "$293,189",
+      "context": "| Adjusted EBITDA | $102,391 | $98,165 | $92,701 | $42,780 | $533,538 | $767,184 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 765,
+  "share_changed": 0.0183,
+  "review_reasons": []
+}

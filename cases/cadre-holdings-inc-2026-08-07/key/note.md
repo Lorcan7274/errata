@@ -1,0 +1,5 @@
+This Amendment No. 1 on Form 8-K/A (this “Amendment”) amends the Current Report on Form 8-K of Cadre Holdings, Inc. (the “Company”) originally furnished with the Securities and Exchange Commission on August 5, 2026 (the “Original Form 8-K”), which reported the Company’s financial results for the quarter ended June 30, 2026.
+
+The Company is furnishing this Amendment solely to refurnish a corrected press release and a corrected slide presentation as Exhibit 99.1 and Exhibit 99.2 hereto, respectively, in each case to correct an error in the calculation of last twelve months adjusted EBITDA. The corrected Exhibit 99.1 and Exhibit 99.2 amend and supersede in their entirety the press release and presentation furnished with the Original Form 8-K. No other changes have been made to the press release or the slide presentation.
+
+Except as described above, this Amendment does not modify, amend or update any other information set forth in the Original Form 8-K, and the Company has not otherwise updated the disclosures contained therein to reflect any events that have occurred after the date of the Original Form 8-K.

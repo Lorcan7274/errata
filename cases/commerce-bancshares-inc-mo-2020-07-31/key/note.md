@@ -1,0 +1,1 @@
+This Current Report on Form 8-K/A is being furnished to amend Items 2.02 and 9.01 of the Current Report on Form 8-K furnished on July 21, 2020 announcing the Second Quarter 2020 earnings of Commerce Bancshares, Inc. (the Company).

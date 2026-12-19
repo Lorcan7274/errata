@@ -1,0 +1,17 @@
+{
+  "entries": [
+    {
+      "start": 22260,
+      "end": 22267,
+      "old": "117,735",
+      "new": "11.735",
+      "context": "| General and administrative | 117,735 | 5,333 | 44,421 | 34,264 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 683,
+  "share_changed": 0.0015,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 2"
+  ]
+}

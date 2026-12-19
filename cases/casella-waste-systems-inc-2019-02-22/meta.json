@@ -1,0 +1,42 @@
+{
+  "case_id": "casella-waste-systems-inc-2019-02-22",
+  "company": "CASELLA WASTE SYSTEMS INC",
+  "tickers": [
+    "CWST"
+  ],
+  "cik": 911177,
+  "report_date": "2019-02-21",
+  "original": {
+    "adsh": "0000911177-19-000007",
+    "filed": "2019-02-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117719000007/0000911177-19-000007.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cwst-123118xex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/911177/000091117719000007/cwst-123118xex991.htm",
+    "sha256": "1def68e6a36926b7763d83636970e80c6da9f4116981c9a1d3a01f862c55b35e"
+  },
+  "amendment": {
+    "adsh": "0000911177-19-000011",
+    "filed": "2019-02-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117719000011/0000911177-19-000011.txt",
+    "exhibit": "EX-99.1",
+    "filename": "cwst-123118xex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/911177/000091117719000011/cwst-123118xex991.htm",
+    "sha256": "47bf861707bbef1b9d7f60bbbb8d255e6f6fc4b08c63ee49f4d170f18d782f20",
+    "main_filename": "cwst-123118x8k.htm"
+  },
+  "evidence": {
+    "adsh": "0000911177-19-000014",
+    "form": "10-K",
+    "period": "2018-12-31",
+    "filed": "2019-02-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/911177/000091117719000014/0000911177-19-000014.txt",
+    "filename": "cwst-123118x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/911177/000091117719000014/cwst-123118x10k.htm",
+    "sha256": "baa624141a7e881cabc423d5fa9fdafbe48d10cb8df07453d72552171d0d80d4",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

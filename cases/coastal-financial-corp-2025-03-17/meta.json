@@ -1,0 +1,45 @@
+{
+  "case_id": "coastal-financial-corp-2025-03-17",
+  "company": "COASTAL FINANCIAL CORP",
+  "tickers": [
+    "CCB"
+  ],
+  "cik": 1437958,
+  "report_date": "2025-01-28",
+  "original": {
+    "adsh": "0001437958-25-000006",
+    "filed": "2025-01-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437958/000143795825000006/0001437958-25-000006.txt",
+    "exhibit": "EX-99.1",
+    "filename": "erccb-20250128xexx991xnewf.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1437958/000143795825000006/erccb-20250128xexx991xnewf.htm",
+    "sha256": "caf1a8f4c36fb41d1f97f2ee2d7eb9fa8ee132c57263e8ffb2f4ad6b81076790"
+  },
+  "amendment": {
+    "adsh": "0001437958-25-000060",
+    "filed": "2025-03-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437958/000143795825000060/0001437958-25-000060.txt",
+    "exhibit": "EX-99.1",
+    "filename": "erccb-20250128xexx991xnewf.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1437958/000143795825000060/erccb-20250128xexx991xnewf.htm",
+    "sha256": "4af406f9124b080b482815d4317d80045e8dc0136873c20aaf0bf64f732761a7",
+    "main_filename": "ck1437958-20250128.htm"
+  },
+  "evidence": {
+    "adsh": "0001437958-25-000058",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-03-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1437958/000143795825000058/0001437958-25-000058.txt",
+    "filename": "ck1437958-20241231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1437958/000143795825000058/ck1437958-20241231.htm",
+    "sha256": "c7ce1249070005d1653377970b75a3ea92879bdb76722e14f056673641cdeb91",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "22% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

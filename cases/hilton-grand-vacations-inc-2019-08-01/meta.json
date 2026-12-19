@@ -1,0 +1,44 @@
+{
+  "case_id": "hilton-grand-vacations-inc-2019-08-01",
+  "company": "Hilton Grand Vacations Inc.",
+  "tickers": [
+    "HGV"
+  ],
+  "cik": 1674168,
+  "report_date": "2019-08-01",
+  "original": {
+    "adsh": "0001564590-19-027701",
+    "filed": "2019-08-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674168/000156459019027701/0001564590-19-027701.txt",
+    "exhibit": "EX-99.1",
+    "filename": "hgv-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1674168/000156459019027701/hgv-ex991_6.htm",
+    "sha256": "e5d0db8c335b11a6fc6203fc84c1358af8a852c9e095e22067b49ecccafc15b2"
+  },
+  "amendment": {
+    "adsh": "0001564590-19-027734",
+    "filed": "2019-08-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674168/000156459019027734/0001564590-19-027734.txt",
+    "exhibit": "EX-99.2",
+    "filename": "hgv-ex992_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1674168/000156459019027734/hgv-ex992_6.htm",
+    "sha256": "dba1e16765f856b600b67097b2a7658ada27a581473d15a64bcb1099a55abb64",
+    "main_filename": "hgv-8ka_20190801.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-19-027932",
+    "form": "10-Q",
+    "period": "2019-06-30",
+    "filed": "2019-08-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1674168/000156459019027932/0001564590-19-027932.txt",
+    "filename": "hgv-10q_20190630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1674168/000156459019027932/hgv-10q_20190630.htm",
+    "sha256": "33c44329d30fc3f4f3857b21a44740048f0d2258ffa6818873ba871cc40bd384",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "exhibit numbers differ: EX-99.2 paired with EX-99.1"
+  ]
+}

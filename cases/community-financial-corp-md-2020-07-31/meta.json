@@ -1,0 +1,42 @@
+{
+  "case_id": "community-financial-corp-md-2020-07-31",
+  "company": "COMMUNITY FINANCIAL CORP /MD/",
+  "tickers": [],
+  "cik": 855874,
+  "report_date": "2020-07-27",
+  "original": {
+    "adsh": "0001171843-20-005261",
+    "filed": "2020-07-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/855874/000117184320005261/0001171843-20-005261.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/855874/000117184320005261/exh_991.htm",
+    "sha256": "7ea937aedaab9c02e0003004b7448dd907e1da3bad46455bf03d5b9b599c7b61"
+  },
+  "amendment": {
+    "adsh": "0001171843-20-005441",
+    "filed": "2020-07-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/855874/000117184320005441/0001171843-20-005441.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/855874/000117184320005441/exh_991.htm",
+    "sha256": "213c599bcb7a0240f1c6dff825bbfdb8d5d49b2bb4b8b6d2a12bafb1f6b05233",
+    "main_filename": "f8ka_073120.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-20-011778",
+    "form": "10-Q",
+    "period": "2020-06-30",
+    "filed": "2020-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/855874/000162828020011778/0001628280-20-011778.txt",
+    "filename": "tcfc-20200630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/855874/000162828020011778/tcfc-20200630.htm",
+    "sha256": "c871992d90c75ba9bdc64a1077713b75f31ab1cd8aef6a4f975c5ef408559768",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

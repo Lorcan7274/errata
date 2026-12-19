@@ -1,0 +1,45 @@
+{
+  "case_id": "pacira-biosciences-inc-2020-08-06",
+  "company": "Pacira BioSciences, Inc.",
+  "tickers": [
+    "PCRX"
+  ],
+  "cik": 1396814,
+  "report_date": "2020-08-06",
+  "original": {
+    "adsh": "0001396814-20-000027",
+    "filed": "2020-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1396814/000139681420000027/0001396814-20-000027.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pcrx-6302020x991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1396814/000139681420000027/pcrx-6302020x991.htm",
+    "sha256": "dc6d152b45f9db63365dc244fc6422145ffce5e8b83fba3d9538dbd93315003c"
+  },
+  "amendment": {
+    "adsh": "0001104659-20-091557",
+    "filed": "2020-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1396814/000110465920091557/0001104659-20-091557.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2026866d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1396814/000110465920091557/tm2026866d1_ex99-1.htm",
+    "sha256": "001d77d6d56f10956fa65b6246540425721bd42d06a33ebbf1887c5ae974a3d9",
+    "main_filename": "tm2026866-1_8k.htm"
+  },
+  "evidence": {
+    "adsh": "0001396814-20-000029",
+    "form": "10-Q",
+    "period": "2020-06-30",
+    "filed": "2020-08-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1396814/000139681420000029/0001396814-20-000029.txt",
+    "filename": "pcrx-20200630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1396814/000139681420000029/pcrx-20200630.htm",
+    "sha256": "3944636ee8f1833340d3048d7da30770d43d430d858b052b99d17f756489eb9f",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 8.2",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

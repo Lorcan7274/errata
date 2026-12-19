@@ -1,0 +1,103 @@
+{
+  "entries": [
+    {
+      "start": 5694,
+      "end": 5699,
+      "old": "$26.8",
+      "new": "$28.6",
+      "context": "During the quarter, the Company achieved major milestones across multiple contracts that triggered invoicing of prior unbilled receivables, which reduced unbilled contract assets from $44.0 million at the end of the third quarter of 2025 to approximately $26.8 million.",
+      "checkable": true
+    },
+    {
+      "start": 16640,
+      "end": 16646,
+      "old": "37,648",
+      "new": "34,139",
+      "context": "| Accounts receivable, net of allowance of $50 and $45, respectively | 37,648 | 14,701 |",
+      "checkable": true
+    },
+    {
+      "start": 16678,
+      "end": 16684,
+      "old": "26,125",
+      "new": "28,595",
+      "context": "| Contract assets | 26,125 | 27,852 |",
+      "checkable": true
+    },
+    {
+      "start": 16816,
+      "end": 16823,
+      "old": "207,834",
+      "new": "206,795",
+      "context": "| Total current assets | 207,834 | 106,736 |",
+      "checkable": true
+    },
+    {
+      "start": 17122,
+      "end": 17130,
+      "old": "$387,285",
+      "new": "$386,246",
+      "context": "| Total assets | $387,285 | $254,146 |",
+      "checkable": true
+    },
+    {
+      "start": 17322,
+      "end": 17328,
+      "old": "21,557",
+      "new": "20,518",
+      "context": "| Contract liabilities - current | 21,557 | 2,183 |",
+      "checkable": true
+    },
+    {
+      "start": 17459,
+      "end": 17465,
+      "old": "60,500",
+      "new": "59,461",
+      "context": "| Total current liabilities | 60,500 | 26,022 |",
+      "checkable": true
+    },
+    {
+      "start": 17737,
+      "end": 17744,
+      "old": "292,410",
+      "new": "291,371",
+      "context": "| Total liabilities | 292,410 | 160,157 |",
+      "checkable": true
+    },
+    {
+      "start": 18191,
+      "end": 18199,
+      "old": "$387,285",
+      "new": "$386,246",
+      "context": "| Total liabilities and stockholders\u2019 equity | $387,285 | $254,146 |",
+      "checkable": true
+    },
+    {
+      "start": 19266,
+      "end": 19274,
+      "old": "(22,979)",
+      "new": "(19,469)",
+      "context": "| Accounts receivable | (22,979) | (7,775) |",
+      "checkable": true
+    },
+    {
+      "start": 19331,
+      "end": 19336,
+      "old": "2,157",
+      "new": "(313)",
+      "context": "| Contract assets - current and long-term | 2,157 | (4,989) |",
+      "checkable": true
+    },
+    {
+      "start": 19601,
+      "end": 19607,
+      "old": "29,199",
+      "new": "28,159",
+      "context": "| Contract liabilities - current and long-term | 29,199 | (978) |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 385,
+  "share_changed": 0.0312,
+  "review_reasons": []
+}

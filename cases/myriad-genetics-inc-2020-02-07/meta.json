@@ -1,0 +1,42 @@
+{
+  "case_id": "myriad-genetics-inc-2020-02-07",
+  "company": "MYRIAD GENETICS INC",
+  "tickers": [
+    "MYGN"
+  ],
+  "cik": 899923,
+  "report_date": "2020-02-06",
+  "original": {
+    "adsh": "0001564590-20-003697",
+    "filed": "2020-02-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/899923/000156459020003697/0001564590-20-003697.txt",
+    "exhibit": "EX-99.1",
+    "filename": "mygn-ex991_160.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/899923/000156459020003697/mygn-ex991_160.htm",
+    "sha256": "e426f008d1ef5558c535c5938240daa13d2dd3c19e2b3b435154691b0b5d3771"
+  },
+  "amendment": {
+    "adsh": "0001564590-20-003893",
+    "filed": "2020-02-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/899923/000156459020003893/0001564590-20-003893.txt",
+    "exhibit": "EX-99.1",
+    "filename": "mygn-ex991_7.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/899923/000156459020003893/mygn-ex991_7.htm",
+    "sha256": "160c5bf541124f152c1c68ee635e077eae502d38111f30d10abe9553a43aeef3",
+    "main_filename": "mygn-8ka_20200206.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-20-003770",
+    "form": "10-Q",
+    "period": "2019-12-31",
+    "filed": "2020-02-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/899923/000156459020003770/0001564590-20-003770.txt",
+    "filename": "mygn-10q_20191231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/899923/000156459020003770/mygn-10q_20191231.htm",
+    "sha256": "b824046ff24e632a8d25b019dc1a5a470c5b376c9b66f88eb256f04c2ca197af",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "acorda-therapeutics-inc-2022-03-18",
+  "company": "Acorda Therapeutics, Inc.",
+  "tickers": [],
+  "cik": 1008848,
+  "report_date": "2022-03-09",
+  "original": {
+    "adsh": "0001564590-22-009305",
+    "filed": "2022-03-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459022009305/0001564590-22-009305.txt",
+    "exhibit": "EX-99.1",
+    "filename": "acor-ex991_17.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459022009305/acor-ex991_17.htm",
+    "sha256": "b8c677660e263e4e1af553448610e6efa8474242c67329699b0da802317a4d48"
+  },
+  "amendment": {
+    "adsh": "0001564590-22-010970",
+    "filed": "2022-03-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459022010970/0001564590-22-010970.txt",
+    "exhibit": "EX-99.1",
+    "filename": "acor-ex991_32.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459022010970/acor-ex991_32.htm",
+    "sha256": "549e48ee3a942cc14ccae9125f6fb66320dcd7c1fb80b547e73008ac9178efcf",
+    "main_filename": "acor-8ka_20220309.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-22-010971",
+    "form": "10-K",
+    "period": "2021-12-31",
+    "filed": "2022-03-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459022010971/0001564590-22-010971.txt",
+    "filename": "acor-10k_20211231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1008848/000156459022010971/acor-10k_20211231.htm",
+    "sha256": "5869d4e8d2cf379fee0cdbea0b5667e44afddb053ec679e171f38650765edfd4",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "no explanatory note found"
+  ]
+}

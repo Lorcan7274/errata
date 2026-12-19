@@ -1,0 +1,40 @@
+{
+  "case_id": "uniti-group-llc-2023-05-04",
+  "company": "Uniti Group LLC",
+  "tickers": [],
+  "cik": 1620280,
+  "report_date": "2023-05-04",
+  "original": {
+    "adsh": "0001628280-23-015466",
+    "filed": "2023-05-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1620280/000162828023015466/0001628280-23-015466.txt",
+    "exhibit": "EX-99.1",
+    "filename": "unit-ex9911q23.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1620280/000162828023015466/unit-ex9911q23.htm",
+    "sha256": "a17c3f504f515fc7d763fb0009fddcfa091e6318c0b9921e07ba8dd8e2029276"
+  },
+  "amendment": {
+    "adsh": "0001628280-23-015652",
+    "filed": "2023-05-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1620280/000162828023015652/0001628280-23-015652.txt",
+    "exhibit": "EX-99.1",
+    "filename": "unit-ex9911q238xka.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1620280/000162828023015652/unit-ex9911q238xka.htm",
+    "sha256": "59e3da1c243b08685c39d21c68653b78004f31c1fe82d23cf26ed7700ce40fdd",
+    "main_filename": "unit-20230504.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-23-015742",
+    "form": "10-Q",
+    "period": "2023-03-31",
+    "filed": "2023-05-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1620280/000162828023015742/0001628280-23-015742.txt",
+    "filename": "unit-20230331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1620280/000162828023015742/unit-20230331.htm",
+    "sha256": "7ee7eff918f5c9091cc65aa5b2ca4c728e1dbcac5326fb3e472f51ab60850688",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

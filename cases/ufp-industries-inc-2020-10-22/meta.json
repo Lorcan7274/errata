@@ -1,0 +1,44 @@
+{
+  "case_id": "ufp-industries-inc-2020-10-22",
+  "company": "UFP INDUSTRIES INC",
+  "tickers": [
+    "UFPI"
+  ],
+  "cik": 912767,
+  "report_date": "2020-10-21",
+  "original": {
+    "adsh": "0000912767-20-000027",
+    "filed": "2020-10-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/912767/000091276720000027/0000912767-20-000027.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ufpi-20201021xex99.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/912767/000091276720000027/ufpi-20201021xex99.htm",
+    "sha256": "519f7099baba37382f63221e60777cc6d3d73a51219a07da85670fa8ccae9286"
+  },
+  "amendment": {
+    "adsh": "0000912767-20-000029",
+    "filed": "2020-10-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/912767/000091276720000029/0000912767-20-000029.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ufpi-20201021xex99.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/912767/000091276720000029/ufpi-20201021xex99.htm",
+    "sha256": "815bfb5e9db406996dcdaf189f07a5ee3cc73ece2f35489e07aabbaf0fb6d0fe",
+    "main_filename": "ufpi-20201021x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-20-011874",
+    "form": "10-Q",
+    "period": "2020-09-26",
+    "filed": "2020-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/912767/000155837020011874/0001558370-20-011874.txt",
+    "filename": "ufpi-20200926x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/912767/000155837020011874/ufpi-20200926x10q.htm",
+    "sha256": "87c65fde4be128950a08d3d684ee74fa00de7800d514397ab1680ff4c1cb2ad8",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

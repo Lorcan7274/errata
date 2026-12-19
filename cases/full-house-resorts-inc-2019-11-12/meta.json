@@ -1,0 +1,42 @@
+{
+  "case_id": "full-house-resorts-inc-2019-11-12",
+  "company": "FULL HOUSE RESORTS INC",
+  "tickers": [
+    "FLL"
+  ],
+  "cik": 891482,
+  "report_date": "2019-10-31",
+  "original": {
+    "adsh": "0000891482-19-000035",
+    "filed": "2019-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/891482/000089148219000035/0000891482-19-000035.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fll-20191031ex991389d29.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/891482/000089148219000035/fll-20191031ex991389d29.htm",
+    "sha256": "813beec75fd12f51a270de4532860f232c812aa278ff3817cf7105ae4eeabe22"
+  },
+  "amendment": {
+    "adsh": "0000891482-19-000039",
+    "filed": "2019-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/891482/000089148219000039/0000891482-19-000039.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fll-20191031ex991164e70.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/891482/000089148219000039/fll-20191031ex991164e70.htm",
+    "sha256": "73f721283aac10fe066b98ac93d4ad5db35f33b7d0309685a10278781d9dc499",
+    "main_filename": "fll-20191031x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000891482-19-000041",
+    "form": "10-Q",
+    "period": "2019-09-30",
+    "filed": "2019-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/891482/000089148219000041/0000891482-19-000041.txt",
+    "filename": "fll-20190930x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/891482/000089148219000041/fll-20190930x10q.htm",
+    "sha256": "b8bb54ef1bd4896b68d8ee04d1b87a4fccab646476e25b8b89dc583b37fa4745",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

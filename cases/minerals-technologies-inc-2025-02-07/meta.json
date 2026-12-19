@@ -1,0 +1,42 @@
+{
+  "case_id": "minerals-technologies-inc-2025-02-07",
+  "company": "MINERALS TECHNOLOGIES INC",
+  "tickers": [
+    "MTX"
+  ],
+  "cik": 891014,
+  "report_date": "2025-02-06",
+  "original": {
+    "adsh": "0000891014-25-000010",
+    "filed": "2025-02-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/891014/000089101425000010/0000891014-25-000010.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/891014/000089101425000010/ex991.htm",
+    "sha256": "e07d1aa3b9ec0809879db7015e1c371be9c20eebfab312c2a267e9d0dbe27f9a"
+  },
+  "amendment": {
+    "adsh": "0000891014-25-000012",
+    "filed": "2025-02-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/891014/000089101425000012/0000891014-25-000012.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/891014/000089101425000012/ex991.htm",
+    "sha256": "4dd5b5456b2fcbade12ec9ce19a61cad89d6033f1b0772c663988cbbcc0582f0",
+    "main_filename": "form8ka_020625.htm"
+  },
+  "evidence": {
+    "adsh": "0000891014-25-000018",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-02-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/891014/000089101425000018/0000891014-25-000018.txt",
+    "filename": "form10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/891014/000089101425000018/form10k.htm",
+    "sha256": "c48b4bd35af74ef8b61165998f859ad8c24304c9259f84639c22d17c16474320",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

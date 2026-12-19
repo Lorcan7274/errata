@@ -1,0 +1,40 @@
+{
+  "case_id": "plantronics-inc-ca-2020-05-28",
+  "company": "PLANTRONICS INC /CA/",
+  "tickers": [],
+  "cik": 914025,
+  "report_date": "2020-05-27",
+  "original": {
+    "adsh": "0000914025-20-000037",
+    "filed": "2020-05-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/914025/000091402520000037/0000914025-20-000037.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q420ex991earningsrelea.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/914025/000091402520000037/q420ex991earningsrelea.htm",
+    "sha256": "f2cb1aaeb3942434863bd0c8b5119ac3a94d0217408ae52954cc2be40f2ab661"
+  },
+  "amendment": {
+    "adsh": "0000914025-20-000040",
+    "filed": "2020-05-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/914025/000091402520000040/0000914025-20-000040.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q420ex991earningsrelea.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/914025/000091402520000040/q420ex991earningsrelea.htm",
+    "sha256": "7add4a198f8416e2d4826281d576df75c7efe79d1b797011cf66c5db4386a60a",
+    "main_filename": "q420earningsrelease8-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000914025-20-000045",
+    "form": "10-K",
+    "period": "2020-03-28",
+    "filed": "2020-06-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/914025/000091402520000045/0000914025-20-000045.txt",
+    "filename": "form10kfy20.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/914025/000091402520000045/form10kfy20.htm",
+    "sha256": "4ca860b40fa975bc7dd01f2cff25f7693af3bfe116e832a999ef02ede8358767",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

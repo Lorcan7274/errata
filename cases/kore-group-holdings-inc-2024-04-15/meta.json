@@ -1,0 +1,42 @@
+{
+  "case_id": "kore-group-holdings-inc-2024-04-15",
+  "company": "KORE Group Holdings, Inc.",
+  "tickers": [],
+  "cik": 1855457,
+  "report_date": "2024-04-05",
+  "original": {
+    "adsh": "0001855457-24-000009",
+    "filed": "2024-04-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855457/000185545724000009/0001855457-24-000009.txt",
+    "exhibit": "EX-99.1",
+    "filename": "kore_q4x24earningsrelease-.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1855457/000185545724000009/kore_q4x24earningsrelease-.htm",
+    "sha256": "ec093d4d8676dbd25cc99f6daec1eedd29cead474723bbdab73626e214ff9e0d"
+  },
+  "amendment": {
+    "adsh": "0001855457-24-000012",
+    "filed": "2024-04-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855457/000185545724000012/0001855457-24-000012.txt",
+    "exhibit": "EX-99.1",
+    "filename": "kore_q4x24earningsrelease-.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1855457/000185545724000012/kore_q4x24earningsrelease-.htm",
+    "sha256": "4ea4339d00c5f750180ac92091b792d6c297023bd2310840772290492911976d",
+    "main_filename": "kore-20240405.htm"
+  },
+  "evidence": {
+    "adsh": "0001855457-24-000015",
+    "form": "10-K",
+    "period": "2023-12-31",
+    "filed": "2024-04-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855457/000185545724000015/0001855457-24-000015.txt",
+    "filename": "kore-20231231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1855457/000185545724000015/kore-20231231.htm",
+    "sha256": "a2d6627e9b1b205f04f78185d9303c99ed16ef1e02f3d9cdf14e48889ab7bba3",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

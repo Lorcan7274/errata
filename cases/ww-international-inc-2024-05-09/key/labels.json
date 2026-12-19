@@ -1,0 +1,129 @@
+{
+  "entries": [
+    {
+      "start": 246,
+      "end": 248,
+      "old": "91",
+      "new": "87",
+      "context": "| \u2022 | End of Period Subscribers of 4.0 million, including 91 thousand End of Period Clinical Subscribers |",
+      "checkable": false
+    },
+    {
+      "start": 1314,
+      "end": 1316,
+      "old": "91",
+      "new": "87",
+      "context": "4.0 million, improved retention and engagement in our core business, and continued strong growth in our clinical business with 91 thousand end of period clinical subscribers,\u201d said Sima Sistani, the Company\u2019s CEO. \u201cWe",
+      "checkable": false
+    },
+    {
+      "start": 3327,
+      "end": 3331,
+      "old": "1.7%",
+      "new": "1.6%",
+      "context": "| Total Paid Weeks | 51.8 | 51.0 | 1.7% |  | N/A |  |",
+      "checkable": true
+    },
+    {
+      "start": 3508,
+      "end": 3511,
+      "old": "1.1",
+      "new": "1.0",
+      "context": "| Clinical (6) Paid Weeks | 1.1 | \u2014 | N/A |  | N/A |  |",
+      "checkable": true
+    },
+    {
+      "start": 3582,
+      "end": 3588,
+      "old": "(0.4%)",
+      "new": "(0.5%)",
+      "context": "| End of Period Subscribers (7) | 4.0 | 4.0 | (0.4%) |  | N/A |  |",
+      "checkable": true
+    },
+    {
+      "start": 5453,
+      "end": 5457,
+      "old": "0.4%",
+      "new": "0.5%",
+      "context": "| \u2022 | End of Period Subscribers in Q1 2024 were down 0.4% versus the prior year period. Q1 2024 End of Period Workshops + Digital Subscribers decreased 16.7% versus the prior year period. Q1 2024 End of Period Digital Subscribers increased 0.7% versus the prior year period. Q1 2024 End of Period Clinical Subscribers were 91 thousand. |",
+      "checkable": true
+    },
+    {
+      "start": 5723,
+      "end": 5725,
+      "old": "91",
+      "new": "87",
+      "context": "| \u2022 | End of Period Subscribers in Q1 2024 were down 0.4% versus the prior year period. Q1 2024 End of Period Workshops + Digital Subscribers decreased 16.7% versus the prior year period. Q1 2024 End of Period Digital Subscribers increased 0.7% versus the prior year period. Q1 2024 End of Period Clinical Subscribers were 91 thousand. |",
+      "checkable": false
+    },
+    {
+      "start": 5795,
+      "end": 5799,
+      "old": "1.7%",
+      "new": "1.6%",
+      "context": "| \u2022 | Total Paid Weeks in Q1 2024 were up 1.7% versus the prior year period, driven by the Digital business and the inclusion of 1.1 million Clinical Paid Weeks. Q1 2024 Digital Paid Weeks increased 3.7% versus the prior year period. Q1 2024 Workshops + Digital Paid Weeks decreased 17.0% versus the prior year period. |",
+      "checkable": true
+    },
+    {
+      "start": 5882,
+      "end": 5885,
+      "old": "1.1",
+      "new": "1.0",
+      "context": "| \u2022 | Total Paid Weeks in Q1 2024 were up 1.7% versus the prior year period, driven by the Digital business and the inclusion of 1.1 million Clinical Paid Weeks. Q1 2024 Digital Paid Weeks increased 3.7% versus the prior year period. Q1 2024 Workshops + Digital Paid Weeks decreased 17.0% versus the prior year period. |",
+      "checkable": true
+    },
+    {
+      "start": 30954,
+      "end": 30959,
+      "old": "1,056",
+      "new": "1,038",
+      "context": "| Clinical Paid Weeks | 1,056 | \u2014 | N/A |",
+      "checkable": false
+    },
+    {
+      "start": 30993,
+      "end": 30999,
+      "old": "51,799",
+      "new": "51,782",
+      "context": "| Total Paid Weeks | 51,799 | 50,952 | 1.7% |",
+      "checkable": false
+    },
+    {
+      "start": 31011,
+      "end": 31015,
+      "old": "1.7%",
+      "new": "1.6%",
+      "context": "| Total Paid Weeks | 51,799 | 50,952 | 1.7% |",
+      "checkable": true
+    },
+    {
+      "start": 31233,
+      "end": 31235,
+      "old": "91",
+      "new": "87",
+      "context": "| End of Period Clinical Subscribers | 91 | \u2014 | N/A |",
+      "checkable": false
+    },
+    {
+      "start": 31284,
+      "end": 31289,
+      "old": "4,008",
+      "new": "4,004",
+      "context": "| Total End of Period Subscribers | 4,008 | 4,022 | (0.4%) |",
+      "checkable": false
+    },
+    {
+      "start": 31300,
+      "end": 31306,
+      "old": "(0.4%)",
+      "new": "(0.5%)",
+      "context": "| Total End of Period Subscribers | 4,008 | 4,022 | (0.4%) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 657,
+  "share_changed": 0.0228,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 17210, 3991"
+  ]
+}

@@ -1,0 +1,1137 @@
+{
+  "entries": [
+    {
+      "start": 581,
+      "end": 585,
+      "old": "$9.0",
+      "new": "$13.8",
+      "context": "(NASDAQ GS: KRNY) (the \u201cCompany\u201d), the holding company of Kearny Bank (the \u201cBank\u201d), reported a net loss for the quarter ended December 31, 2023 of $9.0 million, or $0.14 per diluted share, compared to net income of $9.8 million, or $0.16 per diluted share, for the quarter ended September 30, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 598,
+      "end": 603,
+      "old": "$0.14",
+      "new": "$0.22",
+      "context": "(NASDAQ GS: KRNY) (the \u201cCompany\u201d), the holding company of Kearny Bank (the \u201cBank\u201d), reported a net loss for the quarter ended December 31, 2023 of $9.0 million, or $0.14 per diluted share, compared to net income of $9.8 million, or $0.16 per diluted share, for the quarter ended September 30, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 649,
+      "end": 653,
+      "old": "$9.8",
+      "new": null,
+      "context": "(NASDAQ GS: KRNY) (the \u201cCompany\u201d), the holding company of Kearny Bank (the \u201cBank\u201d), reported a net loss for the quarter ended December 31, 2023 of $9.0 million, or $0.14 per diluted share, compared to net income of $9.8 million, or $0.16 per diluted share, for the quarter ended September 30, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 666,
+      "end": 671,
+      "old": "$0.16",
+      "new": null,
+      "context": "(NASDAQ GS: KRNY) (the \u201cCompany\u201d), the holding company of Kearny Bank (the \u201cBank\u201d), reported a net loss for the quarter ended December 31, 2023 of $9.0 million, or $0.14 per diluted share, compared to net income of $9.8 million, or $0.16 per diluted share, for the quarter ended September 30, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 2413,
+      "end": 2417,
+      "old": "4.1%",
+      "new": "5.1%",
+      "context": "The Company initiated a restructuring of its BOLI portfolio in which $103.4 million of policies yielding 2.1% were exchanged or surrendered and replaced with policies yielding 4.1%.",
+      "checkable": true
+    },
+    {
+      "start": 2614,
+      "end": 2618,
+      "old": "$4.8",
+      "new": null,
+      "context": "As a result of this restructure, the Company recognized tax expense of $5.7 million and exchange charges of $573 thousand, partially offset by a non-recurring increase in cash surrender value of $4.8 million.",
+      "checkable": false
+    },
+    {
+      "start": 3961,
+      "end": 3966,
+      "old": "$72.2",
+      "new": "$77.0",
+      "context": "\u2022Total assets were $7.90 billion at December 31, 2023, a decrease of $72.2 million, or 0.9%, from September 30, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 3979,
+      "end": 3983,
+      "old": "0.9%",
+      "new": "1.0%",
+      "context": "\u2022Total assets were $7.90 billion at December 31, 2023, a decrease of $72.2 million, or 0.9%, from September 30, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 4401,
+      "end": 4407,
+      "old": "$260.9",
+      "new": "$256.1",
+      "context": "\u2022BOLI totaled $260.9 million at December 31, 2023, a decrease of $33.6 million, or 11.4%, from September 30, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 4452,
+      "end": 4457,
+      "old": "$33.6",
+      "new": "$38.4",
+      "context": "\u2022BOLI totaled $260.9 million at December 31, 2023, a decrease of $33.6 million, or 11.4%, from September 30, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 4470,
+      "end": 4475,
+      "old": "11.4%",
+      "new": "13.0%",
+      "context": "\u2022BOLI totaled $260.9 million at December 31, 2023, a decrease of $33.6 million, or 11.4%, from September 30, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 6492,
+      "end": 6497,
+      "old": "$15.2",
+      "new": "$20.0",
+      "context": "\u2022For the quarter ended December 31, 2023, non-interest income decreased $15.2 million from the quarter ended September 30, 2023 to a loss of $11.2 million.",
+      "checkable": true
+    },
+    {
+      "start": 6561,
+      "end": 6566,
+      "old": "$11.2",
+      "new": "$16.0",
+      "context": "\u2022For the quarter ended December 31, 2023, non-interest income decreased $15.2 million from the quarter ended September 30, 2023 to a loss of $11.2 million.",
+      "checkable": true
+    },
+    {
+      "start": 6762,
+      "end": 6766,
+      "old": "$4.3",
+      "new": "$504,000",
+      "context": "\u2022Income from BOLI increased $4.3 million to $6.0 million for the quarter ended December 31, 2023 from $1.7 million for the quarter ended September 30, 2023.",
+      "checkable": false
+    },
+    {
+      "start": 6778,
+      "end": 6782,
+      "old": "$6.0",
+      "new": "$1.2",
+      "context": "\u2022Income from BOLI increased $4.3 million to $6.0 million for the quarter ended December 31, 2023 from $1.7 million for the quarter ended September 30, 2023.",
+      "checkable": true
+    },
+    {
+      "start": 10231,
+      "end": 10236,
+      "old": "$0.19",
+      "new": "$0.12",
+      "context": "\u2022For the quarter ended December 31, 2023, book value per share increased $0.19, or 1.5%, to $13.23 while tangible book value per share increased $0.16, or 1.6%, to $9.93.",
+      "checkable": false
+    },
+    {
+      "start": 10241,
+      "end": 10245,
+      "old": "1.5%",
+      "new": "0.9%",
+      "context": "\u2022For the quarter ended December 31, 2023, book value per share increased $0.19, or 1.5%, to $13.23 while tangible book value per share increased $0.16, or 1.6%, to $9.93.",
+      "checkable": false
+    },
+    {
+      "start": 10250,
+      "end": 10256,
+      "old": "$13.23",
+      "new": "$13.16",
+      "context": "\u2022For the quarter ended December 31, 2023, book value per share increased $0.19, or 1.5%, to $13.23 while tangible book value per share increased $0.16, or 1.6%, to $9.93.",
+      "checkable": true
+    },
+    {
+      "start": 10303,
+      "end": 10308,
+      "old": "$0.16",
+      "new": "$0.08",
+      "context": "\u2022For the quarter ended December 31, 2023, book value per share increased $0.19, or 1.5%, to $13.23 while tangible book value per share increased $0.16, or 1.6%, to $9.93.",
+      "checkable": false
+    },
+    {
+      "start": 10313,
+      "end": 10317,
+      "old": "1.6%",
+      "new": "0.8%",
+      "context": "\u2022For the quarter ended December 31, 2023, book value per share increased $0.19, or 1.5%, to $13.23 while tangible book value per share increased $0.16, or 1.6%, to $9.93.",
+      "checkable": false
+    },
+    {
+      "start": 10322,
+      "end": 10327,
+      "old": "$9.93",
+      "new": "$9.85",
+      "context": "\u2022For the quarter ended December 31, 2023, book value per share increased $0.19, or 1.5%, to $13.23 while tangible book value per share increased $0.16, or 1.6%, to $9.93.",
+      "checkable": true
+    },
+    {
+      "start": 10862,
+      "end": 10867,
+      "old": "8.32%",
+      "new": "8.26%",
+      "context": "\u2022At December 31, 2023, the Company\u2019s tangible equity to tangible assets ratio equaled 8.32% and the regulatory capital ratios of both the Company and the Bank were in excess of the levels required by federal banking regulators to be classified as \u201cwell-capitalized\u201d under regulatory guidelines.",
+      "checkable": false
+    },
+    {
+      "start": 13376,
+      "end": 13383,
+      "old": "260,869",
+      "new": "256,064",
+      "context": "| Bank owned life insurance | 260,869 | 294,491 | (33,622) | -11.4% |  |",
+      "checkable": true
+    },
+    {
+      "start": 13396,
+      "end": 13404,
+      "old": "(33,622)",
+      "new": "(38,427)",
+      "context": "| Bank owned life insurance | 260,869 | 294,491 | (33,622) | -11.4% |  |",
+      "checkable": false
+    },
+    {
+      "start": 13407,
+      "end": 13413,
+      "old": "-11.4%",
+      "new": "-13.0%",
+      "context": "| Bank owned life insurance | 260,869 | 294,491 | (33,622) | -11.4% |  |",
+      "checkable": true
+    },
+    {
+      "start": 13628,
+      "end": 13638,
+      "old": "$7,902,637",
+      "new": "$7,897,832",
+      "context": "| Total assets | $7,902,637 | $7,974,866 | $(72,229) | -0.9% |  |",
+      "checkable": true
+    },
+    {
+      "start": 13654,
+      "end": 13663,
+      "old": "$(72,229)",
+      "new": "$(77,034)",
+      "context": "| Total assets | $7,902,637 | $7,974,866 | $(72,229) | -0.9% |  |",
+      "checkable": false
+    },
+    {
+      "start": 13666,
+      "end": 13671,
+      "old": "-0.9%",
+      "new": "-1.0%",
+      "context": "| Total assets | $7,902,637 | $7,974,866 | $(72,229) | -0.9% |  |",
+      "checkable": true
+    },
+    {
+      "start": 14313,
+      "end": 14320,
+      "old": "493,296",
+      "new": "493,297",
+      "context": "| Paid-in capital | 493,296 | 497,269 | (3,973) | -0.8% |  |",
+      "checkable": true
+    },
+    {
+      "start": 14333,
+      "end": 14340,
+      "old": "(3,973)",
+      "new": "(3,972)",
+      "context": "| Paid-in capital | 493,296 | 497,269 | (3,973) | -0.8% |  |",
+      "checkable": false
+    },
+    {
+      "start": 14376,
+      "end": 14383,
+      "old": "444,561",
+      "new": "439,755",
+      "context": "| Retained earnings | 444,561 | 460,464 | (15,903) | -3.5% |  |",
+      "checkable": true
+    },
+    {
+      "start": 14396,
+      "end": 14404,
+      "old": "(15,903)",
+      "new": "(20,709)",
+      "context": "| Retained earnings | 444,561 | 460,464 | (15,903) | -3.5% |  |",
+      "checkable": false
+    },
+    {
+      "start": 14407,
+      "end": 14412,
+      "old": "-3.5%",
+      "new": "-4.5%",
+      "context": "| Retained earnings | 444,561 | 460,464 | (15,903) | -3.5% |  |",
+      "checkable": true
+    },
+    {
+      "start": 14595,
+      "end": 14602,
+      "old": "852,783",
+      "new": "847,978",
+      "context": "| Total stockholders' equity | 852,783 | 849,534 | 3,249 | 0.4% |  |",
+      "checkable": true
+    },
+    {
+      "start": 14615,
+      "end": 14620,
+      "old": "3,249",
+      "new": "(1,556)",
+      "context": "| Total stockholders' equity | 852,783 | 849,534 | 3,249 | 0.4% |  |",
+      "checkable": false
+    },
+    {
+      "start": 14623,
+      "end": 14627,
+      "old": "0.4%",
+      "new": "-0.2%",
+      "context": "| Total stockholders' equity | 852,783 | 849,534 | 3,249 | 0.4% |  |",
+      "checkable": true
+    },
+    {
+      "start": 14680,
+      "end": 14690,
+      "old": "$7,902,637",
+      "new": "$7,897,832",
+      "context": "| Total liabilities and stockholders' equity | $7,902,637 | $7,974,866 | $(72,229) | -0.9% |  |",
+      "checkable": true
+    },
+    {
+      "start": 14706,
+      "end": 14715,
+      "old": "$(72,229)",
+      "new": "$(77,034)",
+      "context": "| Total liabilities and stockholders' equity | $7,902,637 | $7,974,866 | $(72,229) | -0.9% |  |",
+      "checkable": false
+    },
+    {
+      "start": 14718,
+      "end": 14723,
+      "old": "-0.9%",
+      "new": "-1.0%",
+      "context": "| Total liabilities and stockholders' equity | $7,902,637 | $7,974,866 | $(72,229) | -0.9% |  |",
+      "checkable": true
+    },
+    {
+      "start": 14797,
+      "end": 14803,
+      "old": "10.79%",
+      "new": "10.74%",
+      "context": "| Equity to assets | 10.79% | 10.65% | 0.14% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 14815,
+      "end": 14820,
+      "old": "0.14%",
+      "new": "0.09%",
+      "context": "| Equity to assets | 10.79% | 10.65% | 0.14% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 14872,
+      "end": 14877,
+      "old": "8.32%",
+      "new": "8.26%",
+      "context": "| Tangible equity to tangible assets (1) | 8.32% | 8.20% | 0.12% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 14888,
+      "end": 14893,
+      "old": "0.12%",
+      "new": "0.06%",
+      "context": "| Tangible equity to tangible assets (1) | 8.32% | 8.20% | 0.12% |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 15017,
+      "end": 15023,
+      "old": "$13.23",
+      "new": "$13.16",
+      "context": "| Book value per share | $13.23 | $13.04 | $0.19 | 1.5% |  |",
+      "checkable": true
+    },
+    {
+      "start": 15035,
+      "end": 15040,
+      "old": "$0.19",
+      "new": "$0.12",
+      "context": "| Book value per share | $13.23 | $13.04 | $0.19 | 1.5% |  |",
+      "checkable": false
+    },
+    {
+      "start": 15043,
+      "end": 15047,
+      "old": "1.5%",
+      "new": "0.9%",
+      "context": "| Book value per share | $13.23 | $13.04 | $0.19 | 1.5% |  |",
+      "checkable": false
+    },
+    {
+      "start": 15091,
+      "end": 15096,
+      "old": "$9.93",
+      "new": "$9.85",
+      "context": "| Tangible book value per share (2) | $9.93 | $9.77 | $0.16 | 1.6% |  |",
+      "checkable": true
+    },
+    {
+      "start": 15107,
+      "end": 15112,
+      "old": "$0.16",
+      "new": "$0.08",
+      "context": "| Tangible book value per share (2) | $9.93 | $9.77 | $0.16 | 1.6% |  |",
+      "checkable": false
+    },
+    {
+      "start": 15115,
+      "end": 15119,
+      "old": "1.6%",
+      "new": "0.8%",
+      "context": "| Tangible book value per share (2) | $9.93 | $9.77 | $0.16 | 1.6% |  |",
+      "checkable": false
+    },
+    {
+      "start": 16902,
+      "end": 16907,
+      "old": "5,967",
+      "new": "1,162",
+      "context": "| Income from bank owned life insurance | 5,967 | 1,666 | 4,301 | 258.2% |  |",
+      "checkable": true
+    },
+    {
+      "start": 16918,
+      "end": 16923,
+      "old": "4,301",
+      "new": "(504)",
+      "context": "| Income from bank owned life insurance | 5,967 | 1,666 | 4,301 | 258.2% |  |",
+      "checkable": true
+    },
+    {
+      "start": 16926,
+      "end": 16932,
+      "old": "258.2%",
+      "new": "-30.3%",
+      "context": "| Income from bank owned life insurance | 5,967 | 1,666 | 4,301 | 258.2% |  |",
+      "checkable": false
+    },
+    {
+      "start": 17022,
+      "end": 17025,
+      "old": "812",
+      "new": "811",
+      "context": "| Other income | 812 | 1,014 | (202) | -19.9% |  |",
+      "checkable": true
+    },
+    {
+      "start": 17036,
+      "end": 17041,
+      "old": "(202)",
+      "new": "(203)",
+      "context": "| Other income | 812 | 1,014 | (202) | -19.9% |  |",
+      "checkable": false
+    },
+    {
+      "start": 17044,
+      "end": 17050,
+      "old": "-19.9%",
+      "new": "-20.0%",
+      "context": "| Other income | 812 | 1,014 | (202) | -19.9% |  |",
+      "checkable": true
+    },
+    {
+      "start": 17086,
+      "end": 17094,
+      "old": "(11,206)",
+      "new": "(16,012)",
+      "context": "| Total non-interest income | (11,206) | 4,010 | (15,216) | -379.5% |  |",
+      "checkable": true
+    },
+    {
+      "start": 17105,
+      "end": 17113,
+      "old": "(15,216)",
+      "new": "(20,022)",
+      "context": "| Total non-interest income | (11,206) | 4,010 | (15,216) | -379.5% |  |",
+      "checkable": false
+    },
+    {
+      "start": 17116,
+      "end": 17123,
+      "old": "-379.5%",
+      "new": "-499.3%",
+      "context": "| Total non-interest income | (11,206) | 4,010 | (15,216) | -379.5% |  |",
+      "checkable": false
+    },
+    {
+      "start": 17704,
+      "end": 17711,
+      "old": "(7,239)",
+      "new": "(12,045)",
+      "context": "| (Loss) income before income taxes | (7,239) | 13,151 | (20,390) | -155.0% |  |",
+      "checkable": true
+    },
+    {
+      "start": 17723,
+      "end": 17731,
+      "old": "(20,390)",
+      "new": "(25,196)",
+      "context": "| (Loss) income before income taxes | (7,239) | 13,151 | (20,390) | -155.0% |  |",
+      "checkable": false
+    },
+    {
+      "start": 17734,
+      "end": 17741,
+      "old": "-155.0%",
+      "new": "-191.6%",
+      "context": "| (Loss) income before income taxes | (7,239) | 13,151 | (20,390) | -155.0% |  |",
+      "checkable": false
+    },
+    {
+      "start": 17824,
+      "end": 17832,
+      "old": "$(9,021)",
+      "new": "$(13,827)",
+      "context": "| Net (loss) income | $(9,021) | $9,842 | $(18,863) | -191.7% |  |",
+      "checkable": true
+    },
+    {
+      "start": 17844,
+      "end": 17853,
+      "old": "$(18,863)",
+      "new": "$(23,669)",
+      "context": "| Net (loss) income | $(9,021) | $9,842 | $(18,863) | -191.7% |  |",
+      "checkable": false
+    },
+    {
+      "start": 17856,
+      "end": 17863,
+      "old": "-191.7%",
+      "new": "-240.5%",
+      "context": "| Net (loss) income | $(9,021) | $9,842 | $(18,863) | -191.7% |  |",
+      "checkable": false
+    },
+    {
+      "start": 17939,
+      "end": 17946,
+      "old": "$(0.14)",
+      "new": "$(0.22)",
+      "context": "| Basic | $(0.14) | $0.16 | $(0.30) |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 17957,
+      "end": 17964,
+      "old": "$(0.30)",
+      "new": "$(0.38)",
+      "context": "| Basic | $(0.14) | $0.16 | $(0.30) |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 17985,
+      "end": 17992,
+      "old": "$(0.14)",
+      "new": "$(0.22)",
+      "context": "| Diluted | $(0.14) | $0.16 | $(0.30) |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 18003,
+      "end": 18010,
+      "old": "$(0.30)",
+      "new": "$(0.38)",
+      "context": "| Diluted | $(0.14) | $0.16 | $(0.30) |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 18216,
+      "end": 18222,
+      "old": "-76.3%",
+      "new": "-49.8%",
+      "context": "| Dividend payout ratio | -76.3% | 71.0% | -147.3% |  |  |",
+      "checkable": true
+    },
+    {
+      "start": 18233,
+      "end": 18240,
+      "old": "-147.3%",
+      "new": "-120.8%",
+      "context": "| Dividend payout ratio | -76.3% | 71.0% | -147.3% |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 19150,
+      "end": 19157,
+      "old": "554,492",
+      "new": "554,335",
+      "context": "| Non-interest-earning assets | 554,492 | 568,723 | (14,231) | -2.5% |",
+      "checkable": true
+    },
+    {
+      "start": 19170,
+      "end": 19178,
+      "old": "(14,231)",
+      "new": "(14,388)",
+      "context": "| Non-interest-earning assets | 554,492 | 568,723 | (14,231) | -2.5% |",
+      "checkable": false
+    },
+    {
+      "start": 19206,
+      "end": 19216,
+      "old": "$7,944,743",
+      "new": "$7,944,586",
+      "context": "| Total assets | $7,944,743 | $8,019,502 | $(74,759) | -0.9% |",
+      "checkable": true
+    },
+    {
+      "start": 19232,
+      "end": 19241,
+      "old": "$(74,759)",
+      "new": "$(74,916)",
+      "context": "| Total assets | $7,944,743 | $8,019,502 | $(74,759) | -0.9% |",
+      "checkable": false
+    },
+    {
+      "start": 20335,
+      "end": 20342,
+      "old": "838,871",
+      "new": "838,714",
+      "context": "| Stockholders' equity | 838,871 | 862,128 | (23,257) | -2.7% |",
+      "checkable": true
+    },
+    {
+      "start": 20355,
+      "end": 20363,
+      "old": "(23,257)",
+      "new": "(23,414)",
+      "context": "| Stockholders' equity | 838,871 | 862,128 | (23,257) | -2.7% |",
+      "checkable": false
+    },
+    {
+      "start": 20421,
+      "end": 20431,
+      "old": "$7,944,743",
+      "new": "$7,944,586",
+      "context": "| Total liabilities and stockholders' equity | $7,944,743 | $8,019,502 | $(74,759) | -0.9% |",
+      "checkable": true
+    },
+    {
+      "start": 20447,
+      "end": 20456,
+      "old": "$(74,759)",
+      "new": "$(74,916)",
+      "context": "| Total liabilities and stockholders' equity | $7,944,743 | $8,019,502 | $(74,759) | -0.9% |",
+      "checkable": false
+    },
+    {
+      "start": 21900,
+      "end": 21906,
+      "old": "-0.56%",
+      "new": "-0.81%",
+      "context": "| Non-interest income to average assets (annualized) | -0.56% | 0.20% | -0.76% |  |",
+      "checkable": false
+    },
+    {
+      "start": 21917,
+      "end": 21923,
+      "old": "-0.76%",
+      "new": "-1.01%",
+      "context": "| Non-interest income to average assets (annualized) | -0.56% | 0.20% | -0.76% |  |",
+      "checkable": false
+    },
+    {
+      "start": 22037,
+      "end": 22044,
+      "old": "120.84%",
+      "new": "150.13%",
+      "context": "| Efficiency ratio (4) | 120.84% | 68.97% | 51.87% |  |",
+      "checkable": false
+    },
+    {
+      "start": 22056,
+      "end": 22062,
+      "old": "51.87%",
+      "new": "81.16%",
+      "context": "| Efficiency ratio (4) | 120.84% | 68.97% | 51.87% |  |",
+      "checkable": false
+    },
+    {
+      "start": 22110,
+      "end": 22116,
+      "old": "-0.45%",
+      "new": "-0.70%",
+      "context": "| Return on average assets (annualized) | -0.45% | 0.49% | -0.94% |  |",
+      "checkable": false
+    },
+    {
+      "start": 22127,
+      "end": 22133,
+      "old": "-0.94%",
+      "new": "-1.19%",
+      "context": "| Return on average assets (annualized) | -0.45% | 0.49% | -0.94% |  |",
+      "checkable": false
+    },
+    {
+      "start": 22181,
+      "end": 22187,
+      "old": "-4.30%",
+      "new": "-6.59%",
+      "context": "| Return on average equity (annualized) | -4.30% | 4.57% | -8.87% |  |",
+      "checkable": false
+    },
+    {
+      "start": 22198,
+      "end": 22204,
+      "old": "-8.87%",
+      "new": "-11.16%",
+      "context": "| Return on average equity (annualized) | -4.30% | 4.57% | -8.87% |  |",
+      "checkable": false
+    },
+    {
+      "start": 22265,
+      "end": 22271,
+      "old": "-5.77%",
+      "new": "-8.84%",
+      "context": "| Return on average tangible equity (annualized) (5) | -5.77% | 6.07% | -11.84% |  |",
+      "checkable": false
+    },
+    {
+      "start": 22282,
+      "end": 22289,
+      "old": "-11.84%",
+      "new": "-14.91%",
+      "context": "| Return on average tangible equity (annualized) (5) | -5.77% | 6.07% | -11.84% |  |",
+      "checkable": false
+    },
+    {
+      "start": 24252,
+      "end": 24259,
+      "old": "260,869",
+      "new": "256,064",
+      "context": "| Bank owned life insurance | 260,869 | 294,491 | 292,825 | 291,220 | 289,673 |",
+      "checkable": true
+    },
+    {
+      "start": 24534,
+      "end": 24544,
+      "old": "$7,902,637",
+      "new": "$7,897,832",
+      "context": "| Total assets | $7,902,637 | $7,974,866 | $8,064,815 | $8,349,336 | $8,289,318 |",
+      "checkable": true
+    },
+    {
+      "start": 25319,
+      "end": 25326,
+      "old": "493,296",
+      "new": "493,297",
+      "context": "| Paid-in capital | 493,296 | 497,269 | 503,332 | 509,359 | 515,332 |",
+      "checkable": true
+    },
+    {
+      "start": 25391,
+      "end": 25398,
+      "old": "444,561",
+      "new": "439,755",
+      "context": "| Retained earnings | 444,561 | 460,464 | 457,611 | 452,605 | 449,489 |",
+      "checkable": true
+    },
+    {
+      "start": 25648,
+      "end": 25655,
+      "old": "852,783",
+      "new": "847,978",
+      "context": "| Total stockholders' equity | 852,783 | 849,534 | 869,284 | 866,230 | 872,640 |",
+      "checkable": true
+    },
+    {
+      "start": 25745,
+      "end": 25755,
+      "old": "$7,902,637",
+      "new": "$7,897,832",
+      "context": "| Total liabilities and stockholders' equity | $7,902,637 | $7,974,866 | $8,064,815 | $8,349,336 | $8,289,318 |",
+      "checkable": true
+    },
+    {
+      "start": 25878,
+      "end": 25884,
+      "old": "10.79%",
+      "new": "10.74%",
+      "context": "| Equity to assets | 10.79% | 10.65% | 10.78% | 10.37% | 10.53% |",
+      "checkable": false
+    },
+    {
+      "start": 25966,
+      "end": 25971,
+      "old": "8.32%",
+      "new": "8.26%",
+      "context": "| Tangible equity to tangible assets (1) | 8.32% | 8.20% | 8.35% | 8.02% | 8.16% |",
+      "checkable": false
+    },
+    {
+      "start": 26129,
+      "end": 26135,
+      "old": "$13.23",
+      "new": "$13.16",
+      "context": "| Book value per share | $13.23 | $13.04 | $13.20 | $12.99 | $12.95 |",
+      "checkable": true
+    },
+    {
+      "start": 26212,
+      "end": 26217,
+      "old": "$9.93",
+      "new": "$9.85",
+      "context": "| Tangible book value per share (2) | $9.93 | $9.77 | $9.96 | $9.79 | $9.78 |",
+      "checkable": true
+    },
+    {
+      "start": 32790,
+      "end": 32795,
+      "old": "5,967",
+      "new": "1,162",
+      "context": "| Income from bank owned life insurance | 5,967 | 1,666 | 1,605 | 1,581 | 1,761 |",
+      "checkable": true
+    },
+    {
+      "start": 32917,
+      "end": 32920,
+      "old": "812",
+      "new": "811",
+      "context": "| Other income | 812 | 1,014 | 903 | 1,071 | 3,723 |",
+      "checkable": true
+    },
+    {
+      "start": 32983,
+      "end": 32991,
+      "old": "(11,206)",
+      "new": "(16,012)",
+      "context": "| Total non-interest income | (11,206) | 4,010 | 3,666 | 1,646 | (8,478) |",
+      "checkable": true
+    },
+    {
+      "start": 33660,
+      "end": 33667,
+      "old": "(7,239)",
+      "new": "(12,045)",
+      "context": "| (Loss) income before income taxes | (7,239) | 13,151 | 15,391 | 13,214 | 1,984 |",
+      "checkable": true
+    },
+    {
+      "start": 33781,
+      "end": 33789,
+      "old": "$(9,021)",
+      "new": "$(13,827)",
+      "context": "| Net (loss) income | $(9,021) | $9,842 | $12,013 | $10,312 | $1,951 |",
+      "checkable": true
+    },
+    {
+      "start": 33900,
+      "end": 33907,
+      "old": "$(0.14)",
+      "new": "$(0.22)",
+      "context": "| Basic | $(0.14) | $0.16 | $0.19 | $0.16 | $0.03 |",
+      "checkable": true
+    },
+    {
+      "start": 33954,
+      "end": 33961,
+      "old": "$(0.14)",
+      "new": "$(0.22)",
+      "context": "| Diluted | $(0.14) | $0.16 | $0.19 | $0.16 | $0.03 |",
+      "checkable": true
+    },
+    {
+      "start": 34218,
+      "end": 34224,
+      "old": "-76.3%",
+      "new": "-49.8%",
+      "context": "| Dividend payout ratio | -76.3% | 71.0% | 58.3% | 69.8% | 367.6% |",
+      "checkable": true
+    },
+    {
+      "start": 35289,
+      "end": 35296,
+      "old": "554,492",
+      "new": "554,335",
+      "context": "| Non-interest-earning assets | 554,492 | 568,723 | 556,962 | 575,009 | 550,519 |",
+      "checkable": true
+    },
+    {
+      "start": 35356,
+      "end": 35366,
+      "old": "$7,944,743",
+      "new": "$7,944,586",
+      "context": "| Total assets | $7,944,743 | $8,019,502 | $8,163,589 | $8,269,245 | $8,070,092 |",
+      "checkable": true
+    },
+    {
+      "start": 36685,
+      "end": 36692,
+      "old": "838,871",
+      "new": "838,714",
+      "context": "| Stockholders' equity | 838,871 | 862,128 | 861,691 | 878,883 | 865,094 |",
+      "checkable": true
+    },
+    {
+      "start": 36782,
+      "end": 36792,
+      "old": "$7,944,743",
+      "new": "$7,944,586",
+      "context": "| Total liabilities and stockholders' equity | $7,944,743 | $8,019,502 | $8,163,589 | $8,269,245 | $8,070,092 |",
+      "checkable": true
+    },
+    {
+      "start": 38592,
+      "end": 38598,
+      "old": "-0.56%",
+      "new": "-0.81%",
+      "context": "| Non-interest income to average assets (annualized) | -0.56% | 0.20% | 0.18% | 0.08% | -0.42% |  |",
+      "checkable": false
+    },
+    {
+      "start": 38761,
+      "end": 38768,
+      "old": "120.84%",
+      "new": "150.13%",
+      "context": "| Efficiency ratio (4) | 120.84% | 68.97% | 65.60% | 68.96% | 89.93% |  |",
+      "checkable": false
+    },
+    {
+      "start": 38852,
+      "end": 38858,
+      "old": "-0.45%",
+      "new": "-0.70%",
+      "context": "| Return on average assets (annualized) | -0.45% | 0.49% | 0.59% | 0.50% | 0.10% |  |",
+      "checkable": false
+    },
+    {
+      "start": 38938,
+      "end": 38944,
+      "old": "-4.30%",
+      "new": "-6.59%",
+      "context": "| Return on average equity (annualized) | -4.30% | 4.57% | 5.58% | 4.69% | 0.90% |  |",
+      "checkable": false
+    },
+    {
+      "start": 39037,
+      "end": 39043,
+      "old": "-5.77%",
+      "new": "-8.84%",
+      "context": "| Return on average tangible equity (annualized) (5) | -5.77% | 6.07% | 7.41% | 6.20% | 1.20% |  |",
+      "checkable": false
+    },
+    {
+      "start": 40640,
+      "end": 40648,
+      "old": "$(9,021)",
+      "new": "$(13,827)",
+      "context": "| Net (loss) income (GAAP) | $(9,021) | $9,842 | $12,013 | $10,312 | $1,951 |",
+      "checkable": true
+    },
+    {
+      "start": 41073,
+      "end": 41078,
+      "old": "2,708",
+      "new": "6,286",
+      "context": "| Net effect of bank-owned life insurance restructure | 2,708 | \u2014 | \u2014 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 41121,
+      "end": 41127,
+      "old": "$6,563",
+      "new": "$5,335",
+      "context": "| Adjusted net income | $6,563 | $9,842 | $12,013 | $10,880 | $11,219 |",
+      "checkable": false
+    },
+    {
+      "start": 41268,
+      "end": 41276,
+      "old": "$(9,021)",
+      "new": "$(13,827)",
+      "context": "| Net (loss) income (GAAP) | $(9,021) | $9,842 | $12,013 | $10,312 | $1,951 |",
+      "checkable": true
+    },
+    {
+      "start": 41570,
+      "end": 41578,
+      "old": "$(5,134)",
+      "new": "$(9,940)",
+      "context": "| Pre-tax, pre-provision net revenue (non-GAAP) | $(5,134) | $13,396 | $15,085 | $13,665 | $3,655 |",
+      "checkable": false
+    },
+    {
+      "start": 41884,
+      "end": 41891,
+      "old": "$(0.14)",
+      "new": "$(0.22)",
+      "context": "| Earnings per share - basic (GAAP) | $(0.14) | $0.16 | $0.19 | $0.16 | $0.03 |",
+      "checkable": true
+    },
+    {
+      "start": 41966,
+      "end": 41973,
+      "old": "$(0.14)",
+      "new": "$(0.22)",
+      "context": "| Earnings per share - diluted (GAAP) | $(0.14) | $0.16 | $0.19 | $0.16 | $0.03 |",
+      "checkable": true
+    },
+    {
+      "start": 42059,
+      "end": 42064,
+      "old": "$0.11",
+      "new": "$0.09",
+      "context": "| Adjusted earnings per share - basic (non-GAAP) | $0.11 | $0.16 | $0.19 | $0.17 | $0.17 |",
+      "checkable": false
+    },
+    {
+      "start": 42152,
+      "end": 42157,
+      "old": "$0.11",
+      "new": "$0.09",
+      "context": "| Adjusted earnings per share - diluted (non-GAAP) | $0.11 | $0.16 | $0.19 | $0.17 | $0.17 |",
+      "checkable": false
+    },
+    {
+      "start": 42325,
+      "end": 42332,
+      "old": "$(0.08)",
+      "new": "$(0.16)",
+      "context": "| Pre-tax, pre-provision net revenue per share - basic (non-GAAP) | $(0.08) | $0.21 | $0.24 | $0.21 | $0.06 |",
+      "checkable": false
+    },
+    {
+      "start": 42437,
+      "end": 42444,
+      "old": "$(0.08)",
+      "new": "$(0.16)",
+      "context": "| Pre-tax, pre-provision net revenue per share - diluted (non-GAAP) | $(0.08) | $0.21 | $0.24 | $0.21 | $0.06 |",
+      "checkable": false
+    },
+    {
+      "start": 42558,
+      "end": 42568,
+      "old": "$7,944,743",
+      "new": "$7,944,586",
+      "context": "| Total average assets | $7,944,743 | $8,019,502 | $8,163,589 | $8,269,245 | $8,070,092 |",
+      "checkable": true
+    },
+    {
+      "start": 42659,
+      "end": 42665,
+      "old": "-0.45%",
+      "new": "-0.70%",
+      "context": "| Return on average assets (GAAP) | -0.45% | 0.49% | 0.59% | 0.50% | 0.10% |",
+      "checkable": false
+    },
+    {
+      "start": 42749,
+      "end": 42754,
+      "old": "0.33%",
+      "new": "0.27%",
+      "context": "| Adjusted return on average assets (non-GAAP) | 0.33% | 0.49% | 0.59% | 0.53% | 0.56% |",
+      "checkable": false
+    },
+    {
+      "start": 42868,
+      "end": 42876,
+      "old": "$838,871",
+      "new": "$838,714",
+      "context": "| Total average equity | $838,871 | $862,128 | $861,691 | $878,883 | $865,094 |",
+      "checkable": true
+    },
+    {
+      "start": 42959,
+      "end": 42965,
+      "old": "-4.30%",
+      "new": "-6.59%",
+      "context": "| Return on average equity (GAAP) | -4.30% | 4.57% | 5.58% | 4.69% | 0.90% |",
+      "checkable": false
+    },
+    {
+      "start": 43049,
+      "end": 43054,
+      "old": "3.13%",
+      "new": "2.54%",
+      "context": "| Adjusted return on average equity (non-GAAP) | 3.13% | 4.57% | 5.58% | 4.95% | 5.19% |",
+      "checkable": false
+    },
+    {
+      "start": 43491,
+      "end": 43499,
+      "old": "$838,871",
+      "new": "$838,714",
+      "context": "| Total average equity | $838,871 | $862,128 | $861,691 | $878,883 | $865,094 |",
+      "checkable": true
+    },
+    {
+      "start": 43759,
+      "end": 43767,
+      "old": "$625,699",
+      "new": "$625,542",
+      "context": "| Total average tangible equity | $625,699 | $648,822 | $648,252 | $665,305 | $651,373 |",
+      "checkable": false
+    },
+    {
+      "start": 43863,
+      "end": 43869,
+      "old": "-5.77%",
+      "new": "-8.84%",
+      "context": "| Return on average tangible equity (non-GAAP) | -5.77% | 6.07% | 7.41% | 6.20% | 1.20% |",
+      "checkable": false
+    },
+    {
+      "start": 43962,
+      "end": 43967,
+      "old": "4.20%",
+      "new": "3.41%",
+      "context": "| Adjusted return on average tangible equity (non-GAAP) | 4.20% | 6.07% | 7.41% | 6.54% | 6.89% |",
+      "checkable": false
+    },
+    {
+      "start": 44823,
+      "end": 44831,
+      "old": "(11,206)",
+      "new": "(16,012)",
+      "context": "| Total non-interest income (GAAP) | (11,206) | 4,010 | 3,666 | 1,646 | (8,478) |",
+      "checkable": true
+    },
+    {
+      "start": 45112,
+      "end": 45119,
+      "old": "(4,232)",
+      "new": "573",
+      "context": "| Net effect of bank-owned life insurance restructure | (4,232) | \u2014 | \u2014 | \u2014 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 45167,
+      "end": 45174,
+      "old": "$38,536",
+      "new": "$38,535",
+      "context": "| Total revenue (non-GAAP) | $38,536 | $43,170 | $43,846 | $44,017 | $48,601 |",
+      "checkable": false
+    },
+    {
+      "start": 45245,
+      "end": 45252,
+      "old": "120.84%",
+      "new": "150.13%",
+      "context": "| Efficiency ratio (GAAP) | 120.84% | 68.97% | 65.60% | 68.96% | 89.93% |",
+      "checkable": false
+    },
+    {
+      "start": 45332,
+      "end": 45338,
+      "old": "77.24%",
+      "new": "77.25%",
+      "context": "| Adjusted efficiency ratio (non-GAAP) | 77.24% | 68.97% | 65.60% | 67.14% | 65.62% |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 1598,
+  "share_changed": 0.0882,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

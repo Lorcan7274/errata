@@ -1,0 +1,44 @@
+{
+  "case_id": "jetblue-airways-corp-2022-10-25",
+  "company": "JETBLUE AIRWAYS CORP",
+  "tickers": [
+    "JBLU"
+  ],
+  "cik": 1158463,
+  "report_date": "2022-10-25",
+  "original": {
+    "adsh": "0001158463-22-000057",
+    "filed": "2022-10-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846322000057/0001158463-22-000057.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991-earningsreleaseq32022.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846322000057/ex991-earningsreleaseq32022.htm",
+    "sha256": "1e3f2c98a2b137deb3b441acad1d6be8d05971fdf7de8b7aad7784bbd49ca1a3"
+  },
+  "amendment": {
+    "adsh": "0000947871-22-001100",
+    "filed": "2022-10-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158463/000094787122001100/0000947871-22-001100.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ss1457560_ex9901.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1158463/000094787122001100/ss1457560_ex9901.htm",
+    "sha256": "63207881d6f5ce1c030a687069c97e989afb77723b735081084f8140519068e8",
+    "main_filename": "ss1457560_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001158463-22-000058",
+    "form": "10-Q",
+    "period": "2022-09-30",
+    "filed": "2022-11-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846322000058/0001158463-22-000058.txt",
+    "filename": "jblu-20220930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1158463/000115846322000058/jblu-20220930.htm",
+    "sha256": "391ed155e7ecfbdff8c13d788695cbc702d8362e598a4e128b01a676a3929175",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "entries": [
+    {
+      "start": 4521,
+      "end": 4524,
+      "old": "4.2",
+      "new": null,
+      "context": "\u2022The Company has begun construction on a renewable power to RNG conversion project in the Northeast bringing to seven the number of RNG facilities under construction as of September 30, 2022, with anticipated aggregate nameplate capacity of 4.2 million MMBtu of landfill biogas and 0.6 million MMBtu of dairy biogas.",
+      "checkable": false
+    },
+    {
+      "start": 4562,
+      "end": 4565,
+      "old": "0.6",
+      "new": null,
+      "context": "\u2022The Company has begun construction on a renewable power to RNG conversion project in the Northeast bringing to seven the number of RNG facilities under construction as of September 30, 2022, with anticipated aggregate nameplate capacity of 4.2 million MMBtu of landfill biogas and 0.6 million MMBtu of dairy biogas.",
+      "checkable": false
+    },
+    {
+      "start": 6435,
+      "end": 6436,
+      "old": "5",
+      "new": null,
+      "context": "5 The Company's Advanced Development Pipeline comprises projects that have been qualified and are reasonably expected to be in construction within the next twelve to eighteen months.",
+      "checkable": false
+    },
+    {
+      "start": 6746,
+      "end": 6749,
+      "old": "90%",
+      "new": null,
+      "context": "The associated MMBtu associated with these projects is presented as available biogas resource and assumes a conversion ratio of 90% for output gas.",
+      "checkable": false
+    },
+    {
+      "start": 6767,
+      "end": 6768,
+      "old": "6",
+      "new": null,
+      "context": "6 OPAL Fuels proportional share with respect to RNG projects owned with joint venture partners.",
+      "checkable": false
+    },
+    {
+      "start": 6864,
+      "end": 6865,
+      "old": "7",
+      "new": null,
+      "context": "7 RNG Production reflects OPAL Fuels' proportional share with respect to RNG projects owned with joint venture partners.",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 622,
+  "share_changed": 0.0096,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

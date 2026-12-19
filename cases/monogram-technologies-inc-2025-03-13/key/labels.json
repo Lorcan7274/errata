@@ -1,0 +1,185 @@
+{
+  "entries": [
+    {
+      "start": 12906,
+      "end": 12909,
+      "old": "618",
+      "new": "625",
+      "context": "| Prepaid expenses and other current assets | 618 | 664 |",
+      "checkable": true
+    },
+    {
+      "start": 12943,
+      "end": 12949,
+      "old": "16,276",
+      "new": "16,283",
+      "context": "| Total current assets | 16,276 | 14,618 |",
+      "checkable": true
+    },
+    {
+      "start": 13100,
+      "end": 13107,
+      "old": "$17,763",
+      "new": "$17,770",
+      "context": "| Total assets | $17,763 | $16,579 |",
+      "checkable": true
+    },
+    {
+      "start": 13261,
+      "end": 13264,
+      "old": "209",
+      "new": "229",
+      "context": "| Accrued liabilities | 209 | 228 |",
+      "checkable": true
+    },
+    {
+      "start": 13356,
+      "end": 13361,
+      "old": "1,521",
+      "new": "1,541",
+      "context": "| Total current liabilities | 1,521 | 2,819 |",
+      "checkable": true
+    },
+    {
+      "start": 13451,
+      "end": 13456,
+      "old": "1,747",
+      "new": "3,267",
+      "context": "| Total liabilities | 1,747 | 3,183 |",
+      "checkable": true
+    },
+    {
+      "start": 13964,
+      "end": 13972,
+      "old": "(66,475)",
+      "new": "(67,988)",
+      "context": "| Accumulated deficit | (66,475) | (51,509) |",
+      "checkable": true
+    },
+    {
+      "start": 14017,
+      "end": 14023,
+      "old": "16,016",
+      "new": "14,503",
+      "context": "| Total stockholders\u2019 equity | 16,016 | 13,396 |",
+      "checkable": true
+    },
+    {
+      "start": 14082,
+      "end": 14089,
+      "old": "$17,763",
+      "new": "$17,770",
+      "context": "| Total liabilities and stockholders\u2019 equity | $17,763 | $16,579 |",
+      "checkable": true
+    },
+    {
+      "start": 14395,
+      "end": 14400,
+      "old": "8,777",
+      "new": "8,790",
+      "context": "| Research and development | 8,777 | 10,586 |",
+      "checkable": true
+    },
+    {
+      "start": 14534,
+      "end": 14540,
+      "old": "15,297",
+      "new": "15,310",
+      "context": "| Total operating expenses | 15,297 | 17,633 |",
+      "checkable": true
+    },
+    {
+      "start": 14577,
+      "end": 14585,
+      "old": "(15,297)",
+      "new": "(15,310)",
+      "context": "| Loss from operations | (15,297) | (17,268) |",
+      "checkable": true
+    },
+    {
+      "start": 14716,
+      "end": 14719,
+      "old": "482",
+      "new": null,
+      "context": "| Interest income and other, net | 482 | 434 |",
+      "checkable": false
+    },
+    {
+      "start": 14722,
+      "end": 14725,
+      "old": "434",
+      "new": null,
+      "context": "| Interest income and other, net | 482 | 434 |",
+      "checkable": false
+    },
+    {
+      "start": 14756,
+      "end": 14759,
+      "old": "482",
+      "new": "(1,018)",
+      "context": "| Total other income, net | 482 | 3,523 |",
+      "checkable": true
+    },
+    {
+      "start": 14796,
+      "end": 14804,
+      "old": "(14,815)",
+      "new": "(16,328)",
+      "context": "| Net loss before taxes | (14,815) | (13,745) |",
+      "checkable": true
+    },
+    {
+      "start": 14856,
+      "end": 14864,
+      "old": "(14,815)",
+      "new": "(16,328)",
+      "context": "| Net loss | (14,815) | (13,745) |",
+      "checkable": true
+    },
+    {
+      "start": 14992,
+      "end": 15001,
+      "old": "$(14,966)",
+      "new": "$(16,479)",
+      "context": "| Net loss allocable to common shareholders | $(14,966) | $(13,745) |",
+      "checkable": true
+    },
+    {
+      "start": 15060,
+      "end": 15067,
+      "old": "$(0.46)",
+      "new": "$(0.51)",
+      "context": "| Basic and diluted loss per common share | $(0.46) | $(0.61) |",
+      "checkable": true
+    },
+    {
+      "start": 15393,
+      "end": 15402,
+      "old": "$(14,815)",
+      "new": "$(16,328)",
+      "context": "| Net loss | $(14,815) | $(13,745) |",
+      "checkable": true
+    },
+    {
+      "start": 15935,
+      "end": 15937,
+      "old": "46",
+      "new": "39",
+      "context": "| Prepaid expenses and other current assets | 46 | 270 |",
+      "checkable": true
+    },
+    {
+      "start": 16009,
+      "end": 16011,
+      "old": "26",
+      "new": "46",
+      "context": "| Accrued liabilities | 26 | (565) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 152,
+  "share_changed": 0.1447,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

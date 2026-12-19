@@ -1,0 +1,3 @@
+On February 21, 2019, eHealth, Inc. issued an earnings release announcing its financial results for the quarter and year ended December 31, 2018. A copy of the earnings release was furnished with a Current Report on Form 8-K filed on February 21, 2019 (the “Original 8-K”). This Amendment No. 1 on Form 8-K/A is being filed to amend Items 2.02 and 9.01 of the Original 8-K, solely for the purpose of correcting certain errors related to the information provided for (i) the non-GAAP net income and non-GAAP net income per diluted share for the three months ended December 31, 2018 and (ii) the guidance for the full year ending December 31, 2019 for non-GAAP net income per diluted share, as described below.
+
+Section 2 - Financial Information

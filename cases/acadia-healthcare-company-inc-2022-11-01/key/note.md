@@ -1,0 +1,5 @@
+This Amendment No. 1 on Form 8-K/A (this “Amendment”) is being filed by Acadia Healthcare Company, Inc. (the “Company”) to amend the Company’s Current
+Report on Form 8-K, filed with the U.S. Securities and Exchange Commission on October 31, 2022 (the "Original Filing"), solely to correct information reported on page 11 of the press release furnished as Exhibit 99.1 to the Original Filing (the
+“Earnings Release”). Within page 11 of the Earnings Release, a correction was made to the supplementary table titled “Reconciliation of Net Income Attributable to Acadia Healthcare Company, Inc. to Adjusted Income Attributable to Acadia Healthcare
+Company, Inc.” to the line item titled “Income tax effect of adjustments to income” and the resulting calculations of Adjusted income and Adjusted income per diluted share. A corrected version of the Earnings Release is included herewith as Exhibit
+99.1 and is being posted on the Company’s website. This Amendment does not otherwise amend, update, or change any disclosure contained in the Original Filing other than the table on page 11 of the Earnings Release.

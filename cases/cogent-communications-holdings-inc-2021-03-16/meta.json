@@ -1,0 +1,44 @@
+{
+  "case_id": "cogent-communications-holdings-inc-2021-03-16",
+  "company": "COGENT COMMUNICATIONS HOLDINGS, INC.",
+  "tickers": [
+    "CCOI"
+  ],
+  "cik": 1158324,
+  "report_date": "2021-02-25",
+  "original": {
+    "adsh": "0001104659-21-027816",
+    "filed": "2021-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465921027816/0001104659-21-027816.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm217664d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465921027816/tm217664d1_ex99-1.htm",
+    "sha256": "a30f68166b813e35f7ff9cb7142d29d83db73073a17e6411fdf51c5020b86f41"
+  },
+  "amendment": {
+    "adsh": "0001104659-21-037159",
+    "filed": "2021-03-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465921037159/0001104659-21-037159.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm219750d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465921037159/tm219750d1_ex99-1.htm",
+    "sha256": "3a628674ff28d1004cc2b11e177a01a4f05a616e9042d0b3875e80c6983d1d0b",
+    "main_filename": "tm219750d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001104659-21-028924",
+    "form": "10-K",
+    "period": "2020-12-31",
+    "filed": "2021-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465921028924/0001104659-21-028924.txt",
+    "filename": "ccoi-20201231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1158324/000110465921028924/ccoi-20201231x10k.htm",
+    "sha256": "85fd3c25a397fe4c86be26638c5ad52947ea86a2149fc44c14269b731220545b",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

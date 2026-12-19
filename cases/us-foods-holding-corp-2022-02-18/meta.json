@@ -1,0 +1,42 @@
+{
+  "case_id": "us-foods-holding-corp-2022-02-18",
+  "company": "US Foods Holding Corp.",
+  "tickers": [
+    "USFD"
+  ],
+  "cik": 1665918,
+  "report_date": "2022-02-17",
+  "original": {
+    "adsh": "0001665918-22-000006",
+    "filed": "2022-02-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1665918/000166591822000006/0001665918-22-000006.txt",
+    "exhibit": "EX-99.1",
+    "filename": "usfd010122ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1665918/000166591822000006/usfd010122ex991.htm",
+    "sha256": "66d5405e15c4cca9cc1de64927f34bc847842456c07190ac311a00b20fc77773"
+  },
+  "amendment": {
+    "adsh": "0001665918-22-000011",
+    "filed": "2022-02-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1665918/000166591822000011/0001665918-22-000011.txt",
+    "exhibit": "EX-99.1",
+    "filename": "usfd010122ex991a.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1665918/000166591822000011/usfd010122ex991a.htm",
+    "sha256": "cd2b5bbc7466e5c9fc36bb88dcd8dce5095ffa0466bf77b2c0d0cc4002d0584a",
+    "main_filename": "usfd-20220217.htm"
+  },
+  "evidence": {
+    "adsh": "0001665918-22-000008",
+    "form": "10-K",
+    "period": "2022-01-01",
+    "filed": "2022-02-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1665918/000166591822000008/0001665918-22-000008.txt",
+    "filename": "usfd-20220101.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1665918/000166591822000008/usfd-20220101.htm",
+    "sha256": "c6d26c1a3da6e48bd1d9554af7a9c58790d56620fde0015da1d925714be6d559",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

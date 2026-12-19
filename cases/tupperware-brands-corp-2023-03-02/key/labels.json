@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 6703,
+      "end": 6709,
+      "old": "$390.1",
+      "new": "$240.3",
+      "context": "Gross profit was $196.5 million, as compared to $390.1 million for the prior year period.",
+      "checkable": false
+    },
+    {
+      "start": 32031,
+      "end": 32036,
+      "old": "(0.1)",
+      "new": "(12.9)",
+      "context": "| Segment profit as percent of net sales | 6.5% | 19.4% | N/A | (0.1) pp | N/A | N/A | N/A | N/A | N/A |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 636,
+  "share_changed": 0.0031,
+  "review_reasons": []
+}

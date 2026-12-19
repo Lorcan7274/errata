@@ -1,0 +1,43 @@
+{
+  "case_id": "statera-biopharma-inc-2022-03-08",
+  "company": "Statera Biopharma, Inc.",
+  "tickers": [],
+  "cik": 1318641,
+  "report_date": "2022-02-22",
+  "original": {
+    "adsh": "0001437749-22-003966",
+    "filed": "2022-02-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318641/000143774922003966/0001437749-22-003966.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex_338834.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1318641/000143774922003966/ex_338834.htm",
+    "sha256": "8dc479b7636df41788a5342759e32f8da73044fd055e1ec659a6873604e629fc"
+  },
+  "amendment": {
+    "adsh": "0001437749-22-005570",
+    "filed": "2022-03-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318641/000143774922005570/0001437749-22-005570.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex_344678.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1318641/000143774922005570/ex_344678.htm",
+    "sha256": "cd25373c34a4e1965df1f7455657fde3dc3cbbf65f5f4417413bbc39018db195",
+    "main_filename": "cbli20220308_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001437749-22-023703",
+    "form": "10-K",
+    "period": "2021-12-31",
+    "filed": "2022-10-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318641/000143774922023703/0001437749-22-023703.txt",
+    "filename": "cbli20211231_10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1318641/000143774922023703/cbli20211231_10k.htm",
+    "sha256": "0a22f4a99fe4d020a098cff42ca974ccff376c6c197e7c3e4d6838badf8577e9",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "33% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

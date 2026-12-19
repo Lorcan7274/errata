@@ -1,0 +1,44 @@
+{
+  "case_id": "equinix-inc-2025-07-31",
+  "company": "EQUINIX INC",
+  "tickers": [
+    "EQIX"
+  ],
+  "cik": 1101239,
+  "report_date": "2025-07-30",
+  "original": {
+    "adsh": "0001101239-25-000028",
+    "filed": "2025-07-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123925000028/0001101239-25-000028.txt",
+    "exhibit": "EX-99.1",
+    "filename": "june302025pressrelease-8k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123925000028/june302025pressrelease-8k.htm",
+    "sha256": "1b8b0abc5888a432c20bb4bed526ab03bb83e709cb11f771531f7c8b7a596c4b"
+  },
+  "amendment": {
+    "adsh": "0001101239-25-000035",
+    "filed": "2025-07-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123925000035/0001101239-25-000035.txt",
+    "exhibit": "EX-99.1",
+    "filename": "eqix-063025xpressrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123925000035/eqix-063025xpressrelease.htm",
+    "sha256": "d6a4b3a29b546b84f3857f1415b566a5fd9193ba29d194d15a5dd55e550024e7",
+    "main_filename": "eqix-20250730.htm"
+  },
+  "evidence": {
+    "adsh": "0001101239-25-000029",
+    "form": "10-Q",
+    "period": "2025-06-30",
+    "filed": "2025-07-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123925000029/0001101239-25-000029.txt",
+    "filename": "eqix-20250630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1101239/000110123925000029/eqix-20250630.htm",
+    "sha256": "018e3e352002aba7dcd43e0205883ae7f054e931890277c7285c557dfe9b9dad",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

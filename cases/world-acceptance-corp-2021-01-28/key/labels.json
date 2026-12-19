@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "start": 837,
+      "end": 843,
+      "old": "$131.0",
+      "new": "$159.7",
+      "context": "* Cash flow from operating activities of $217.8 million and free cash flow of $131.0 million, both over the last twelve months.**",
+      "checkable": false
+    },
+    {
+      "start": 16410,
+      "end": 16422,
+      "old": "(74,628,950)",
+      "new": "(45,900,864)",
+      "context": "| Increase in loans receivable, net | (74,628,950) |",
+      "checkable": false
+    },
+    {
+      "start": 16499,
+      "end": 16510,
+      "old": "130,953,308",
+      "new": "159,681,394",
+      "context": "| Free cash flow | 130,953,308 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 413,
+  "share_changed": 0.0073,
+  "review_reasons": []
+}

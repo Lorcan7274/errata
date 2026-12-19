@@ -1,0 +1,761 @@
+{
+  "entries": [
+    {
+      "start": 1559,
+      "end": 1563,
+      "old": "0.61",
+      "new": "0.76",
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 0.26 | 0.61 | (0.35) | (57.4)% |",
+      "checkable": true
+    },
+    {
+      "start": 1566,
+      "end": 1572,
+      "old": "(0.35)",
+      "new": null,
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 0.26 | 0.61 | (0.35) | (57.4)% |",
+      "checkable": false
+    },
+    {
+      "start": 1575,
+      "end": 1582,
+      "old": "(57.4)%",
+      "new": null,
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 0.26 | 0.61 | (0.35) | (57.4)% |",
+      "checkable": false
+    },
+    {
+      "start": 2560,
+      "end": 2561,
+      "old": "1",
+      "new": null,
+      "context": "| 1 |",
+      "checkable": false
+    },
+    {
+      "start": 2586,
+      "end": 2590,
+      "old": "99.1",
+      "new": null,
+      "context": "Exhibit 99.1",
+      "checkable": false
+    },
+    {
+      "start": 5804,
+      "end": 5805,
+      "old": "2",
+      "new": null,
+      "context": "| 2 |",
+      "checkable": false
+    },
+    {
+      "start": 8243,
+      "end": 8244,
+      "old": "3",
+      "new": "4",
+      "context": "| 3 |",
+      "checkable": true
+    },
+    {
+      "start": 8610,
+      "end": 8614,
+      "old": "2.69",
+      "new": "2.84",
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 2.92 | 2.69 | 0.23 | 8.6% |",
+      "checkable": true
+    },
+    {
+      "start": 8617,
+      "end": 8621,
+      "old": "0.23",
+      "new": null,
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 2.92 | 2.69 | 0.23 | 8.6% |",
+      "checkable": false
+    },
+    {
+      "start": 8624,
+      "end": 8628,
+      "old": "8.6%",
+      "new": null,
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 2.92 | 2.69 | 0.23 | 8.6% |",
+      "checkable": false
+    },
+    {
+      "start": 15989,
+      "end": 15990,
+      "old": "4",
+      "new": "6",
+      "context": "| 4 |",
+      "checkable": true
+    },
+    {
+      "start": 17329,
+      "end": 17333,
+      "old": "49.2",
+      "new": "34.4",
+      "context": "| Provision for income tax expense | 29.4 | 49.2 | 118.9 | 160.6 |",
+      "checkable": true
+    },
+    {
+      "start": 17344,
+      "end": 17349,
+      "old": "160.6",
+      "new": "145.8",
+      "context": "| Provision for income tax expense | 29.4 | 49.2 | 118.9 | 160.6 |",
+      "checkable": true
+    },
+    {
+      "start": 17397,
+      "end": 17401,
+      "old": "86.7",
+      "new": "101.5",
+      "context": "| Income from continuing operations | 46.2 | 86.7 | 374.3 | 335.8 |",
+      "checkable": true
+    },
+    {
+      "start": 17412,
+      "end": 17417,
+      "old": "335.8",
+      "new": "350.6",
+      "context": "| Income from continuing operations | 46.2 | 86.7 | 374.3 | 335.8 |",
+      "checkable": true
+    },
+    {
+      "start": 17529,
+      "end": 17533,
+      "old": "86.5",
+      "new": "101.3",
+      "context": "| Net income | 47.7 | 86.5 | 375.4 | 335.4 |",
+      "checkable": true
+    },
+    {
+      "start": 17544,
+      "end": 17549,
+      "old": "335.4",
+      "new": "350.2",
+      "context": "| Net income | 47.7 | 86.5 | 375.4 | 335.4 |",
+      "checkable": true
+    },
+    {
+      "start": 17706,
+      "end": 17711,
+      "old": "$60.6",
+      "new": "$75.4",
+      "context": "| Net income attributable to Encompass Health | $28.1 | $60.6 | $292.3 | $256.3 |",
+      "checkable": true
+    },
+    {
+      "start": 17723,
+      "end": 17729,
+      "old": "$256.3",
+      "new": "$271.1",
+      "context": "| Net income attributable to Encompass Health | $28.1 | $60.6 | $292.3 | $256.3 |",
+      "checkable": true
+    },
+    {
+      "start": 18043,
+      "end": 18048,
+      "old": "$0.62",
+      "new": "$0.77",
+      "context": "| Continuing operations | $0.27 | $0.62 | $2.97 | $2.73 |",
+      "checkable": true
+    },
+    {
+      "start": 18059,
+      "end": 18064,
+      "old": "$2.73",
+      "new": "$2.88",
+      "context": "| Continuing operations | $0.27 | $0.62 | $2.97 | $2.73 |",
+      "checkable": true
+    },
+    {
+      "start": 18140,
+      "end": 18145,
+      "old": "$0.62",
+      "new": "$0.77",
+      "context": "| Net income | $0.29 | $0.62 | $2.98 | $2.73 |",
+      "checkable": true
+    },
+    {
+      "start": 18156,
+      "end": 18161,
+      "old": "$2.73",
+      "new": "$2.88",
+      "context": "| Net income | $0.29 | $0.62 | $2.98 | $2.73 |",
+      "checkable": true
+    },
+    {
+      "start": 18295,
+      "end": 18300,
+      "old": "$0.61",
+      "new": "$0.76",
+      "context": "| Continuing operations | $0.26 | $0.61 | $2.92 | $2.69 |",
+      "checkable": true
+    },
+    {
+      "start": 18311,
+      "end": 18316,
+      "old": "$2.69",
+      "new": "$2.84",
+      "context": "| Continuing operations | $0.26 | $0.61 | $2.92 | $2.69 |",
+      "checkable": true
+    },
+    {
+      "start": 18392,
+      "end": 18397,
+      "old": "$0.61",
+      "new": "$0.76",
+      "context": "| Net income | $0.28 | $0.61 | $2.93 | $2.69 |",
+      "checkable": true
+    },
+    {
+      "start": 18408,
+      "end": 18413,
+      "old": "$2.69",
+      "new": "$2.84",
+      "context": "| Net income | $0.28 | $0.61 | $2.93 | $2.69 |",
+      "checkable": true
+    },
+    {
+      "start": 18520,
+      "end": 18525,
+      "old": "$60.8",
+      "new": "$75.6",
+      "context": "| Income from continuing operations | $26.6 | $60.8 | $291.2 | $256.7 |",
+      "checkable": true
+    },
+    {
+      "start": 18537,
+      "end": 18543,
+      "old": "$256.7",
+      "new": "$271.5",
+      "context": "| Income from continuing operations | $26.6 | $60.8 | $291.2 | $256.7 |",
+      "checkable": true
+    },
+    {
+      "start": 18689,
+      "end": 18694,
+      "old": "$60.6",
+      "new": "$75.4",
+      "context": "| Net income attributable to Encompass Health | $28.1 | $60.6 | $292.3 | $256.3 |",
+      "checkable": true
+    },
+    {
+      "start": 18706,
+      "end": 18712,
+      "old": "$256.3",
+      "new": "$271.1",
+      "context": "| Net income attributable to Encompass Health | $28.1 | $60.6 | $292.3 | $256.3 |",
+      "checkable": true
+    },
+    {
+      "start": 18718,
+      "end": 18719,
+      "old": "5",
+      "new": "7",
+      "context": "| 5 |",
+      "checkable": true
+    },
+    {
+      "start": 19348,
+      "end": 19352,
+      "old": "95.3",
+      "new": "42.9",
+      "context": "| Deferred income tax assets | 95.3 | 63.6 |",
+      "checkable": true
+    },
+    {
+      "start": 19355,
+      "end": 19359,
+      "old": "63.6",
+      "new": "34.4",
+      "context": "| Deferred income tax assets | 95.3 | 63.6 |",
+      "checkable": true
+    },
+    {
+      "start": 19422,
+      "end": 19430,
+      "old": "$5,227.4",
+      "new": "$5,175.0",
+      "context": "| Total assets | $5,227.4 | $4,893.7 |",
+      "checkable": true
+    },
+    {
+      "start": 19433,
+      "end": 19441,
+      "old": "$4,893.7",
+      "new": "$4,864.5",
+      "context": "| Total assets | $5,227.4 | $4,893.7 |",
+      "checkable": true
+    },
+    {
+      "start": 20125,
+      "end": 20132,
+      "old": "1,329.1",
+      "new": "1,276.7",
+      "context": "| Encompass Health shareholders\u2019 equity | 1,329.1 | 1,181.7 |",
+      "checkable": true
+    },
+    {
+      "start": 20135,
+      "end": 20142,
+      "old": "1,181.7",
+      "new": "1,152.5",
+      "context": "| Encompass Health shareholders\u2019 equity | 1,329.1 | 1,181.7 |",
+      "checkable": true
+    },
+    {
+      "start": 20221,
+      "end": 20228,
+      "old": "1,609.4",
+      "new": "1,557.0",
+      "context": "| Total shareholders\u2019 equity | 1,609.4 | 1,424.6 |",
+      "checkable": true
+    },
+    {
+      "start": 20231,
+      "end": 20238,
+      "old": "1,424.6",
+      "new": "1,395.4",
+      "context": "| Total shareholders\u2019 equity | 1,609.4 | 1,424.6 |",
+      "checkable": true
+    },
+    {
+      "start": 20288,
+      "end": 20296,
+      "old": "$5,227.4",
+      "new": "$5,175.0",
+      "context": "| Total liabilities and shareholders\u2019 equity | $5,227.4 | $4,893.7 |",
+      "checkable": true
+    },
+    {
+      "start": 20299,
+      "end": 20307,
+      "old": "$4,893.7",
+      "new": "$4,864.5",
+      "context": "| Total liabilities and shareholders\u2019 equity | $5,227.4 | $4,893.7 |",
+      "checkable": true
+    },
+    {
+      "start": 20313,
+      "end": 20314,
+      "old": "6",
+      "new": "8",
+      "context": "| 6 |",
+      "checkable": true
+    },
+    {
+      "start": 20617,
+      "end": 20623,
+      "old": "$335.4",
+      "new": "$350.2",
+      "context": "| Net income | $375.4 | $335.4 |",
+      "checkable": true
+    },
+    {
+      "start": 21242,
+      "end": 21246,
+      "old": "75.6",
+      "new": "60.8",
+      "context": "| Deferred tax (benefit) expense | (9.1) | 75.6 |",
+      "checkable": true
+    },
+    {
+      "start": 21641,
+      "end": 21646,
+      "old": "322.5",
+      "new": "307.7",
+      "context": "| Total adjustments | 388.1 | 322.5 |",
+      "checkable": true
+    },
+    {
+      "start": 22231,
+      "end": 22232,
+      "old": "7",
+      "new": "9",
+      "context": "| (Continued) | 7 |",
+      "checkable": true
+    },
+    {
+      "start": 24347,
+      "end": 24348,
+      "old": "8",
+      "new": "10",
+      "context": "| 8 |",
+      "checkable": true
+    },
+    {
+      "start": 25654,
+      "end": 25660,
+      "old": "(49.2)",
+      "new": "(34.4)",
+      "context": "| Income tax expense | (29.4) | (49.2) | (1) | (118.9) | (160.6) |",
+      "checkable": true
+    },
+    {
+      "start": 25679,
+      "end": 25686,
+      "old": "(160.6)",
+      "new": "(145.8)",
+      "context": "| Income tax expense | (29.4) | (49.2) | (1) | (118.9) | (160.6) |",
+      "checkable": true
+    },
+    {
+      "start": 25739,
+      "end": 25744,
+      "old": "$60.8",
+      "new": "$75.6",
+      "context": "| Income from continuing operations (2) | $26.6 | $60.8 |  | $291.2 | $256.7 |",
+      "checkable": true
+    },
+    {
+      "start": 25759,
+      "end": 25765,
+      "old": "$256.7",
+      "new": "$271.5",
+      "context": "| Income from continuing operations (2) | $26.6 | $60.8 |  | $291.2 | $256.7 |",
+      "checkable": true
+    },
+    {
+      "start": 25908,
+      "end": 25913,
+      "old": "$0.62",
+      "new": "$0.77",
+      "context": "| Basic earnings per share (2) | $0.27 | $0.62 |  | $2.97 | $2.73 |",
+      "checkable": true
+    },
+    {
+      "start": 25927,
+      "end": 25932,
+      "old": "$2.73",
+      "new": "$2.88",
+      "context": "| Basic earnings per share (2) | $0.27 | $0.62 |  | $2.97 | $2.73 |",
+      "checkable": true
+    },
+    {
+      "start": 25978,
+      "end": 25983,
+      "old": "$0.61",
+      "new": "$0.76",
+      "context": "| Diluted earnings per share (2) | $0.26 | $0.61 |  | $2.92 | $2.69 |",
+      "checkable": true
+    },
+    {
+      "start": 25997,
+      "end": 26002,
+      "old": "$2.69",
+      "new": "$2.84",
+      "context": "| Diluted earnings per share (2) | $0.26 | $0.61 |  | $2.92 | $2.69 |",
+      "checkable": true
+    },
+    {
+      "start": 26163,
+      "end": 26167,
+      "old": "$1.2",
+      "new": "$13.6",
+      "context": "| (1) | The application of the lower income tax rate that resulted from the Tax Cuts and Jobs Act to the Company\u2019s net deferred tax assets resulted in a net $1.2 million increase in tax expense in Q4 2017. Application of the new tax rate to the Company\u2019s joint venture entities\u2019 deferred tax liabilities resulted in a net reduction in tax expense in Q4 2017. The Company\u2019s joint venture partners\u2019 share of this net tax benefit was $4.6 million, which resulted in an increase in noncontrolling interest expense in Q4 2017. |",
+      "checkable": true
+    },
+    {
+      "start": 26639,
+      "end": 26640,
+      "old": "9",
+      "new": "11",
+      "context": "| 9 |",
+      "checkable": true
+    },
+    {
+      "start": 26896,
+      "end": 26901,
+      "old": "$0.61",
+      "new": "$0.76",
+      "context": "| Earnings per share, as reported | $0.26 | $0.61 | $2.92 | $2.69 |",
+      "checkable": true
+    },
+    {
+      "start": 26912,
+      "end": 26917,
+      "old": "$2.69",
+      "new": "$2.84",
+      "context": "| Earnings per share, as reported | $0.26 | $0.61 | $2.92 | $2.69 |",
+      "checkable": true
+    },
+    {
+      "start": 27251,
+      "end": 27255,
+      "old": "0.06",
+      "new": "(0.09)",
+      "context": "| Tax reform impact | \u2014 | 0.06 | \u2014 | 0.06 |",
+      "checkable": false
+    },
+    {
+      "start": 27262,
+      "end": 27266,
+      "old": "0.06",
+      "new": "(0.09)",
+      "context": "| Tax reform impact | \u2014 | 0.06 | \u2014 | 0.06 |",
+      "checkable": false
+    },
+    {
+      "start": 27477,
+      "end": 27479,
+      "old": "10",
+      "new": "12",
+      "context": "| 10 |",
+      "checkable": true
+    },
+    {
+      "start": 29349,
+      "end": 29351,
+      "old": "16",
+      "new": "17",
+      "context": "| * | Reconciliation to GAAP provided on page 16 |",
+      "checkable": true
+    },
+    {
+      "start": 29444,
+      "end": 29446,
+      "old": "11",
+      "new": "13",
+      "context": "| 11 |",
+      "checkable": true
+    },
+    {
+      "start": 30439,
+      "end": 30445,
+      "old": "(49.2)",
+      "new": "(34.4)",
+      "context": "| Provision for income tax expense | (49.2) | 0.3 | 2.7 | 1.2 | (45.0) |",
+      "checkable": true
+    },
+    {
+      "start": 30460,
+      "end": 30463,
+      "old": "1.2",
+      "new": "(13.6)",
+      "context": "| Provision for income tax expense | (49.2) | 0.3 | 2.7 | 1.2 | (45.0) |",
+      "checkable": true
+    },
+    {
+      "start": 30546,
+      "end": 30551,
+      "old": "$60.8",
+      "new": "$75.6",
+      "context": "| Income from continuing operations attributable to Encompass Health | $60.8 | $(0.3) | $2.7 | $5.8 | $69.0 |",
+      "checkable": true
+    },
+    {
+      "start": 30570,
+      "end": 30574,
+      "old": "$5.8",
+      "new": "$(9.0)",
+      "context": "| Income from continuing operations attributable to Encompass Health | $60.8 | $(0.3) | $2.7 | $5.8 | $69.0 |",
+      "checkable": true
+    },
+    {
+      "start": 30739,
+      "end": 30744,
+      "old": "$60.8",
+      "new": "$75.6",
+      "context": "| Numerator for diluted earnings per share | $60.8 |  |  |  | $69.0 |",
+      "checkable": true
+    },
+    {
+      "start": 30824,
+      "end": 30829,
+      "old": "$0.61",
+      "new": "$0.76",
+      "context": "| Diluted earnings per share from continuing operations** | $0.61 | $\u2014 | $0.03 | $0.06 | $0.70 |",
+      "checkable": true
+    },
+    {
+      "start": 30845,
+      "end": 30850,
+      "old": "$0.06",
+      "new": "$(0.09)",
+      "context": "| Diluted earnings per share from continuing operations** | $0.61 | $\u2014 | $0.03 | $0.06 | $0.70 |",
+      "checkable": false
+    },
+    {
+      "start": 30966,
+      "end": 30968,
+      "old": "16",
+      "new": "17",
+      "context": "| * | Reconciliation to GAAP provided on page 16 |",
+      "checkable": true
+    },
+    {
+      "start": 31061,
+      "end": 31063,
+      "old": "12",
+      "new": "14",
+      "context": "| 12 |",
+      "checkable": true
+    },
+    {
+      "start": 33100,
+      "end": 33102,
+      "old": "16",
+      "new": "17",
+      "context": "| * | Reconciliation to GAAP provided on page 16 |",
+      "checkable": true
+    },
+    {
+      "start": 33195,
+      "end": 33197,
+      "old": "13",
+      "new": "15",
+      "context": "| 13 |",
+      "checkable": true
+    },
+    {
+      "start": 34355,
+      "end": 34362,
+      "old": "(160.6)",
+      "new": "(145.8)",
+      "context": "| Provision for income tax expense | (160.6) | (5.3) | 1.2 | (0.1) | (7.7) | (172.5) |",
+      "checkable": true
+    },
+    {
+      "start": 34373,
+      "end": 34376,
+      "old": "1.2",
+      "new": "(13.6)",
+      "context": "| Provision for income tax expense | (160.6) | (5.3) | 1.2 | (0.1) | (7.7) | (172.5) |",
+      "checkable": true
+    },
+    {
+      "start": 34476,
+      "end": 34482,
+      "old": "$256.7",
+      "new": "$271.5",
+      "context": "| Income from continuing operations attributable to Encompass Health | $256.7 | $8.0 | $5.8 | $0.2 | $(7.7) | $263.0 |",
+      "checkable": true
+    },
+    {
+      "start": 34492,
+      "end": 34496,
+      "old": "$5.8",
+      "new": "$(9.0)",
+      "context": "| Income from continuing operations attributable to Encompass Health | $256.7 | $8.0 | $5.8 | $0.2 | $(7.7) | $263.0 |",
+      "checkable": true
+    },
+    {
+      "start": 34687,
+      "end": 34693,
+      "old": "$267.5",
+      "new": "$282.3",
+      "context": "| Numerator for diluted earnings per share | $267.5 |  |  |  |  | $273.8 |",
+      "checkable": true
+    },
+    {
+      "start": 34777,
+      "end": 34782,
+      "old": "$2.69",
+      "new": "$2.84",
+      "context": "| Diluted earnings per share from continuing operations** | $2.69 | $0.08 | $0.06 | $\u2014 | $(0.08) | $2.76 |",
+      "checkable": true
+    },
+    {
+      "start": 34793,
+      "end": 34798,
+      "old": "$0.06",
+      "new": "$(0.09)",
+      "context": "| Diluted earnings per share from continuing operations** | $2.69 | $0.08 | $0.06 | $\u2014 | $(0.08) | $2.76 |",
+      "checkable": false
+    },
+    {
+      "start": 34932,
+      "end": 34934,
+      "old": "16",
+      "new": "17",
+      "context": "| * | Reconciliation to GAAP provided on page 16 |",
+      "checkable": true
+    },
+    {
+      "start": 35027,
+      "end": 35029,
+      "old": "14",
+      "new": "16",
+      "context": "| 14 |",
+      "checkable": true
+    },
+    {
+      "start": 35373,
+      "end": 35378,
+      "old": "$86.5",
+      "new": "$101.3",
+      "context": "| Net income | $47.7 | $86.5 | $375.4 | $335.4 |",
+      "checkable": true
+    },
+    {
+      "start": 35390,
+      "end": 35396,
+      "old": "$335.4",
+      "new": "$350.2",
+      "context": "| Net income | $47.7 | $86.5 | $375.4 | $335.4 |",
+      "checkable": true
+    },
+    {
+      "start": 35564,
+      "end": 35568,
+      "old": "49.2",
+      "new": "34.4",
+      "context": "| Provision for income tax expense | 29.4 | 49.2 | 118.9 | 160.6 |",
+      "checkable": true
+    },
+    {
+      "start": 35579,
+      "end": 35584,
+      "old": "160.6",
+      "new": "145.8",
+      "context": "| Provision for income tax expense | 29.4 | 49.2 | 118.9 | 160.6 |",
+      "checkable": true
+    },
+    {
+      "start": 37663,
+      "end": 37665,
+      "old": "15",
+      "new": "17",
+      "context": "| 15 |",
+      "checkable": true
+    },
+    {
+      "start": 39162,
+      "end": 39164,
+      "old": "16",
+      "new": "18",
+      "context": "| 16 |",
+      "checkable": true
+    },
+    {
+      "start": 42191,
+      "end": 42193,
+      "old": "17",
+      "new": "19",
+      "context": "| 17 |",
+      "checkable": true
+    },
+    {
+      "start": 47786,
+      "end": 47788,
+      "old": "18",
+      "new": "20",
+      "context": "| 18 |",
+      "checkable": true
+    },
+    {
+      "start": 48043,
+      "end": 48045,
+      "old": "19",
+      "new": "21",
+      "context": "| 19 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1066,
+  "share_changed": 0.0882,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

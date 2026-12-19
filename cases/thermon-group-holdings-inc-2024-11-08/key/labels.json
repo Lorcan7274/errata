@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 12923,
+      "end": 12927,
+      "old": "$510",
+      "new": "$515",
+      "context": "| Total Revenue | $494.6 | $527 to $553 | $495 to $510 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 570,
+  "share_changed": 0.0018,
+  "review_reasons": []
+}

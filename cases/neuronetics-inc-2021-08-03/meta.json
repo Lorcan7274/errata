@@ -1,0 +1,42 @@
+{
+  "case_id": "neuronetics-inc-2021-08-03",
+  "company": "Neuronetics, Inc.",
+  "tickers": [
+    "STIM"
+  ],
+  "cik": 1227636,
+  "report_date": "2021-08-03",
+  "original": {
+    "adsh": "0001558370-21-009867",
+    "filed": "2021-08-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1227636/000155837021009867/0001558370-21-009867.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tmb-20210803xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1227636/000155837021009867/tmb-20210803xex99d1.htm",
+    "sha256": "eb9fb8024cc164fbdb7c7def9cb10ecc96a691ddaa604ff35d5045539bd8b468"
+  },
+  "amendment": {
+    "adsh": "0001558370-21-009952",
+    "filed": "2021-08-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1227636/000155837021009952/0001558370-21-009952.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tmb-20210803xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1227636/000155837021009952/tmb-20210803xex99d1.htm",
+    "sha256": "3908afee62e7ec451b1ffbf7e1750d8e1b710d4e3ec51e52c273b241a811ec15",
+    "main_filename": "tmb-20210803x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-21-010002",
+    "form": "10-Q",
+    "period": "2021-06-30",
+    "filed": "2021-08-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1227636/000155837021010002/0001558370-21-010002.txt",
+    "filename": "tmb-20210630x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1227636/000155837021010002/tmb-20210630x10q.htm",
+    "sha256": "2cfdfb4722b49a9abc58b92b57745ebc662c087fb4fb843aa48c20b688282d9b",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

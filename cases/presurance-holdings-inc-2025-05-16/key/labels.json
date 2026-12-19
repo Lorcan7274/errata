@@ -1,0 +1,313 @@
+{
+  "entries": [
+    {
+      "start": 2750,
+      "end": 2756,
+      "old": "119.4%",
+      "new": "-119.4%",
+      "context": "| Net written premiums | (1,604) | 8,287 | 119.4% |",
+      "checkable": true
+    },
+    {
+      "start": 4121,
+      "end": 4127,
+      "old": "$2,047",
+      "new": "$14,126",
+      "context": "| Gross written premiums | $2,047 | $12,762 | -84.0% |",
+      "checkable": true
+    },
+    {
+      "start": 4130,
+      "end": 4137,
+      "old": "$12,762",
+      "new": "$11,551",
+      "context": "| Gross written premiums | $2,047 | $12,762 | -84.0% |",
+      "checkable": true
+    },
+    {
+      "start": 4140,
+      "end": 4146,
+      "old": "-84.0%",
+      "new": "22.3%",
+      "context": "| Gross written premiums | $2,047 | $12,762 | -84.0% |",
+      "checkable": true
+    },
+    {
+      "start": 4174,
+      "end": 4181,
+      "old": "(1,604)",
+      "new": "12,444",
+      "context": "| Net written premiums | (1,604) | 8,287 | -119.4% |",
+      "checkable": true
+    },
+    {
+      "start": 4184,
+      "end": 4189,
+      "old": "8,287",
+      "new": "7,104",
+      "context": "| Net written premiums | (1,604) | 8,287 | -119.4% |",
+      "checkable": true
+    },
+    {
+      "start": 4192,
+      "end": 4199,
+      "old": "-119.4%",
+      "new": "75.2%",
+      "context": "| Net written premiums | (1,604) | 8,287 | -119.4% |",
+      "checkable": true
+    },
+    {
+      "start": 4226,
+      "end": 4231,
+      "old": "1,331",
+      "new": "8,984",
+      "context": "| Net earned premiums | 1,331 | 8,797 | -84.9% |",
+      "checkable": true
+    },
+    {
+      "start": 4234,
+      "end": 4239,
+      "old": "8,797",
+      "new": "8,090",
+      "context": "| Net earned premiums | 1,331 | 8,797 | -84.9% |",
+      "checkable": true
+    },
+    {
+      "start": 4242,
+      "end": 4248,
+      "old": "-84.9%",
+      "new": "11.1%",
+      "context": "| Net earned premiums | 1,331 | 8,797 | -84.9% |",
+      "checkable": true
+    },
+    {
+      "start": 4300,
+      "end": 4306,
+      "old": "113.1%",
+      "new": "86.3%",
+      "context": "| Loss ratio | 113.1% | 76.5% |  |",
+      "checkable": true
+    },
+    {
+      "start": 4309,
+      "end": 4314,
+      "old": "76.5%",
+      "new": "46.2%",
+      "context": "| Loss ratio | 113.1% | 76.5% |  |",
+      "checkable": true
+    },
+    {
+      "start": 4338,
+      "end": 4343,
+      "old": "25.3%",
+      "new": "54.6%",
+      "context": "| Expense ratio | 25.3% | 32.7% |  |",
+      "checkable": true
+    },
+    {
+      "start": 4346,
+      "end": 4351,
+      "old": "32.7%",
+      "new": "36.8%",
+      "context": "| Expense ratio | 25.3% | 32.7% |  |",
+      "checkable": true
+    },
+    {
+      "start": 4376,
+      "end": 4382,
+      "old": "138.4%",
+      "new": "140.9%",
+      "context": "| Combined ratio | 138.4% | 109.2% |  |",
+      "checkable": false
+    },
+    {
+      "start": 4385,
+      "end": 4391,
+      "old": "109.2%",
+      "new": "83.0%",
+      "context": "| Combined ratio | 138.4% | 109.2% |  |",
+      "checkable": true
+    },
+    {
+      "start": 4484,
+      "end": 4490,
+      "old": "-46.6%",
+      "new": "8.6%",
+      "context": "| Contribution to combined ratio from net (favorable) adverse prior year development | -46.6% | 0.5% |  |",
+      "checkable": true
+    },
+    {
+      "start": 4493,
+      "end": 4497,
+      "old": "0.5%",
+      "new": "-6.3%",
+      "context": "| Contribution to combined ratio from net (favorable) adverse prior year development | -46.6% | 0.5% |  |",
+      "checkable": true
+    },
+    {
+      "start": 4536,
+      "end": 4542,
+      "old": "185.0%",
+      "new": "132.3%",
+      "context": "| Accident year combined ratio | 185.0% | 108.7% |  |",
+      "checkable": false
+    },
+    {
+      "start": 4545,
+      "end": 4551,
+      "old": "108.7%",
+      "new": "89.3%",
+      "context": "| Accident year combined ratio | 185.0% | 108.7% |  |",
+      "checkable": false
+    },
+    {
+      "start": 7994,
+      "end": 7995,
+      "old": "6",
+      "new": null,
+      "context": "Page 6",
+      "checkable": false
+    },
+    {
+      "start": 9382,
+      "end": 9383,
+      "old": "7",
+      "new": null,
+      "context": "Page 7",
+      "checkable": false
+    },
+    {
+      "start": 11013,
+      "end": 11014,
+      "old": "8",
+      "new": "7",
+      "context": "Page 8",
+      "checkable": true
+    },
+    {
+      "start": 11252,
+      "end": 11260,
+      "old": "$122,113",
+      "new": "$105,665",
+      "context": "| Debt securities, at fair value (amortized cost of $106,636 and $117,827, respectively) | $96,023 | $122,113 |",
+      "checkable": true
+    },
+    {
+      "start": 11350,
+      "end": 11355,
+      "old": "2,354",
+      "new": "1,603",
+      "context": "| Equity securities, at fair value (cost of $1,838 and $1,836, respectively) | 1,411 | 2,354 |",
+      "checkable": true
+    },
+    {
+      "start": 11409,
+      "end": 11415,
+      "old": "20,838",
+      "new": "21,151",
+      "context": "| Short-term investments, at fair value | 42,066 | 20,838 |",
+      "checkable": true
+    },
+    {
+      "start": 11450,
+      "end": 11457,
+      "old": "145,305",
+      "new": "128,419",
+      "context": "| Total investments | 139,500 | 145,305 |",
+      "checkable": true
+    },
+    {
+      "start": 11499,
+      "end": 11505,
+      "old": "10,663",
+      "new": "27,654",
+      "context": "| Cash and cash equivalents | 10,281 | 10,663 |",
+      "checkable": true
+    },
+    {
+      "start": 11566,
+      "end": 11572,
+      "old": "29,364",
+      "new": "9,901",
+      "context": "| Premiums and agents' balances receivable, net | 9,568 | 29,364 |",
+      "checkable": true
+    },
+    {
+      "start": 11630,
+      "end": 11636,
+      "old": "70,807",
+      "new": "84,490",
+      "context": "| Reinsurance recoverables on unpaid losses | 77,872 | 70,807 |",
+      "checkable": true
+    },
+    {
+      "start": 11692,
+      "end": 11698,
+      "old": "12,619",
+      "new": "6,919",
+      "context": "| Reinsurance recoverables on paid losses | 11,666 | 12,619 |",
+      "checkable": true
+    },
+    {
+      "start": 11742,
+      "end": 11748,
+      "old": "28,908",
+      "new": "6,088",
+      "context": "| Prepaid reinsurance premiums | 5,403 | 28,908 |",
+      "checkable": true
+    },
+    {
+      "start": 11797,
+      "end": 11802,
+      "old": "6,405",
+      "new": "6,380",
+      "context": "| Deferred policy acquisition costs | 6,647 | 6,405 |",
+      "checkable": true
+    },
+    {
+      "start": 11860,
+      "end": 11861,
+      "old": "-",
+      "new": "8,070",
+      "context": "| Receivable from contingent considerations | 12,465 | - |",
+      "checkable": true
+    },
+    {
+      "start": 11889,
+      "end": 11894,
+      "old": "7,036",
+      "new": "3,735",
+      "context": "| Other assets | 3,672 | 7,036 |",
+      "checkable": true
+    },
+    {
+      "start": 11925,
+      "end": 11933,
+      "old": "$311,107",
+      "new": "$281,656",
+      "context": "| Total assets | $277,074 | $311,107 |",
+      "checkable": true
+    },
+    {
+      "start": 12879,
+      "end": 12880,
+      "old": "9",
+      "new": "8",
+      "context": "Page 9",
+      "checkable": true
+    },
+    {
+      "start": 14227,
+      "end": 14232,
+      "old": "$0.10",
+      "new": "$0.11",
+      "context": "| Net income (loss) from continuing operations | $0.04 | $0.10 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 258,
+  "share_changed": 0.1473,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

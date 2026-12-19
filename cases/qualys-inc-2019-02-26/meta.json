@@ -1,0 +1,44 @@
+{
+  "case_id": "qualys-inc-2019-02-26",
+  "company": "QUALYS, INC.",
+  "tickers": [
+    "QLYS"
+  ],
+  "cik": 1107843,
+  "report_date": "2019-02-12",
+  "original": {
+    "adsh": "0001193125-19-035990",
+    "filed": "2019-02-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1107843/000119312519035990/0001193125-19-035990.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d672814dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1107843/000119312519035990/d672814dex991.htm",
+    "sha256": "f52500bfa938cb11d82027e00b3577ad993e88e022b08833f01a16df46a24ca3"
+  },
+  "amendment": {
+    "adsh": "0001193125-19-050790",
+    "filed": "2019-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1107843/000119312519050790/0001193125-19-050790.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d691545dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1107843/000119312519050790/d691545dex991.htm",
+    "sha256": "7274dde39bfd697a96d525fed1b03531c26df81fceabfdeb7a1a09dcda35f723",
+    "main_filename": "d691545d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-19-002099",
+    "form": "10-K",
+    "period": "2018-12-31",
+    "filed": "2019-02-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1107843/000162828019002099/0001628280-19-002099.txt",
+    "filename": "qlys-2018x1231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1107843/000162828019002099/qlys-2018x1231x10k.htm",
+    "sha256": "e13f0a178a3a287f97d987666f058b681c49b848849af25baa86626e8dc32169",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 25.1"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 12204,
+      "end": 12207,
+      "old": "659",
+      "new": "695",
+      "context": "\u2022Adjusted Expenses: $670 - 659 million",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 866,
+  "share_changed": 0.0012,
+  "review_reasons": []
+}

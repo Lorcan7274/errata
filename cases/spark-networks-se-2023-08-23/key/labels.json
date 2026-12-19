@@ -1,0 +1,79 @@
+{
+  "entries": [
+    {
+      "start": 1038,
+      "end": 1042,
+      "old": "$8.9",
+      "new": "$7.2",
+      "context": "With these cost reductions, we increased Adjusted EBITDA by $8.9 million compared to the second quarter of 2022.",
+      "checkable": true
+    },
+    {
+      "start": 2434,
+      "end": 2438,
+      "old": "$7.2",
+      "new": "$5.5",
+      "context": "\u2022Adjusted EBITDA(3) was $7.2 million, or a 17.5% Adjusted EBITDA margin, compared to $(1.7) million, or a  (3.6)% Adjusted EBITDA margin, in the second quarter of 2022.",
+      "checkable": false
+    },
+    {
+      "start": 2453,
+      "end": 2458,
+      "old": "17.5%",
+      "new": "13.2%",
+      "context": "\u2022Adjusted EBITDA(3) was $7.2 million, or a 17.5% Adjusted EBITDA margin, compared to $(1.7) million, or a  (3.6)% Adjusted EBITDA margin, in the second quarter of 2022.",
+      "checkable": false
+    },
+    {
+      "start": 14708,
+      "end": 14713,
+      "old": "7,172",
+      "new": "5,433",
+      "context": "| Other costs (1) | 7,172 | 614 | 8,823 | 636 |",
+      "checkable": false
+    },
+    {
+      "start": 14722,
+      "end": 14727,
+      "old": "8,823",
+      "new": "7,084",
+      "context": "| Other costs (1) | 7,172 | 614 | 8,823 | 636 |",
+      "checkable": false
+    },
+    {
+      "start": 14756,
+      "end": 14762,
+      "old": "$7,191",
+      "new": "$5,452",
+      "context": "| Adjusted EBITDA | $7,191 | $(1,740) | $9,556 | $(727) |",
+      "checkable": false
+    },
+    {
+      "start": 14776,
+      "end": 14782,
+      "old": "$9,556",
+      "new": "$7,817",
+      "context": "| Adjusted EBITDA | $7,191 | $(1,740) | $9,556 | $(727) |",
+      "checkable": false
+    },
+    {
+      "start": 14825,
+      "end": 14830,
+      "old": "17.5%",
+      "new": "13.2%",
+      "context": "| Adjusted EBITDA margin (2) | 17.5% | (3.6)% | 11.6% | (0.7)% |",
+      "checkable": false
+    },
+    {
+      "start": 14842,
+      "end": 14847,
+      "old": "11.6%",
+      "new": "9.5%",
+      "context": "| Adjusted EBITDA margin (2) | 17.5% | (3.6)% | 11.6% | (0.7)% |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 158,
+  "share_changed": 0.057,
+  "review_reasons": []
+}

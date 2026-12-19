@@ -1,0 +1,47 @@
+{
+  "entries": [
+    {
+      "start": 7092,
+      "end": 7095,
+      "old": "416",
+      "new": "276",
+      "context": "| Adjusted EBITDA 3 | 112 | 85 | 27 | 416 | 190 | 226 |",
+      "checkable": false
+    },
+    {
+      "start": 7104,
+      "end": 7107,
+      "old": "226",
+      "new": "86",
+      "context": "| Adjusted EBITDA 3 | 112 | 85 | 27 | 416 | 190 | 226 |",
+      "checkable": true
+    },
+    {
+      "start": 46386,
+      "end": 46388,
+      "old": "70",
+      "new": "(70)",
+      "context": "| Provision for Income Taxes | (49) | (84) | 70 | (63) |",
+      "checkable": true
+    },
+    {
+      "start": 46499,
+      "end": 46502,
+      "old": "211",
+      "new": "71",
+      "context": "| EBITDA 8 | (20) | 92 | 211 | 182 |",
+      "checkable": true
+    },
+    {
+      "start": 46593,
+      "end": 46597,
+      "old": "$416",
+      "new": "$276",
+      "context": "| Adjusted EBITDA 8 | $112 | $85 | $416 | $190 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 956,
+  "share_changed": 0.0052,
+  "review_reasons": []
+}

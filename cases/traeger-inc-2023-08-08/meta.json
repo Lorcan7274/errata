@@ -1,0 +1,44 @@
+{
+  "case_id": "traeger-inc-2023-08-08",
+  "company": "Traeger, Inc.",
+  "tickers": [
+    "COOK"
+  ],
+  "cik": 1857853,
+  "report_date": "2023-08-02",
+  "original": {
+    "adsh": "0001857853-23-000071",
+    "filed": "2023-08-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1857853/000185785323000071/0001857853-23-000071.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q2-23earningspressrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1857853/000185785323000071/q2-23earningspressrelease.htm",
+    "sha256": "6aed0b27f0002d27acc46ccc11aae4060c96469d21ff5b74de04a2235a5e5138"
+  },
+  "amendment": {
+    "adsh": "0001857853-23-000087",
+    "filed": "2023-08-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1857853/000185785323000087/0001857853-23-000087.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q2-23earningspressreleasex.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1857853/000185785323000087/q2-23earningspressreleasex.htm",
+    "sha256": "bf5aee1d4b97d05e43522f9896ed038f1bf48a54355c7ca9c3e0ce06f457556b",
+    "main_filename": "tra-20230802.htm"
+  },
+  "evidence": {
+    "adsh": "0001857853-23-000090",
+    "form": "10-Q",
+    "period": "2023-06-30",
+    "filed": "2023-08-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1857853/000185785323000090/0001857853-23-000090.txt",
+    "filename": "tra-20230630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1857853/000185785323000090/tra-20230630.htm",
+    "sha256": "4b2bde753b5fcac16832011807c2f81ba053d9a5996b3f79156c092c539f6dea",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

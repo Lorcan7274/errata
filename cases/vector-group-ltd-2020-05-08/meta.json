@@ -1,0 +1,42 @@
+{
+  "case_id": "vector-group-ltd-2020-05-08",
+  "company": "VECTOR GROUP LTD",
+  "tickers": [],
+  "cik": 59440,
+  "report_date": "2020-05-08",
+  "original": {
+    "adsh": "0000059440-20-000012",
+    "filed": "2020-05-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/59440/000005944020000012/0000059440-20-000012.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a2020q1pressrelease-ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/59440/000005944020000012/a2020q1pressrelease-ex991.htm",
+    "sha256": "e24aacd86d18c46dc8502b1959656ed6aea4bd55a09876509ddf5e1e23fe1dfb"
+  },
+  "amendment": {
+    "adsh": "0000059440-20-000014",
+    "filed": "2020-05-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/59440/000005944020000014/0000059440-20-000014.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a2020q1apressrelease-ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/59440/000005944020000014/a2020q1apressrelease-ex991.htm",
+    "sha256": "b6117afd57f2d609ba0e14f07b8909bc8069fcea804bddbc02328e57d529b2b4",
+    "main_filename": "a2020q1pressrelease8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0000059440-20-000017",
+    "form": "10-Q",
+    "period": "2020-03-31",
+    "filed": "2020-05-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/59440/000005944020000017/0000059440-20-000017.txt",
+    "filename": "a2020q110q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/59440/000005944020000017/a2020q110q.htm",
+    "sha256": "3af815c873a0569ac785d8ec5830fc064907c27adeb7a2a90906463c235579ca",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

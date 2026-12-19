@@ -1,0 +1,43 @@
+{
+  "case_id": "enhabit-inc-2023-04-14",
+  "company": "Enhabit, Inc.",
+  "tickers": [],
+  "cik": 1803737,
+  "report_date": "2023-02-14",
+  "original": {
+    "adsh": "0001803737-23-000005",
+    "filed": "2023-02-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1803737/000180373723000005/0001803737-23-000005.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q42022enhabitearningsrelea.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1803737/000180373723000005/q42022enhabitearningsrelea.htm",
+    "sha256": "d7b248cf28f40ab6cf91deba05dc7fdc9785a3229472be7177d6275942fdf61f"
+  },
+  "amendment": {
+    "adsh": "0001803737-23-000050",
+    "filed": "2023-04-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1803737/000180373723000050/0001803737-23-000050.txt",
+    "exhibit": "EX-99.1",
+    "filename": "correctedq42022enhabitearn.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1803737/000180373723000050/correctedq42022enhabitearn.htm",
+    "sha256": "a93625d167a29982fc89beb64b99da2a56bcc2719696abd543829052fb1ff8a1",
+    "main_filename": "ehab-20230214.htm"
+  },
+  "evidence": {
+    "adsh": "0001803737-23-000051",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-04-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1803737/000180373723000051/0001803737-23-000051.txt",
+    "filename": "ehab-20221231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1803737/000180373723000051/ehab-20221231.htm",
+    "sha256": "7103d0c0e9c6b0decfce88c1bb63aa613aa3761e27fb8159c771c3c3f05cdd7d",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "19% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

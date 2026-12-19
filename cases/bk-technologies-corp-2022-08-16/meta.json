@@ -1,0 +1,42 @@
+{
+  "case_id": "bk-technologies-corp-2022-08-16",
+  "company": "BK Technologies Corp",
+  "tickers": [
+    "BKTI"
+  ],
+  "cik": 2186,
+  "report_date": "2022-08-11",
+  "original": {
+    "adsh": "0001654954-22-011004",
+    "filed": "2022-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/2186/000165495422011004/0001654954-22-011004.txt",
+    "exhibit": "EX-99.1",
+    "filename": "bkti_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/2186/000165495422011004/bkti_ex991.htm",
+    "sha256": "b783f1f8b79bddc6c5a3b8b7a36197919a534823241b41fed07e671009d33a40"
+  },
+  "amendment": {
+    "adsh": "0001654954-22-011446",
+    "filed": "2022-08-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/2186/000165495422011446/0001654954-22-011446.txt",
+    "exhibit": "EX-99.1",
+    "filename": "bkti_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/2186/000165495422011446/bkti_ex991.htm",
+    "sha256": "e20cb1df8fd1b2d168812d2f7a1da62a6c17f55c0a23c2bb509593b59e31c7e2",
+    "main_filename": "bkti_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001654954-22-011002",
+    "form": "10-Q",
+    "period": "2022-06-30",
+    "filed": "2022-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/2186/000165495422011002/0001654954-22-011002.txt",
+    "filename": "bkti_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/2186/000165495422011002/bkti_10q.htm",
+    "sha256": "7284a104489d94542235c371583c50a05f349956273d8a68b3c640d27905f917",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,73 @@
+{
+  "entries": [
+    {
+      "start": 685,
+      "end": 690,
+      "old": "$53.3",
+      "new": "$4.9",
+      "context": "The Company recorded operating income of $53.3 million for the first quarter of 2020, compared to operating income of $42.6 million for the first quarter of 2019.",
+      "checkable": false
+    },
+    {
+      "start": 10303,
+      "end": 10309,
+      "old": "53,348",
+      "new": "(4,904)",
+      "context": "| Operating income | 53,348 | 42,590 |",
+      "checkable": true
+    },
+    {
+      "start": 10539,
+      "end": 10547,
+      "old": "(58,252)",
+      "new": null,
+      "context": "| Impairments of goodwill and intangible assets | (58,252) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 10550,
+      "end": 10551,
+      "old": "\u2014",
+      "new": null,
+      "context": "| Impairments of goodwill and intangible assets | (58,252) | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 15736,
+      "end": 15744,
+      "old": "$241,893",
+      "new": "$183,641",
+      "context": "| Operating income | $241,893 | $53,348 | $42,590 |",
+      "checkable": false
+    },
+    {
+      "start": 15747,
+      "end": 15754,
+      "old": "$53,348",
+      "new": "$(4,904)",
+      "context": "| Operating income | $241,893 | $53,348 | $42,590 |",
+      "checkable": true
+    },
+    {
+      "start": 15854,
+      "end": 15857,
+      "old": "990",
+      "new": "59,242",
+      "context": "| Total adjustments | 990 | \u2014 | \u2014 |",
+      "checkable": false
+    },
+    {
+      "start": 15860,
+      "end": 15861,
+      "old": "\u2014",
+      "new": "58,252",
+      "context": "| Total adjustments | 990 | \u2014 | \u2014 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 321,
+  "share_changed": 0.0249,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

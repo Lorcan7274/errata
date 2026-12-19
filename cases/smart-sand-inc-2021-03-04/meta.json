@@ -1,0 +1,44 @@
+{
+  "case_id": "smart-sand-inc-2021-03-04",
+  "company": "Smart Sand, Inc.",
+  "tickers": [
+    "SND"
+  ],
+  "cik": 1529628,
+  "report_date": "2021-03-02",
+  "original": {
+    "adsh": "0001529628-21-000064",
+    "filed": "2021-03-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962821000064/0001529628-21-000064.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a2020yeexhibit991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962821000064/a2020yeexhibit991.htm",
+    "sha256": "5bd14ad99b75a09fc6eb9c2a8518311f310bd60cee95d9ef5a04bc32fe61a9fb"
+  },
+  "amendment": {
+    "adsh": "0001529628-21-000073",
+    "filed": "2021-03-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962821000073/0001529628-21-000073.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a2020yeexhibit991corrected.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962821000073/a2020yeexhibit991corrected.htm",
+    "sha256": "6103e909e49f9e5f7bbf87c7bebe05d60b33cb6f3ec1f31f33e3f0ab89c986b3",
+    "main_filename": "snd-20210302.htm"
+  },
+  "evidence": {
+    "adsh": "0001529628-21-000067",
+    "form": "10-K",
+    "period": "2020-12-31",
+    "filed": "2021-03-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962821000067/0001529628-21-000067.txt",
+    "filename": "snd-20201231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962821000067/snd-20201231.htm",
+    "sha256": "b335a46c3ed2e37679cd72ab831828efb4f3009bef808cb17ca6cc4072f0b47e",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

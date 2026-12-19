@@ -1,0 +1,594 @@
+{
+  "entries": [
+    {
+      "start": 869,
+      "end": 874,
+      "old": "$48.5",
+      "new": "$51.9",
+      "context": "| \u2022 | Reported a Net Loss of $48.5 million for the three months ended March 31, 2021, with Adjusted Net Income of $8.6 million for the same period |",
+      "checkable": false
+    },
+    {
+      "start": 954,
+      "end": 958,
+      "old": "$8.6",
+      "new": "$6.1",
+      "context": "| \u2022 | Reported a Net Loss of $48.5 million for the three months ended March 31, 2021, with Adjusted Net Income of $8.6 million for the same period |",
+      "checkable": true
+    },
+    {
+      "start": 5602,
+      "end": 5607,
+      "old": "$48.5",
+      "new": "$51.9",
+      "context": "The Company reported a Net Loss of $48.5 million for the second quarter of 2021, including $11.2 million of Operating Income.",
+      "checkable": false
+    },
+    {
+      "start": 5658,
+      "end": 5663,
+      "old": "$11.2",
+      "new": "$7.0",
+      "context": "The Company reported a Net Loss of $48.5 million for the second quarter of 2021, including $11.2 million of Operating Income.",
+      "checkable": true
+    },
+    {
+      "start": 5740,
+      "end": 5744,
+      "old": "$8.6",
+      "new": "$6.1",
+      "context": "The Company calculates Adjusted Net Income2 of $8.6 million, adjusted to exclude certain items, including the",
+      "checkable": true
+    },
+    {
+      "start": 16459,
+      "end": 16466,
+      "old": "319,815",
+      "new": "319,816",
+      "context": "| Oil and natural gas properties, net (successful efforts) | 319,815 | 310,726 |",
+      "checkable": true
+    },
+    {
+      "start": 16720,
+      "end": 16727,
+      "old": "329,967",
+      "new": "329,968",
+      "context": "| Total Non-Current Assets | 329,967 | 318,578 |",
+      "checkable": true
+    },
+    {
+      "start": 16757,
+      "end": 16765,
+      "old": "$357,185",
+      "new": "$357,186",
+      "context": "| Total Assets | $357,185 | $350,992 |",
+      "checkable": true
+    },
+    {
+      "start": 16957,
+      "end": 16962,
+      "old": "1,113",
+      "new": "1,129",
+      "context": "| Income taxes payable | 1,113 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 16993,
+      "end": 16999,
+      "old": "17,346",
+      "new": "26,499",
+      "context": "| Accrued liabilities | 17,346 | 8,746 |",
+      "checkable": true
+    },
+    {
+      "start": 17277,
+      "end": 17283,
+      "old": "47,627",
+      "new": "56,796",
+      "context": "| Total Current Liabilities | 47,627 | 18,563 |",
+      "checkable": true
+    },
+    {
+      "start": 17508,
+      "end": 17514,
+      "old": "12,441",
+      "new": "11,589",
+      "context": "| Deferred tax liabilities | 12,441 | 1,834 |",
+      "checkable": true
+    },
+    {
+      "start": 17670,
+      "end": 17677,
+      "old": "120,002",
+      "new": "119,150",
+      "context": "| Total Non-Current Liabilities | 120,002 | 105,520 |",
+      "checkable": true
+    },
+    {
+      "start": 17712,
+      "end": 17719,
+      "old": "167,629",
+      "new": "175,946",
+      "context": "| Total Liabilities | 167,629 | 124,083 |",
+      "checkable": true
+    },
+    {
+      "start": 18380,
+      "end": 18388,
+      "old": "(29,436)",
+      "new": "(37,752)",
+      "context": "| Accumulated deficit | (29,436) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 18426,
+      "end": 18433,
+      "old": "189,556",
+      "new": "181,240",
+      "context": "| Total Shareholders' Equity | 189,556 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 18523,
+      "end": 18531,
+      "old": "$357,185",
+      "new": "$357,186",
+      "context": "| Total Liabilities, Series A Preferred Units, and Members'/Shareholders' Equity | $357,185 | $350,992 |",
+      "checkable": true
+    },
+    {
+      "start": 19561,
+      "end": 19564,
+      "old": "409",
+      "new": "4,571",
+      "context": "| Stock-based compensation expense | 409 | \u2014 | 409 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 19571,
+      "end": 19574,
+      "old": "409",
+      "new": "4,571",
+      "context": "| Stock-based compensation expense | 409 | \u2014 | 409 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 19729,
+      "end": 19735,
+      "old": "26,070",
+      "new": "30,232",
+      "context": "| Total Costs and Expenses | 26,070 | 18,174 | 42,396 | 35,163 |",
+      "checkable": true
+    },
+    {
+      "start": 19747,
+      "end": 19753,
+      "old": "42,396",
+      "new": "46,558",
+      "context": "| Total Costs and Expenses | 26,070 | 18,174 | 42,396 | 35,163 |",
+      "checkable": true
+    },
+    {
+      "start": 19792,
+      "end": 19798,
+      "old": "11,189",
+      "new": "7,027",
+      "context": "| Income From Operations | 11,189 | 7,232 | 17,877 | 19,792 |",
+      "checkable": true
+    },
+    {
+      "start": 19809,
+      "end": 19815,
+      "old": "17,877",
+      "new": "13,715",
+      "context": "| Income From Operations | 11,189 | 7,232 | 17,877 | 19,792 |",
+      "checkable": true
+    },
+    {
+      "start": 20141,
+      "end": 20149,
+      "old": "(14,879)",
+      "new": "(19,041)",
+      "context": "| Net Income (Loss) From Continuing Operations Before Income Taxes | (14,879) | 75,053 | (23,335) | 68,212 |",
+      "checkable": true
+    },
+    {
+      "start": 20161,
+      "end": 20169,
+      "old": "(23,335)",
+      "new": "(27,497)",
+      "context": "| Net Income (Loss) From Continuing Operations Before Income Taxes | (14,879) | 75,053 | (23,335) | 68,212 |",
+      "checkable": true
+    },
+    {
+      "start": 20204,
+      "end": 20212,
+      "old": "(15,068)",
+      "new": "(14,231)",
+      "context": "| Income tax expense | (15,068) | \u2014 | (14,553) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 20219,
+      "end": 20227,
+      "old": "(14,553)",
+      "new": "(13,716)",
+      "context": "| Income tax expense | (15,068) | \u2014 | (14,553) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 20283,
+      "end": 20291,
+      "old": "(29,947)",
+      "new": "(33,272)",
+      "context": "| Net Income (Loss) From Continuing Operations | (29,947) | 75,053 | (37,888) | 68,212 |",
+      "checkable": true
+    },
+    {
+      "start": 20303,
+      "end": 20311,
+      "old": "(37,888)",
+      "new": "(41,213)",
+      "context": "| Net Income (Loss) From Continuing Operations | (29,947) | 75,053 | (37,888) | 68,212 |",
+      "checkable": true
+    },
+    {
+      "start": 20588,
+      "end": 20596,
+      "old": "(48,553)",
+      "new": "(51,878)",
+      "context": "| Net Income (Loss) | (48,553) | 75,053 | (56,494) | 68,212 |",
+      "checkable": true
+    },
+    {
+      "start": 20608,
+      "end": 20616,
+      "old": "(56,494)",
+      "new": "(59,819)",
+      "context": "| Net Income (Loss) | (48,553) | 75,053 | (56,494) | 68,212 |",
+      "checkable": true
+    },
+    {
+      "start": 20767,
+      "end": 20776,
+      "old": "$(49,127)",
+      "new": "$(52,452)",
+      "context": "| Net Income (Loss) Attributable to Common Shareholders/Unitholders | $(49,127) | $74,176 | $(57,985) | $66,471 |",
+      "checkable": true
+    },
+    {
+      "start": 20789,
+      "end": 20798,
+      "old": "$(57,985)",
+      "new": "$(61,310)",
+      "context": "| Net Income (Loss) Attributable to Common Shareholders/Unitholders | $(49,127) | $74,176 | $(57,985) | $66,471 |",
+      "checkable": true
+    },
+    {
+      "start": 21202,
+      "end": 21209,
+      "old": "$(2.12)",
+      "new": "$(2.33)",
+      "context": "| Basic | $(2.12) | $5.95 | $(2.94) | $5.34 |",
+      "checkable": true
+    },
+    {
+      "start": 21220,
+      "end": 21227,
+      "old": "$(2.94)",
+      "new": "$(3.15)",
+      "context": "| Basic | $(2.12) | $5.95 | $(2.94) | $5.34 |",
+      "checkable": true
+    },
+    {
+      "start": 21250,
+      "end": 21257,
+      "old": "$(2.12)",
+      "new": "$(2.33)",
+      "context": "| Diluted | $(2.12) | $4.55 | $(2.94) | $4.15 |",
+      "checkable": true
+    },
+    {
+      "start": 21268,
+      "end": 21275,
+      "old": "$(2.94)",
+      "new": "$(3.15)",
+      "context": "| Diluted | $(2.12) | $4.55 | $(2.94) | $4.15 |",
+      "checkable": true
+    },
+    {
+      "start": 21375,
+      "end": 21382,
+      "old": "$(1.29)",
+      "new": "$(1.28)",
+      "context": "| Basic | $(1.29) | $\u2014 | $(1.39) | $\u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 21390,
+      "end": 21397,
+      "old": "$(1.39)",
+      "new": "$(1.37)",
+      "context": "| Basic | $(1.29) | $\u2014 | $(1.39) | $\u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 21417,
+      "end": 21424,
+      "old": "$(1.29)",
+      "new": "$(1.28)",
+      "context": "| Diluted | $(1.29) | $\u2014 | $(1.39) | $\u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 21432,
+      "end": 21439,
+      "old": "$(1.39)",
+      "new": "$(1.37)",
+      "context": "| Diluted | $(1.29) | $\u2014 | $(1.39) | $\u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 21507,
+      "end": 21514,
+      "old": "$(3.41)",
+      "new": "$(3.61)",
+      "context": "| Basic | $(3.41) | $5.95 | $(4.33) | $5.34 |",
+      "checkable": true
+    },
+    {
+      "start": 21525,
+      "end": 21532,
+      "old": "$(4.33)",
+      "new": "$(4.52)",
+      "context": "| Basic | $(3.41) | $5.95 | $(4.33) | $5.34 |",
+      "checkable": true
+    },
+    {
+      "start": 21555,
+      "end": 21562,
+      "old": "$(3.41)",
+      "new": "$(3.61)",
+      "context": "| Diluted | $(3.41) | $4.55 | $(4.33) | $4.16 |",
+      "checkable": true
+    },
+    {
+      "start": 21573,
+      "end": 21580,
+      "old": "$(4.33)",
+      "new": "$(4.52)",
+      "context": "| Diluted | $(3.41) | $4.55 | $(4.33) | $4.16 |",
+      "checkable": true
+    },
+    {
+      "start": 21583,
+      "end": 21588,
+      "old": "$4.16",
+      "new": "$4.15",
+      "context": "| Diluted | $(3.41) | $4.55 | $(4.33) | $4.16 |",
+      "checkable": true
+    },
+    {
+      "start": 21666,
+      "end": 21672,
+      "old": "14,384",
+      "new": "14,542",
+      "context": "| Basic | 14,384 | 12,457 | 13,416 | 12,446 |",
+      "checkable": true
+    },
+    {
+      "start": 21684,
+      "end": 21690,
+      "old": "13,416",
+      "new": "13,575",
+      "context": "| Basic | 14,384 | 12,457 | 13,416 | 12,446 |",
+      "checkable": true
+    },
+    {
+      "start": 21714,
+      "end": 21720,
+      "old": "14,384",
+      "new": "14,542",
+      "context": "| Diluted | 14,384 | 16,486 | 13,416 | 16,435 |",
+      "checkable": true
+    },
+    {
+      "start": 21732,
+      "end": 21738,
+      "old": "13,416",
+      "new": "13,575",
+      "context": "| Diluted | 14,384 | 16,486 | 13,416 | 16,435 |",
+      "checkable": true
+    },
+    {
+      "start": 22021,
+      "end": 22030,
+      "old": "$(56,494)",
+      "new": "$(59,819)",
+      "context": "| Net income (loss) | $(56,494) | $68,212 |",
+      "checkable": true
+    },
+    {
+      "start": 22557,
+      "end": 22560,
+      "old": "409",
+      "new": "4,571",
+      "context": "| Stock-based compensation expense | 409 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 22599,
+      "end": 22605,
+      "old": "13,790",
+      "new": "12,938",
+      "context": "| Deferred income tax expense | 13,790 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 22957,
+      "end": 22960,
+      "old": "763",
+      "new": "778",
+      "context": "| Income taxes payable | 763 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 24705,
+      "end": 24710,
+      "old": "9,240",
+      "new": "3,726",
+      "context": "| Cash and Cash Equivalents, Beginning of Period | 1,660 | 9,240 |",
+      "checkable": true
+    },
+    {
+      "start": 24768,
+      "end": 24774,
+      "old": "$8,819",
+      "new": "$3,305",
+      "context": "| Cash and Cash Equivalents, End of Period | $10,062 | $8,819 |",
+      "checkable": true
+    },
+    {
+      "start": 28033,
+      "end": 28042,
+      "old": "$(48,553)",
+      "new": "$(51,878)",
+      "context": "| Net Loss | $(48,553) | $(3.38) |",
+      "checkable": true
+    },
+    {
+      "start": 28045,
+      "end": 28052,
+      "old": "$(3.38)",
+      "new": "$(3.57)",
+      "context": "| Net Loss | $(48,553) | $(3.38) |",
+      "checkable": false
+    },
+    {
+      "start": 28100,
+      "end": 28104,
+      "old": "1.29",
+      "new": "1.28",
+      "context": "| Loss on discontinued operations | 18,606 | 1.29 |",
+      "checkable": true
+    },
+    {
+      "start": 28151,
+      "end": 28155,
+      "old": "1.55",
+      "new": "1.53",
+      "context": "| Unrealized loss on derivatives | 22,309 | 1.55 |",
+      "checkable": false
+    },
+    {
+      "start": 28285,
+      "end": 28288,
+      "old": "458",
+      "new": "1,244",
+      "context": "| Income tax expense adjusted for the above adjustments | 458 | 0.03 |",
+      "checkable": false
+    },
+    {
+      "start": 28291,
+      "end": 28295,
+      "old": "0.03",
+      "new": "0.09",
+      "context": "| Income tax expense adjusted for the above adjustments | 458 | 0.03 |",
+      "checkable": false
+    },
+    {
+      "start": 28355,
+      "end": 28359,
+      "old": "0.95",
+      "new": "0.94",
+      "context": "| Income tax expense for change in tax status | 13,631 | 0.95 |",
+      "checkable": false
+    },
+    {
+      "start": 28386,
+      "end": 28392,
+      "old": "$8,615",
+      "new": "$6,076",
+      "context": "| Adjusted Net Income | $8,615 | $0.60 |",
+      "checkable": true
+    },
+    {
+      "start": 28395,
+      "end": 28400,
+      "old": "$0.60",
+      "new": "$0.42",
+      "context": "| Adjusted Net Income | $8,615 | $0.60 |",
+      "checkable": false
+    },
+    {
+      "start": 28470,
+      "end": 28476,
+      "old": "14,384",
+      "new": "14,542",
+      "context": "| Basic |  | 14,384 |",
+      "checkable": true
+    },
+    {
+      "start": 28494,
+      "end": 28500,
+      "old": "14,384",
+      "new": "14,542",
+      "context": "| Diluted |  | 14,384 |",
+      "checkable": true
+    },
+    {
+      "start": 31443,
+      "end": 31452,
+      "old": "$(48,553)",
+      "new": "$(51,878)",
+      "context": "| Net Income (Loss) | $(48,553) | $75,053 | $(56,494) | $68,212 |",
+      "checkable": true
+    },
+    {
+      "start": 31465,
+      "end": 31474,
+      "old": "$(56,494)",
+      "new": "$(59,819)",
+      "context": "| Net Income (Loss) | $(48,553) | $75,053 | $(56,494) | $68,212 |",
+      "checkable": true
+    },
+    {
+      "start": 31927,
+      "end": 31930,
+      "old": "409",
+      "new": "4,571",
+      "context": "| Stock-based compensation expense | 409 | \u2014 | 409 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 31937,
+      "end": 31940,
+      "old": "409",
+      "new": "4,571",
+      "context": "| Stock-based compensation expense | 409 | \u2014 | 409 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 31970,
+      "end": 31976,
+      "old": "15,068",
+      "new": "14,231",
+      "context": "| Income tax expense | 15,068 | \u2014 | 14,553 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 31983,
+      "end": 31989,
+      "old": "14,553",
+      "new": "13,716",
+      "context": "| Income tax expense | 15,068 | \u2014 | 14,553 | \u2014 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 466,
+  "share_changed": 0.1567,
+  "review_reasons": [
+    "16% of numeric tokens changed",
+    "note mentions numbers in neither the diff nor the revision: 4.2, 9.2"
+  ]
+}

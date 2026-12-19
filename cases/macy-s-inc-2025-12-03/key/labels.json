@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 8672,
+      "end": 8676,
+      "old": "7.8%",
+      "new": "7.7%",
+      "context": "| Core Adjusted EBITDA as a percent of total revenue | 7.5% to 7.8% | 7.0% to 7.5% |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 593,
+  "share_changed": 0.0017,
+  "review_reasons": []
+}

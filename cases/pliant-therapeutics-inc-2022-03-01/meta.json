@@ -1,0 +1,42 @@
+{
+  "case_id": "pliant-therapeutics-inc-2022-03-01",
+  "company": "PLIANT THERAPEUTICS, INC.",
+  "tickers": [
+    "PLRX"
+  ],
+  "cik": 1746473,
+  "report_date": "2022-02-28",
+  "original": {
+    "adsh": "0001746473-22-000009",
+    "filed": "2022-02-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647322000009/0001746473-22-000009.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a4q2021exhibit991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647322000009/a4q2021exhibit991.htm",
+    "sha256": "402b65566f70930c646b00197531e6bb446f32d50a36c56974f647567ee74bb7"
+  },
+  "amendment": {
+    "adsh": "0001746473-22-000012",
+    "filed": "2022-03-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647322000012/0001746473-22-000012.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a4q2021exhibit991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647322000012/a4q2021exhibit991.htm",
+    "sha256": "dd68648a29bd433e05ca24327afe98635373485b15543538b626181a64036ea4",
+    "main_filename": "plrx-20220228.htm"
+  },
+  "evidence": {
+    "adsh": "0001746473-22-000010",
+    "form": "10-K",
+    "period": "2021-12-31",
+    "filed": "2022-03-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647322000010/0001746473-22-000010.txt",
+    "filename": "plrx-20211231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1746473/000174647322000010/plrx-20211231.htm",
+    "sha256": "5771838b8dc9660ac66b34f5e468907b32ec0cb98104da23317cff7dd7f8ad8f",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

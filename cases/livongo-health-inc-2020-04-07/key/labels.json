@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 429,
+      "end": 434,
+      "old": "$62.0",
+      "new": "$65.5",
+      "context": "Livongo now expects revenue for the first quarter of 2020 to be in the range of $62.0 million to $64.0 million, versus prior guidance of $60.0 million to $62.0 million.",
+      "checkable": false
+    },
+    {
+      "start": 446,
+      "end": 451,
+      "old": "$64.0",
+      "new": "$66.5",
+      "context": "Livongo now expects revenue for the first quarter of 2020 to be in the range of $62.0 million to $64.0 million, versus prior guidance of $60.0 million to $62.0 million.",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 21,
+  "share_changed": 0.0952,
+  "review_reasons": []
+}

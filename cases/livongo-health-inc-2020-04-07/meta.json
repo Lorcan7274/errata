@@ -1,0 +1,40 @@
+{
+  "case_id": "livongo-health-inc-2020-04-07",
+  "company": "Livongo Health, Inc.",
+  "tickers": [],
+  "cik": 1639225,
+  "report_date": "2020-04-07",
+  "original": {
+    "adsh": "0001639225-20-000007",
+    "filed": "2020-04-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1639225/000163922520000007/0001639225-20-000007.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lvgo-20200407x8xkxex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1639225/000163922520000007/lvgo-20200407x8xkxex991.htm",
+    "sha256": "2e86bb9a1de192e1785b6570584a787f553b5eca1673ca07f41d50fb509ea345"
+  },
+  "amendment": {
+    "adsh": "0001639225-20-000011",
+    "filed": "2020-04-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1639225/000163922520000011/0001639225-20-000011.txt",
+    "exhibit": "EX-99.1",
+    "filename": "lvgo-20200407x8xkaxex9.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1639225/000163922520000011/lvgo-20200407x8xkaxex9.htm",
+    "sha256": "7f02fc7f487025632cc4f84e3a68aa18983099f98e7cedae76260804862f851f",
+    "main_filename": "lvgo-20200407x8xka.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-20-007020",
+    "form": "10-Q",
+    "period": "2020-03-31",
+    "filed": "2020-05-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1639225/000162828020007020/0001628280-20-007020.txt",
+    "filename": "lvgo-20200331x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1639225/000162828020007020/lvgo-20200331x10q.htm",
+    "sha256": "e86a8d1723dcb1c47c0f17ce58fde7fde8bf50d794c750130a6755cfe3f69d79",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

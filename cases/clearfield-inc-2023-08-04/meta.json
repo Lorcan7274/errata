@@ -1,0 +1,45 @@
+{
+  "case_id": "clearfield-inc-2023-08-04",
+  "company": "Clearfield, Inc.",
+  "tickers": [
+    "CLFD"
+  ],
+  "cik": 796505,
+  "report_date": "2023-08-03",
+  "original": {
+    "adsh": "0001171843-23-004976",
+    "filed": "2023-08-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/796505/000117184323004976/0001171843-23-004976.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/796505/000117184323004976/exh_991.htm",
+    "sha256": "7fd0423095a201d79debfb8a57791dd14c38e91313bfadecf9a6ae594aa06f01"
+  },
+  "amendment": {
+    "adsh": "0001171843-23-004984",
+    "filed": "2023-08-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/796505/000117184323004984/0001171843-23-004984.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/796505/000117184323004984/exh_991.htm",
+    "sha256": "ca7cac164ff593f79b6feb938d7795a97311d1e6f829195a2b96aee487d834bd",
+    "main_filename": "f8ka_080323.htm"
+  },
+  "evidence": {
+    "adsh": "0001171843-23-005112",
+    "form": "10-Q",
+    "period": "2023-06-30",
+    "filed": "2023-08-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/796505/000117184323005112/0001171843-23-005112.txt",
+    "filename": "clfd20230630_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/796505/000117184323005112/clfd20230630_10q.htm",
+    "sha256": "f85b51cc530c88b665055a83375c7fc16f7978d83259ab5b23bce37a9b9ea87c",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "21% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

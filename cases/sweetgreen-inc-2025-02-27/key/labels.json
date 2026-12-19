@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 8084,
+      "end": 8085,
+      "old": "5",
+      "new": "(5)",
+      "context": "\u2022Same-Store Sales Change of approximately 5-3%",
+      "checkable": true
+    },
+    {
+      "start": 8086,
+      "end": 8088,
+      "old": "3%",
+      "new": "(3)%",
+      "context": "\u2022Same-Store Sales Change of approximately 5-3%",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 614,
+  "share_changed": 0.0033,
+  "review_reasons": []
+}

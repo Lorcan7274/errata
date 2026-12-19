@@ -1,0 +1,883 @@
+{
+  "entries": [
+    {
+      "start": 381,
+      "end": 389,
+      "old": "$823,000",
+      "new": "$2.2",
+      "context": "(the \u201cCompany\u201d) (NASDAQ: SRBK), the holding company for Somerset Regal Bank (the \u201cBank\u201d), announced net income of $823,000, or $0.10 per basic and diluted share, for the three months ended June 30, 2025, compared to a net loss of $3.0 million for the three months ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 394,
+      "end": 399,
+      "old": "$0.10",
+      "new": "$0.28",
+      "context": "(the \u201cCompany\u201d) (NASDAQ: SRBK), the holding company for Somerset Regal Bank (the \u201cBank\u201d), announced net income of $823,000, or $0.10 per basic and diluted share, for the three months ended June 30, 2025, compared to a net loss of $3.0 million for the three months ended June 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 781,
+      "end": 788,
+      "old": "515,000",
+      "new": "$412,000",
+      "context": "Excluding $428,000 of net accretion income for fair value adjustments related to the acquisition of Regal Bancorp and its wholly-owned subsidiary Regal Bank, which is described in greater detail below, net income would have been 515,000 for the three months ended June 30, 2025.",
+      "checkable": false
+    },
+    {
+      "start": 1329,
+      "end": 1333,
+      "old": "$3.7",
+      "new": "$5.1",
+      "context": "The Company reported net income of $3.7 million, or $0.44 per basic and diluted share, for the year ended June 30, 2025, compared to a net loss of $10.9 million for the year ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 1346,
+      "end": 1351,
+      "old": "$0.44",
+      "new": "$0.61",
+      "context": "The Company reported net income of $3.7 million, or $0.44 per basic and diluted share, for the year ended June 30, 2025, compared to a net loss of $10.9 million for the year ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 1598,
+      "end": 1602,
+      "old": "$1.7",
+      "new": "$2.0",
+      "context": "Excluding $2.8 million of net accretion income related to fair value adjustments, net income would have been $1.7 million for the year ended June 30, 2025.",
+      "checkable": true
+    },
+    {
+      "start": 2538,
+      "end": 2543,
+      "old": "$62.2",
+      "new": "$63.6",
+      "context": "Total assets were $1.08 billion at June 30, 2025, an increase of $62.2 million, or 6.1%, from $1.02 billion at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 2556,
+      "end": 2560,
+      "old": "6.1%",
+      "new": "6.2%",
+      "context": "Total assets were $1.08 billion at June 30, 2025, an increase of $62.2 million, or 6.1%, from $1.02 billion at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 2614,
+      "end": 2620,
+      "old": "$797.3",
+      "new": "$797.2",
+      "context": "Net loans were $797.3 million, an increase of $65.5 million, or 8.9%, from $731.9 million at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 2645,
+      "end": 2650,
+      "old": "$65.5",
+      "new": "$65.3",
+      "context": "Net loans were $797.3 million, an increase of $65.5 million, or 8.9%, from $731.9 million at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 4065,
+      "end": 4069,
+      "old": "$3.9",
+      "new": "$5.2",
+      "context": "Net income increased $3.9 million, to $823,000 for the three months ended June 30, 2025 compared to the net loss of $3.0 million for the three months ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 4082,
+      "end": 4090,
+      "old": "$823,000",
+      "new": "$2.2",
+      "context": "Net income increased $3.9 million, to $823,000 for the three months ended June 30, 2025 compared to the net loss of $3.0 million for the three months ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 5628,
+      "end": 5630,
+      "old": "21",
+      "new": "20",
+      "context": "The increase in the interest income on loans was due to a $75.8 million increase in the average balance of loans from $713.2 million for the three months ended June 30, 2024 to $789.0 million for the three months ended June 30, 2025, offset by a 21 basis point decrease in the yield on loans in a lower interest rate environment.",
+      "checkable": true
+    },
+    {
+      "start": 8943,
+      "end": 8950,
+      "old": "$81,000",
+      "new": "$238,000",
+      "context": "The Bank recorded a provision for credit losses of $81,000 during the three months ended June 30, 2025 reflecting the loan growth during the period, compared to a provision for credit losses of $153,000 for the three months ended June 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 9396,
+      "end": 9401,
+      "old": "0.65%",
+      "new": "0.67%",
+      "context": "The Bank\u2019s allowance for credit losses as a percentage of total loans was 0.65% at June 30, 2025 compared to 0.71% at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 9505,
+      "end": 9509,
+      "old": "$4.4",
+      "new": "$5.9",
+      "context": "Noninterest income increased $4.4 million, or 113.4%, to $522,000 for the three months ended June 30, 2025 from a loss of $3.9 million for the three months ended June 30, 2024, primarily as a result of $4.4 million loss on the sale of available-for-sale securities was incurred during the fourth quarter of fiscal 2024 as part of the balance sheet restructuring strategy.",
+      "checkable": true
+    },
+    {
+      "start": 9522,
+      "end": 9528,
+      "old": "113.4%",
+      "new": "152.2%",
+      "context": "Noninterest income increased $4.4 million, or 113.4%, to $522,000 for the three months ended June 30, 2025 from a loss of $3.9 million for the three months ended June 30, 2024, primarily as a result of $4.4 million loss on the sale of available-for-sale securities was incurred during the fourth quarter of fiscal 2024 as part of the balance sheet restructuring strategy.",
+      "checkable": false
+    },
+    {
+      "start": 9533,
+      "end": 9541,
+      "old": "$522,000",
+      "new": "$2.0",
+      "context": "Noninterest income increased $4.4 million, or 113.4%, to $522,000 for the three months ended June 30, 2025 from a loss of $3.9 million for the three months ended June 30, 2024, primarily as a result of $4.4 million loss on the sale of available-for-sale securities was incurred during the fourth quarter of fiscal 2024 as part of the balance sheet restructuring strategy.",
+      "checkable": true
+    },
+    {
+      "start": 10122,
+      "end": 10130,
+      "old": "$206,000",
+      "new": null,
+      "context": "Noninterest expense increased $216,000, or 3.3%, to $6.8 million for the three months ended June 30, 2025 from $6.6 million for the three months ended June 30, 2024, due to a $576,000, or 18.9%, increase in salaries and employee benefits expense and a $206,000 increase in professional fees, offset by a $158,000, or 22.3% decrease in data processing fees resulting from the one-time cost related to the Merger in 2024.",
+      "checkable": false
+    },
+    {
+      "start": 10346,
+      "end": 10354,
+      "old": "$255,000",
+      "new": "$215,000",
+      "context": "The provision for income taxes was $255,000 for the three months ended June 30, 2025, compared to $334,000 for the three months ended June 30, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 10494,
+      "end": 10499,
+      "old": "23.7%",
+      "new": "8.9%",
+      "context": "The Bank\u2019s effective tax rate was 23.7% for the three months ended June 30, 2025 compared to 12.4% for the three months ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 10707,
+      "end": 10712,
+      "old": "$14.6",
+      "new": "$16.0",
+      "context": "Net income increased $14.6 million to $3.7 million for the year ended June 30, 2025 from a net loss of $10.9 million for the year ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 10724,
+      "end": 10728,
+      "old": "$3.7",
+      "new": "$5.1",
+      "context": "Net income increased $14.6 million to $3.7 million for the year ended June 30, 2025 from a net loss of $10.9 million for the year ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 12528,
+      "end": 12532,
+      "old": "$3.9",
+      "new": "$1.7",
+      "context": "The increase was offset by a $762,000, decrease in interest income on securities and a $3.9 million decrease in interest income from other interest-earning assets due to lower average balances and a lower interest rate environment.",
+      "checkable": true
+    },
+    {
+      "start": 15135,
+      "end": 15142,
+      "old": "$24,000",
+      "new": "$133,000",
+      "context": "The Bank recorded a recovery for credit losses of $24,000 for the year ended June 30, 2025 as compared to a provision for credit losses of $4.1 million for the year ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 15307,
+      "end": 15315,
+      "old": "$154,000",
+      "new": "$155,000",
+      "context": "The recovery reflects a recovery of $154,000 recorded in the first quarter resulting from updates made to model assumptions in the calculation of the Bank's allowance for credit losses, offset by provisions of $130,000 recorded during the remainder of the fiscal year reflecting the loan growth during the period.",
+      "checkable": true
+    },
+    {
+      "start": 15481,
+      "end": 15489,
+      "old": "$130,000",
+      "new": "$288,000",
+      "context": "The recovery reflects a recovery of $154,000 recorded in the first quarter resulting from updates made to model assumptions in the calculation of the Bank's allowance for credit losses, offset by provisions of $130,000 recorded during the remainder of the fiscal year reflecting the loan growth during the period.",
+      "checkable": true
+    },
+    {
+      "start": 15840,
+      "end": 15845,
+      "old": "0.65%",
+      "new": "0.67%",
+      "context": "The Bank\u2019s allowance for credit losses as a percentage of total loans was 0.65% at June 30, 2025 compared to 0.71% at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 15949,
+      "end": 15953,
+      "old": "$4.7",
+      "new": "$6.2",
+      "context": "Noninterest income increased $4.7 million to $2.2 million for the year ended June 30, 2025 from a loss of $2.5 million for the year ended June 30, 2024, primarily as a result of a $4.4 million loss on the sale of available-for-sale securities incurred during the fourth quarter of fiscal 2024 as part of the balance sheet restructuring strategy, as well as an increase of $136,000 in the cash surrender value of bank owned life insurance, resulting from an increase in the average balance of the related assets.",
+      "checkable": true
+    },
+    {
+      "start": 15965,
+      "end": 15969,
+      "old": "$2.2",
+      "new": "$3.7",
+      "context": "Noninterest income increased $4.7 million to $2.2 million for the year ended June 30, 2025 from a loss of $2.5 million for the year ended June 30, 2024, primarily as a result of a $4.4 million loss on the sale of available-for-sale securities incurred during the fourth quarter of fiscal 2024 as part of the balance sheet restructuring strategy, as well as an increase of $136,000 in the cash surrender value of bank owned life insurance, resulting from an increase in the average balance of the related assets.",
+      "checkable": true
+    },
+    {
+      "start": 16292,
+      "end": 16300,
+      "old": "$136,000",
+      "new": null,
+      "context": "Noninterest income increased $4.7 million to $2.2 million for the year ended June 30, 2025 from a loss of $2.5 million for the year ended June 30, 2024, primarily as a result of a $4.4 million loss on the sale of available-for-sale securities incurred during the fourth quarter of fiscal 2024 as part of the balance sheet restructuring strategy, as well as an increase of $136,000 in the cash surrender value of bank owned life insurance, resulting from an increase in the average balance of the related assets.",
+      "checkable": false
+    },
+    {
+      "start": 17149,
+      "end": 17153,
+      "old": "$1.0",
+      "new": "$991,000",
+      "context": "The provision for income taxes was $1.0 million for the year ended June 30, 2025, compared to a benefit of $909,000 for the year ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 17298,
+      "end": 17303,
+      "old": "21.6%",
+      "new": "16.2%",
+      "context": "The Bank\u2019s effective tax rate was 21.6% for the year ended June 30, 2025 compared to 7.7% for the year ended June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 17484,
+      "end": 17489,
+      "old": "$62.2",
+      "new": "$63.6",
+      "context": "Assets increased $62.2 million, or 6.1%, to $1.08 billion at June 30, 2025 from $1.02 billion at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 17502,
+      "end": 17506,
+      "old": "6.1%",
+      "new": "6.2%",
+      "context": "Assets increased $62.2 million, or 6.1%, to $1.08 billion at June 30, 2025 from $1.02 billion at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 17670,
+      "end": 17675,
+      "old": "$65.5",
+      "new": "$65.3",
+      "context": "The increase was primarily driven by new loan originations, resulting in a net increase of $65.5 million in loans receivable and an $11.9 million increase in cash and cash equivalents, offset by a $14.3 million decrease in securities.",
+      "checkable": true
+    },
+    {
+      "start": 18428,
+      "end": 18433,
+      "old": "$65.5",
+      "new": "$65.3",
+      "context": "Loans receivable, net, increased $65.5 million, or 8.9%, to $797.3 million at June 30, 2025 from $731.9 million at June 30, 2024, driven by increases in residential mortgage loans of $32.6 million and multi-family loans of $40.0 million.",
+      "checkable": true
+    },
+    {
+      "start": 18455,
+      "end": 18461,
+      "old": "$797.3",
+      "new": "$797.2",
+      "context": "Loans receivable, net, increased $65.5 million, or 8.9%, to $797.3 million at June 30, 2025 from $731.9 million at June 30, 2024, driven by increases in residential mortgage loans of $32.6 million and multi-family loans of $40.0 million.",
+      "checkable": true
+    },
+    {
+      "start": 19396,
+      "end": 19400,
+      "old": "$7.1",
+      "new": "$5.7",
+      "context": "Equity decreased $7.1 million, or 3.6%, to $192.4 million at June 30, 2025 from $199.5 million at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 19413,
+      "end": 19417,
+      "old": "3.6%",
+      "new": "2.9%",
+      "context": "Equity decreased $7.1 million, or 3.6%, to $192.4 million at June 30, 2025 from $199.5 million at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 19422,
+      "end": 19428,
+      "old": "$192.4",
+      "new": "$193.8",
+      "context": "Equity decreased $7.1 million, or 3.6%, to $192.4 million at June 30, 2025 from $199.5 million at June 30, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 19639,
+      "end": 19643,
+      "old": "$3.7",
+      "new": "$5.1",
+      "context": "The decrease was primarily due to the repurchase of 936,991 shares of common stock at a cost of $11.3 million, partially offset by net earnings of $3.7 million.",
+      "checkable": true
+    },
+    {
+      "start": 19976,
+      "end": 19982,
+      "old": "$797.3",
+      "new": "$797.2",
+      "context": "$797.3 million in net loans, $846.0 million in deposits and total equity of $192.4 million.",
+      "checkable": true
+    },
+    {
+      "start": 20052,
+      "end": 20058,
+      "old": "$192.4",
+      "new": "$193.8",
+      "context": "$797.3 million in net loans, $846.0 million in deposits and total equity of $192.4 million.",
+      "checkable": true
+    },
+    {
+      "start": 23397,
+      "end": 23403,
+      "old": "$5,203",
+      "new": "$5,362",
+      "context": "| Loans receivable, net of allowance for credit losses of $5,203 and $5,229, respectively | 797,324 | 731,859 |",
+      "checkable": true
+    },
+    {
+      "start": 23431,
+      "end": 23438,
+      "old": "797,324",
+      "new": "797,166",
+      "context": "| Loans receivable, net of allowance for credit losses of $5,203 and $5,229, respectively | 797,324 | 731,859 |",
+      "checkable": true
+    },
+    {
+      "start": 23674,
+      "end": 23680,
+      "old": "38,136",
+      "new": "36,607",
+      "context": "| Bank owned life insurance | 38,136 | 37,093 |",
+      "checkable": true
+    },
+    {
+      "start": 23762,
+      "end": 23767,
+      "old": "7,409",
+      "new": "10,485",
+      "context": "| Other assets | 7,409 | 10,017 |",
+      "checkable": true
+    },
+    {
+      "start": 23796,
+      "end": 23806,
+      "old": "$1,083,016",
+      "new": "$1,084,405",
+      "context": "| Total assets | $1,083,016 | $1,020,844 |",
+      "checkable": true
+    },
+    {
+      "start": 23964,
+      "end": 23971,
+      "old": "731,195",
+      "new": "731,915",
+      "context": "| Interest-bearing | 731,195 | 699,074 |",
+      "checkable": true
+    },
+    {
+      "start": 24632,
+      "end": 24639,
+      "old": "119,116",
+      "new": "120,505",
+      "context": "| Retained earnings | 119,116 | 116,205 |",
+      "checkable": true
+    },
+    {
+      "start": 24795,
+      "end": 24802,
+      "old": "192,391",
+      "new": "193,780",
+      "context": "| Total stockholders' equity | 192,391 | 199,483 |",
+      "checkable": true
+    },
+    {
+      "start": 24862,
+      "end": 24872,
+      "old": "$1,083,016",
+      "new": "$1,084,405",
+      "context": "| Total liabilities and stockholders' equity | $1,083,016 | $1,020,844 |",
+      "checkable": true
+    },
+    {
+      "start": 25652,
+      "end": 25654,
+      "old": "81",
+      "new": "238",
+      "context": "| Provision for Credit Losses | 81 | 153 |",
+      "checkable": true
+    },
+    {
+      "start": 25721,
+      "end": 25726,
+      "old": "7,371",
+      "new": "7,214",
+      "context": "| Net Interest Income After Provision for Credit Losses | 7,371 | 7,786 |",
+      "checkable": false
+    },
+    {
+      "start": 26056,
+      "end": 26058,
+      "old": "15",
+      "new": "29",
+      "context": "| Other | 15 | 27 |",
+      "checkable": true
+    },
+    {
+      "start": 26102,
+      "end": 26105,
+      "old": "522",
+      "new": "2,028",
+      "context": "| Total noninterest income (loss) | 522 | (3,885) |",
+      "checkable": false
+    },
+    {
+      "start": 26604,
+      "end": 26609,
+      "old": "1,078",
+      "new": "2,427",
+      "context": "| Income (Loss) Before Income Tax Expense | 1,078 | (2,698) |",
+      "checkable": false
+    },
+    {
+      "start": 26645,
+      "end": 26648,
+      "old": "255",
+      "new": "215",
+      "context": "| Income Tax Expense | 255 | 334 |",
+      "checkable": true
+    },
+    {
+      "start": 26679,
+      "end": 26683,
+      "old": "$823",
+      "new": "$2,212",
+      "context": "| Net Income (Loss) | $823 | $(3,032) |",
+      "checkable": false
+    },
+    {
+      "start": 26733,
+      "end": 26738,
+      "old": "$0.10",
+      "new": "$0.28",
+      "context": "| Basic earnings (loss) per share | $0.10 | $(0.34) |",
+      "checkable": false
+    },
+    {
+      "start": 26789,
+      "end": 26794,
+      "old": "$0.10",
+      "new": "$0.27",
+      "context": "| Diluted earnings (loss) per share | $0.10 | $(0.34) |",
+      "checkable": true
+    },
+    {
+      "start": 27763,
+      "end": 27767,
+      "old": "(24)",
+      "new": "133",
+      "context": "| (Credit) Provision for Credit Losses | (24) | 4,066 |",
+      "checkable": true
+    },
+    {
+      "start": 27845,
+      "end": 27851,
+      "old": "29,605",
+      "new": "29,448",
+      "context": "| Net Interest Income After (Credit) Provision for Credit Losses | 29,605 | 25,305 |",
+      "checkable": true
+    },
+    {
+      "start": 28213,
+      "end": 28215,
+      "old": "82",
+      "new": "96",
+      "context": "| Other | 82 | 102 |",
+      "checkable": true
+    },
+    {
+      "start": 28260,
+      "end": 28265,
+      "old": "2,228",
+      "new": "3,734",
+      "context": "| Total noninterest income (loss) | 2,228 | (2,491) |",
+      "checkable": true
+    },
+    {
+      "start": 28798,
+      "end": 28803,
+      "old": "4,778",
+      "new": "6,127",
+      "context": "| Income (Loss) Before Income Tax Expense (Benefit) | 4,778 | (11,769) |",
+      "checkable": true
+    },
+    {
+      "start": 28850,
+      "end": 28855,
+      "old": "1,031",
+      "new": "991",
+      "context": "| Income Tax Expense (Benefit) | 1,031 | (909) |",
+      "checkable": true
+    },
+    {
+      "start": 28888,
+      "end": 28894,
+      "old": "$3,747",
+      "new": "$5,136",
+      "context": "| Net Income (Loss) | $3,747 | $(10,860) |",
+      "checkable": true
+    },
+    {
+      "start": 28945,
+      "end": 28950,
+      "old": "$0.44",
+      "new": "$0.61",
+      "context": "| Basic earnings (loss) per share | $0.44 | $(1.59) |",
+      "checkable": true
+    },
+    {
+      "start": 29001,
+      "end": 29006,
+      "old": "$0.44",
+      "new": "$0.61",
+      "context": "| Diluted earnings (loss) per share | $0.44 | $(1.59) |",
+      "checkable": true
+    },
+    {
+      "start": 29572,
+      "end": 29577,
+      "old": "0.31%",
+      "new": "0.82%",
+      "context": "| Return (loss) on average assets (2) | 0.31% | (1.17)% | 0.35% | (1.10)% |",
+      "checkable": false
+    },
+    {
+      "start": 29590,
+      "end": 29595,
+      "old": "0.35%",
+      "new": "0.49%",
+      "context": "| Return (loss) on average assets (2) | 0.31% | (1.17)% | 0.35% | (1.10)% |",
+      "checkable": false
+    },
+    {
+      "start": 29648,
+      "end": 29653,
+      "old": "1.73%",
+      "new": "4.66%",
+      "context": "| Return (loss) on average equity (3) | 1.73% | (6.06)% | 1.95% | (5.93)% |",
+      "checkable": false
+    },
+    {
+      "start": 29666,
+      "end": 29671,
+      "old": "1.95%",
+      "new": "2.68%",
+      "context": "| Return (loss) on average equity (3) | 1.73% | (6.06)% | 1.95% | (5.93)% |",
+      "checkable": false
+    },
+    {
+      "start": 29834,
+      "end": 29840,
+      "old": "86.22%",
+      "new": "71.89%",
+      "context": "| Efficiency ratio (6) | 86.22% | 162.78% | 85.32% | 128.66% |",
+      "checkable": false
+    },
+    {
+      "start": 29853,
+      "end": 29859,
+      "old": "85.32%",
+      "new": "81.21%",
+      "context": "| Efficiency ratio (6) | 86.22% | 162.78% | 85.32% | 128.66% |",
+      "checkable": false
+    },
+    {
+      "start": 30064,
+      "end": 30069,
+      "old": "0.65%",
+      "new": "0.67%",
+      "context": "| Allowance for credit losses on loans as a percentage of total gross loans | 0.65% | 0.71% | 0.65% | 0.71% |",
+      "checkable": true
+    },
+    {
+      "start": 30080,
+      "end": 30085,
+      "old": "0.65%",
+      "new": "0.67%",
+      "context": "| Allowance for credit losses on loans as a percentage of total gross loans | 0.65% | 0.71% | 0.65% | 0.71% |",
+      "checkable": true
+    },
+    {
+      "start": 30579,
+      "end": 30585,
+      "old": "$18.67",
+      "new": "$18.83",
+      "context": "| Tangible book value per share (7) | $18.67 | $18.02 | $18.67 | $18.02 |",
+      "checkable": false
+    },
+    {
+      "start": 30597,
+      "end": 30603,
+      "old": "$18.67",
+      "new": "$18.83",
+      "context": "| Tangible book value per share (7) | $18.67 | $18.02 | $18.67 | $18.02 |",
+      "checkable": false
+    },
+    {
+      "start": 30661,
+      "end": 30667,
+      "old": "15.69%",
+      "new": "15.80%",
+      "context": "| Tangible common equity to tangible assets | 15.69% | 17.26% | 15.69% | 17.26% |",
+      "checkable": false
+    },
+    {
+      "start": 30679,
+      "end": 30685,
+      "old": "15.69%",
+      "new": "15.80%",
+      "context": "| Tangible common equity to tangible assets | 15.69% | 17.26% | 15.69% | 17.26% |",
+      "checkable": false
+    },
+    {
+      "start": 32821,
+      "end": 32825,
+      "old": "$823",
+      "new": "$2,212",
+      "context": "| Net Income (Loss) | $823 | $(3,032) | $3,747 | $(10,860) |",
+      "checkable": false
+    },
+    {
+      "start": 32839,
+      "end": 32845,
+      "old": "$3,747",
+      "new": "$5,136",
+      "context": "| Net Income (Loss) | $823 | $(3,032) | $3,747 | $(10,860) |",
+      "checkable": true
+    },
+    {
+      "start": 32964,
+      "end": 32968,
+      "old": "$260",
+      "new": "$(260)",
+      "context": "| One-time merger related expenses, pre-tax | $\u2014 | $260 | $\u2014 | $4,390 |",
+      "checkable": false
+    },
+    {
+      "start": 32976,
+      "end": 32982,
+      "old": "$4,390",
+      "new": "$(4,390)",
+      "context": "| One-time merger related expenses, pre-tax | $\u2014 | $260 | $\u2014 | $4,390 |",
+      "checkable": false
+    },
+    {
+      "start": 33067,
+      "end": 33073,
+      "old": "$4,165",
+      "new": "$(4,165)",
+      "context": "| Provision for credit losses (acquired loan portfolio), pre-tax | $\u2014 | $\u2014 | $\u2014 | $4,165 |",
+      "checkable": false
+    },
+    {
+      "start": 33108,
+      "end": 33114,
+      "old": "$4,446",
+      "new": "$(4,446)",
+      "context": "| Sale of AFS securities | $\u2014 | $4,446 | $\u2014 | $4,446 |",
+      "checkable": false
+    },
+    {
+      "start": 33122,
+      "end": 33128,
+      "old": "$4,446",
+      "new": null,
+      "context": "| Sale of AFS securities | $\u2014 | $4,446 | $\u2014 | $4,446 |",
+      "checkable": false
+    },
+    {
+      "start": 33171,
+      "end": 33177,
+      "old": "$(428)",
+      "new": "$428",
+      "context": "| Net accretion/amortization, pre-tax | $(428) | $(1,183) | $(2,824) | $(4,131) |",
+      "checkable": false
+    },
+    {
+      "start": 33180,
+      "end": 33188,
+      "old": "$(1,183)",
+      "new": "$1,183",
+      "context": "| Net accretion/amortization, pre-tax | $(428) | $(1,183) | $(2,824) | $(4,131) |",
+      "checkable": false
+    },
+    {
+      "start": 33191,
+      "end": 33199,
+      "old": "$(2,824)",
+      "new": "$2,824",
+      "context": "| Net accretion/amortization, pre-tax | $(428) | $(1,183) | $(2,824) | $(4,131) |",
+      "checkable": false
+    },
+    {
+      "start": 33202,
+      "end": 33210,
+      "old": "$(4,131)",
+      "new": "$4,131",
+      "context": "| Net accretion/amortization, pre-tax | $(428) | $(1,183) | $(2,824) | $(4,131) |",
+      "checkable": false
+    },
+    {
+      "start": 33226,
+      "end": 33232,
+      "old": "$(428)",
+      "new": "$1,920",
+      "context": "| Subtotal | $(428) | $3,523 | $(2,824) | $8,870 |",
+      "checkable": false
+    },
+    {
+      "start": 33235,
+      "end": 33241,
+      "old": "$3,523",
+      "new": "$(3,523)",
+      "context": "| Subtotal | $(428) | $3,523 | $(2,824) | $8,870 |",
+      "checkable": true
+    },
+    {
+      "start": 33244,
+      "end": 33252,
+      "old": "$(2,824)",
+      "new": "$4,316",
+      "context": "| Subtotal | $(428) | $3,523 | $(2,824) | $8,870 |",
+      "checkable": false
+    },
+    {
+      "start": 33255,
+      "end": 33261,
+      "old": "$8,870",
+      "new": "$(8,870)",
+      "context": "| Subtotal | $(428) | $3,523 | $(2,824) | $8,870 |",
+      "checkable": false
+    },
+    {
+      "start": 33290,
+      "end": 33296,
+      "old": "$(120)",
+      "new": "$120",
+      "context": "| Tax (benefit) expense | $(120) | $990 | $(794) | $2,493 |",
+      "checkable": false
+    },
+    {
+      "start": 33299,
+      "end": 33303,
+      "old": "$990",
+      "new": "$(990)",
+      "context": "| Tax (benefit) expense | $(120) | $990 | $(794) | $2,493 |",
+      "checkable": false
+    },
+    {
+      "start": 33306,
+      "end": 33312,
+      "old": "$(794)",
+      "new": "$794",
+      "context": "| Tax (benefit) expense | $(120) | $990 | $(794) | $2,493 |",
+      "checkable": false
+    },
+    {
+      "start": 33315,
+      "end": 33321,
+      "old": "$2,493",
+      "new": "$(2,493)",
+      "context": "| Tax (benefit) expense | $(120) | $990 | $(794) | $2,493 |",
+      "checkable": false
+    },
+    {
+      "start": 33358,
+      "end": 33364,
+      "old": "$(308)",
+      "new": "$1,800",
+      "context": "| Net of items above, after-tax | $(308) | $2,533 | $(2,030) | $6,377 |",
+      "checkable": true
+    },
+    {
+      "start": 33367,
+      "end": 33373,
+      "old": "$2,533",
+      "new": "$(2,533)",
+      "context": "| Net of items above, after-tax | $(308) | $2,533 | $(2,030) | $6,377 |",
+      "checkable": false
+    },
+    {
+      "start": 33376,
+      "end": 33384,
+      "old": "$(2,030)",
+      "new": "$3,522",
+      "context": "| Net of items above, after-tax | $(308) | $2,533 | $(2,030) | $6,377 |",
+      "checkable": false
+    },
+    {
+      "start": 33387,
+      "end": 33393,
+      "old": "$6,377",
+      "new": "$(6,377)",
+      "context": "| Net of items above, after-tax | $(308) | $2,533 | $(2,030) | $6,377 |",
+      "checkable": false
+    },
+    {
+      "start": 33464,
+      "end": 33470,
+      "old": "$5,433",
+      "new": "$(5,433)",
+      "context": "| Charitable contribution to Foundation, after-tax | $\u2014 | $\u2014 | $\u2014 | $5,433 |",
+      "checkable": true
+    },
+    {
+      "start": 33505,
+      "end": 33509,
+      "old": "$515",
+      "new": "$412",
+      "context": "| Net Income (Loss), adjusted | $515 | $(499) | $1,717 | $950 |",
+      "checkable": false
+    },
+    {
+      "start": 33521,
+      "end": 33527,
+      "old": "$1,717",
+      "new": "$1,614",
+      "context": "| Net Income (Loss), adjusted | $515 | $(499) | $1,717 | $950 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 573,
+  "share_changed": 0.1902,
+  "review_reasons": [
+    "19% of numeric tokens changed",
+    "no explanatory note found",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

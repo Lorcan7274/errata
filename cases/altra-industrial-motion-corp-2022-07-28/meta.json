@@ -1,0 +1,42 @@
+{
+  "case_id": "altra-industrial-motion-corp-2022-07-28",
+  "company": "Altra Industrial Motion Corp.",
+  "tickers": [],
+  "cik": 1374535,
+  "report_date": "2022-07-28",
+  "original": {
+    "adsh": "0000950170-22-013271",
+    "filed": "2022-07-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1374535/000095017022013271/0000950170-22-013271.txt",
+    "exhibit": "EX-99.1",
+    "filename": "aimc-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1374535/000095017022013271/aimc-ex99_1.htm",
+    "sha256": "6d273ac4c551ed9f340731c489ad465fa470dc70cea0d6e9860ad131fb97100d"
+  },
+  "amendment": {
+    "adsh": "0000950170-22-013303",
+    "filed": "2022-07-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1374535/000095017022013303/0000950170-22-013303.txt",
+    "exhibit": "EX-99.1",
+    "filename": "aimc-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1374535/000095017022013303/aimc-ex99_1.htm",
+    "sha256": "6ca4744b55884940d2925c7d3acfe358f9eab4fcdea8431cc2c67a5be0c1f6fe",
+    "main_filename": "aimc-20220728.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-22-013501",
+    "form": "10-Q",
+    "period": "2022-06-30",
+    "filed": "2022-07-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1374535/000095017022013501/0000950170-22-013501.txt",
+    "filename": "aimc-20220630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1374535/000095017022013501/aimc-20220630.htm",
+    "sha256": "07a22022a24ead34f7a9a4a18773200a3411680dfcb6ca7ae66cdfcabea33fb7",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "case_id": "tilray-brands-inc-2020-03-04",
+  "company": "Tilray Brands, Inc.",
+  "tickers": [
+    "TLRY"
+  ],
+  "cik": 1731348,
+  "report_date": "2020-03-02",
+  "original": {
+    "adsh": "0001564590-20-008144",
+    "filed": "2020-03-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1731348/000156459020008144/0001564590-20-008144.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tlry-ex99_46.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1731348/000156459020008144/tlry-ex99_46.htm",
+    "sha256": "60daf3586df24a0c0db1d5cea7348a88db31b3cd6ed7710bd1c6f2db690b9c64"
+  },
+  "amendment": {
+    "adsh": "0001193125-20-060716",
+    "filed": "2020-03-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1731348/000119312520060716/0001193125-20-060716.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d891882dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1731348/000119312520060716/d891882dex991.htm",
+    "sha256": "e254e68f09591d515a3ba3c6e2201137c8db0c22b951268f1bea89293621d34f",
+    "main_filename": "d891882d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-20-008211",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-03-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1731348/000156459020008211/0001564590-20-008211.txt",
+    "filename": "tlry-10k_20191231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1731348/000156459020008211/tlry-10k_20191231.htm",
+    "sha256": "c16a67f2c7085e49852fea6b96f04087918394f7b1b04d6cd8375f42b6b06c7c",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "18% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

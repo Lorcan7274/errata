@@ -1,0 +1,42 @@
+{
+  "case_id": "cbl-associates-properties-inc-2019-11-13",
+  "company": "CBL & ASSOCIATES PROPERTIES INC",
+  "tickers": [
+    "CBL"
+  ],
+  "cik": 910612,
+  "report_date": "2019-10-31",
+  "original": {
+    "adsh": "0000910612-19-000074",
+    "filed": "2019-11-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/910612/000091061219000074/0000910612-19-000074.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991erandsupplemental.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/910612/000091061219000074/ex991erandsupplemental.htm",
+    "sha256": "852fe3e6757b8ff502f7fbe3cd6e6b8195de11e9e5e9e6176a664985c07a6739"
+  },
+  "amendment": {
+    "adsh": "0000910612-19-000080",
+    "filed": "2019-11-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/910612/000091061219000080/0000910612-19-000080.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991erandsupplemental.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/910612/000091061219000080/ex991erandsupplemental.htm",
+    "sha256": "8fac43265e835b7c249ec7c57051c3c67c1f99b7c2c413cfef2ca21479154f9f",
+    "main_filename": "form8-kax9302019.htm"
+  },
+  "evidence": {
+    "adsh": "0000910612-19-000077",
+    "form": "10-Q",
+    "period": "2019-09-30",
+    "filed": "2019-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/910612/000091061219000077/0000910612-19-000077.txt",
+    "filename": "cbl-9302019x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/910612/000091061219000077/cbl-9302019x10q.htm",
+    "sha256": "e5df0a0254ce1e6daea964d208af051eb228e86e7b120e6f231b627242c4264d",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

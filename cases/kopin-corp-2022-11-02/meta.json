@@ -1,0 +1,45 @@
+{
+  "case_id": "kopin-corp-2022-11-02",
+  "company": "KOPIN CORP",
+  "tickers": [
+    "KOPN"
+  ],
+  "cik": 771266,
+  "report_date": "2022-11-01",
+  "original": {
+    "adsh": "0001157523-22-001455",
+    "filed": "2022-11-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/771266/000115752322001455/0001157523-22-001455.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a52957096ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/771266/000115752322001455/a52957096ex99_1.htm",
+    "sha256": "7e7a27ed16ca94db4caa9f4f814f0acb1d2ff4ce48d6561878579d32e5bc60b0"
+  },
+  "amendment": {
+    "adsh": "0001157523-22-001468",
+    "filed": "2022-11-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/771266/000115752322001468/0001157523-22-001468.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a52958407_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/771266/000115752322001468/a52958407_ex991.htm",
+    "sha256": "c43da1b73ca8571092d7dc41df201ae97abe204f952a940ef57f967b445bb8cb",
+    "main_filename": "a52958407.htm"
+  },
+  "evidence": {
+    "adsh": "0001493152-22-030943",
+    "form": "10-Q",
+    "period": "2022-09-24",
+    "filed": "2022-11-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/771266/000149315222030943/0001493152-22-030943.txt",
+    "filename": "form10-q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/771266/000149315222030943/form10-q.htm",
+    "sha256": "732c2b4846cd6a5fe0662fa1dcef4c9ef9e2d76837bb713e48f7fd657ee2b5ab",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "21% of numeric tokens changed",
+    "note mentions numbers in neither the diff nor the revision: 606"
+  ]
+}

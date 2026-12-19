@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 297,
+      "end": 301,
+      "old": "$427",
+      "new": "$472",
+      "context": "*Expects Full-Year 2023 Net Sales of $427 to $484 Million and Raises 2023 Full-Year Adjusted EBITDA Range to $80 to $84 Million*",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 461,
+  "share_changed": 0.0022,
+  "review_reasons": []
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "firy-inc-2021-05-05",
+  "company": "Firy Inc.",
+  "tickers": [
+    "FIRY"
+  ],
+  "cik": 1801661,
+  "report_date": "2021-05-04",
+  "original": {
+    "adsh": "0001628280-21-008880",
+    "filed": "2021-05-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1801661/000162828021008880/0001628280-21-008880.txt",
+    "exhibit": "EX-99.1",
+    "filename": "skillzinc-20210331x8xk_exha.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1801661/000162828021008880/skillzinc-20210331x8xk_exha.htm",
+    "sha256": "07cbf14b4ad8deff2b8054b23c3e0088f8ec6ad522506a8a8a5e09298deb7fbb"
+  },
+  "amendment": {
+    "adsh": "0001628280-21-008954",
+    "filed": "2021-05-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1801661/000162828021008954/0001628280-21-008954.txt",
+    "exhibit": "EX-99.1",
+    "filename": "aa_exh991xskillzincx202103.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1801661/000162828021008954/aa_exh991xskillzincx202103.htm",
+    "sha256": "5628a696c3ae8c9ddcfbe0f5daf2230b876c8acaa6896620d58714403477246d",
+    "main_filename": "aa_skillzincxearnings20210.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-21-010349",
+    "form": "10-Q",
+    "period": "2021-03-31",
+    "filed": "2021-05-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1801661/000162828021010349/0001628280-21-010349.txt",
+    "filename": "sklz-20210331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1801661/000162828021010349/sklz-20210331.htm",
+    "sha256": "9479061b87c4e56fae5ae6a3ffa8888b728ead53d3d34dad0289a4335b0fdf69",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "csw-industrials-inc-2026-05-26",
+  "company": "CSW INDUSTRIALS, INC.",
+  "tickers": [
+    "CSW"
+  ],
+  "cik": 1624794,
+  "report_date": "2026-05-26",
+  "original": {
+    "adsh": "0001624794-26-000030",
+    "filed": "2026-05-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1624794/000162479426000030/0001624794-26-000030.txt",
+    "exhibit": "EX-99.1",
+    "filename": "er_q42026.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1624794/000162479426000030/er_q42026.htm",
+    "sha256": "b59ff638eda33dc45eb957445323560a8e60cbd87d90418c12862b115274d6b2"
+  },
+  "amendment": {
+    "adsh": "0001624794-26-000035",
+    "filed": "2026-05-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1624794/000162479426000035/0001624794-26-000035.txt",
+    "exhibit": "EX-99.1",
+    "filename": "er_q42026.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1624794/000162479426000035/er_q42026.htm",
+    "sha256": "6841493947291a5a0abea37844c8544d001156a699cb225b3b14aa6ef89c70f9",
+    "main_filename": "cswi-20260526.htm"
+  },
+  "evidence": {
+    "adsh": "0001624794-26-000027",
+    "form": "10-K",
+    "period": "2026-03-31",
+    "filed": "2026-05-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1624794/000162479426000027/0001624794-26-000027.txt",
+    "filename": "cswi-20260331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1624794/000162479426000027/cswi-20260331.htm",
+    "sha256": "0b324523d0e0b34afd6142eb72a1aaa3f9adcb1a7aa6ef6bb02b4b1e7e3af8dd",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

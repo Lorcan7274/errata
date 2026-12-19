@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 2611,
+      "end": 2613,
+      "old": "42",
+      "new": "13",
+      "context": "| Natural Gas Liquids \u201cNGL\u201d (MBbl) | 42 |",
+      "checkable": true
+    },
+    {
+      "start": 2639,
+      "end": 2641,
+      "old": "13",
+      "new": "42",
+      "context": "| Natural Gas (MMcf) | 13 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 30,
+  "share_changed": 0.0667,
+  "review_reasons": []
+}

@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "start": 16252,
+      "end": 16258,
+      "old": "73,941",
+      "new": null,
+      "context": "| Impairment of long-lived assets | 73,941 | 78,137 |",
+      "checkable": false
+    },
+    {
+      "start": 16261,
+      "end": 16267,
+      "old": "78,137",
+      "new": null,
+      "context": "| Impairment of long-lived assets | 73,941 | 78,137 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 327,
+  "share_changed": 0.0061,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "emcore-corp-2020-02-06",
+  "company": "EMCORE CORP",
+  "tickers": [],
+  "cik": 808326,
+  "report_date": "2020-02-05",
+  "original": {
+    "adsh": "0001558370-20-000531",
+    "filed": "2020-02-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/808326/000155837020000531/0001558370-20-000531.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex-99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/808326/000155837020000531/ex-99d1.htm",
+    "sha256": "da34ba1362ff54f13bb5e36abbae21a65b772e22c26f9da4ff34df1e916b4911"
+  },
+  "amendment": {
+    "adsh": "0001558370-20-000578",
+    "filed": "2020-02-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/808326/000155837020000578/0001558370-20-000578.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex-99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/808326/000155837020000578/ex-99d1.htm",
+    "sha256": "dc0123c42450c01034a1a7394caddc417547184528ff8c61bc8806ff6701c47a",
+    "main_filename": "f8-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-20-000645",
+    "form": "10-Q",
+    "period": "2019-12-31",
+    "filed": "2020-02-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/808326/000155837020000645/0001558370-20-000645.txt",
+    "filename": "emkr-20191231x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/808326/000155837020000645/emkr-20191231x10q.htm",
+    "sha256": "9bd1be3ee6d80c0e076f95cdbfce3751b8c79c1809d46a385a7673156159b1f5",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 2.3, 2.4, 2.5"
+  ]
+}

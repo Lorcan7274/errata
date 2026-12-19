@@ -1,0 +1,42 @@
+{
+  "case_id": "acadia-healthcare-company-inc-2022-11-01",
+  "company": "Acadia Healthcare Company, Inc.",
+  "tickers": [
+    "ACHC"
+  ],
+  "cik": 1520697,
+  "report_date": "2022-10-31",
+  "original": {
+    "adsh": "0001157523-22-001443",
+    "filed": "2022-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1520697/000115752322001443/0001157523-22-001443.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a52956469ex99.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1520697/000115752322001443/a52956469ex99.htm",
+    "sha256": "4eb9d330a16165785481c7eb32c69a97cd1ccab8fda8c942203c564f1c02a1e5"
+  },
+  "amendment": {
+    "adsh": "0001157523-22-001454",
+    "filed": "2022-11-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1520697/000115752322001454/0001157523-22-001454.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a52957199ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1520697/000115752322001454/a52957199ex99_1.htm",
+    "sha256": "4ae875985059c3c7d921b120b015721dc082781a5d491e5431985ee0bb24c2c9",
+    "main_filename": "a52957199.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-22-036269",
+    "form": "10-Q",
+    "period": "2022-09-30",
+    "filed": "2022-11-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1520697/000156459022036269/0001564590-22-036269.txt",
+    "filename": "achc-10q_20220930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1520697/000156459022036269/achc-10q_20220930.htm",
+    "sha256": "e2d07e84ec5c8daa6ebec4815ce8e67ac2899f79a4eaf459dc0698aae95d3193",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

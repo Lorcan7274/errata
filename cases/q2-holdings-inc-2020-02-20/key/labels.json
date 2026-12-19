@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 28316,
+      "end": 28323,
+      "old": "$93,419",
+      "new": "$90,581",
+      "context": "| GAAP Revenue | $93,419 | $95,419 | $416,260 | $420,260 |",
+      "checkable": false
+    },
+    {
+      "start": 28326,
+      "end": 28333,
+      "old": "$95,419",
+      "new": "$92,581",
+      "context": "| GAAP Revenue | $93,419 | $95,419 | $416,260 | $420,260 |",
+      "checkable": false
+    },
+    {
+      "start": 28336,
+      "end": 28344,
+      "old": "$416,260",
+      "new": "$407,740",
+      "context": "| GAAP Revenue | $93,419 | $95,419 | $416,260 | $420,260 |",
+      "checkable": false
+    },
+    {
+      "start": 28347,
+      "end": 28355,
+      "old": "$420,260",
+      "new": "$411,740",
+      "context": "| GAAP Revenue | $93,419 | $95,419 | $416,260 | $420,260 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 524,
+  "share_changed": 0.0076,
+  "review_reasons": []
+}

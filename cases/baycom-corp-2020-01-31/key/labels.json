@@ -1,0 +1,151 @@
+{
+  "entries": [
+    {
+      "start": 314,
+      "end": 319,
+      "old": "$0.39",
+      "new": "$0.37",
+      "context": "company for United Business Bank (the \u201cBank\u201d), announced earnings of $4.6 million, or $0.39 per diluted share,",
+      "checkable": true
+    },
+    {
+      "start": 1031,
+      "end": 1036,
+      "old": "$0.16",
+      "new": "$0.15",
+      "context": "The impact of acquisition-related expenses was $0.16 per diluted share for the quarter ended",
+      "checkable": true
+    },
+    {
+      "start": 1259,
+      "end": 1264,
+      "old": "$1.37",
+      "new": "$1.47",
+      "context": "The Company had net income of $17.3 million, or $1.37 per diluted common share, for the year ended December 31,",
+      "checkable": true
+    },
+    {
+      "start": 1485,
+      "end": 1490,
+      "old": "$0.39",
+      "new": "$0.42",
+      "context": "acquisition-related expenses for 2019 was $0.39 per diluted share compared to $0.15 for 2018.",
+      "checkable": false
+    },
+    {
+      "start": 23954,
+      "end": 23959,
+      "old": "$0.39",
+      "new": "$0.37",
+      "context": "| Basic | $0.39 | $0.46 | $0.24 | $1.37 | $1.50 |",
+      "checkable": true
+    },
+    {
+      "start": 23978,
+      "end": 23983,
+      "old": "$1.37",
+      "new": "$1.47",
+      "context": "| Basic | $0.39 | $0.46 | $0.24 | $1.37 | $1.50 |",
+      "checkable": true
+    },
+    {
+      "start": 24006,
+      "end": 24010,
+      "old": "0.39",
+      "new": "0.37",
+      "context": "| Diluted | 0.39 | 0.46 | 0.24 | 1.37 | 1.50 |",
+      "checkable": true
+    },
+    {
+      "start": 24027,
+      "end": 24031,
+      "old": "1.37",
+      "new": "1.47",
+      "context": "| Diluted | 0.39 | 0.46 | 0.24 | 1.37 | 1.50 |",
+      "checkable": true
+    },
+    {
+      "start": 24139,
+      "end": 24149,
+      "old": "11,759,334",
+      "new": "12,361,368",
+      "context": "| Basic | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
+      "checkable": false
+    },
+    {
+      "start": 24178,
+      "end": 24188,
+      "old": "12,631,368",
+      "new": "11,759,334",
+      "context": "| Basic | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
+      "checkable": true
+    },
+    {
+      "start": 24215,
+      "end": 24225,
+      "old": "11,759,334",
+      "new": "12,361,368",
+      "context": "| Diluted | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
+      "checkable": false
+    },
+    {
+      "start": 24254,
+      "end": 24264,
+      "old": "12,631,368",
+      "new": "11,759,334",
+      "context": "| Diluted | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
+      "checkable": true
+    },
+    {
+      "start": 27256,
+      "end": 27261,
+      "old": "0.97%",
+      "new": "1.01%",
+      "context": "| Return on average assets (1) | 0.92% | 1.25% | 0.75% | 0.97% | 1.10% |",
+      "checkable": true
+    },
+    {
+      "start": 27329,
+      "end": 27334,
+      "old": "7.22%",
+      "new": "7.53%",
+      "context": "| Return on average equity (1) | 7.10% | 9.32% | 5.24% | 7.22% | 8.48% |",
+      "checkable": true
+    },
+    {
+      "start": 28062,
+      "end": 28072,
+      "old": "11,759,334",
+      "new": "12,361,368",
+      "context": "| Average diluted shares outstanding | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
+      "checkable": false
+    },
+    {
+      "start": 28101,
+      "end": 28111,
+      "old": "12,631,368",
+      "new": "11,759,334",
+      "context": "| Average diluted shares outstanding | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
+      "checkable": true
+    },
+    {
+      "start": 28157,
+      "end": 28162,
+      "old": "$0.39",
+      "new": "$0.37",
+      "context": "| Diluted earnings per share | $0.39 | $0.46 | $0.24 | $1.37 | $1.50 |",
+      "checkable": true
+    },
+    {
+      "start": 28181,
+      "end": 28186,
+      "old": "$1.37",
+      "new": "$1.47",
+      "context": "| Diluted earnings per share | $0.39 | $0.46 | $0.24 | $1.37 | $1.50 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 627,
+  "share_changed": 0.0287,
+  "review_reasons": []
+}

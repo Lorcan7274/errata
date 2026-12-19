@@ -1,0 +1,297 @@
+{
+  "entries": [
+    {
+      "start": 8955,
+      "end": 8962,
+      "old": "(18.5%)",
+      "new": "(19%)",
+      "context": "For the first quarter of 2023 guidance, we expect total revenue to range from $106 million to $109 million or (18.5%) to (16.1%) year over year.",
+      "checkable": true
+    },
+    {
+      "start": 8966,
+      "end": 8973,
+      "old": "(16.1%)",
+      "new": "(16%)",
+      "context": "For the first quarter of 2023 guidance, we expect total revenue to range from $106 million to $109 million or (18.5%) to (16.1%) year over year.",
+      "checkable": true
+    },
+    {
+      "start": 9056,
+      "end": 9062,
+      "old": "$(5.5)",
+      "new": "$(6)",
+      "context": "We also expect Adjusted EBITDA loss to range from $(8) million to $(5.5) million, or a margin of (7.4)% to (5.1)%.",
+      "checkable": true
+    },
+    {
+      "start": 9087,
+      "end": 9093,
+      "old": "(7.4)%",
+      "new": "(8)%",
+      "context": "We also expect Adjusted EBITDA loss to range from $(8) million to $(5.5) million, or a margin of (7.4)% to (5.1)%.",
+      "checkable": true
+    },
+    {
+      "start": 9097,
+      "end": 9103,
+      "old": "(5.1)%",
+      "new": "(6)%",
+      "context": "We also expect Adjusted EBITDA loss to range from $(8) million to $(5.5) million, or a margin of (7.4)% to (5.1)%.",
+      "checkable": true
+    },
+    {
+      "start": 9759,
+      "end": 9763,
+      "old": "$395",
+      "new": "$422",
+      "context": "For full year 2023 guidance, we expect total revenue to range from $395 million to $410 million or (18.9)% to (2)% year over year.",
+      "checkable": false
+    },
+    {
+      "start": 9775,
+      "end": 9779,
+      "old": "$410",
+      "new": "$436",
+      "context": "For full year 2023 guidance, we expect total revenue to range from $395 million to $410 million or (18.9)% to (2)% year over year.",
+      "checkable": false
+    },
+    {
+      "start": 9791,
+      "end": 9798,
+      "old": "(18.9)%",
+      "new": "(18)%",
+      "context": "For full year 2023 guidance, we expect total revenue to range from $395 million to $410 million or (18.9)% to (2)% year over year.",
+      "checkable": true
+    },
+    {
+      "start": 9802,
+      "end": 9806,
+      "old": "(2)%",
+      "new": "(15)%",
+      "context": "For full year 2023 guidance, we expect total revenue to range from $395 million to $410 million or (18.9)% to (2)% year over year.",
+      "checkable": true
+    },
+    {
+      "start": 9868,
+      "end": 9871,
+      "old": "$20",
+      "new": "$15",
+      "context": "We also expect Adjusted EBITDA to range from $20 million to $38 million, or a margin of 5.1% to 9.3%.",
+      "checkable": true
+    },
+    {
+      "start": 9883,
+      "end": 9886,
+      "old": "$38",
+      "new": "$32",
+      "context": "We also expect Adjusted EBITDA to range from $20 million to $38 million, or a margin of 5.1% to 9.3%.",
+      "checkable": true
+    },
+    {
+      "start": 9911,
+      "end": 9915,
+      "old": "5.1%",
+      "new": "4%",
+      "context": "We also expect Adjusted EBITDA to range from $20 million to $38 million, or a margin of 5.1% to 9.3%.",
+      "checkable": true
+    },
+    {
+      "start": 9919,
+      "end": 9923,
+      "old": "9.3%",
+      "new": "7%",
+      "context": "We also expect Adjusted EBITDA to range from $20 million to $38 million, or a margin of 5.1% to 9.3%.",
+      "checkable": true
+    },
+    {
+      "start": 10203,
+      "end": 10209,
+      "old": "(6.9)%",
+      "new": "(7)%",
+      "context": "For the first quarter of 2023, we expect recurring revenue to range from $80 million to $83 million or (6.9)% to (3.4)% year over year.",
+      "checkable": true
+    },
+    {
+      "start": 10213,
+      "end": 10219,
+      "old": "(3.4)%",
+      "new": "(3)%",
+      "context": "For the first quarter of 2023, we expect recurring revenue to range from $80 million to $83 million or (6.9)% to (3.4)% year over year.",
+      "checkable": true
+    },
+    {
+      "start": 10290,
+      "end": 10296,
+      "old": "$(8.3)",
+      "new": "$(6)",
+      "context": "For adjusted EBITDA, we expect a loss in the range of $(8.3) million to (5) million, or a margin of (9.6)% to (5.8)%.",
+      "checkable": true
+    },
+    {
+      "start": 10308,
+      "end": 10311,
+      "old": "(5)",
+      "new": "(4)",
+      "context": "For adjusted EBITDA, we expect a loss in the range of $(8.3) million to (5) million, or a margin of (9.6)% to (5.8)%.",
+      "checkable": true
+    },
+    {
+      "start": 10336,
+      "end": 10342,
+      "old": "(9.6)%",
+      "new": "(7)%",
+      "context": "For adjusted EBITDA, we expect a loss in the range of $(8.3) million to (5) million, or a margin of (9.6)% to (5.8)%.",
+      "checkable": true
+    },
+    {
+      "start": 10346,
+      "end": 10352,
+      "old": "(5.8)%",
+      "new": "(5)%",
+      "context": "For adjusted EBITDA, we expect a loss in the range of $(8.3) million to (5) million, or a margin of (9.6)% to (5.8)%.",
+      "checkable": true
+    },
+    {
+      "start": 10564,
+      "end": 10568,
+      "old": "7.6%",
+      "new": "7%",
+      "context": "For the full year of 2023, we expect recurring revenue to range from $334 million to $347 million or 0% to 4% growth year over year and adjusted EBITDA to range from $27 million to $40 million, or a margin of 7.6% to 10.9%.",
+      "checkable": true
+    },
+    {
+      "start": 10572,
+      "end": 10577,
+      "old": "10.9%",
+      "new": "11%",
+      "context": "For the full year of 2023, we expect recurring revenue to range from $334 million to $347 million or 0% to 4% growth year over year and adjusted EBITDA to range from $27 million to $40 million, or a margin of 7.6% to 10.9%.",
+      "checkable": true
+    },
+    {
+      "start": 10849,
+      "end": 10856,
+      "old": "(18.5%)",
+      "new": "(19%)",
+      "context": "| Revenue growth (year-over-year) | (18.5%) - (16.1%) |",
+      "checkable": true
+    },
+    {
+      "start": 10859,
+      "end": 10866,
+      "old": "(16.1%)",
+      "new": "(16%)",
+      "context": "| Revenue growth (year-over-year) | (18.5%) - (16.1%) |",
+      "checkable": true
+    },
+    {
+      "start": 10912,
+      "end": 10918,
+      "old": "($5.5)",
+      "new": "($6.0)",
+      "context": "| Adjusted EBITDA (in millions) | ($8.0) - ($5.5) |",
+      "checkable": true
+    },
+    {
+      "start": 10952,
+      "end": 10958,
+      "old": "(7.4%)",
+      "new": "(8%)",
+      "context": "| Adjusted EBITDA margin (%) | (7.4%) - (5.1%) |",
+      "checkable": true
+    },
+    {
+      "start": 10961,
+      "end": 10967,
+      "old": "(5.1%)",
+      "new": "(6%)",
+      "context": "| Adjusted EBITDA margin (%) | (7.4%) - (5.1%) |",
+      "checkable": true
+    },
+    {
+      "start": 11043,
+      "end": 11047,
+      "old": "$395",
+      "new": "$422",
+      "context": "| Revenue (in millions) | $395 - $410 |",
+      "checkable": false
+    },
+    {
+      "start": 11050,
+      "end": 11054,
+      "old": "$410",
+      "new": "$436",
+      "context": "| Revenue (in millions) | $395 - $410 |",
+      "checkable": false
+    },
+    {
+      "start": 11093,
+      "end": 11099,
+      "old": "(18.9)",
+      "new": "(18)%",
+      "context": "| Revenue growth (year-over-year) | (18.9) % - (2)% |",
+      "checkable": true
+    },
+    {
+      "start": 11104,
+      "end": 11108,
+      "old": "(2)%",
+      "new": "(15)%",
+      "context": "| Revenue growth (year-over-year) | (18.9) % - (2)% |",
+      "checkable": true
+    },
+    {
+      "start": 11145,
+      "end": 11148,
+      "old": "$20",
+      "new": "$15",
+      "context": "| Adjusted EBITDA (in millions) | $20 - $38 |",
+      "checkable": true
+    },
+    {
+      "start": 11151,
+      "end": 11154,
+      "old": "$38",
+      "new": "$32",
+      "context": "| Adjusted EBITDA (in millions) | $20 - $38 |",
+      "checkable": true
+    },
+    {
+      "start": 11188,
+      "end": 11192,
+      "old": "5.1%",
+      "new": "4%",
+      "context": "| Adjusted EBITDA margin (%) | 5.1% - 9.3% |",
+      "checkable": true
+    },
+    {
+      "start": 11195,
+      "end": 11199,
+      "old": "9.3%",
+      "new": "7%",
+      "context": "| Adjusted EBITDA margin (%) | 5.1% - 9.3% |",
+      "checkable": true
+    },
+    {
+      "start": 27396,
+      "end": 27399,
+      "old": "(4)",
+      "new": null,
+      "context": "| Adjusted EBITDA (loss) | $(5,214) | $(4,434) | $(16,179) | (4) | $29,142 |",
+      "checkable": false
+    },
+    {
+      "start": 28283,
+      "end": 28286,
+      "old": "(5)",
+      "new": null,
+      "context": "| Adjusted operating income (loss) | $(16,084) | $(11,386) | $(48,463) | (5) | $1,719 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 475,
+  "share_changed": 0.0758,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "entries": [
+    {
+      "start": 1565,
+      "end": 1569,
+      "old": "5550",
+      "new": null,
+      "context": "On May 13, 2025, the Company received formal notice from Nasdaq that it regained compliance with the bid price requirement in Listing Rule 5550(a)(2), the public float requirement in Listing Rule 5550(a)(4), and the market value of publicly held shares requirement in Listing Rule 5550(a)(5).",
+      "checkable": false
+    },
+    {
+      "start": 1572,
+      "end": 1575,
+      "old": "(2)",
+      "new": null,
+      "context": "On May 13, 2025, the Company received formal notice from Nasdaq that it regained compliance with the bid price requirement in Listing Rule 5550(a)(2), the public float requirement in Listing Rule 5550(a)(4), and the market value of publicly held shares requirement in Listing Rule 5550(a)(5).",
+      "checkable": false
+    },
+    {
+      "start": 1622,
+      "end": 1626,
+      "old": "5550",
+      "new": null,
+      "context": "On May 13, 2025, the Company received formal notice from Nasdaq that it regained compliance with the bid price requirement in Listing Rule 5550(a)(2), the public float requirement in Listing Rule 5550(a)(4), and the market value of publicly held shares requirement in Listing Rule 5550(a)(5).",
+      "checkable": false
+    },
+    {
+      "start": 1629,
+      "end": 1632,
+      "old": "(4)",
+      "new": null,
+      "context": "On May 13, 2025, the Company received formal notice from Nasdaq that it regained compliance with the bid price requirement in Listing Rule 5550(a)(2), the public float requirement in Listing Rule 5550(a)(4), and the market value of publicly held shares requirement in Listing Rule 5550(a)(5).",
+      "checkable": false
+    },
+    {
+      "start": 1707,
+      "end": 1711,
+      "old": "5550",
+      "new": null,
+      "context": "On May 13, 2025, the Company received formal notice from Nasdaq that it regained compliance with the bid price requirement in Listing Rule 5550(a)(2), the public float requirement in Listing Rule 5550(a)(4), and the market value of publicly held shares requirement in Listing Rule 5550(a)(5).",
+      "checkable": false
+    },
+    {
+      "start": 1714,
+      "end": 1717,
+      "old": "(5)",
+      "new": null,
+      "context": "On May 13, 2025, the Company received formal notice from Nasdaq that it regained compliance with the bid price requirement in Listing Rule 5550(a)(2), the public float requirement in Listing Rule 5550(a)(4), and the market value of publicly held shares requirement in Listing Rule 5550(a)(5).",
+      "checkable": false
+    },
+    {
+      "start": 3838,
+      "end": 3842,
+      "old": "$6.9",
+      "new": "$7.7",
+      "context": "On May 7, 2025, the Company extinguished $6.9 million of debt through restructuring the debt or conversion to equity.",
+      "checkable": true
+    },
+    {
+      "start": 6346,
+      "end": 6354,
+      "old": "$503,826",
+      "new": "$501,828",
+      "context": "General and administrative (G&A) expenses: G&A expenses for the first quarters ended June 30, 2024 and 2025 were $1.6 million and $2.1 million, respectively, an increase of $503,826, or 31%.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 149,
+  "share_changed": 0.0537,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

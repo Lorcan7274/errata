@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 36536,
+      "end": 36545,
+      "old": "5,118,364",
+      "new": "518,364",
+      "context": "| Deferred rent | 5,118,364 | 290,804 |",
+      "checkable": true
+    },
+    {
+      "start": 36598,
+      "end": 36605,
+      "old": "500,143",
+      "new": "5,000,143",
+      "context": "| Loans payable, less current portion | 500,143 | 5,119,796 |",
+      "checkable": true
+    },
+    {
+      "start": 36642,
+      "end": 36652,
+      "old": "12,614,054",
+      "new": "12,514,054",
+      "context": "| Total liabilities | 12,614,054 | 11,759,670 |",
+      "checkable": true
+    },
+    {
+      "start": 37291,
+      "end": 37301,
+      "old": "46,073,180",
+      "new": "45,973,180",
+      "context": "| Total liabilities and stockholders\u2019 equity | $ 46,073,180 | $ 47,117,114 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 564,
+  "share_changed": 0.0071,
+  "review_reasons": []
+}

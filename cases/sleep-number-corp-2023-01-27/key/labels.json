@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 2498,
+      "end": 2504,
+      "old": "$2,037",
+      "new": "$2,114",
+      "context": "Based on preliminary financial results, the company estimates FY2022 net sales of $2,037 million and earnings per diluted share of $1.60.",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 13,
+  "share_changed": 0.0769,
+  "review_reasons": []
+}

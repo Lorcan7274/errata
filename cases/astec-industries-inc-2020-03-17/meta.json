@@ -1,0 +1,45 @@
+{
+  "case_id": "astec-industries-inc-2020-03-17",
+  "company": "ASTEC INDUSTRIES INC",
+  "tickers": [
+    "ASTE"
+  ],
+  "cik": 792987,
+  "report_date": "2020-03-03",
+  "original": {
+    "adsh": "0000792987-20-000008",
+    "filed": "2020-03-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/792987/000079298720000008/0000792987-20-000008.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/792987/000079298720000008/exh99-1.htm",
+    "sha256": "92fae9ca8733b336aa16668cbddb2295f4be58cb7fffdac1ee2b98547a2b7461"
+  },
+  "amendment": {
+    "adsh": "0000792987-20-000013",
+    "filed": "2020-03-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/792987/000079298720000013/0000792987-20-000013.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/792987/000079298720000013/ex99-1.htm",
+    "sha256": "8859f3810bd788e05573bc0596dada48aa68dc5feafbb1f0a23f91ab76f28c5b",
+    "main_filename": "f8ka-031720.htm"
+  },
+  "evidence": {
+    "adsh": "0001140361-20-006100",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-03-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/792987/000114036120006100/0001140361-20-006100.txt",
+    "filename": "form10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/792987/000114036120006100/form10k.htm",
+    "sha256": "8d313e8a026163e1c1c686aa7f5c4b9e3dec094cf9e127bebf7bbf53ad8f1145",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "34% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

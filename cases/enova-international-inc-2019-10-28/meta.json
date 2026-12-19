@@ -1,0 +1,42 @@
+{
+  "case_id": "enova-international-inc-2019-10-28",
+  "company": "Enova International, Inc.",
+  "tickers": [
+    "ENVA"
+  ],
+  "cik": 1529864,
+  "report_date": "2019-10-24",
+  "original": {
+    "adsh": "0001104659-19-056141",
+    "filed": "2019-10-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529864/000110465919056141/0001104659-19-056141.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm19209131_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1529864/000110465919056141/tm19209131_ex99-1.htm",
+    "sha256": "28bd3ec792e75dab156c1f538142030291373caa0c2786777e13d9c8d8cbd45d"
+  },
+  "amendment": {
+    "adsh": "0001564590-19-038016",
+    "filed": "2019-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529864/000156459019038016/0001564590-19-038016.txt",
+    "exhibit": "EX-99.1",
+    "filename": "enva-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1529864/000156459019038016/enva-ex991_6.htm",
+    "sha256": "e3573ba63f840fcc29d8702c20c3d37d9b108d7a2ad15895ad4c27924f6716eb",
+    "main_filename": "enva-8ka_20191024.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-19-038802",
+    "form": "10-Q",
+    "period": "2019-09-30",
+    "filed": "2019-10-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1529864/000156459019038802/0001564590-19-038802.txt",
+    "filename": "enva-10q_20190930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1529864/000156459019038802/enva-10q_20190930.htm",
+    "sha256": "a98ef6119c4acb692e51125472da0e3d83b08bddd2ca471f6115c4ed6693c249",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

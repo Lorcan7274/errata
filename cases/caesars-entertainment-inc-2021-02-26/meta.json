@@ -1,0 +1,44 @@
+{
+  "case_id": "caesars-entertainment-inc-2021-02-26",
+  "company": "Caesars Entertainment, Inc.",
+  "tickers": [
+    "CZR"
+  ],
+  "cik": 1590895,
+  "report_date": "2021-02-25",
+  "original": {
+    "adsh": "0001590895-21-000080",
+    "filed": "2021-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1590895/000159089521000080/0001590895-21-000080.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991-2020q4ceiearningsrel.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1590895/000159089521000080/ex991-2020q4ceiearningsrel.htm",
+    "sha256": "08948c88a82628a73b5a47519e280f6a6c67ac617704ea1f162288454b0a0d6e"
+  },
+  "amendment": {
+    "adsh": "0001590895-21-000082",
+    "filed": "2021-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1590895/000159089521000082/0001590895-21-000082.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q42020aex991x2020q4ceiearn.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1590895/000159089521000082/q42020aex991x2020q4ceiearn.htm",
+    "sha256": "ab23a9ec9be05edeab4191c607a224ba463e951cde34da548e57d253ff871cac",
+    "main_filename": "czr-20210225.htm"
+  },
+  "evidence": {
+    "adsh": "0001590895-21-000085",
+    "form": "10-K",
+    "period": "2020-12-31",
+    "filed": "2021-03-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1590895/000159089521000085/0001590895-21-000085.txt",
+    "filename": "czr-20201231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1590895/000159089521000085/czr-20201231.htm",
+    "sha256": "367d7194bd3434fd959f4f82eaea5725515656cd66e506f1f0cdfa55e086b798",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

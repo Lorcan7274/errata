@@ -1,0 +1,73 @@
+{
+  "entries": [
+    {
+      "start": 5467,
+      "end": 5472,
+      "old": "$9.95",
+      "new": "$9.79",
+      "context": "The Company reported GAAP net loss of $104.0 million, or $9.95 per diluted share, compared to a GAAP net loss for the full year 2020 of $99.6 million, or $12.32 per diluted share.",
+      "checkable": true
+    },
+    {
+      "start": 5631,
+      "end": 5636,
+      "old": "$6.31",
+      "new": "$6.21",
+      "context": "Non-GAAP net loss was $65.9 million, or $6.31 per diluted share.",
+      "checkable": false
+    },
+    {
+      "start": 21743,
+      "end": 21750,
+      "old": "$(9.95)",
+      "new": "$(9.79)",
+      "context": "| Net income (loss) per common share - basic | $(1.73) | $(9.82) | $(9.95) | $(12.32) |",
+      "checkable": true
+    },
+    {
+      "start": 21833,
+      "end": 21840,
+      "old": "$(9.95)",
+      "new": "$(9.79)",
+      "context": "| Net income (loss) per common share - diluted | $(1.73) | $(9.82) | $(9.95) | $(12.32) |",
+      "checkable": true
+    },
+    {
+      "start": 21914,
+      "end": 21920,
+      "old": "10,452",
+      "new": "10,621",
+      "context": "| Weighted average common shares - basic | 11,859 | 8,454 | 10,452 | 8,084 |",
+      "checkable": true
+    },
+    {
+      "start": 21993,
+      "end": 21999,
+      "old": "10,452",
+      "new": "10,621",
+      "context": "| Weighted average common shares - diluted | 11,859 | 8,454 | 10,452 | 8,084 |",
+      "checkable": true
+    },
+    {
+      "start": 23482,
+      "end": 23489,
+      "old": "$(6.31)",
+      "new": "$(6.21)",
+      "context": "| Net loss per common share - basic and diluted | $(0.67) | $(2.50) | $(6.31) | $(9.02) |",
+      "checkable": false
+    },
+    {
+      "start": 23574,
+      "end": 23580,
+      "old": "10,452",
+      "new": "10,621",
+      "context": "| Weighted average common shares - basic and diluted | 11,859 | 8,454 | 10,452 | 8,084 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 304,
+  "share_changed": 0.0263,
+  "review_reasons": [
+    "no explanatory note found"
+  ]
+}

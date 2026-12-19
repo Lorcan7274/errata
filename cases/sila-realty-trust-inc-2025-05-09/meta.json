@@ -1,0 +1,40 @@
+{
+  "case_id": "sila-realty-trust-inc-2025-05-09",
+  "company": "Sila Realty Trust, Inc.",
+  "tickers": [],
+  "cik": 1567925,
+  "report_date": "2025-05-06",
+  "original": {
+    "adsh": "0001567925-25-000040",
+    "filed": "2025-05-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1567925/000156792525000040/0001567925-25-000040.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-q12025earningsr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1567925/000156792525000040/exhibit991-q12025earningsr.htm",
+    "sha256": "690fc04242c39fc7ddd76928d7e35db2635e6fa79efca69341a154d9d85dc1ee"
+  },
+  "amendment": {
+    "adsh": "0001567925-25-000045",
+    "filed": "2025-05-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1567925/000156792525000045/0001567925-25-000045.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-q12025earningsr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1567925/000156792525000045/exhibit991-q12025earningsr.htm",
+    "sha256": "e51fa7d0c255ba74d585b99d77e941788d80ab6d05a1d57aec9685f59bec4d93",
+    "main_filename": "cik0001567925-20250506.htm"
+  },
+  "evidence": {
+    "adsh": "0001567925-25-000044",
+    "form": "10-Q",
+    "period": "2025-03-31",
+    "filed": "2025-05-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1567925/000156792525000044/0001567925-25-000044.txt",
+    "filename": "cik0001567925-20250331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1567925/000156792525000044/cik0001567925-20250331.htm",
+    "sha256": "2e55ee728e13729f9b6060cd79309f23dbbaab532148d461f6f96ee25373f893",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

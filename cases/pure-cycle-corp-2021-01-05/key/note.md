@@ -1,0 +1,3 @@
+Pure Cycle Corporation (the “Company”) is filing this Current Report on Form 8-K/A to correct a presentation error, which was limited to the comparative prior year column, in the Company’s press release furnished by
+the Company with its Current Report on Form 8-K, filed with the Securities and Exchange Commission on January 4, 2021 (the “Original Filing”). This presentation error was limited to the prior year information presented for comparative purposes and
+occurred in Exhibit 99.1 and the press release publicly disseminated by the Company and not the Quarterly Report on Form 10-Q filed with the Securities and Exchange Commission on January 1, 2020.

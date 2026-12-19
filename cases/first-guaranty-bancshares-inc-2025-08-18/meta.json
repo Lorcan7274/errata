@@ -1,0 +1,45 @@
+{
+  "case_id": "first-guaranty-bancshares-inc-2025-08-18",
+  "company": "First Guaranty Bancshares, Inc.",
+  "tickers": [
+    "FGBI",
+    "FGBIP"
+  ],
+  "cik": 1408534,
+  "report_date": "2025-07-31",
+  "original": {
+    "adsh": "0001408534-25-000063",
+    "filed": "2025-08-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1408534/000140853425000063/0001408534-25-000063.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fgbi-ex991earningspressrel.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1408534/000140853425000063/fgbi-ex991earningspressrel.htm",
+    "sha256": "40aa7f480fccd1bea9ed9eab0aed817e1fb70599b2d344d9185b215f16c3ba9a"
+  },
+  "amendment": {
+    "adsh": "0001408534-25-000069",
+    "filed": "2025-08-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1408534/000140853425000069/0001408534-25-000069.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fgbi-ex991earningspressrel.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1408534/000140853425000069/fgbi-ex991earningspressrel.htm",
+    "sha256": "d6902053d0dcb6974d6521b0654f7a79a64c9e65564f96ccbc3b5d4b701d9a95",
+    "main_filename": "fgbi-20250731.htm"
+  },
+  "evidence": {
+    "adsh": "0001408534-25-000070",
+    "form": "10-Q",
+    "period": "2025-06-30",
+    "filed": "2025-08-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1408534/000140853425000070/0001408534-25-000070.txt",
+    "filename": "fgbi-20250630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1408534/000140853425000070/fgbi-20250630.htm",
+    "sha256": "f9c3805f383dc4d81219f347f5b7ddd74a857c9466e04b5d9ad73ca91058410e",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

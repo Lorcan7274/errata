@@ -1,0 +1,183 @@
+{
+  "entries": [
+    {
+      "start": 19104,
+      "end": 19106,
+      "old": "3)",
+      "new": "(3)",
+      "context": "| Gross profit (loss) ( 3) | 1,104 | (79) | (728) | 1,025 | (1,196) |",
+      "checkable": true
+    },
+    {
+      "start": 19261,
+      "end": 19263,
+      "old": "4)",
+      "new": "(4)",
+      "context": "| Other (income) expense, net ( 4) | (380) | (529) | 1 | (909) | (10,033) |",
+      "checkable": true
+    },
+    {
+      "start": 19746,
+      "end": 19748,
+      "old": "5)",
+      "new": "(5)",
+      "context": "| Loss from discontinued operations, net of taxes ( 5) | (1,251) | (16,121) | (1,327) | (17,372) | (1,646) |",
+      "checkable": true
+    },
+    {
+      "start": 20881,
+      "end": 20883,
+      "old": "6)",
+      "new": "(6)",
+      "context": "| EBITDA ( 6) | $(527) | $(1,270) | $(2,867) | $(1,797) | $4,788 |",
+      "checkable": true
+    },
+    {
+      "start": 22940,
+      "end": 22946,
+      "old": "44,410",
+      "new": "18,073",
+      "context": "| Cost of revenue | 18,986 | 44,410 | 27,098 | 37,059 | 59,603 |",
+      "checkable": false
+    },
+    {
+      "start": 23000,
+      "end": 23002,
+      "old": "2)",
+      "new": "(2)",
+      "context": "| Gross profit (loss) ( 2) | 2,241 | (25,350) | (492) | 3,228 | 446 |",
+      "checkable": true
+    },
+    {
+      "start": 23013,
+      "end": 23021,
+      "old": "(25,350)",
+      "new": "987",
+      "context": "| Gross profit (loss) ( 2) | 2,241 | (25,350) | (492) | 3,228 | 446 |",
+      "checkable": false
+    },
+    {
+      "start": 23151,
+      "end": 23153,
+      "old": "3)",
+      "new": "(3)",
+      "context": "| Other (income) expense, net ( 3) | (176) | (606) | 1 | (782) | (10,033) |",
+      "checkable": true
+    },
+    {
+      "start": 23232,
+      "end": 23241,
+      "old": "$(25,476)",
+      "new": "$861",
+      "context": "| Operating income (loss) | $1,656 | $(25,476) | $(1,484) | $2,517 | $8,579 |",
+      "checkable": false
+    },
+    {
+      "start": 23336,
+      "end": 23345,
+      "old": "$(25,476)",
+      "new": "$861",
+      "context": "| Operating income (loss) | $1,656 | $(25,476) | $(1,484) | $2,517 | $8,579 |",
+      "checkable": false
+    },
+    {
+      "start": 23465,
+      "end": 23467,
+      "old": "4)",
+      "new": "(4)",
+      "context": "| EBITDA ( 4) | $2,657 | $(24,488) | $(329) | $4,506 | $11,059 |",
+      "checkable": true
+    },
+    {
+      "start": 23479,
+      "end": 23488,
+      "old": "$(24,488)",
+      "new": "$1,849",
+      "context": "| EBITDA ( 4) | $2,657 | $(24,488) | $(329) | $4,506 | $11,059 |",
+      "checkable": false
+    },
+    {
+      "start": 23928,
+      "end": 23930,
+      "old": "5)",
+      "new": "(5)",
+      "context": "| Gross loss ( 5) | (1,059) | (978) | (183) | (2,037) | (1,524) |",
+      "checkable": true
+    },
+    {
+      "start": 24349,
+      "end": 24351,
+      "old": "4)",
+      "new": "(4)",
+      "context": "| EBITDA ( 4) | $(1,119) | $(1,251) | $(422) | $(2,370) | $(2,089) |",
+      "checkable": true
+    },
+    {
+      "start": 25195,
+      "end": 25197,
+      "old": "4)",
+      "new": "(4)",
+      "context": "| EBITDA ( 4) | $(2,065) | $(1,868) | $(2,116) | $(3,933) | $(4,182) |",
+      "checkable": true
+    },
+    {
+      "start": 25384,
+      "end": 25386,
+      "old": "6)",
+      "new": "(6)",
+      "context": "| Discontinued Operations ( 6) | June 30, | March 31, | June 30, | June 30, | June 30, |",
+      "checkable": true
+    },
+    {
+      "start": 25646,
+      "end": 25648,
+      "old": "7)",
+      "new": "(7)",
+      "context": "| Gross profit (loss) ( 7) | 65 | 7,660 | (975) | 7,725 | (761) |",
+      "checkable": true
+    },
+    {
+      "start": 25812,
+      "end": 25814,
+      "old": "8)",
+      "new": "(8)",
+      "context": "| Impairments and (gain) loss on assets held for sale ( 8) | 1,903 | 23,428 | - | 25,331 | - |",
+      "checkable": true
+    },
+    {
+      "start": 26176,
+      "end": 26178,
+      "old": "4)",
+      "new": "(4)",
+      "context": "| EBITDA ( 4) | $(1,058) | $(15,248) | $(492) | $(16,306) | $9 |",
+      "checkable": true
+    },
+    {
+      "start": 28921,
+      "end": 28923,
+      "old": "2)",
+      "new": "(2)",
+      "context": "| Current assets of discontinued operations ( 2) | 2 | 66,116 |",
+      "checkable": true
+    },
+    {
+      "start": 29132,
+      "end": 29134,
+      "old": "2)",
+      "new": "(2)",
+      "context": "| Noncurrent assets of discontinued operations ( 2) | \u2014 | 39,169 |",
+      "checkable": true
+    },
+    {
+      "start": 29549,
+      "end": 29551,
+      "old": "2)",
+      "new": "(2)",
+      "context": "| Current liabilities of discontinued operations ( 2) | 771 | 63,607 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 646,
+  "share_changed": 0.0341,
+  "review_reasons": []
+}

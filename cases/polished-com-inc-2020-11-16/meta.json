@@ -1,0 +1,40 @@
+{
+  "case_id": "polished-com-inc-2020-11-16",
+  "company": "Polished.com Inc.",
+  "tickers": [],
+  "cik": 1810140,
+  "report_date": "2020-11-16",
+  "original": {
+    "adsh": "0001213900-20-037134",
+    "filed": "2020-11-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1810140/000121390020037134/0001213900-20-037134.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ea129928ex99-1_1847goedeker.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1810140/000121390020037134/ea129928ex99-1_1847goedeker.htm",
+    "sha256": "5d082a1fe94fef51d44f6721722255f27cf1caefe132789b53a2f9edfe4c6348"
+  },
+  "amendment": {
+    "adsh": "0001213900-20-037408",
+    "filed": "2020-11-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1810140/000121390020037408/0001213900-20-037408.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ea130016ex99-1_1847goedeker.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1810140/000121390020037408/ea130016ex99-1_1847goedeker.htm",
+    "sha256": "6f4f53be5613911e47d0e197463a3c248e228c3ae0ec4b3aa14e9a8fa7db128b",
+    "main_filename": "ea130016-8ka1_1847goedeker.htm"
+  },
+  "evidence": {
+    "adsh": "0001213900-20-037427",
+    "form": "10-Q",
+    "period": "2020-09-30",
+    "filed": "2020-11-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1810140/000121390020037427/0001213900-20-037427.txt",
+    "filename": "f10q0920_1847goedekerinc.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1810140/000121390020037427/f10q0920_1847goedekerinc.htm",
+    "sha256": "635e7abcc005d56fb3140c3b86b383a653640b36928e97808d8b2bb1d02335a7",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "selectquote-inc-2023-05-12",
+  "company": "SelectQuote, Inc.",
+  "tickers": [
+    "SLQT"
+  ],
+  "cik": 1794783,
+  "report_date": "2023-05-10",
+  "original": {
+    "adsh": "0001794783-23-000048",
+    "filed": "2023-05-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1794783/000179478323000048/0001794783-23-000048.txt",
+    "exhibit": "EX-99.1",
+    "filename": "selectquoteincmarch312023pr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1794783/000179478323000048/selectquoteincmarch312023pr.htm",
+    "sha256": "3b438ebb81a0b625512e8b2b7d8048d4fef55f55f1b5b965ca436d0cb920b27e"
+  },
+  "amendment": {
+    "adsh": "0001794783-23-000052",
+    "filed": "2023-05-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1794783/000179478323000052/0001794783-23-000052.txt",
+    "exhibit": "EX-99.1",
+    "filename": "selectquoteincmarch312023p.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1794783/000179478323000052/selectquoteincmarch312023p.htm",
+    "sha256": "e0b8e924e99e0d69d400ddfdcc9ffef6b78292d864f49b9a41d2d79e7ccde781",
+    "main_filename": "slqt-20230510.htm"
+  },
+  "evidence": {
+    "adsh": "0001794783-23-000049",
+    "form": "10-Q",
+    "period": "2023-03-31",
+    "filed": "2023-05-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1794783/000179478323000049/0001794783-23-000049.txt",
+    "filename": "slqt-20230331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1794783/000179478323000049/slqt-20230331.htm",
+    "sha256": "d8f7c7c8bae0210bcec26238d24d5af9947fa8ee96bfed3f6eff48cf237efd98",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

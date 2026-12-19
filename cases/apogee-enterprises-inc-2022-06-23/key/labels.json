@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 17907,
+      "end": 17912,
+      "old": "6,012",
+      "new": "6,135",
+      "context": "| Other, net | 6,012 | 4,518 |",
+      "checkable": false
+    },
+    {
+      "start": 18166,
+      "end": 18174,
+      "old": "(17,854)",
+      "new": "(17,977)",
+      "context": "| Accounts payable and accrued expenses | (17,854) | (22,449) |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 242,
+  "share_changed": 0.0083,
+  "review_reasons": []
+}

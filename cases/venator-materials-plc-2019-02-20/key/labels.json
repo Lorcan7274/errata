@@ -1,0 +1,17 @@
+{
+  "entries": [
+    {
+      "start": 866,
+      "end": 868,
+      "old": "77",
+      "new": null,
+      "context": "\u00b7                  Adjusted EBITDA of $436 million$77 million",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 758,
+  "share_changed": 0.0013,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

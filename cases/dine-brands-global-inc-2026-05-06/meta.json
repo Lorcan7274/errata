@@ -1,0 +1,42 @@
+{
+  "case_id": "dine-brands-global-inc-2026-05-06",
+  "company": "Dine Brands Global, Inc.",
+  "tickers": [
+    "DIN"
+  ],
+  "cik": 49754,
+  "report_date": "2026-05-06",
+  "original": {
+    "adsh": "0001193125-26-207550",
+    "filed": "2026-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/49754/000119312526207550/0001193125-26-207550.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d151134dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/49754/000119312526207550/d151134dex991.htm",
+    "sha256": "c53e2ca54b8e19cf70ea1a9c2dba0a27402a8e908e5390cc7c86791c3b0740c3"
+  },
+  "amendment": {
+    "adsh": "0001193125-26-208752",
+    "filed": "2026-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/49754/000119312526208752/0001193125-26-208752.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d122809dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/49754/000119312526208752/d122809dex991.htm",
+    "sha256": "b5e41f461612c3e09231f4cec641b90cd0b5fd5ab25e3b9a9fdfa3e2c1a2f734",
+    "main_filename": "d122809d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-26-030905",
+    "form": "10-Q",
+    "period": "2026-03-29",
+    "filed": "2026-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/49754/000162828026030905/0001628280-26-030905.txt",
+    "filename": "din-20260329.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/49754/000162828026030905/din-20260329.htm",
+    "sha256": "6c0ce383b085da0f8d04cbd877d7c1261951e6ca27fcfa6ff30defb28e67a506",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

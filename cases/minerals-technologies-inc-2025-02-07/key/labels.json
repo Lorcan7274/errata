@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 29878,
+      "end": 29883,
+      "old": "144.3",
+      "new": "141.3",
+      "context": "| Other assets and deferred charges |  | 144.3 |  | 116.2 |  |",
+      "checkable": false
+    },
+    {
+      "start": 29920,
+      "end": 29928,
+      "old": "$3,396.9",
+      "new": "$3,393.9",
+      "context": "| Total assets |  | $3,396.9 |  | $3,346.6 |  |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 786,
+  "share_changed": 0.0025,
+  "review_reasons": []
+}

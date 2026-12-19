@@ -1,0 +1,42 @@
+{
+  "case_id": "monster-beverage-corp-2024-02-29",
+  "company": "Monster Beverage Corp",
+  "tickers": [
+    "MNST"
+  ],
+  "cik": 865752,
+  "report_date": "2024-02-28",
+  "original": {
+    "adsh": "0001104659-24-028756",
+    "filed": "2024-02-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465924028756/0001104659-24-028756.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm241011d2_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465924028756/tm241011d2_ex99-1.htm",
+    "sha256": "50ffad20d1f9dde853fbd6591c2a0f75fe3636fbd1a72727b05a3994c4bbb620"
+  },
+  "amendment": {
+    "adsh": "0001104659-24-028951",
+    "filed": "2024-02-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465924028951/0001104659-24-028951.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm241011d3_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465924028951/tm241011d3_ex99-1.htm",
+    "sha256": "b26e706e7ee4145f793925ace9ee54fe5476da56cf547ef0bdf980d9cb2ee5ab",
+    "main_filename": "tm241011d3_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001104659-24-029425",
+    "form": "10-K",
+    "period": "2023-12-31",
+    "filed": "2024-02-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465924029425/0001104659-24-029425.txt",
+    "filename": "mnst-20231231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/865752/000110465924029425/mnst-20231231x10k.htm",
+    "sha256": "d627635b12ab0c7e14363bc32e3be02bcf0ec3f2f5b58d152ae4ab5ad5d06c28",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

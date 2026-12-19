@@ -59,3 +59,8 @@ def test_dash_cell_is_zero():
         ("-", "0"),
         ("6", "6"),
     ]
+
+
+def test_page_number_lines_and_am_times_are_not_values():
+    assert texts("Call at 8:30am ET.\n\n- 2 -\n\n3\n\nPage 4\n\n| 5 |") == [("5", "5")]
+    assert texts("• 12%\n$7") == [("12%", "12"), ("$7", "7")]

@@ -1,0 +1,1 @@
+SandRidge Permian Trust (the “Registrant”) is filing this Current Report on Form 8-K/A to correct a typographical error in a press release (the “Original Distribution Press Release”) furnished by the Registrant with its Current Report on Form 8-K filed with the Securities and Exchange Commission on July 25, 2019.

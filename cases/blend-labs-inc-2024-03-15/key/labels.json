@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "start": 4164,
+      "end": 4169,
+      "old": "$0.09",
+      "new": "$0.07",
+      "context": "Non-GAAP consolidated net loss per share was $0.09 compared to $0.21 in 4Q22.",
+      "checkable": false
+    },
+    {
+      "start": 5514,
+      "end": 5519,
+      "old": "$0.41",
+      "new": "$0.40",
+      "context": "Non-GAAP consolidated net loss per share was $0.41 compared to $0.78 in 2022.",
+      "checkable": true
+    },
+    {
+      "start": 36244,
+      "end": 36253,
+      "old": "$(21,617)",
+      "new": "$(17,647)",
+      "context": "| Non-GAAP net loss | $(21,617) | $(49,301) | $(101,342) | $(182,169) |",
+      "checkable": false
+    },
+    {
+      "start": 36268,
+      "end": 36278,
+      "old": "$(101,342)",
+      "new": "$(97,372)",
+      "context": "| Non-GAAP net loss | $(21,617) | $(49,301) | $(101,342) | $(182,169) |",
+      "checkable": false
+    },
+    {
+      "start": 36807,
+      "end": 36811,
+      "old": "0.19",
+      "new": "0.18",
+      "context": "| Stock-based compensation (1) and amortization of warrant | 0.03 | 0.12 | 0.19 | 0.47 |",
+      "checkable": false
+    },
+    {
+      "start": 37387,
+      "end": 37394,
+      "old": "$(0.09)",
+      "new": "$(0.07)",
+      "context": "| Non-GAAP basic net loss per share | $(0.09) | $(0.21) | $(0.41) | $(0.78) |",
+      "checkable": false
+    },
+    {
+      "start": 37407,
+      "end": 37414,
+      "old": "$(0.41)",
+      "new": "$(0.40)",
+      "context": "| Non-GAAP basic net loss per share | $(0.09) | $(0.21) | $(0.41) | $(0.78) |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 900,
+  "share_changed": 0.0078,
+  "review_reasons": []
+}

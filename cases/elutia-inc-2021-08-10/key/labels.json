@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 11434,
+      "end": 11439,
+      "old": "2,029",
+      "new": "1,881",
+      "context": "| Research and development | 2,029 | 1,408 | 3,749 | 2,717 |",
+      "checkable": true
+    },
+    {
+      "start": 11450,
+      "end": 11455,
+      "old": "3,749",
+      "new": "3,601",
+      "context": "| Research and development | 2,029 | 1,408 | 3,749 | 2,717 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 166,
+  "share_changed": 0.012,
+  "review_reasons": []
+}

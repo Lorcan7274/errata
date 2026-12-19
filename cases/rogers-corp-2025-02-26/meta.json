@@ -1,0 +1,44 @@
+{
+  "case_id": "rogers-corp-2025-02-26",
+  "company": "ROGERS CORP",
+  "tickers": [
+    "ROG"
+  ],
+  "cik": 84748,
+  "report_date": "2025-02-19",
+  "original": {
+    "adsh": "0000084748-25-000012",
+    "filed": "2025-02-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/84748/000008474825000012/0000084748-25-000012.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q42024resultsannouncement.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/84748/000008474825000012/q42024resultsannouncement.htm",
+    "sha256": "f902fba8ac967a6959ed973bbf8658dbc112a931b5af4718735a1583f64ac0ce"
+  },
+  "amendment": {
+    "adsh": "0000084748-25-000024",
+    "filed": "2025-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/84748/000008474825000024/0000084748-25-000024.txt",
+    "exhibit": "EX-99.1",
+    "filename": "q42024resultsannouncement-.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/84748/000008474825000024/q42024resultsannouncement-.htm",
+    "sha256": "424bc146af0fe35015505ccdc0cf1ba96614a2167e9d3164cf151c5fbd0c191b",
+    "main_filename": "rog-20250219.htm"
+  },
+  "evidence": {
+    "adsh": "0000084748-25-000026",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/84748/000008474825000026/0000084748-25-000026.txt",
+    "filename": "rog-20241231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/84748/000008474825000026/rog-20241231.htm",
+    "sha256": "a57455dc0675d55869482970b302d9e5b58d36c16698f83afa2b2ba20088cb75",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

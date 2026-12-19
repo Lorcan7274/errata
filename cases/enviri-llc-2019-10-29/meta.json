@@ -1,0 +1,40 @@
+{
+  "case_id": "enviri-llc-2019-10-29",
+  "company": "ENVIRI LLC",
+  "tickers": [],
+  "cik": 45876,
+  "report_date": "2019-10-29",
+  "original": {
+    "adsh": "0000045876-19-000139",
+    "filed": "2019-10-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/45876/000004587619000139/0000045876-19-000139.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pressreleasefinancials.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/45876/000004587619000139/pressreleasefinancials.htm",
+    "sha256": "2c6aed7b69396240c46014e092fdb7fdd2d40b2eca10ff288ef10e59d2afecbf"
+  },
+  "amendment": {
+    "adsh": "0000045876-19-000142",
+    "filed": "2019-10-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/45876/000004587619000142/0000045876-19-000142.txt",
+    "exhibit": "EX-99.1",
+    "filename": "pressreleasefinancials.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/45876/000004587619000142/pressreleasefinancials.htm",
+    "sha256": "ab6d38fdc68e065888c3ffd789c479f6b2441814466b3b90d2160377bece1db7",
+    "main_filename": "a8-kadocumentxearnings.htm"
+  },
+  "evidence": {
+    "adsh": "0000045876-19-000143",
+    "form": "10-Q",
+    "period": "2019-09-30",
+    "filed": "2019-10-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/45876/000004587619000143/0000045876-19-000143.txt",
+    "filename": "hsc-0930201910q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/45876/000004587619000143/hsc-0930201910q.htm",
+    "sha256": "b078f20df423f8b725795a17be8147f070b540f91f76bf6c07ffc1de031a02b8",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

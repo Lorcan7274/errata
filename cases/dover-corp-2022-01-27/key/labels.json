@@ -1,0 +1,143 @@
+{
+  "entries": [
+    {
+      "start": 38135,
+      "end": 38140,
+      "old": "25.0%",
+      "new": "73.5%",
+      "context": "| Engineered Products | 24.8% | 25.0% |  | 15.7% |  | 19.7% | 33.2% |",
+      "checkable": false
+    },
+    {
+      "start": 38146,
+      "end": 38151,
+      "old": "15.7%",
+      "new": "30.3%",
+      "context": "| Engineered Products | 24.8% | 25.0% |  | 15.7% |  | 19.7% | 33.2% |",
+      "checkable": false
+    },
+    {
+      "start": 38207,
+      "end": 38212,
+      "old": "49.6%",
+      "new": "33.5%",
+      "context": "| Clean Energy & Fueling | 7.3% | 49.6% |  | 8.7% |  | (7.0)% | 11.2% |",
+      "checkable": false
+    },
+    {
+      "start": 38218,
+      "end": 38222,
+      "old": "8.7%",
+      "new": "15.8%",
+      "context": "| Clean Energy & Fueling | 7.3% | 49.6% |  | 8.7% |  | (7.0)% | 11.2% |",
+      "checkable": true
+    },
+    {
+      "start": 38281,
+      "end": 38286,
+      "old": "29.8%",
+      "new": "26.6%",
+      "context": "| Imaging & Identification | 0.1% | 29.8% |  | 15.5% |  | 0.7% | 7.7% |",
+      "checkable": true
+    },
+    {
+      "start": 38292,
+      "end": 38297,
+      "old": "15.5%",
+      "new": "7.5%",
+      "context": "| Imaging & Identification | 0.1% | 29.8% |  | 15.5% |  | 0.7% | 7.7% |",
+      "checkable": true
+    },
+    {
+      "start": 38355,
+      "end": 38360,
+      "old": "37.6%",
+      "new": "81.7%",
+      "context": "| Pumps & Process Solutions | 44.0% | 37.6% |  | 4.6% |  | 26.3% | 48.2% |",
+      "checkable": false
+    },
+    {
+      "start": 38366,
+      "end": 38370,
+      "old": "4.6%",
+      "new": "50.1%",
+      "context": "| Pumps & Process Solutions | 44.0% | 37.6% |  | 4.6% |  | 26.3% | 48.2% |",
+      "checkable": false
+    },
+    {
+      "start": 38442,
+      "end": 38447,
+      "old": "43.0%",
+      "new": "83.1%",
+      "context": "| Climate & Sustainability Technologies | 50.7% | 43.0% |  | 0.1% |  | 69.9% | 53.3% |",
+      "checkable": false
+    },
+    {
+      "start": 38453,
+      "end": 38457,
+      "old": "0.1%",
+      "new": "19.7%",
+      "context": "| Climate & Sustainability Technologies | 50.7% | 43.0% |  | 0.1% |  | 69.9% | 53.3% |",
+      "checkable": false
+    },
+    {
+      "start": 38505,
+      "end": 38510,
+      "old": "29.7%",
+      "new": "61.2%",
+      "context": "| Total Organic | 26.5% | 29.7% |  | 13.2% |  | 22.2% | 31.9% |",
+      "checkable": false
+    },
+    {
+      "start": 38516,
+      "end": 38521,
+      "old": "13.2%",
+      "new": "24.8%",
+      "context": "| Total Organic | 26.5% | 29.7% |  | 13.2% |  | 22.2% | 31.9% |",
+      "checkable": false
+    },
+    {
+      "start": 38567,
+      "end": 38571,
+      "old": "1.3%",
+      "new": "2.0%",
+      "context": "| Acquisitions | 1.5% | 1.3% |  | 1.1% |  | 1.4% | 1.5% |",
+      "checkable": true
+    },
+    {
+      "start": 38693,
+      "end": 38697,
+      "old": "4.5%",
+      "new": "5.0%",
+      "context": "| Currency translation | 3.0% | 4.5% |  | 1.1% |  | (0.2)% | 2.1% |",
+      "checkable": true
+    },
+    {
+      "start": 38703,
+      "end": 38707,
+      "old": "1.1%",
+      "new": "1.3%",
+      "context": "| Currency translation | 3.0% | 4.5% |  | 1.1% |  | (0.2)% | 2.1% |",
+      "checkable": true
+    },
+    {
+      "start": 38748,
+      "end": 38753,
+      "old": "35.5%",
+      "new": "68.2%",
+      "context": "| Total* | 30.7% | 35.5% |  | 15.4% |  | 22.9% | 35.3% |",
+      "checkable": false
+    },
+    {
+      "start": 38759,
+      "end": 38764,
+      "old": "15.4%",
+      "new": "27.2%",
+      "context": "| Total* | 30.7% | 35.5% |  | 15.4% |  | 22.9% | 35.3% |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1742,
+  "share_changed": 0.0098,
+  "review_reasons": []
+}

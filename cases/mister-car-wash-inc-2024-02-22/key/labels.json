@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 4457,
+      "end": 4462,
+      "old": "-0.5%",
+      "new": "0.5%",
+      "context": "| Comparable-store sales growth % | -0.5% to 2.5% | 0.3% |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 405,
+  "share_changed": 0.0025,
+  "review_reasons": []
+}

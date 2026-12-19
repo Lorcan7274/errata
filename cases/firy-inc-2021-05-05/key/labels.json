@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 1265,
+      "end": 1270,
+      "old": "$31.1",
+      "new": "$(31.1)",
+      "context": "\u2022Adjusted EBITDA was $31.1 million during the first quarter of 2021, compared with $14.6 million in the prior year.",
+      "checkable": true
+    },
+    {
+      "start": 1327,
+      "end": 1332,
+      "old": "$14.6",
+      "new": "$(14.6)",
+      "context": "\u2022Adjusted EBITDA was $31.1 million during the first quarter of 2021, compared with $14.6 million in the prior year.",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 201,
+  "share_changed": 0.01,
+  "review_reasons": []
+}

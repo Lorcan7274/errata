@@ -1,0 +1,42 @@
+{
+  "case_id": "apogee-enterprises-inc-2022-06-23",
+  "company": "APOGEE ENTERPRISES, INC.",
+  "tickers": [
+    "APOG"
+  ],
+  "cik": 6845,
+  "report_date": "2022-06-23",
+  "original": {
+    "adsh": "0000006845-22-000012",
+    "filed": "2022-06-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684522000012/0000006845-22-000012.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a052822fy23q1results.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/6845/000000684522000012/a052822fy23q1results.htm",
+    "sha256": "54fb8c93acc4d9fa976076564c705b8ee821c0b1bb64a334ce62de55062ebea0"
+  },
+  "amendment": {
+    "adsh": "0000006845-22-000014",
+    "filed": "2022-06-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684522000014/0000006845-22-000014.txt",
+    "exhibit": "EX-99.1",
+    "filename": "a052822fy23q1results.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/6845/000000684522000014/a052822fy23q1results.htm",
+    "sha256": "e5f2b5dfa3c8cfc43159c21994801e9b07a1a25ac78eaefbfbd86dc527f5f066",
+    "main_filename": "apog-20220623.htm"
+  },
+  "evidence": {
+    "adsh": "0000006845-22-000020",
+    "form": "10-Q",
+    "period": "2022-05-28",
+    "filed": "2022-07-01",
+    "url": "https://www.sec.gov/Archives/edgar/data/6845/000000684522000020/0000006845-22-000020.txt",
+    "filename": "apog-20220528.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/6845/000000684522000020/apog-20220528.htm",
+    "sha256": "c4a2ec134c06fb6755125cee06ca5f29f1dee5bef35a970b206257f393ca913c",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

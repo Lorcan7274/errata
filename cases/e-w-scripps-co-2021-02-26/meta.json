@@ -1,0 +1,42 @@
+{
+  "case_id": "e-w-scripps-co-2021-02-26",
+  "company": "E.W. SCRIPPS Co",
+  "tickers": [
+    "SSP"
+  ],
+  "cik": 832428,
+  "report_date": "2021-02-26",
+  "original": {
+    "adsh": "0000832428-21-000014",
+    "filed": "2021-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/832428/000083242821000014/0000832428-21-000014.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ssp-2021226ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/832428/000083242821000014/ssp-2021226ex991.htm",
+    "sha256": "f94b6e3848ada58fefe2493618890c41979c91c03553e94c0f9a3451ca1fb138"
+  },
+  "amendment": {
+    "adsh": "0000832428-21-000016",
+    "filed": "2021-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/832428/000083242821000016/0000832428-21-000016.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ssp-2021226ex991amended.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/832428/000083242821000016/ssp-2021226ex991amended.htm",
+    "sha256": "f2650e5956c1bd0042117189ac4bd24a2671c85ffe53b357efb0cdeb531f732a",
+    "main_filename": "ssp-20210226.htm"
+  },
+  "evidence": {
+    "adsh": "0000832428-21-000019",
+    "form": "10-K",
+    "period": "2020-12-31",
+    "filed": "2021-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/832428/000083242821000019/0000832428-21-000019.txt",
+    "filename": "ssp-20201231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/832428/000083242821000019/ssp-20201231.htm",
+    "sha256": "34baceba27a5f63d4df2c676f0a477d1733ebc105d18a10b983d1e20eadda745",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

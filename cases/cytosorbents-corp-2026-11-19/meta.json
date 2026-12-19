@@ -1,0 +1,45 @@
+{
+  "case_id": "cytosorbents-corp-2026-11-19",
+  "company": "Cytosorbents Corp",
+  "tickers": [
+    "CTSO"
+  ],
+  "cik": 1175151,
+  "report_date": "2026-11-12",
+  "original": {
+    "adsh": "0000929638-26-004267",
+    "filed": "2026-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1175151/000092963826004267/0000929638-26-004267.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1175151/000092963826004267/exhibit99-1.htm",
+    "sha256": "c8687a13d404a66f3250af9418fb1b5d382fad12f2c4fb45d643a7c902bb1a12"
+  },
+  "amendment": {
+    "adsh": "0001104659-26-129936",
+    "filed": "2026-11-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129936/0001104659-26-129936.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2630146d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129936/tm2630146d1_ex99-1.htm",
+    "sha256": "7bd76a56ce38d0dc5e3ba82d81b77f9429a19fc2df413e97b00b39d4e1f3e6fb",
+    "main_filename": "tm2630146d1_8k.htm"
+  },
+  "evidence": {
+    "adsh": "0001104659-26-129935",
+    "form": "10-Q",
+    "period": "2026-09-30",
+    "filed": "2026-11-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/0001104659-26-129935.txt",
+    "filename": "ctso-20260930x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926129935/ctso-20260930x10q.htm",
+    "sha256": "008da518703fc1aaf758efdad84d7e898a44a4b3b4e850192188de05524746a7",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "15% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

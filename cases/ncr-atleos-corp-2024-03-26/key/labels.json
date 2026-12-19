@@ -1,0 +1,673 @@
+{
+  "entries": [
+    {
+      "start": 598,
+      "end": 602,
+      "old": "$161",
+      "new": "$165",
+      "context": "\u2013Net loss attributable to Atleos of $161 million on a GAAP basis; GAAP basis diluted loss per share attributable to Atleos of $2.28 and Non-GAAP diluted earnings per share of $0.69",
+      "checkable": true
+    },
+    {
+      "start": 688,
+      "end": 693,
+      "old": "$2.28",
+      "new": "$2.34",
+      "context": "\u2013Net loss attributable to Atleos of $161 million on a GAAP basis; GAAP basis diluted loss per share attributable to Atleos of $2.28 and Non-GAAP diluted earnings per share of $0.69",
+      "checkable": false
+    },
+    {
+      "start": 737,
+      "end": 742,
+      "old": "$0.69",
+      "new": "$0.64",
+      "context": "\u2013Net loss attributable to Atleos of $161 million on a GAAP basis; GAAP basis diluted loss per share attributable to Atleos of $2.28 and Non-GAAP diluted earnings per share of $0.69",
+      "checkable": false
+    },
+    {
+      "start": 3306,
+      "end": 3310,
+      "old": "$161",
+      "new": "$165",
+      "context": "\u2022Fourth quarter net loss attributable to Atleos was $161 million on a GAAP basis, compared to net income attributable to Atleos of $7 million in the prior year period.",
+      "checkable": true
+    },
+    {
+      "start": 24797,
+      "end": 24801,
+      "old": "(69)",
+      "new": "(75)",
+      "context": "| Interest expense | (69) | \u2014 | (71) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 24808,
+      "end": 24812,
+      "old": "(71)",
+      "new": "(77)",
+      "context": "| Interest expense | (69) | \u2014 | (71) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 24985,
+      "end": 24990,
+      "old": "(149)",
+      "new": "(155)",
+      "context": "| Total interest and other expense, net | (149) | (89) | (158) | (112) |",
+      "checkable": true
+    },
+    {
+      "start": 25000,
+      "end": 25005,
+      "old": "(158)",
+      "new": "(164)",
+      "context": "| Total interest and other expense, net | (149) | (89) | (158) | (112) |",
+      "checkable": true
+    },
+    {
+      "start": 25047,
+      "end": 25052,
+      "old": "(114)",
+      "new": "(120)",
+      "context": "| Income before income taxes | (114) | 1 | 113 | 157 |",
+      "checkable": true
+    },
+    {
+      "start": 25059,
+      "end": 25062,
+      "old": "113",
+      "new": "107",
+      "context": "| Income before income taxes | (114) | 1 | 113 | 157 |",
+      "checkable": true
+    },
+    {
+      "start": 25088,
+      "end": 25095,
+      "old": "(10.4)%",
+      "new": "(10.9)%",
+      "context": "| % of Revenue | (10.4)% | 0.1% | 2.7% | 3.8% |",
+      "checkable": true
+    },
+    {
+      "start": 25105,
+      "end": 25109,
+      "old": "2.7%",
+      "new": "2.6%",
+      "context": "| % of Revenue | (10.4)% | 0.1% | 2.7% | 3.8% |",
+      "checkable": true
+    },
+    {
+      "start": 25152,
+      "end": 25154,
+      "old": "46",
+      "new": "44",
+      "context": "| Income tax expense (benefit) | 46 | (4) | 241 | 50 |",
+      "checkable": true
+    },
+    {
+      "start": 25163,
+      "end": 25166,
+      "old": "241",
+      "new": "239",
+      "context": "| Income tax expense (benefit) | 46 | (4) | 241 | 50 |",
+      "checkable": true
+    },
+    {
+      "start": 25196,
+      "end": 25201,
+      "old": "(160)",
+      "new": "(164)",
+      "context": "| Net income (loss) | (160) | 5 | (128) | 107 |",
+      "checkable": true
+    },
+    {
+      "start": 25208,
+      "end": 25213,
+      "old": "(128)",
+      "new": "(132)",
+      "context": "| Net income (loss) | (160) | 5 | (128) | 107 |",
+      "checkable": true
+    },
+    {
+      "start": 25350,
+      "end": 25356,
+      "old": "$(161)",
+      "new": "$(165)",
+      "context": "| Net income (loss) attributable to Atleos | $(161) | $7 | $(130) | $108 |",
+      "checkable": true
+    },
+    {
+      "start": 25364,
+      "end": 25370,
+      "old": "$(130)",
+      "new": "$(134)",
+      "context": "| Net income (loss) attributable to Atleos | $(161) | $7 | $(130) | $108 |",
+      "checkable": true
+    },
+    {
+      "start": 25475,
+      "end": 25482,
+      "old": "$(2.28)",
+      "new": "$(2.34)",
+      "context": "| Net income (loss) per share attributable to Atleos common stockholders - basic and diluted | $(2.28) | $0.10 | $(1.84) | $1.53 |",
+      "checkable": false
+    },
+    {
+      "start": 25493,
+      "end": 25500,
+      "old": "$(1.84)",
+      "new": "$(1.90)",
+      "context": "| Net income (loss) per share attributable to Atleos common stockholders - basic and diluted | $(2.28) | $0.10 | $(1.84) | $1.53 |",
+      "checkable": true
+    },
+    {
+      "start": 26557,
+      "end": 26561,
+      "old": "$375",
+      "new": "$339",
+      "context": "| Cash and cash equivalents | $375 | $293 |",
+      "checkable": true
+    },
+    {
+      "start": 26689,
+      "end": 26692,
+      "old": "704",
+      "new": "714",
+      "context": "| Accounts receivable, net of allowances of $14 and $16 as of December 31, 2023 and December 31, 2022, respectively | 704 | 455 |",
+      "checkable": true
+    },
+    {
+      "start": 26796,
+      "end": 26799,
+      "old": "180",
+      "new": "238",
+      "context": "| Restricted cash | 180 | 204 |",
+      "checkable": true
+    },
+    {
+      "start": 26845,
+      "end": 26848,
+      "old": "276",
+      "new": "271",
+      "context": "| Prepaid and other current assets | 276 | 231 |",
+      "checkable": true
+    },
+    {
+      "start": 26882,
+      "end": 26887,
+      "old": "1,868",
+      "new": "1,895",
+      "context": "| Total current assets | 1,868 | 1,649 |",
+      "checkable": true
+    },
+    {
+      "start": 26937,
+      "end": 26940,
+      "old": "471",
+      "new": "470",
+      "context": "| Property, plant and equipment, net | 471 | 412 |",
+      "checkable": true
+    },
+    {
+      "start": 27038,
+      "end": 27040,
+      "old": "97",
+      "new": "144",
+      "context": "| Operating lease assets | 97 | 85 |",
+      "checkable": true
+    },
+    {
+      "start": 27192,
+      "end": 27195,
+      "old": "165",
+      "new": "173",
+      "context": "| Other assets | 165 | 123 |",
+      "checkable": true
+    },
+    {
+      "start": 27221,
+      "end": 27227,
+      "old": "$5,660",
+      "new": "$5,741",
+      "context": "| Total assets | $5,660 | $5,772 |",
+      "checkable": true
+    },
+    {
+      "start": 27429,
+      "end": 27432,
+      "old": "382",
+      "new": "500",
+      "context": "| Accounts payable | 382 | 350 |",
+      "checkable": true
+    },
+    {
+      "start": 27522,
+      "end": 27525,
+      "old": "195",
+      "new": "151",
+      "context": "| Payroll and benefits liabilities | 195 | 69 |",
+      "checkable": true
+    },
+    {
+      "start": 27558,
+      "end": 27561,
+      "old": "328",
+      "new": "325",
+      "context": "| Contract liabilities | 328 | 356 |",
+      "checkable": true
+    },
+    {
+      "start": 27597,
+      "end": 27600,
+      "old": "160",
+      "new": "218",
+      "context": "| Settlement liabilities | 160 | 212 |",
+      "checkable": true
+    },
+    {
+      "start": 27639,
+      "end": 27642,
+      "old": "364",
+      "new": "477",
+      "context": "| Other current liabilities | 364 | 261 |",
+      "checkable": true
+    },
+    {
+      "start": 27681,
+      "end": 27686,
+      "old": "1,505",
+      "new": "1,747",
+      "context": "| Total current liabilities | 1,505 | 1,369 |",
+      "checkable": true
+    },
+    {
+      "start": 27819,
+      "end": 27822,
+      "old": "385",
+      "new": "389",
+      "context": "| Pension and indemnity plan liabilities | 385 | 22 |",
+      "checkable": true
+    },
+    {
+      "start": 27889,
+      "end": 27891,
+      "old": "46",
+      "new": "60",
+      "context": "| Postretirement and postemployment benefits liabilities | 46 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 27964,
+      "end": 27966,
+      "old": "69",
+      "new": "109",
+      "context": "| Operating lease liabilities | 69 | 59 |",
+      "checkable": true
+    },
+    {
+      "start": 28077,
+      "end": 28082,
+      "old": "5,154",
+      "new": "5,454",
+      "context": "| Total liabilities | 5,154 | 2,510 |",
+      "checkable": true
+    },
+    {
+      "start": 28448,
+      "end": 28451,
+      "old": "404",
+      "new": "181",
+      "context": "| Retained earnings | 404 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 28560,
+      "end": 28562,
+      "old": "82",
+      "new": "86",
+      "context": "| Accumulated other comprehensive income (loss) | 82 | (63) |",
+      "checkable": true
+    },
+    {
+      "start": 28610,
+      "end": 28613,
+      "old": "503",
+      "new": "284",
+      "context": "| Total Atleos stockholders' equity | 503 | 3,263 |",
+      "checkable": true
+    },
+    {
+      "start": 28710,
+      "end": 28713,
+      "old": "506",
+      "new": "287",
+      "context": "| Total stockholders' equity | 506 | 3,262 |",
+      "checkable": true
+    },
+    {
+      "start": 28771,
+      "end": 28777,
+      "old": "$5,660",
+      "new": "$5,741",
+      "context": "| Total liabilities and stockholders' equity | $5,660 | $5,772 |",
+      "checkable": true
+    },
+    {
+      "start": 29092,
+      "end": 29098,
+      "old": "$(160)",
+      "new": "$(164)",
+      "context": "| Net income (loss) | $(160) | $5 | $(128) | $107 |",
+      "checkable": true
+    },
+    {
+      "start": 29106,
+      "end": 29112,
+      "old": "$(128)",
+      "new": "$(132)",
+      "context": "| Net income (loss) | $(160) | $5 | $(128) | $107 |",
+      "checkable": true
+    },
+    {
+      "start": 29299,
+      "end": 29301,
+      "old": "36",
+      "new": "35",
+      "context": "| Amortization expense | 36 | 33 | 129 | 132 |",
+      "checkable": true
+    },
+    {
+      "start": 29309,
+      "end": 29312,
+      "old": "129",
+      "new": "128",
+      "context": "| Amortization expense | 36 | 33 | 129 | 132 |",
+      "checkable": true
+    },
+    {
+      "start": 29404,
+      "end": 29408,
+      "old": "(17)",
+      "new": "(19)",
+      "context": "| Deferred income taxes | (17) | (6) | 76 | (28) |",
+      "checkable": true
+    },
+    {
+      "start": 29417,
+      "end": 29419,
+      "old": "76",
+      "new": "74",
+      "context": "| Deferred income taxes | (17) | (6) | 76 | (28) |",
+      "checkable": true
+    },
+    {
+      "start": 29566,
+      "end": 29568,
+      "old": "54",
+      "new": "(91)",
+      "context": "| Receivables | 54 | 18 | 93 | (78) |",
+      "checkable": true
+    },
+    {
+      "start": 29576,
+      "end": 29578,
+      "old": "93",
+      "new": "(52)",
+      "context": "| Receivables | 54 | 18 | 93 | (78) |",
+      "checkable": true
+    },
+    {
+      "start": 29669,
+      "end": 29671,
+      "old": "97",
+      "new": "88",
+      "context": "| Inventories | 97 | 49 | 62 | (10) |",
+      "checkable": true
+    },
+    {
+      "start": 29679,
+      "end": 29681,
+      "old": "62",
+      "new": "53",
+      "context": "| Inventories | 97 | 49 | 62 | (10) |",
+      "checkable": true
+    },
+    {
+      "start": 29778,
+      "end": 29780,
+      "old": "42",
+      "new": "115",
+      "context": "| Current payables and accrued expenses | 42 | (91) | 67 | (78) |",
+      "checkable": true
+    },
+    {
+      "start": 29790,
+      "end": 29792,
+      "old": "67",
+      "new": "140",
+      "context": "| Current payables and accrued expenses | 42 | (91) | 67 | (78) |",
+      "checkable": true
+    },
+    {
+      "start": 29827,
+      "end": 29830,
+      "old": "(6)",
+      "new": "\u2014",
+      "context": "| Contract liabilities | (6) | 25 | (6) | 44 |",
+      "checkable": true
+    },
+    {
+      "start": 29838,
+      "end": 29841,
+      "old": "(6)",
+      "new": "\u2014",
+      "context": "| Contract liabilities | (6) | 25 | (6) | 44 |",
+      "checkable": true
+    },
+    {
+      "start": 29935,
+      "end": 29936,
+      "old": "5",
+      "new": "138",
+      "context": "| Other assets and liabilities | 5 | (119) | 13 | (34) |",
+      "checkable": true
+    },
+    {
+      "start": 29947,
+      "end": 29949,
+      "old": "13",
+      "new": "146",
+      "context": "| Other assets and liabilities | 5 | (119) | 13 | (34) |",
+      "checkable": true
+    },
+    {
+      "start": 30015,
+      "end": 30020,
+      "old": "$(43)",
+      "new": "$8",
+      "context": "| Net cash (used in) provided by operating activities | $(43) | $33 | $304 | $274 |",
+      "checkable": true
+    },
+    {
+      "start": 30029,
+      "end": 30033,
+      "old": "$304",
+      "new": "$355",
+      "context": "| Net cash (used in) provided by operating activities | $(43) | $33 | $304 | $274 |",
+      "checkable": true
+    },
+    {
+      "start": 30661,
+      "end": 30662,
+      "old": "\u2014",
+      "new": "253",
+      "context": "| Proceeds from related party borrowings | \u2014 | (203) | 159 | 68 |",
+      "checkable": true
+    },
+    {
+      "start": 30673,
+      "end": 30676,
+      "old": "159",
+      "new": "412",
+      "context": "| Proceeds from related party borrowings | \u2014 | (203) | 159 | 68 |",
+      "checkable": true
+    },
+    {
+      "start": 31143,
+      "end": 31146,
+      "old": "(2)",
+      "new": null,
+      "context": "| Principal payments for finance lease obligations | (1) | (1) | (2) | (2) |",
+      "checkable": false
+    },
+    {
+      "start": 31199,
+      "end": 31202,
+      "old": "(4)",
+      "new": "(286)",
+      "context": "| Net transfers (to) from NCR Corporation | (4) | 98 | 222 | 721 |",
+      "checkable": false
+    },
+    {
+      "start": 31210,
+      "end": 31213,
+      "old": "222",
+      "new": "(60)",
+      "context": "| Net transfers (to) from NCR Corporation | (4) | 98 | 222 | 721 |",
+      "checkable": true
+    },
+    {
+      "start": 31421,
+      "end": 31429,
+      "old": "$(2,069)",
+      "new": "$(2,098)",
+      "context": "| Net cash provided by (used in) financing activities | $(2,069) | $(44) | $60 | $183 |",
+      "checkable": false
+    },
+    {
+      "start": 31440,
+      "end": 31443,
+      "old": "$60",
+      "new": "$31",
+      "context": "| Net cash provided by (used in) financing activities | $(2,069) | $(44) | $60 | $183 |",
+      "checkable": true
+    },
+    {
+      "start": 31629,
+      "end": 31637,
+      "old": "$(2,166)",
+      "new": "$(2,144)",
+      "context": "| Increase (decrease) in cash, cash equivalents, and restricted cash | $(2,166) | $(3) | $65 | $29 |",
+      "checkable": false
+    },
+    {
+      "start": 31647,
+      "end": 31650,
+      "old": "$65",
+      "new": "$87",
+      "context": "| Increase (decrease) in cash, cash equivalents, and restricted cash | $(2,166) | $(3) | $65 | $29 |",
+      "checkable": true
+    },
+    {
+      "start": 31820,
+      "end": 31824,
+      "old": "$564",
+      "new": "$586",
+      "context": "| Cash, cash equivalents, and restricted cash at end of period | $564 | $499 | $564 | $499 |",
+      "checkable": true
+    },
+    {
+      "start": 31834,
+      "end": 31838,
+      "old": "$564",
+      "new": "$586",
+      "context": "| Cash, cash equivalents, and restricted cash at end of period | $564 | $499 | $564 | $499 |",
+      "checkable": true
+    },
+    {
+      "start": 33211,
+      "end": 33217,
+      "old": "$(161)",
+      "new": "$(165)",
+      "context": "| GAAP Results | $198 | 18.0% |  | $35 | $(161) | $(2.28) |",
+      "checkable": true
+    },
+    {
+      "start": 33220,
+      "end": 33227,
+      "old": "$(2.28)",
+      "new": "$(2.34)",
+      "context": "| GAAP Results | $198 | 18.0% |  | $35 | $(161) | $(2.28) |",
+      "checkable": false
+    },
+    {
+      "start": 33746,
+      "end": 33749,
+      "old": "$51",
+      "new": "$47",
+      "context": "| Non-GAAP Adjusted Results | $272 | 24.8% |  | $150 | $51 | $0.69 |",
+      "checkable": true
+    },
+    {
+      "start": 33752,
+      "end": 33757,
+      "old": "$0.69",
+      "new": "$0.64",
+      "context": "| Non-GAAP Adjusted Results | $272 | 24.8% |  | $150 | $51 | $0.69 |",
+      "checkable": false
+    },
+    {
+      "start": 36184,
+      "end": 36190,
+      "old": "$(161)",
+      "new": "$(165)",
+      "context": "| Net income (loss) attributable to Atleos (GAAP) | $(161) | $7 |",
+      "checkable": true
+    },
+    {
+      "start": 36219,
+      "end": 36221,
+      "old": "69",
+      "new": "75",
+      "context": "| Interest expense | 69 | 8 |",
+      "checkable": true
+    },
+    {
+      "start": 36281,
+      "end": 36283,
+      "old": "46",
+      "new": "44",
+      "context": "| Income tax expense | 46 | (4) |",
+      "checkable": true
+    },
+    {
+      "start": 36867,
+      "end": 36872,
+      "old": "$(43)",
+      "new": "$8",
+      "context": "| Net cash provided by (used in) operating activities | $(43) | $33 |",
+      "checkable": true
+    },
+    {
+      "start": 36966,
+      "end": 36968,
+      "old": "49",
+      "new": "(8)",
+      "context": "| Restricted cash settlement activity | 49 | 36 |",
+      "checkable": true
+    },
+    {
+      "start": 37111,
+      "end": 37116,
+      "old": "$(62)",
+      "new": "$(68)",
+      "context": "| Adjusted free cash flow-unrestricted | $(62) | $43 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 576,
+  "share_changed": 0.1441,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "cohen-co-inc-2022-05-05",
+  "company": "Cohen & Co Inc.",
+  "tickers": [
+    "COHN"
+  ],
+  "cik": 1270436,
+  "report_date": "2022-05-05",
+  "original": {
+    "adsh": "0001104659-22-056180",
+    "filed": "2022-05-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1270436/000110465922056180/0001104659-22-056180.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2214399d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1270436/000110465922056180/tm2214399d1_ex99-1.htm",
+    "sha256": "8d9ab22a51bd13b0b349e0bf0ee6bea6246f8502f3eafc069665bbf1fad415a5"
+  },
+  "amendment": {
+    "adsh": "0001104659-22-056311",
+    "filed": "2022-05-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1270436/000110465922056311/0001104659-22-056311.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2214621d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1270436/000110465922056311/tm2214621d1_ex99-1.htm",
+    "sha256": "e159eef59d67e757e7ed0531f7ac02991c6b1e4b2bf9705d8809479c7ca3ab76",
+    "main_filename": "tm2214621d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001437749-22-011264",
+    "form": "10-Q",
+    "period": "2022-03-31",
+    "filed": "2022-05-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1270436/000143774922011264/0001437749-22-011264.txt",
+    "filename": "cohn20220331_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1270436/000143774922011264/cohn20220331_10q.htm",
+    "sha256": "68ba06ec57bdeff8809bf2f5cf9dbae95a225ad411bbb8ac4344a93389f78cd0",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

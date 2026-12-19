@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "start": 1366,
+      "end": 1371,
+      "old": "23.8%",
+      "new": "12%",
+      "context": "| \u25cf | Operating expenses decreased 23.8% to approximately $14.2 million in the third quarter of 2023, compared to approximately $17.5 million in the third quarter of 2022. Total operating expenses decreased 4.62% from $53.2 million to $50.6 million. |",
+      "checkable": true
+    },
+    {
+      "start": 1389,
+      "end": 1394,
+      "old": "$14.2",
+      "new": "$15.4",
+      "context": "| \u25cf | Operating expenses decreased 23.8% to approximately $14.2 million in the third quarter of 2023, compared to approximately $17.5 million in the third quarter of 2022. Total operating expenses decreased 4.62% from $53.2 million to $50.6 million. |",
+      "checkable": false
+    },
+    {
+      "start": 1538,
+      "end": 1543,
+      "old": "4.62%",
+      "new": "2.4%",
+      "context": "| \u25cf | Operating expenses decreased 23.8% to approximately $14.2 million in the third quarter of 2023, compared to approximately $17.5 million in the third quarter of 2022. Total operating expenses decreased 4.62% from $53.2 million to $50.6 million. |",
+      "checkable": false
+    },
+    {
+      "start": 1566,
+      "end": 1571,
+      "old": "$50.6",
+      "new": null,
+      "context": "| \u25cf | Operating expenses decreased 23.8% to approximately $14.2 million in the third quarter of 2023, compared to approximately $17.5 million in the third quarter of 2022. Total operating expenses decreased 4.62% from $53.2 million to $50.6 million. |",
+      "checkable": false
+    },
+    {
+      "start": 1696,
+      "end": 1700,
+      "old": "$8.4",
+      "new": null,
+      "context": "| \u25cf | Net loss attributable to common shareholders in the third quarter of 2023 was approximately $8.4 million, or $(0.27) per share, compared to net income of approximately $539 thousand, or $0.05 per share, in the third quarter of 2022. |",
+      "checkable": false
+    },
+    {
+      "start": 1713,
+      "end": 1720,
+      "old": "$(0.27)",
+      "new": "$(0.46)",
+      "context": "| \u25cf | Net loss attributable to common shareholders in the third quarter of 2023 was approximately $8.4 million, or $(0.27) per share, compared to net income of approximately $539 thousand, or $0.05 per share, in the third quarter of 2022. |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 33,
+  "share_changed": 0.1818,
+  "review_reasons": [
+    "18% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "case_id": "sr-bancorp-inc-2025-09-12",
+  "company": "SR Bancorp, Inc.",
+  "tickers": [
+    "SRBK"
+  ],
+  "cik": 1951276,
+  "report_date": "2025-07-31",
+  "original": {
+    "adsh": "0000950170-25-100873",
+    "filed": "2025-07-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951276/000095017025100873/0000950170-25-100873.txt",
+    "exhibit": "EX-99.1",
+    "filename": "srbk-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1951276/000095017025100873/srbk-ex99_1.htm",
+    "sha256": "678792001fb07c757f628a10abb94478c2ce31fb8f9fa5dd9db65fd7fc609673"
+  },
+  "amendment": {
+    "adsh": "0000950170-25-114518",
+    "filed": "2025-09-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951276/000095017025114518/0000950170-25-114518.txt",
+    "exhibit": "EX-99.1",
+    "filename": "srbk-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1951276/000095017025114518/srbk-ex99_1.htm",
+    "sha256": "79b142ba7de081f6264305f27ee7c019c356a5c86544764a81cbb3b9fd4c6457",
+    "main_filename": "srbk-20250731.htm"
+  },
+  "evidence": {
+    "adsh": "0001193125-25-223165",
+    "form": "10-K",
+    "period": "2025-06-30",
+    "filed": "2025-09-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951276/000119312525223165/0001193125-25-223165.txt",
+    "filename": "srbk-20250630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1951276/000119312525223165/srbk-20250630.htm",
+    "sha256": "fdfdebf101c82218a64151d062d10928e771f21e5b08e1389a32ffffb818d1ba",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "19% of numeric tokens changed",
+    "no explanatory note found",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

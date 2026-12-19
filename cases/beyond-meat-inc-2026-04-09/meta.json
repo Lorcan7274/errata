@@ -1,0 +1,42 @@
+{
+  "case_id": "beyond-meat-inc-2026-04-09",
+  "company": "BEYOND MEAT, INC.",
+  "tickers": [
+    "BYND"
+  ],
+  "cik": 1655210,
+  "report_date": "2026-03-31",
+  "original": {
+    "adsh": "0001655210-26-000016",
+    "filed": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000016/0001655210-26-000016.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991pressrelease-q4andful.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000016/ex991pressrelease-q4andful.htm",
+    "sha256": "cec603a966d80c79859dca502316fe364eaa658a30eb49815d790b3b1a494bd6"
+  },
+  "amendment": {
+    "adsh": "0001655210-26-000027",
+    "filed": "2026-04-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000027/0001655210-26-000027.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991pressrelease-q4andful.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000027/ex991pressrelease-q4andful.htm",
+    "sha256": "3a30cb65f1a8deee660c25870cc4114faea4b3a724db41d2798ecefac37ccdfb",
+    "main_filename": "bynd-20260331.htm"
+  },
+  "evidence": {
+    "adsh": "0001655210-26-000022",
+    "form": "10-K",
+    "period": "2025-12-31",
+    "filed": "2026-04-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000022/0001655210-26-000022.txt",
+    "filename": "bynd-20251231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1655210/000165521026000022/bynd-20251231.htm",
+    "sha256": "d23998128ab3bab591270fc14cb0d9f3582c3f2d03d8e757f8bc0e73e9710c91",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

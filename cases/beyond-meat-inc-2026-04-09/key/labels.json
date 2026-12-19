@@ -1,0 +1,687 @@
+{
+  "entries": [
+    {
+      "start": 1206,
+      "end": 1212,
+      "old": "$132.7",
+      "new": "$133.6",
+      "context": "\u2022Loss from operations was $132.7 million, or operating margin of -215.5%, compared to loss from operations of $37.8 million, or operating margin of -49.3%, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 1245,
+      "end": 1252,
+      "old": "-215.5%",
+      "new": "-217.0%",
+      "context": "\u2022Loss from operations was $132.7 million, or operating margin of -215.5%, compared to loss from operations of $37.8 million, or operating margin of -49.3%, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 1392,
+      "end": 1397,
+      "old": "$48.1",
+      "new": "$49.0",
+      "context": "\u25e6Loss from operations included $48.1 million in non-cash charges related to the loss from write-down of assets held for sale.",
+      "checkable": true
+    },
+    {
+      "start": 2460,
+      "end": 2466,
+      "old": "$409.9",
+      "new": "$409.0",
+      "context": "\u2022Net income was $409.9 million, compared to net loss of $(44.9) million in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 2780,
+      "end": 2787,
+      "old": "$(0.29)",
+      "new": "$(0.28)",
+      "context": "Net loss per share available to common stockholders-diluted was $(0.29), compared to net loss per share available to common stockholders-diluted of $(0.65) in the year-ago period",
+      "checkable": false
+    },
+    {
+      "start": 3003,
+      "end": 3008,
+      "old": "$69.0",
+      "new": "$69.9",
+      "context": "\u2022Adjusted EBITDA was a loss of $69.0 million, or -112.1% of net revenues, compared to an Adjusted EBITDA loss of $26.0 million, or -33.9% of net revenues, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 3021,
+      "end": 3028,
+      "old": "-112.1%",
+      "new": "-113.5%",
+      "context": "\u2022Adjusted EBITDA was a loss of $69.0 million, or -112.1% of net revenues, compared to an Adjusted EBITDA loss of $26.0 million, or -33.9% of net revenues, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 3686,
+      "end": 3692,
+      "old": "$332.7",
+      "new": "$333.6",
+      "context": "\u2022Loss from operations was $332.7 million, or operating margin of -120.8%, compared to loss from operations of $156.1 million, or operating margin of -47.8%, in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 3725,
+      "end": 3732,
+      "old": "-120.8%",
+      "new": "-121.1%",
+      "context": "\u2022Loss from operations was $332.7 million, or operating margin of -120.8%, compared to loss from operations of $156.1 million, or operating margin of -47.8%, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 3936,
+      "end": 3941,
+      "old": "$48.1",
+      "new": "$49.0",
+      "context": "\u25e6Loss from operations included $51.3 million in loss from impairment of long-lived assets and $48.1 million in non-cash charges related to the loss on write-down of assets held for sale.",
+      "checkable": true
+    },
+    {
+      "start": 4780,
+      "end": 4786,
+      "old": "$219.9",
+      "new": "$219.0",
+      "context": "\u2022Net income was $219.9 million, compared to net loss of $(160.3) million in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 5117,
+      "end": 5124,
+      "old": "$(1.86)",
+      "new": "$(1.83)",
+      "context": "Net loss per share available to common stockholders-diluted in 2025 was $(1.86), compared to net loss per share available to common stockholders-diluted of $(2.43) in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 5341,
+      "end": 5347,
+      "old": "$178.4",
+      "new": "$179.3",
+      "context": "\u2022Adjusted EBITDA was a loss of $178.4 million, or -64.8% of net revenues, compared to an Adjusted EBITDA loss of $101.7 million, or -31.1% of net revenues, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 5360,
+      "end": 5366,
+      "old": "-64.8%",
+      "new": "-65.1%",
+      "context": "\u2022Adjusted EBITDA was a loss of $178.4 million, or -64.8% of net revenues, compared to an Adjusted EBITDA loss of $101.7 million, or -31.1% of net revenues, in the year-ago period.",
+      "checkable": true
+    },
+    {
+      "start": 12907,
+      "end": 12913,
+      "old": "$134.2",
+      "new": "$135.1",
+      "context": "Operating expenses were $134.2 million in the fourth quarter of 2025, compared to $47.8 million in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 13061,
+      "end": 13066,
+      "old": "$48.1",
+      "new": "$49.0",
+      "context": "Operating expenses in the fourth quarter of 2025 included $48.1 million in non-cash charges related to the loss from write-down of assets held for sale relating to certain property, plant and equipment that was no longer deemed core to our strategic objectives or required for our future operations.",
+      "checkable": true
+    },
+    {
+      "start": 14126,
+      "end": 14132,
+      "old": "$132.7",
+      "new": "$133.6",
+      "context": "Loss from operations in the fourth quarter of 2025 was $132.7 million, compared to $37.8 million in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 14886,
+      "end": 14892,
+      "old": "48,101",
+      "new": "48,987",
+      "context": "| Loss on write-down of assets held for sale | $ 48,101 |",
+      "checkable": true
+    },
+    {
+      "start": 15332,
+      "end": 15339,
+      "old": "101,802",
+      "new": "102,688",
+      "context": "| Total charges recorded in operating expenses | $ 101,802 |",
+      "checkable": false
+    },
+    {
+      "start": 15354,
+      "end": 15361,
+      "old": "105,705",
+      "new": "106,591",
+      "context": "| Total | $ 105,705 |",
+      "checkable": false
+    },
+    {
+      "start": 16025,
+      "end": 16031,
+      "old": "$409.9",
+      "new": "$409.0",
+      "context": "Net income was $409.9 million in the fourth quarter of 2025, compared to net loss of $44.9 million in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 16373,
+      "end": 16380,
+      "old": "$(0.29)",
+      "new": "$(0.28)",
+      "context": "Net loss per share available to common stockholders-diluted was $(0.29), compared to net loss per share available to common stockholders-diluted of $(0.65) in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 16700,
+      "end": 16705,
+      "old": "$69.0",
+      "new": "$69.9",
+      "context": "Adjusted EBITDA was a loss of $69.0 million, or -112.1% of net revenues, in the fourth quarter of 2025, compared to an Adjusted EBITDA loss of $26.0 million, or -33.9% of net revenues, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 16718,
+      "end": 16725,
+      "old": "-112.1%",
+      "new": "-113.5%",
+      "context": "Adjusted EBITDA was a loss of $69.0 million, or -112.1% of net revenues, in the fourth quarter of 2025, compared to an Adjusted EBITDA loss of $26.0 million, or -33.9% of net revenues, in the year-ago period.",
+      "checkable": false
+    },
+    {
+      "start": 51513,
+      "end": 51519,
+      "old": "48,101",
+      "new": "48,987",
+      "context": "| Loss on write-down of assets held for sale | 48,101 | \u2014 | 48,101 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 51526,
+      "end": 51532,
+      "old": "48,101",
+      "new": "48,987",
+      "context": "| Loss on write-down of assets held for sale | 48,101 | \u2014 | 48,101 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 51635,
+      "end": 51642,
+      "old": "134,167",
+      "new": "135,053",
+      "context": "| Total operating expenses | 134,167 | 47,816 | 340,381 | 197,823 |",
+      "checkable": false
+    },
+    {
+      "start": 51654,
+      "end": 51661,
+      "old": "340,381",
+      "new": "341,267",
+      "context": "| Total operating expenses | 134,167 | 47,816 | 340,381 | 197,823 |",
+      "checkable": true
+    },
+    {
+      "start": 51699,
+      "end": 51708,
+      "old": "(132,743)",
+      "new": "(133,629)",
+      "context": "| Loss from operations | (132,743) | (37,810) | (332,735) | (156,124) |",
+      "checkable": false
+    },
+    {
+      "start": 51722,
+      "end": 51731,
+      "old": "(332,735)",
+      "new": "(333,621)",
+      "context": "| Loss from operations | (132,743) | (37,810) | (332,735) | (156,124) |",
+      "checkable": true
+    },
+    {
+      "start": 52207,
+      "end": 52214,
+      "old": "409,851",
+      "new": "408,965",
+      "context": "| Income (loss) before taxes | 409,851 | (44,850) | 219,988 | (160,231) |",
+      "checkable": false
+    },
+    {
+      "start": 52228,
+      "end": 52235,
+      "old": "219,988",
+      "new": "219,102",
+      "context": "| Income (loss) before taxes | 409,851 | (44,850) | 219,988 | (160,231) |",
+      "checkable": true
+    },
+    {
+      "start": 52386,
+      "end": 52394,
+      "old": "$409,850",
+      "new": "$408,964",
+      "context": "| Net income (loss) | $409,850 | $(44,862) | $219,910 | $(160,278) |",
+      "checkable": false
+    },
+    {
+      "start": 52409,
+      "end": 52417,
+      "old": "$219,910",
+      "new": "$219,024",
+      "context": "| Net income (loss) | $409,850 | $(44,862) | $219,910 | $(160,278) |",
+      "checkable": true
+    },
+    {
+      "start": 52505,
+      "end": 52513,
+      "old": "(41,178)",
+      "new": "(41,012)",
+      "context": "| Less: Earnings allocated to participating securities | (91,921) | \u2014 | (41,178) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 52581,
+      "end": 52589,
+      "old": "$317,929",
+      "new": "$317,043",
+      "context": "| Net income (loss) available to common stockholders\u2014basic | $317,929 | $(44,862) | $178,732 | $(160,278) |",
+      "checkable": false
+    },
+    {
+      "start": 52604,
+      "end": 52612,
+      "old": "$178,732",
+      "new": "$178,012",
+      "context": "| Net income (loss) available to common stockholders\u2014basic | $317,929 | $(44,862) | $178,732 | $(160,278) |",
+      "checkable": true
+    },
+    {
+      "start": 52915,
+      "end": 52922,
+      "old": "$(0.29)",
+      "new": "$(0.28)",
+      "context": "| Net income (loss) per share available to common stockholders\u2014diluted | $(0.29) | $(0.65) | $(1.86) | $(2.43) |",
+      "checkable": false
+    },
+    {
+      "start": 52935,
+      "end": 52942,
+      "old": "$(1.86)",
+      "new": "$(1.83)",
+      "context": "| Net income (loss) per share available to common stockholders\u2014diluted | $(0.29) | $(0.65) | $(1.86) | $(2.43) |",
+      "checkable": true
+    },
+    {
+      "start": 53037,
+      "end": 53048,
+      "old": "181,324,268",
+      "new": "180,919,958",
+      "context": "| Weighted average common shares outstanding\u2014diluted | 477,779,608 | 69,235,143 | 181,324,268 | 66,004,815 |",
+      "checkable": true
+    },
+    {
+      "start": 53577,
+      "end": 53585,
+      "old": "$409,850",
+      "new": "$408,964",
+      "context": "| Net income (loss) | $409,850 | $(44,862) | $219,910 | $(160,278) |",
+      "checkable": false
+    },
+    {
+      "start": 53600,
+      "end": 53608,
+      "old": "$219,910",
+      "new": "$219,024",
+      "context": "| Net income (loss) | $409,850 | $(44,862) | $219,910 | $(160,278) |",
+      "checkable": true
+    },
+    {
+      "start": 53696,
+      "end": 53704,
+      "old": "(41,178)",
+      "new": "(41,012)",
+      "context": "| Less: Earnings allocated to participating securities | (91,921) | \u2014 | (41,178) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 53772,
+      "end": 53780,
+      "old": "$317,929",
+      "new": "$317,043",
+      "context": "| Net income (loss) available to common stockholders\u2014basic | $317,929 | $(44,862) | $178,732 | $(160,278) |",
+      "checkable": false
+    },
+    {
+      "start": 53795,
+      "end": 53803,
+      "old": "$178,732",
+      "new": "$178,012",
+      "context": "| Net income (loss) available to common stockholders\u2014basic | $317,929 | $(44,862) | $178,732 | $(160,278) |",
+      "checkable": true
+    },
+    {
+      "start": 53904,
+      "end": 53912,
+      "old": "$317,929",
+      "new": "$317,043",
+      "context": "| Net income (loss) available to common stockholders\u2014basic | $317,929 | $(44,862) | $178,732 | $(160,278) |",
+      "checkable": false
+    },
+    {
+      "start": 53927,
+      "end": 53935,
+      "old": "$178,732",
+      "new": "$178,012",
+      "context": "| Net income (loss) available to common stockholders\u2014basic | $317,929 | $(44,862) | $178,732 | $(160,278) |",
+      "checkable": true
+    },
+    {
+      "start": 54010,
+      "end": 54016,
+      "old": "29,521",
+      "new": "29,402",
+      "context": "| Net income available to 2030 Note holders | 82,600 | \u2014 | 29,521 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 54067,
+      "end": 54072,
+      "old": "8,013",
+      "new": "\u2014",
+      "context": "| Net income available to warrant holders | 8,013 | \u2014 | 4,178 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 54079,
+      "end": 54084,
+      "old": "4,178",
+      "new": "2,270",
+      "context": "| Net income available to warrant holders | 8,013 | \u2014 | 4,178 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 54295,
+      "end": 54303,
+      "old": "(10,303)",
+      "new": "\u2014",
+      "context": "| Less: Gain on remeasurement of warrant liability | (10,303) | \u2014 | (15,077) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 54310,
+      "end": 54318,
+      "old": "(15,077)",
+      "new": "(5,965)",
+      "context": "| Less: Gain on remeasurement of warrant liability | (10,303) | \u2014 | (15,077) | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 54460,
+      "end": 54470,
+      "old": "$(137,005)",
+      "new": "$(135,601)",
+      "context": "| Net loss available to common stockholders\u2014diluted | $(137,005) | $(44,862) | $(337,890) | $(160,278) |",
+      "checkable": false
+    },
+    {
+      "start": 54485,
+      "end": 54495,
+      "old": "$(337,890)",
+      "new": "$(331,525)",
+      "context": "| Net loss available to common stockholders\u2014diluted | $(137,005) | $(44,862) | $(337,890) | $(160,278) |",
+      "checkable": true
+    },
+    {
+      "start": 55033,
+      "end": 55040,
+      "old": "412,503",
+      "new": "8,193",
+      "context": "| Dilutive effect of Warrants (3) | \u2014 | \u2014 | 412,503 | \u2014 |",
+      "checkable": true
+    },
+    {
+      "start": 55129,
+      "end": 55140,
+      "old": "181,324,268",
+      "new": "180,919,958",
+      "context": "| Weighted average common shares outstanding\u2014diluted | 477,779,608 | 69,235,143 | 181,324,268 | 66,004,815 |",
+      "checkable": true
+    },
+    {
+      "start": 55220,
+      "end": 55227,
+      "old": "$(0.29)",
+      "new": "$(0.28)",
+      "context": "| Net loss per share available to common stockholders\u2014diluted | $(0.29) | $(0.65) | $(1.86) | $(2.43) |",
+      "checkable": false
+    },
+    {
+      "start": 55240,
+      "end": 55247,
+      "old": "$(1.86)",
+      "new": "$(1.83)",
+      "context": "| Net loss per share available to common stockholders\u2014diluted | $(0.29) | $(0.65) | $(1.86) | $(2.43) |",
+      "checkable": true
+    },
+    {
+      "start": 56187,
+      "end": 56193,
+      "old": "10,280",
+      "new": "9,394",
+      "context": "| Assets held for sale | 10,280 | 1,864 |",
+      "checkable": true
+    },
+    {
+      "start": 56229,
+      "end": 56236,
+      "old": "342,370",
+      "new": "341,484",
+      "context": "| Total current assets | 342,370 | 286,456 |",
+      "checkable": true
+    },
+    {
+      "start": 56454,
+      "end": 56460,
+      "old": "43,526",
+      "new": "40,931",
+      "context": "| Prepaid lease costs, non-current | 43,526 | 68,005 |",
+      "checkable": true
+    },
+    {
+      "start": 56506,
+      "end": 56507,
+      "old": "\u2014",
+      "new": "2,595",
+      "context": "| Other non-current assets, net | \u2014 | 622 |",
+      "checkable": true
+    },
+    {
+      "start": 56596,
+      "end": 56604,
+      "old": "$615,633",
+      "new": "$614,747",
+      "context": "| Total assets | $615,633 | $678,146 |",
+      "checkable": true
+    },
+    {
+      "start": 58363,
+      "end": 58374,
+      "old": "(1,021,621)",
+      "new": "(1,022,507)",
+      "context": "| Accumulated deficit | (1,021,621) | (1,241,531) |",
+      "checkable": true
+    },
+    {
+      "start": 58484,
+      "end": 58490,
+      "old": "$(111)",
+      "new": "$(997)",
+      "context": "| Total stockholders\u2019 deficit | $(111) | $(601,208) |",
+      "checkable": true
+    },
+    {
+      "start": 58554,
+      "end": 58562,
+      "old": "$615,633",
+      "new": "$614,747",
+      "context": "| Total liabilities and stockholders\u2019 deficit | $615,633 | $678,146 |",
+      "checkable": true
+    },
+    {
+      "start": 58865,
+      "end": 58873,
+      "old": "$219,910",
+      "new": "$219,024",
+      "context": "| Net income (loss) | $219,910 | $(160,278) |",
+      "checkable": true
+    },
+    {
+      "start": 59338,
+      "end": 59344,
+      "old": "48,449",
+      "new": "49,335",
+      "context": "| Loss on write-down of assets held for sale | 48,449 | 809 |",
+      "checkable": true
+    },
+    {
+      "start": 62037,
+      "end": 62039,
+      "old": "$2",
+      "new": "$\u2014",
+      "context": "| Taxes | $2 | $6 |",
+      "checkable": true
+    },
+    {
+      "start": 67167,
+      "end": 67177,
+      "old": "$(132,743)",
+      "new": "$(133,629)",
+      "context": "| Loss from operations, as reported | $(132,743) | $(37,810) | $(332,735) | $(156,124) |",
+      "checkable": false
+    },
+    {
+      "start": 67192,
+      "end": 67202,
+      "old": "$(332,735)",
+      "new": "$(333,621)",
+      "context": "| Loss from operations, as reported | $(132,743) | $(37,810) | $(332,735) | $(156,124) |",
+      "checkable": true
+    },
+    {
+      "start": 67610,
+      "end": 67619,
+      "old": "$(91,930)",
+      "new": "$(92,816)",
+      "context": "| Adjusted loss from operations | $(91,930) | $(37,810) | $(234,616) | $(148,624) |",
+      "checkable": false
+    },
+    {
+      "start": 67634,
+      "end": 67644,
+      "old": "$(234,616)",
+      "new": "$(235,502)",
+      "context": "| Adjusted loss from operations | $(91,930) | $(37,810) | $(234,616) | $(148,624) |",
+      "checkable": false
+    },
+    {
+      "start": 67708,
+      "end": 67716,
+      "old": "(215.5)%",
+      "new": "(217.0)%",
+      "context": "| Loss from operations as a % of net revenues | (215.5)% | (49.3)% | (120.8)% | (47.8)% |",
+      "checkable": false
+    },
+    {
+      "start": 67729,
+      "end": 67737,
+      "old": "(120.8)%",
+      "new": "(121.1)%",
+      "context": "| Loss from operations as a % of net revenues | (215.5)% | (49.3)% | (120.8)% | (47.8)% |",
+      "checkable": false
+    },
+    {
+      "start": 67780,
+      "end": 67788,
+      "old": "(149.3)%",
+      "new": "(150.7)%",
+      "context": "| Adjusted operating margin | (149.3)% | (49.3)% | (85.2)% | (45.5)% |",
+      "checkable": false
+    },
+    {
+      "start": 67801,
+      "end": 67808,
+      "old": "(85.2)%",
+      "new": "(85.5)%",
+      "context": "| Adjusted operating margin | (149.3)% | (49.3)% | (85.2)% | (45.5)% |",
+      "checkable": false
+    },
+    {
+      "start": 68187,
+      "end": 68195,
+      "old": "$409,850",
+      "new": "$408,964",
+      "context": "| Net income (loss), as reported | $409,850 | $(44,862) | $219,910 | $(160,278) |",
+      "checkable": false
+    },
+    {
+      "start": 68210,
+      "end": 68218,
+      "old": "$219,910",
+      "new": "$219,024",
+      "context": "| Net income (loss), as reported | $409,850 | $(44,862) | $219,910 | $(160,278) |",
+      "checkable": true
+    },
+    {
+      "start": 69260,
+      "end": 69269,
+      "old": "$(69,048)",
+      "new": "$(69,934)",
+      "context": "| Adjusted EBITDA | $(69,048) | $(25,995) | $(178,419) | $(101,653) |",
+      "checkable": false
+    },
+    {
+      "start": 69284,
+      "end": 69294,
+      "old": "$(178,419)",
+      "new": "$(179,305)",
+      "context": "| Adjusted EBITDA | $(69,048) | $(25,995) | $(178,419) | $(101,653) |",
+      "checkable": true
+    },
+    {
+      "start": 69355,
+      "end": 69361,
+      "old": "665.5%",
+      "new": "664.0%",
+      "context": "| Net income (loss) as a % of net revenues | 665.5% | (58.5)% | 79.8% | (49.1)% |",
+      "checkable": false
+    },
+    {
+      "start": 69374,
+      "end": 69379,
+      "old": "79.8%",
+      "new": "79.5%",
+      "context": "| Net income (loss) as a % of net revenues | 665.5% | (58.5)% | 79.8% | (49.1)% |",
+      "checkable": true
+    },
+    {
+      "start": 69435,
+      "end": 69443,
+      "old": "(112.1)%",
+      "new": "(113.5)%",
+      "context": "| Adjusted EBITDA as a % of net revenues | (112.1)% | (33.9)% | (64.8)% | (31.1)% |",
+      "checkable": false
+    },
+    {
+      "start": 69456,
+      "end": 69463,
+      "old": "(64.8)%",
+      "new": "(65.1)%",
+      "context": "| Adjusted EBITDA as a % of net revenues | (112.1)% | (33.9)% | (64.8)% | (31.1)% |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1174,
+  "share_changed": 0.0724,
+  "review_reasons": []
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "tradeweb-markets-inc-2023-10-26",
+  "company": "Tradeweb Markets Inc.",
+  "tickers": [
+    "TW"
+  ],
+  "cik": 1758730,
+  "report_date": "2023-10-26",
+  "original": {
+    "adsh": "0001758730-23-000168",
+    "filed": "2023-10-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1758730/000175873023000168/0001758730-23-000168.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tw-2023xq3xex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1758730/000175873023000168/tw-2023xq3xex991.htm",
+    "sha256": "52c8155db5b16eb9ae0228fe073cb4d25fca320f09713138ebe60a4e4f13555c"
+  },
+  "amendment": {
+    "adsh": "0001758730-23-000171",
+    "filed": "2023-10-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1758730/000175873023000171/0001758730-23-000171.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tw-2023xq3xex9911.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1758730/000175873023000171/tw-2023xq3xex9911.htm",
+    "sha256": "34da8b95127514778f8d6980522e3638ddc6f247817e23da544cfa679dcc269e",
+    "main_filename": "tw-20231026.htm"
+  },
+  "evidence": {
+    "adsh": "0001758730-23-000169",
+    "form": "10-Q",
+    "period": "2023-09-30",
+    "filed": "2023-10-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1758730/000175873023000169/0001758730-23-000169.txt",
+    "filename": "tw-20230930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1758730/000175873023000169/tw-20230930.htm",
+    "sha256": "4a4e9833c425880b3e6027d465276f5911d752fbf5345bf5d8f214bd1ea831f7",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

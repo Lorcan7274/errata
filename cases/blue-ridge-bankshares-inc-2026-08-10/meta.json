@@ -1,0 +1,42 @@
+{
+  "case_id": "blue-ridge-bankshares-inc-2026-08-10",
+  "company": "BLUE RIDGE BANKSHARES, INC.",
+  "tickers": [
+    "BRBS"
+  ],
+  "cik": 842717,
+  "report_date": "2026-07-28",
+  "original": {
+    "adsh": "0001193125-26-321256",
+    "filed": "2026-07-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/842717/000119312526321256/0001193125-26-321256.txt",
+    "exhibit": "EX-99.1",
+    "filename": "brbs-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/842717/000119312526321256/brbs-ex99_1.htm",
+    "sha256": "1c5cae95f56bacaec5275f62d2c79553c432e84fdd41d9f73d2ad58b657967fa"
+  },
+  "amendment": {
+    "adsh": "0001193125-26-342413",
+    "filed": "2026-08-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/842717/000119312526342413/0001193125-26-342413.txt",
+    "exhibit": "EX-99.1",
+    "filename": "brbs-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/842717/000119312526342413/brbs-ex99_1.htm",
+    "sha256": "5a0a4962ac47afbe59952291879518ccaf370fecb0681633f18c1e8a3f2de3bb",
+    "main_filename": "brbs-20260728.htm"
+  },
+  "evidence": {
+    "adsh": "0001193125-26-342578",
+    "form": "10-Q",
+    "period": "2026-06-30",
+    "filed": "2026-08-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/842717/000119312526342578/0001193125-26-342578.txt",
+    "filename": "brbs-20260630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/842717/000119312526342578/brbs-20260630.htm",
+    "sha256": "a34dd6a60709ee91cebaefdecdda2aa6f3120c7fa169769c6f44f6825119cc75",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

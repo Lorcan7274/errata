@@ -1,0 +1,945 @@
+{
+  "entries": [
+    {
+      "start": 2030,
+      "end": 2037,
+      "old": "$(0.36)",
+      "new": "$(0.42)",
+      "context": "| Net loss attributable to common shareholders per diluted share | $(0.36) | $(0.20) | (80.0)% | $(1.10) | $(0.49) | (124.5)% |",
+      "checkable": true
+    },
+    {
+      "start": 2050,
+      "end": 2057,
+      "old": "(80.0)%",
+      "new": "(110.0)%",
+      "context": "| Net loss attributable to common shareholders per diluted share | $(0.36) | $(0.20) | (80.0)% | $(1.10) | $(0.49) | (124.5)% |",
+      "checkable": false
+    },
+    {
+      "start": 2060,
+      "end": 2067,
+      "old": "$(1.10)",
+      "new": "$(1.16)",
+      "context": "| Net loss attributable to common shareholders per diluted share | $(0.36) | $(0.20) | (80.0)% | $(1.10) | $(0.49) | (124.5)% |",
+      "checkable": true
+    },
+    {
+      "start": 2080,
+      "end": 2088,
+      "old": "(124.5)%",
+      "new": "(136.7)%",
+      "context": "| Net loss attributable to common shareholders per diluted share | $(0.36) | $(0.20) | (80.0)% | $(1.10) | $(0.49) | (124.5)% |",
+      "checkable": false
+    },
+    {
+      "start": 2143,
+      "end": 2148,
+      "old": "$0.04",
+      "new": "$(0.03)",
+      "context": "| Funds from Operations (\"FFO\") per diluted share | $0.04 | $0.34 | (88.2)% | $0.29 | $0.56 | (48.2)% |",
+      "checkable": true
+    },
+    {
+      "start": 2159,
+      "end": 2166,
+      "old": "(88.2)%",
+      "new": "(108.8)%",
+      "context": "| Funds from Operations (\"FFO\") per diluted share | $0.04 | $0.34 | (88.2)% | $0.29 | $0.56 | (48.2)% |",
+      "checkable": false
+    },
+    {
+      "start": 2169,
+      "end": 2174,
+      "old": "$0.29",
+      "new": "$0.23",
+      "context": "| Funds from Operations (\"FFO\") per diluted share | $0.04 | $0.34 | (88.2)% | $0.29 | $0.56 | (48.2)% |",
+      "checkable": true
+    },
+    {
+      "start": 2185,
+      "end": 2192,
+      "old": "(48.2)%",
+      "new": "(58.9)%",
+      "context": "| Funds from Operations (\"FFO\") per diluted share | $0.04 | $0.34 | (88.2)% | $0.29 | $0.56 | (48.2)% |",
+      "checkable": false
+    },
+    {
+      "start": 2239,
+      "end": 2244,
+      "old": "$0.05",
+      "new": "$0.02",
+      "context": "| FFO, as adjusted, per diluted share (1) | $0.05 | $0.34 | (85.3)% | $0.30 | $0.64 | (53.1)% |",
+      "checkable": true
+    },
+    {
+      "start": 2255,
+      "end": 2262,
+      "old": "(85.3)%",
+      "new": "(94.1)%",
+      "context": "| FFO, as adjusted, per diluted share (1) | $0.05 | $0.34 | (85.3)% | $0.30 | $0.64 | (53.1)% |",
+      "checkable": false
+    },
+    {
+      "start": 2265,
+      "end": 2270,
+      "old": "$0.30",
+      "new": "$0.28",
+      "context": "| FFO, as adjusted, per diluted share (1) | $0.05 | $0.34 | (85.3)% | $0.30 | $0.64 | (53.1)% |",
+      "checkable": true
+    },
+    {
+      "start": 2281,
+      "end": 2288,
+      "old": "(53.1)%",
+      "new": "(56.3)%",
+      "context": "| FFO, as adjusted, per diluted share (1) | $0.05 | $0.34 | (85.3)% | $0.30 | $0.64 | (53.1)% |",
+      "checkable": false
+    },
+    {
+      "start": 2658,
+      "end": 2663,
+      "old": "$0.05",
+      "new": "$0.02",
+      "context": "| \u2022 | FFO per diluted share, as adjusted, was $0.05 for the second quarter 2020, compared with $0.34 per share for the second quarter 2019. FFO per diluted share, as adjusted, was $0.30 for the six months ended June 30, 2020, compared with $0.64 per share for the prior year period. |",
+      "checkable": true
+    },
+    {
+      "start": 2792,
+      "end": 2797,
+      "old": "$0.30",
+      "new": "$0.28",
+      "context": "| \u2022 | FFO per diluted share, as adjusted, was $0.05 for the second quarter 2020, compared with $0.34 per share for the second quarter 2019. FFO per diluted share, as adjusted, was $0.30 for the six months ended June 30, 2020, compared with $0.64 per share for the prior year period. |",
+      "checkable": true
+    },
+    {
+      "start": 3240,
+      "end": 3245,
+      "old": "$0.02",
+      "new": null,
+      "context": "| \u2022 | Major variances in second quarter 2020 FFO per share compared with the prior year period included $0.24 per share of lower property NOI, which includes an estimate for uncollectable revenues and rent abatements; $0.02 per share lower consolidated interest expense primarily due to a decline in variable interest rates and $0.02 per share lower net G&A expense resulting from Company furloughs, reductions in force and company-wide temporary salary reductions. FFO per share for the second quarter included $2.5 million ($0.01 per share) related to rent abatements on past due rents and $41.5 million ($0.21 per share) in the estimate for uncollectable revenues for past due rents related to tenants that are in bankruptcy or struggling financially, primarily as a result of mandated property closures. FFO was also impacted by a $0.08 full valuation allowance established on the deferred tax asset during the quarter. |",
+      "checkable": false
+    },
+    {
+      "start": 9298,
+      "end": 9303,
+      "old": "$69.8",
+      "new": "$81.5",
+      "context": "Net loss attributable to common shareholders for the second quarter 2020 was $69.8 million, or $0.36 per diluted share, compared with a net loss of $35.4 million, or a loss of $0.20 per diluted share, for the second quarter 2019.",
+      "checkable": true
+    },
+    {
+      "start": 9316,
+      "end": 9321,
+      "old": "$0.36",
+      "new": "$0.42",
+      "context": "Net loss attributable to common shareholders for the second quarter 2020 was $69.8 million, or $0.36 per diluted share, compared with a net loss of $35.4 million, or a loss of $0.20 per diluted share, for the second quarter 2019.",
+      "checkable": true
+    },
+    {
+      "start": 9890,
+      "end": 9896,
+      "old": "$203.7",
+      "new": "$215.3",
+      "context": "Net loss attributable to common shareholders for the six months ended June 30, 2020, was $203.7 million, or $1.10 per diluted share, compared with a net loss of $85.6 million, or a loss of $0.49 per diluted share, for the six months ended 2019.",
+      "checkable": true
+    },
+    {
+      "start": 9909,
+      "end": 9914,
+      "old": "$1.10",
+      "new": "$1.16",
+      "context": "Net loss attributable to common shareholders for the six months ended June 30, 2020, was $203.7 million, or $1.10 per diluted share, compared with a net loss of $85.6 million, or a loss of $0.49 per diluted share, for the six months ended 2019.",
+      "checkable": true
+    },
+    {
+      "start": 10130,
+      "end": 10134,
+      "old": "$9.2",
+      "new": "$4.7",
+      "context": "FFO allocable to common shareholders, as adjusted, for the second quarter 2020 was $9.2 million, or $0.05 per diluted share, compared with $59.4 million, or $0.34 per diluted share, for the second quarter 2019.",
+      "checkable": true
+    },
+    {
+      "start": 10147,
+      "end": 10152,
+      "old": "$0.05",
+      "new": "$0.02",
+      "context": "FFO allocable to common shareholders, as adjusted, for the second quarter 2020 was $9.2 million, or $0.05 per diluted share, compared with $59.4 million, or $0.34 per diluted share, for the second quarter 2019.",
+      "checkable": true
+    },
+    {
+      "start": 10367,
+      "end": 10371,
+      "old": "$9.7",
+      "new": "$4.9",
+      "context": "FFO allocable to the Operating Partnership common unitholders, as adjusted, for the second quarter 2020 was $9.7 million compared with $68.5 million for the second quarter 2019.",
+      "checkable": true
+    },
+    {
+      "start": 10533,
+      "end": 10538,
+      "old": "$56.5",
+      "new": "$52.0",
+      "context": "FFO allocable to common shareholders, as adjusted, for the six months ended June 30, 2020, was $56.5 million or $0.30 per diluted share, compared with $111.8 million, or $0.64 per diluted share, for the six months ended June 30, 2019.",
+      "checkable": false
+    },
+    {
+      "start": 10550,
+      "end": 10555,
+      "old": "$0.30",
+      "new": "$0.28",
+      "context": "FFO allocable to common shareholders, as adjusted, for the six months ended June 30, 2020, was $56.5 million or $0.30 per diluted share, compared with $111.8 million, or $0.64 per diluted share, for the six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 10794,
+      "end": 10799,
+      "old": "$61.3",
+      "new": "$56.5",
+      "context": "FFO allocable to the Operating Partnership common unitholders, as adjusted, for the six months ended June 30, 2020, was $61.3 million compared with $129.1 million for the six months ended June 30, 2019.",
+      "checkable": true
+    },
+    {
+      "start": 27260,
+      "end": 27268,
+      "old": "(10,870)",
+      "new": "(18,727)",
+      "context": "| General and administrative | (10,870) | (14,427) | (28,706) | (36,434) |",
+      "checkable": true
+    },
+    {
+      "start": 27282,
+      "end": 27290,
+      "old": "(28,706)",
+      "new": "(36,563)",
+      "context": "| General and administrative | (10,870) | (14,427) | (28,706) | (36,434) |",
+      "checkable": true
+    },
+    {
+      "start": 27490,
+      "end": 27499,
+      "old": "(117,834)",
+      "new": "(125,691)",
+      "context": "| Total operating expenses | (117,834) | (177,525) | (380,739) | (443,974) |",
+      "checkable": true
+    },
+    {
+      "start": 27514,
+      "end": 27523,
+      "old": "(380,739)",
+      "new": "(388,596)",
+      "context": "| Total operating expenses | (117,834) | (177,525) | (380,739) | (443,974) |",
+      "checkable": true
+    },
+    {
+      "start": 27656,
+      "end": 27664,
+      "old": "(47,819)",
+      "new": "(52,631)",
+      "context": "| Interest expense | (47,819) | (52,482) | (94,811) | (106,480) |",
+      "checkable": true
+    },
+    {
+      "start": 27678,
+      "end": 27686,
+      "old": "(94,811)",
+      "new": "(99,623)",
+      "context": "| Interest expense | (47,819) | (52,482) | (94,811) | (106,480) |",
+      "checkable": true
+    },
+    {
+      "start": 28014,
+      "end": 28022,
+      "old": "(66,501)",
+      "new": "(71,313)",
+      "context": "| Total other expenses | (66,501) | (45,540) | (110,464) | (23,930) |",
+      "checkable": true
+    },
+    {
+      "start": 28036,
+      "end": 28045,
+      "old": "(110,464)",
+      "new": "(115,276)",
+      "context": "| Total other expenses | (66,501) | (45,540) | (110,464) | (23,930) |",
+      "checkable": true
+    },
+    {
+      "start": 28072,
+      "end": 28080,
+      "old": "(60,124)",
+      "new": "(72,793)",
+      "context": "| Net loss | (60,124) | (29,688) | (199,418) | (76,497) |",
+      "checkable": true
+    },
+    {
+      "start": 28094,
+      "end": 28103,
+      "old": "(199,418)",
+      "new": "(212,087)",
+      "context": "| Net loss | (60,124) | (29,688) | (199,418) | (76,497) |",
+      "checkable": true
+    },
+    {
+      "start": 28213,
+      "end": 28218,
+      "old": "1,018",
+      "new": "2,077",
+      "context": "| Operating Partnership | 1,018 | 5,454 | 17,432 | 13,212 |",
+      "checkable": true
+    },
+    {
+      "start": 28229,
+      "end": 28235,
+      "old": "17,432",
+      "new": "18,491",
+      "context": "| Operating Partnership | 1,018 | 5,454 | 17,432 | 13,212 |",
+      "checkable": true
+    },
+    {
+      "start": 28347,
+      "end": 28355,
+      "old": "(58,619)",
+      "new": "(70,229)",
+      "context": "| Net loss attributable to the Company | (58,619) | (24,177) | (181,292) | (63,153) |",
+      "checkable": true
+    },
+    {
+      "start": 28369,
+      "end": 28378,
+      "old": "(181,292)",
+      "new": "(192,902)",
+      "context": "| Net loss attributable to the Company | (58,619) | (24,177) | (181,292) | (63,153) |",
+      "checkable": true
+    },
+    {
+      "start": 28569,
+      "end": 28578,
+      "old": "$(69,842)",
+      "new": "$(81,452)",
+      "context": "| Net loss attributable to common shareholders | $(69,842) | $(35,400) | $(203,738) | $(85,599) |",
+      "checkable": true
+    },
+    {
+      "start": 28593,
+      "end": 28603,
+      "old": "$(203,738)",
+      "new": "$(215,348)",
+      "context": "| Net loss attributable to common shareholders | $(69,842) | $(35,400) | $(203,738) | $(85,599) |",
+      "checkable": true
+    },
+    {
+      "start": 28753,
+      "end": 28760,
+      "old": "$(0.36)",
+      "new": "$(0.42)",
+      "context": "| Net loss attributable to common shareholders | $(0.36) | $(0.20) | $(1.10) | $(0.49) |",
+      "checkable": true
+    },
+    {
+      "start": 28773,
+      "end": 28780,
+      "old": "$(1.10)",
+      "new": "$(1.16)",
+      "context": "| Net loss attributable to common shareholders | $(0.36) | $(0.20) | $(1.10) | $(0.49) |",
+      "checkable": true
+    },
+    {
+      "start": 29430,
+      "end": 29439,
+      "old": "$(69,842)",
+      "new": "$(81,452)",
+      "context": "| Net loss attributable to common shareholders | $(69,842) | $(35,400) | $(203,738) | $(85,599) |",
+      "checkable": true
+    },
+    {
+      "start": 29454,
+      "end": 29464,
+      "old": "$(203,738)",
+      "new": "$(215,348)",
+      "context": "| Net loss attributable to common shareholders | $(69,842) | $(35,400) | $(203,738) | $(85,599) |",
+      "checkable": true
+    },
+    {
+      "start": 29540,
+      "end": 29547,
+      "old": "(1,018)",
+      "new": "(2,077)",
+      "context": "| Noncontrolling interest in loss of Operating Partnership | (1,018) | (5,454) | (17,432) | (13,212) |",
+      "checkable": true
+    },
+    {
+      "start": 29560,
+      "end": 29568,
+      "old": "(17,432)",
+      "new": "(18,491)",
+      "context": "| Noncontrolling interest in loss of Operating Partnership | (1,018) | (5,454) | (17,432) | (13,212) |",
+      "checkable": true
+    },
+    {
+      "start": 30168,
+      "end": 30173,
+      "old": "7,497",
+      "new": "(5,172)",
+      "context": "| FFO allocable to Operating Partnership common unitholders | 7,497 | 68,545 | 58,428 | 112,575 |",
+      "checkable": true
+    },
+    {
+      "start": 30185,
+      "end": 30191,
+      "old": "58,428",
+      "new": "45,759",
+      "context": "| FFO allocable to Operating Partnership common unitholders | 7,497 | 68,545 | 58,428 | 112,575 |",
+      "checkable": true
+    },
+    {
+      "start": 30242,
+      "end": 30245,
+      "old": "(1)",
+      "new": "(2)",
+      "context": "| Litigation settlement, net of taxes (1) | \u2014 | \u2014 | \u2014 | 87,667 |",
+      "checkable": true
+    },
+    {
+      "start": 30305,
+      "end": 30308,
+      "old": "(2)",
+      "new": "(3)",
+      "context": "| Non-cash default interest expense (2) | 2,203 | \u2014 | 2,893 | 542 |",
+      "checkable": true
+    },
+    {
+      "start": 30370,
+      "end": 30373,
+      "old": "(3)",
+      "new": "(4)",
+      "context": "| Gain on extinguishment of debt (3) | \u2014 | \u2014 | \u2014 | (71,722) |",
+      "checkable": true
+    },
+    {
+      "start": 30474,
+      "end": 30480,
+      "old": "$9,700",
+      "new": "$4,888",
+      "context": "| FFO allocable to Operating Partnership common unitholders, as adjusted | $9,700 | $68,545 | $61,321 | $129,062 |",
+      "checkable": true
+    },
+    {
+      "start": 30493,
+      "end": 30500,
+      "old": "$61,321",
+      "new": "$56,509",
+      "context": "| FFO allocable to Operating Partnership common unitholders, as adjusted | $9,700 | $68,545 | $61,321 | $129,062 |",
+      "checkable": true
+    },
+    {
+      "start": 30540,
+      "end": 30545,
+      "old": "$0.04",
+      "new": "$(0.03)",
+      "context": "| FFO per diluted share | $0.04 | $0.34 | $0.29 | $0.56 |",
+      "checkable": true
+    },
+    {
+      "start": 30556,
+      "end": 30561,
+      "old": "$0.29",
+      "new": "$0.23",
+      "context": "| FFO per diluted share | $0.04 | $0.34 | $0.29 | $0.56 |",
+      "checkable": true
+    },
+    {
+      "start": 30612,
+      "end": 30617,
+      "old": "$0.05",
+      "new": "$0.02",
+      "context": "| FFO, as adjusted, per diluted share | $0.05 | $0.34 | $0.30 | $0.64 |",
+      "checkable": true
+    },
+    {
+      "start": 30628,
+      "end": 30633,
+      "old": "$0.30",
+      "new": "$0.28",
+      "context": "| FFO, as adjusted, per diluted share | $0.05 | $0.34 | $0.30 | $0.64 |",
+      "checkable": true
+    },
+    {
+      "start": 30981,
+      "end": 30982,
+      "old": "2",
+      "new": "3",
+      "context": "| ( 2 ) | The six months ended June 30, 2020 includes default interest expense related to Greenbrier Mall, Hickory Point Mall, Eastgate Mall, Asheville Mall, Burnsville Center and Park Plaza Mall. The six months ended June 30, 2019 includes default interest expense related to Acadiana Mall and Cary Towne Center. |",
+      "checkable": true
+    },
+    {
+      "start": 31312,
+      "end": 31313,
+      "old": "3",
+      "new": "4",
+      "context": "| ( 3 ) | The six months ended June 30, 2019 includes a gain on extinguishment of debt related to the non-recourse loan secured by Acadiana Mall, which was conveyed to the lender in the first quarter of 2019, and a gain on extinguishment of debt related to the non-recourse loan secured by Cary Towne Center, which was sold in the first quarter of 2019. |",
+      "checkable": true
+    },
+    {
+      "start": 32083,
+      "end": 32090,
+      "old": "$(0.36)",
+      "new": "$(0.42)",
+      "context": "| Diluted EPS attributable to common shareholders | $(0.36) | $(0.20) | $(1.10) | $(0.49) |",
+      "checkable": true
+    },
+    {
+      "start": 32103,
+      "end": 32110,
+      "old": "$(1.10)",
+      "new": "$(1.16)",
+      "context": "| Diluted EPS attributable to common shareholders | $(0.36) | $(0.20) | $(1.10) | $(0.49) |",
+      "checkable": true
+    },
+    {
+      "start": 32387,
+      "end": 32391,
+      "old": "0.33",
+      "new": "0.32",
+      "context": "| Depreciation and amortization expense, including amounts from consolidated properties, unconsolidated affiliates, non-real estate assets and excluding amounts allocated to noncontrolling interests | 0.33 | 0.36 | 0.66 | 0.75 |",
+      "checkable": true
+    },
+    {
+      "start": 32551,
+      "end": 32556,
+      "old": "$0.04",
+      "new": "$(0.03)",
+      "context": "| FFO per diluted share | $0.04 | $0.34 | $0.29 | $0.56 |",
+      "checkable": true
+    },
+    {
+      "start": 32567,
+      "end": 32572,
+      "old": "$0.29",
+      "new": "$0.23",
+      "context": "| FFO per diluted share | $0.04 | $0.34 | $0.29 | $0.56 |",
+      "checkable": true
+    },
+    {
+      "start": 32972,
+      "end": 32978,
+      "old": "$7,497",
+      "new": "$(5,172)",
+      "context": "| FFO allocable to Operating Partnership common unitholders | $7,497 | $68,545 | $58,428 | $112,575 |",
+      "checkable": true
+    },
+    {
+      "start": 32991,
+      "end": 32998,
+      "old": "$58,428",
+      "new": "$45,759",
+      "context": "| FFO allocable to Operating Partnership common unitholders | $7,497 | $68,545 | $58,428 | $112,575 |",
+      "checkable": true
+    },
+    {
+      "start": 33141,
+      "end": 33147,
+      "old": "$7,135",
+      "new": "$(4,922)",
+      "context": "| FFO allocable to common shareholders | $7,135 | $59,387 | $53,806 | $97,524 |",
+      "checkable": true
+    },
+    {
+      "start": 33160,
+      "end": 33167,
+      "old": "$53,806",
+      "new": "$42,139",
+      "context": "| FFO allocable to common shareholders | $7,135 | $59,387 | $53,806 | $97,524 |",
+      "checkable": true
+    },
+    {
+      "start": 33255,
+      "end": 33261,
+      "old": "$9,700",
+      "new": "$4,888",
+      "context": "| FFO allocable to Operating Partnership common unitholders, as adjusted | $9,700 | $68,545 | $61,321 | $129,062 |",
+      "checkable": true
+    },
+    {
+      "start": 33274,
+      "end": 33281,
+      "old": "$61,321",
+      "new": "$56,509",
+      "context": "| FFO allocable to Operating Partnership common unitholders, as adjusted | $9,700 | $68,545 | $61,321 | $129,062 |",
+      "checkable": true
+    },
+    {
+      "start": 33437,
+      "end": 33443,
+      "old": "$9,231",
+      "new": "$4,652",
+      "context": "| FFO allocable to common shareholders, as adjusted | $9,231 | $59,387 | $56,471 | $111,806 |",
+      "checkable": true
+    },
+    {
+      "start": 33456,
+      "end": 33463,
+      "old": "$56,471",
+      "new": "$52,039",
+      "context": "| FFO allocable to common shareholders, as adjusted | $9,231 | $59,387 | $56,471 | $111,806 |",
+      "checkable": true
+    },
+    {
+      "start": 36328,
+      "end": 36337,
+      "old": "$(60,124)",
+      "new": "$(72,793)",
+      "context": "| Net loss | $(60,124) | $(29,688) | $(199,418) | $(76,497) |",
+      "checkable": true
+    },
+    {
+      "start": 36352,
+      "end": 36362,
+      "old": "$(199,418)",
+      "new": "$(212,087)",
+      "context": "| Net loss | $(60,124) | $(29,688) | $(199,418) | $(76,497) |",
+      "checkable": true
+    },
+    {
+      "start": 36742,
+      "end": 36748,
+      "old": "47,819",
+      "new": "52,631",
+      "context": "| Interest expense | 47,819 | 52,482 | 94,811 | 106,480 |",
+      "checkable": true
+    },
+    {
+      "start": 36760,
+      "end": 36766,
+      "old": "94,811",
+      "new": "99,623",
+      "context": "| Interest expense | 47,819 | 52,482 | 94,811 | 106,480 |",
+      "checkable": true
+    },
+    {
+      "start": 37770,
+      "end": 37776,
+      "old": "10,870",
+      "new": "18,727",
+      "context": "| General and administrative expenses | 10,870 | 14,427 | 28,706 | 36,434 |",
+      "checkable": true
+    },
+    {
+      "start": 37788,
+      "end": 37794,
+      "old": "28,706",
+      "new": "36,563",
+      "context": "| General and administrative expenses | 10,870 | 14,427 | 28,706 | 36,434 |",
+      "checkable": true
+    },
+    {
+      "start": 44030,
+      "end": 44037,
+      "old": "116,212",
+      "new": "108,355",
+      "context": "| Intangible lease assets and other assets | 116,212 | 129,474 |",
+      "checkable": true
+    },
+    {
+      "start": 44055,
+      "end": 44065,
+      "old": "$4,663,016",
+      "new": "$4,655,159",
+      "context": "|  | $4,663,016 | $4,622,346 |",
+      "checkable": true
+    },
+    {
+      "start": 44263,
+      "end": 44270,
+      "old": "222,335",
+      "new": "227,147",
+      "context": "| Accounts payable and accrued liabilities | 222,335 | 231,306 |",
+      "checkable": true
+    },
+    {
+      "start": 44305,
+      "end": 44314,
+      "old": "3,996,369",
+      "new": "4,001,181",
+      "context": "| Total liabilities | 3,996,369 | 3,758,321 |",
+      "checkable": true
+    },
+    {
+      "start": 44409,
+      "end": 44412,
+      "old": "628",
+      "new": "525",
+      "context": "| Redeemable noncontrolling interests | 628 | 2,160 |",
+      "checkable": true
+    },
+    {
+      "start": 44914,
+      "end": 44923,
+      "old": "1,982,455",
+      "new": "1,982,454",
+      "context": "| Additional paid-in capital | 1,982,455 | 1,965,897 |",
+      "checkable": true
+    },
+    {
+      "start": 45037,
+      "end": 45048,
+      "old": "(1,342,643)",
+      "new": "(1,354,253)",
+      "context": "| Dividends in excess of cumulative earnings | (1,342,643) | (1,161,351) |",
+      "checkable": true
+    },
+    {
+      "start": 45096,
+      "end": 45103,
+      "old": "641,715",
+      "new": "630,104",
+      "context": "| Total shareholders' equity | 641,715 | 806,312 |",
+      "checkable": true
+    },
+    {
+      "start": 45145,
+      "end": 45151,
+      "old": "24,304",
+      "new": "23,349",
+      "context": "| Noncontrolling interests | 24,304 | 55,553 |",
+      "checkable": true
+    },
+    {
+      "start": 45180,
+      "end": 45187,
+      "old": "666,019",
+      "new": "653,453",
+      "context": "| Total equity | 666,019 | 861,865 |",
+      "checkable": true
+    },
+    {
+      "start": 45205,
+      "end": 45215,
+      "old": "$4,663,016",
+      "new": "$4,655,159",
+      "context": "|  | $4,663,016 | $4,622,346 |",
+      "checkable": true
+    },
+    {
+      "start": 49525,
+      "end": 49534,
+      "old": "$(60,124)",
+      "new": "$(72,793)",
+      "context": "| Net loss | $(60,124) | $(29,688) | $(199,418) | $(76,497) |",
+      "checkable": true
+    },
+    {
+      "start": 49549,
+      "end": 49559,
+      "old": "$(199,418)",
+      "new": "$(212,087)",
+      "context": "| Net loss | $(60,124) | $(29,688) | $(199,418) | $(76,497) |",
+      "checkable": true
+    },
+    {
+      "start": 49768,
+      "end": 49774,
+      "old": "47,819",
+      "new": "52,631",
+      "context": "| Interest expense | 47,819 | 52,482 | 94,811 | 106,480 |",
+      "checkable": true
+    },
+    {
+      "start": 49786,
+      "end": 49792,
+      "old": "94,811",
+      "new": "99,623",
+      "context": "| Interest expense | 47,819 | 52,482 | 94,811 | 106,480 |",
+      "checkable": true
+    },
+    {
+      "start": 50088,
+      "end": 50094,
+      "old": "91,460",
+      "new": "83,603",
+      "context": "| EBITDAre (1) | 91,460 | 143,029 | 210,438 | 262,076 |",
+      "checkable": false
+    },
+    {
+      "start": 50107,
+      "end": 50114,
+      "old": "210,438",
+      "new": "202,581",
+      "context": "| EBITDAre (1) | 91,460 | 143,029 | 210,438 | 262,076 |",
+      "checkable": false
+    },
+    {
+      "start": 50715,
+      "end": 50722,
+      "old": "$90,827",
+      "new": "$82,970",
+      "context": "| Company's share of Adjusted EBITDAre | $90,827 | $138,755 | $208,665 | $270,382 |",
+      "checkable": false
+    },
+    {
+      "start": 50736,
+      "end": 50744,
+      "old": "$208,665",
+      "new": "$200,808",
+      "context": "| Company's share of Adjusted EBITDAre | $90,827 | $138,755 | $208,665 | $270,382 |",
+      "checkable": false
+    },
+    {
+      "start": 51138,
+      "end": 51145,
+      "old": "$47,819",
+      "new": "$52,631",
+      "context": "| Interest expense | $47,819 |  | $52,482 |  | $94,811 |  | $106,480 |  |",
+      "checkable": true
+    },
+    {
+      "start": 51164,
+      "end": 51171,
+      "old": "$94,811",
+      "new": "$99,623",
+      "context": "| Interest expense | $47,819 |  | $52,482 |  | $94,811 |  | $106,480 |  |",
+      "checkable": true
+    },
+    {
+      "start": 51470,
+      "end": 51477,
+      "old": "$54,924",
+      "new": "$59,736",
+      "context": "| Company's share of interest expense | $54,924 |  | $57,351 |  | $109,010 |  | $116,153 |  |",
+      "checkable": true
+    },
+    {
+      "start": 51496,
+      "end": 51504,
+      "old": "$109,010",
+      "new": "$113,822",
+      "context": "| Company's share of interest expense | $54,924 |  | $57,351 |  | $109,010 |  | $116,153 |  |",
+      "checkable": true
+    },
+    {
+      "start": 51575,
+      "end": 51578,
+      "old": "1.7",
+      "new": "1.4",
+      "context": "| Ratio of Adjusted EBITDAre to Interest Expense | 1.7 | x | 2.4 | x | 1.9 | x | 2.3 | x |",
+      "checkable": false
+    },
+    {
+      "start": 51595,
+      "end": 51598,
+      "old": "1.9",
+      "new": "1.8",
+      "context": "| Ratio of Adjusted EBITDAre to Interest Expense | 1.7 | x | 2.4 | x | 1.9 | x | 2.3 | x |",
+      "checkable": true
+    },
+    {
+      "start": 51815,
+      "end": 51822,
+      "old": "$90,827",
+      "new": "$82,970",
+      "context": "| Company's share of Adjusted EBITDAre | $90,827 | $138,755 | $208,665 | $270,382 |",
+      "checkable": false
+    },
+    {
+      "start": 51836,
+      "end": 51844,
+      "old": "$208,665",
+      "new": "$200,808",
+      "context": "| Company's share of Adjusted EBITDAre | $90,827 | $138,755 | $208,665 | $270,382 |",
+      "checkable": false
+    },
+    {
+      "start": 51879,
+      "end": 51887,
+      "old": "(47,819)",
+      "new": "(52,631)",
+      "context": "| Interest expense | (47,819) | (52,482) | (94,811) | (106,480) |",
+      "checkable": true
+    },
+    {
+      "start": 51901,
+      "end": 51909,
+      "old": "(94,811)",
+      "new": "(99,623)",
+      "context": "| Interest expense | (47,819) | (52,482) | (94,811) | (106,480) |",
+      "checkable": true
+    },
+    {
+      "start": 53323,
+      "end": 53331,
+      "old": "(63,782)",
+      "new": "(55,527)",
+      "context": "| Changes in operating assets and liabilities | (63,782) | (6,963) | (82,951) | 65,595 |",
+      "checkable": false
+    },
+    {
+      "start": 53344,
+      "end": 53352,
+      "old": "(82,951)",
+      "new": "(74,696)",
+      "context": "| Changes in operating assets and liabilities | (63,782) | (6,963) | (82,951) | 65,595 |",
+      "checkable": false
+    },
+    {
+      "start": 53412,
+      "end": 53418,
+      "old": "$4,056",
+      "new": "$(358)",
+      "context": "| Cash flows provided by operating activities | $4,056 | $70,544 | $42,784 | $126,032 |",
+      "checkable": false
+    },
+    {
+      "start": 53431,
+      "end": 53438,
+      "old": "$42,784",
+      "new": "$38,370",
+      "context": "| Cash flows provided by operating activities | $4,056 | $70,544 | $42,784 | $126,032 |",
+      "checkable": true
+    },
+    {
+      "start": 58355,
+      "end": 58365,
+      "old": "$3,788,381",
+      "new": null,
+      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |",
+      "checkable": false
+    },
+    {
+      "start": 58368,
+      "end": 58371,
+      "old": "(2)",
+      "new": null,
+      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |",
+      "checkable": false
+    },
+    {
+      "start": 58374,
+      "end": 58384,
+      "old": "$2,596,241",
+      "new": null,
+      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |",
+      "checkable": false
+    },
+    {
+      "start": 58387,
+      "end": 58397,
+      "old": "$1,192,140",
+      "new": null,
+      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |",
+      "checkable": false
+    },
+    {
+      "start": 69012,
+      "end": 69015,
+      "old": "2.5",
+      "new": "2.4",
+      "context": "| Consolidated income available for debt service to annual debt service charge | > 1.5x | 2.5 | x |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 2241,
+  "share_changed": 0.0522,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

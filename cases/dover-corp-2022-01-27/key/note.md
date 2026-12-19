@@ -1,0 +1,1 @@
+This Amendment No. 1 on Form 8-K/A is being filed solely to correct typographical errors in the columns for 2021 Q2 and Q3 booking percentages in the Table "Bookings Growth Factors" in the Press Release of Dover Corporation ("Dover") dated January 27, 2022. The corrections to those columns are reflected in the corrected Press Release furnished on Exhibit 99.1 hereto.

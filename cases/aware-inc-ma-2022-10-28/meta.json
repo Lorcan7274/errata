@@ -1,0 +1,45 @@
+{
+  "case_id": "aware-inc-ma-2022-10-28",
+  "company": "AWARE INC /MA/",
+  "tickers": [
+    "AWRE"
+  ],
+  "cik": 1015739,
+  "report_date": "2022-10-27",
+  "original": {
+    "adsh": "0000950170-22-020324",
+    "filed": "2022-10-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1015739/000095017022020324/0000950170-22-020324.txt",
+    "exhibit": "EX-99.1",
+    "filename": "awre-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1015739/000095017022020324/awre-ex99_1.htm",
+    "sha256": "f4092a76a3b3bfafc3df00a86541407e87a1417897bfc3f456608e90164d0958"
+  },
+  "amendment": {
+    "adsh": "0000950170-22-020363",
+    "filed": "2022-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1015739/000095017022020363/0000950170-22-020363.txt",
+    "exhibit": "EX-99.1",
+    "filename": "awre-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1015739/000095017022020363/awre-ex99_1.htm",
+    "sha256": "9a3355aa8fb52b215a457ca100f57449907223cfa82f62ca833fa774ae6f1cdf",
+    "main_filename": "awre-20221027.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-22-020458",
+    "form": "10-Q",
+    "period": "2022-09-30",
+    "filed": "2022-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1015739/000095017022020458/0000950170-22-020458.txt",
+    "filename": "awre-20220930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1015739/000095017022020458/awre-20220930.htm",
+    "sha256": "f2e6b9746ee52e5c389ee14eebf425c9480fbb3b3ab5be075ff378bbcbcf023d",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "30% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 37264,
+      "end": 37270,
+      "old": "59,350",
+      "new": "61,600",
+      "context": "| ART Cycles | 28,413 | 42,598 | 58,013 | 61,114 | 59,350 | 61,850 |",
+      "checkable": false
+    },
+    {
+      "start": 37273,
+      "end": 37279,
+      "old": "61,850",
+      "new": "64,300",
+      "context": "| ART Cycles | 28,413 | 42,598 | 58,013 | 61,114 | 59,350 | 61,850 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 596,
+  "share_changed": 0.0034,
+  "review_reasons": []
+}

@@ -1,0 +1,42 @@
+{
+  "case_id": "acme-united-corp-2024-07-22",
+  "company": "ACME UNITED CORP",
+  "tickers": [
+    "ACU"
+  ],
+  "cik": 2098,
+  "report_date": "2024-07-19",
+  "original": {
+    "adsh": "0000950170-24-084785",
+    "filed": "2024-07-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/2098/000095017024084785/0000950170-24-084785.txt",
+    "exhibit": "EX-99.1",
+    "filename": "acu-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/2098/000095017024084785/acu-ex99_1.htm",
+    "sha256": "74a24c11aad6b77b4ced2b9d9d694203a525d7e727dd9a1d1aa5fd9d09d183cc"
+  },
+  "amendment": {
+    "adsh": "0000950170-24-085000",
+    "filed": "2024-07-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/2098/000095017024085000/0000950170-24-085000.txt",
+    "exhibit": "EX-99.1",
+    "filename": "acu-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/2098/000095017024085000/acu-ex99_1.htm",
+    "sha256": "d9edbdbc6e9c5d29b71cb0dd5cf8200ef2bfbc668461c445a68adf0315c6580e",
+    "main_filename": "acu-20240719.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-24-094048",
+    "form": "10-Q",
+    "period": "2024-06-30",
+    "filed": "2024-08-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/2098/000095017024094048/0000950170-24-094048.txt",
+    "filename": "acu-20240630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/2098/000095017024094048/acu-20240630.htm",
+    "sha256": "715a01ff50670e450397c3c8d06926d076c183628db8e548dedacad2b5bab9aa",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

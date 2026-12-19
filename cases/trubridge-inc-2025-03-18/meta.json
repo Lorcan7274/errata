@@ -1,0 +1,43 @@
+{
+  "case_id": "trubridge-inc-2025-03-18",
+  "company": "TruBridge, Inc.",
+  "tickers": [],
+  "cik": 1169445,
+  "report_date": "2025-03-10",
+  "original": {
+    "adsh": "0001437749-25-006839",
+    "filed": "2025-03-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1169445/000143774925006839/0001437749-25-006839.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex_787754.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1169445/000143774925006839/ex_787754.htm",
+    "sha256": "047c97d4b961e9c822b1966fa4adc067892ae7121c397756010502346278b6a2"
+  },
+  "amendment": {
+    "adsh": "0001193125-25-055820",
+    "filed": "2025-03-18",
+    "url": "https://www.sec.gov/Archives/edgar/data/1169445/000119312525055820/0001193125-25-055820.txt",
+    "exhibit": "EX-99.1",
+    "filename": "d866723dex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1169445/000119312525055820/d866723dex991.htm",
+    "sha256": "63e2bec5c863a312968b18a7fadfc4d057abc53e3d2027990258dc67bc2a5419",
+    "main_filename": "d866723d8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001169445-25-000042",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-03-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1169445/000116944525000042/0001169445-25-000042.txt",
+    "filename": "tbrg-20241231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1169445/000116944525000042/tbrg-20241231.htm",
+    "sha256": "520cbe327a1bcf92b238e53e497788bf16f53f3138f6a09fb18b87974ccdf6e0",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "25% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

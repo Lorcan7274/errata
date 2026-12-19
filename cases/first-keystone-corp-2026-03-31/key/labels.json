@@ -1,0 +1,154 @@
+{
+  "entries": [
+    {
+      "start": 264,
+      "end": 274,
+      "old": "$5,843,000",
+      "new": "$5,777,000",
+      "context": "Berwick, Pennsylvania \u2013 January 30, 2026 - First Keystone Corporation (OTC: FKYS), parent company of First Keystone Community Bank, reported an increase in interest income by $5,843,000 or 8.2%, as compared to the year ended December 31, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 278,
+      "end": 282,
+      "old": "8.2%",
+      "new": "8.1%",
+      "context": "Berwick, Pennsylvania \u2013 January 30, 2026 - First Keystone Corporation (OTC: FKYS), parent company of First Keystone Community Bank, reported an increase in interest income by $5,843,000 or 8.2%, as compared to the year ended December 31, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 1690,
+      "end": 1700,
+      "old": "$1,273,000",
+      "new": "$3,061,000",
+      "context": "The provision for credit losses increased by $1,273,000 as compared to the year ended December 31, 2024 mainly due to a large charge-off completed during the fourth quarter of 2025 which was isolated and not indicative of any deterioration in the loan portfolio.",
+      "checkable": false
+    },
+    {
+      "start": 1945,
+      "end": 1953,
+      "old": "$627,000",
+      "new": "$626,000",
+      "context": "Non-interest income increased by $627,000 or 9.4% for the year ended December 31, 2025 as compared to the same period in 2024.",
+      "checkable": true
+    },
+    {
+      "start": 1957,
+      "end": 1961,
+      "old": "9.4%",
+      "new": "9.3%",
+      "context": "Non-interest income increased by $627,000 or 9.4% for the year ended December 31, 2025 as compared to the same period in 2024.",
+      "checkable": true
+    },
+    {
+      "start": 2297,
+      "end": 2305,
+      "old": "$372,000",
+      "new": "$371,000",
+      "context": "Other non-interest income increased $372,000 mainly due to $255,000 in gains from life insurance proceeds realized from a death benefit received during the first half of 2025, a $63,000 increase in gains on sales of mortgage loans, and a $33,000 increase in ATM and debit card fee income.",
+      "checkable": false
+    },
+    {
+      "start": 2588,
+      "end": 2599,
+      "old": "$16,678,000",
+      "new": "$16,670,000",
+      "context": "Non-interest expense decreased by $16,678,000 or 32.8% for the year ended December 31, 2025 as compared to the same period in 2024.",
+      "checkable": true
+    },
+    {
+      "start": 2603,
+      "end": 2608,
+      "old": "32.8%",
+      "new": "33.0%",
+      "context": "Non-interest expense decreased by $16,678,000 or 32.8% for the year ended December 31, 2025 as compared to the same period in 2024.",
+      "checkable": true
+    },
+    {
+      "start": 3567,
+      "end": 3575,
+      "old": "$645,000",
+      "new": "$252,000",
+      "context": "Income tax expense increased $645,000 during the year ended December 31, 2025, as compared to the same period in 2024 due to higher overall operating income.",
+      "checkable": false
+    },
+    {
+      "start": 3752,
+      "end": 3762,
+      "old": "$7,622,000",
+      "new": "$6,152,000",
+      "context": "Net income for the year ended December 31, 2025 was $7,622,000.",
+      "checkable": true
+    },
+    {
+      "start": 3789,
+      "end": 3794,
+      "old": "$1.22",
+      "new": "$0.99",
+      "context": "Net income per share was $1.22 while dividends totaled $1.12 per share for the year ended December 31, 2025.",
+      "checkable": true
+    },
+    {
+      "start": 3897,
+      "end": 3908,
+      "old": "$20,825,000",
+      "new": "$19,355,000",
+      "context": "Net income increased by $20,825,000 as compared to the same period in 2024.",
+      "checkable": true
+    },
+    {
+      "start": 4106,
+      "end": 4120,
+      "old": "$1,532,439,000",
+      "new": "$1,530,977,000",
+      "context": "Total Assets increased to $1,532,439,000 at December 31, 2025, an increase of $103,856,000 or 7.3% as compared to December 31, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 4158,
+      "end": 4170,
+      "old": "$103,856,000",
+      "new": "$102,394,000",
+      "context": "Total Assets increased to $1,532,439,000 at December 31, 2025, an increase of $103,856,000 or 7.3% as compared to December 31, 2024.",
+      "checkable": false
+    },
+    {
+      "start": 4174,
+      "end": 4178,
+      "old": "7.3%",
+      "new": "7.2%",
+      "context": "Total Assets increased to $1,532,439,000 at December 31, 2025, an increase of $103,856,000 or 7.3% as compared to December 31, 2024.",
+      "checkable": true
+    },
+    {
+      "start": 4607,
+      "end": 4617,
+      "old": "$7,748,000",
+      "new": "$6,278,000",
+      "context": "Stockholders\u2019 equity increased $7,748,000 or 7.3% mainly due to an improvement of $6,177,000 in accumulated other comprehensive loss as a result of market value improvement in the current interest rate environment and a $649,000 increase in retained earnings.",
+      "checkable": true
+    },
+    {
+      "start": 4621,
+      "end": 4625,
+      "old": "7.3%",
+      "new": "5.9%",
+      "context": "Stockholders\u2019 equity increased $7,748,000 or 7.3% mainly due to an improvement of $6,177,000 in accumulated other comprehensive loss as a result of market value improvement in the current interest rate environment and a $649,000 increase in retained earnings.",
+      "checkable": false
+    },
+    {
+      "start": 4796,
+      "end": 4804,
+      "old": "$649,000",
+      "new": null,
+      "context": "Stockholders\u2019 equity increased $7,748,000 or 7.3% mainly due to an improvement of $6,177,000 in accumulated other comprehensive loss as a result of market value improvement in the current interest rate environment and a $649,000 increase in retained earnings.",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 58,
+  "share_changed": 0.3103,
+  "review_reasons": [
+    "31% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "ehealth-inc-2019-02-25",
+  "company": "eHealth, Inc.",
+  "tickers": [
+    "EHTH"
+  ],
+  "cik": 1333493,
+  "report_date": "2019-02-21",
+  "original": {
+    "adsh": "0001628280-19-001660",
+    "filed": "2019-02-21",
+    "url": "https://www.sec.gov/Archives/edgar/data/1333493/000162828019001660/0001628280-19-001660.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-2018earningsrel.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1333493/000162828019001660/exhibit991-2018earningsrel.htm",
+    "sha256": "f06e0e3f58f231206eea72e81da9e3d2b3ed24e0248735b289bcbc4322a86608"
+  },
+  "amendment": {
+    "adsh": "0001628280-19-001801",
+    "filed": "2019-02-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1333493/000162828019001801/0001628280-19-001801.txt",
+    "exhibit": "EX-99.1",
+    "filename": "revised2018earningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1333493/000162828019001801/revised2018earningsrelease.htm",
+    "sha256": "32dcf15d6b42c14d7a99670e3ecd78529ba0166e78a64e33b905e0e7bfa07dd6",
+    "main_filename": "a8-kax2018pressrelease.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-19-002899",
+    "form": "10-K",
+    "period": "2018-12-31",
+    "filed": "2019-03-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1333493/000162828019002899/0001628280-19-002899.txt",
+    "filename": "ehth12312018form10-k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1333493/000162828019002899/ehth12312018form10-k.htm",
+    "sha256": "ca8167e0ab017605d6ddc59e91fa3d4ae82462639ecbcd3181228faf4be204ec",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

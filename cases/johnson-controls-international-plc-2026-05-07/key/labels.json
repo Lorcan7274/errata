@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 7817,
+      "end": 7820,
+      "old": "50%",
+      "new": "45%",
+      "context": "\u25aaOperating leverage of ~50%",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 1133,
+  "share_changed": 0.0009,
+  "review_reasons": []
+}

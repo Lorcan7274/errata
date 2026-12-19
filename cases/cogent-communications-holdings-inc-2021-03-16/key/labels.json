@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "start": 15658,
+      "end": 15661,
+      "old": "000",
+      "new": null,
+      "context": "| Metric ($ in 000\u2019s, except share and per share data) \u2013 unaudited |  |  |  |  |  |  |  |  |",
+      "checkable": false
+    },
+    {
+      "start": 43568,
+      "end": 43576,
+      "old": "(34,460)",
+      "new": "(29,776)",
+      "context": "| Dividends paid | (34,460) | (34,460) |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 1468,
+  "share_changed": 0.0014,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

@@ -1,0 +1,5 @@
+On May 14, 2025, Spruce Power Holding Corporation (the “Company”) furnished a Current Report on Form 8-K (the “Original Form 8-K”) to announce the Company’s results for the first quarter ended March 31, 2025 within a press release (the “Earnings Release”) furnished as Exhibit 99.1 to the Original Form 8-K.
+
+Amendment No. 1 to Current Report on Form 8-K/A (“Amendment No. 1”) amends the Original Form 8-K solely to correct certain financial information included in the Earnings Release as further described below.
+
+The changes reflected in the revised earnings release furnished as Exhibit 99.1 to this Amendment No. 1 (the “Amended Earnings Release”) are edits to the second sentence of the second paragraph under the Consolidated Financial Results header to read: “Core operating expenses, which includes both selling, general & administrative expenses (“SG&A”) of $14.1 million and operations & maintenance expenses (“O&M”) of $3.9 million, were $18.0 million for the first quarter of 2025, up from $13.5 million, $3.1 million, and $16.6 million for the first quarter of 2024, respectively.”

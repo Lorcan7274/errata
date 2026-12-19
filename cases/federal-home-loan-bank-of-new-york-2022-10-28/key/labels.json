@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "start": 3572,
+      "end": 3579,
+      "old": "130,130",
+      "new": "15,086",
+      "context": "| Mortgage-backed securities | 130,130 | 14,693 | 24,772 |",
+      "checkable": false
+    },
+    {
+      "start": 3591,
+      "end": 3597,
+      "old": "24,772",
+      "new": "393",
+      "context": "| Mortgage-backed securities | 130,130 | 14,693 | 24,772 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 135,
+  "share_changed": 0.0148,
+  "review_reasons": [
+    "no explanatory note found"
+  ]
+}

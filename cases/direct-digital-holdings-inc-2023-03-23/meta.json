@@ -1,0 +1,42 @@
+{
+  "case_id": "direct-digital-holdings-inc-2023-03-23",
+  "company": "Direct Digital Holdings, Inc.",
+  "tickers": [
+    "DRCT"
+  ],
+  "cik": 1880613,
+  "report_date": "2023-03-23",
+  "original": {
+    "adsh": "0001104659-23-035874",
+    "filed": "2023-03-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1880613/000110465923035874/0001104659-23-035874.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2310270d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1880613/000110465923035874/tm2310270d1_ex99-1.htm",
+    "sha256": "fb71812a6bb51baeb108349d57dbd4a0fb0232625a5c5614c8a067aaa970c9a5"
+  },
+  "amendment": {
+    "adsh": "0001104659-23-036111",
+    "filed": "2023-03-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1880613/000110465923036111/0001104659-23-036111.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2310406d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1880613/000110465923036111/tm2310406d1_ex99-1.htm",
+    "sha256": "6dbc2ba1eee3ccc239c92596d582f4106104535980678762375dedc5fdc5643e",
+    "main_filename": "tm2310406d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-23-006073",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-04-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1880613/000155837023006073/0001558370-23-006073.txt",
+    "filename": "tmb-20221231x10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1880613/000155837023006073/tmb-20221231x10k.htm",
+    "sha256": "1f2f4b866a5d3ce1da4efd2e190de97aaab1384f740b637913f97cb56f7548bd",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

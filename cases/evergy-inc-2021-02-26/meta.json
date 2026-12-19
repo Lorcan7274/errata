@@ -1,0 +1,42 @@
+{
+  "case_id": "evergy-inc-2021-02-26",
+  "company": "Evergy, Inc.",
+  "tickers": [
+    "EVRG"
+  ],
+  "cik": 1711269,
+  "report_date": "2021-02-26",
+  "original": {
+    "adsh": "0001711269-21-000019",
+    "filed": "2021-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126921000019/0001711269-21-000019.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991evergy4q2020earningsp.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126921000019/ex991evergy4q2020earningsp.htm",
+    "sha256": "c2b6f09b32ba93aae06812d0ec85119b15a22bc25fd3004fa4b8ac78201dec80"
+  },
+  "amendment": {
+    "adsh": "0001711269-21-000028",
+    "filed": "2021-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126921000028/0001711269-21-000028.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991evergy4q2020earningsp.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126921000028/ex991evergy4q2020earningsp.htm",
+    "sha256": "4e189535fe0fb649204d756cf4022ce1be0e76cb7cfdc6e407405fb0e413b946",
+    "main_filename": "evrg-20210226.htm"
+  },
+  "evidence": {
+    "adsh": "0001711269-21-000023",
+    "form": "10-K",
+    "period": "2020-12-31",
+    "filed": "2021-02-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126921000023/0001711269-21-000023.txt",
+    "filename": "evrg-20201231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1711269/000171126921000023/evrg-20201231.htm",
+    "sha256": "c0df915998a22d4937381f1b5fb77fe19ec89ccac24bb82449891c3a081ee7d8",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

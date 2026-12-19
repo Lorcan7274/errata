@@ -1,0 +1,49 @@
+{
+  "case_id": "liberty-global-ltd-2020-02-14",
+  "company": "Liberty Global Ltd.",
+  "tickers": [
+    "LBTYA",
+    "LBTYB",
+    "LBTYK"
+  ],
+  "cik": 1570585,
+  "report_date": "2020-02-13",
+  "original": {
+    "adsh": "0001570585-20-000028",
+    "filed": "2020-02-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058520000028/0001570585-20-000028.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991fixedincomeq42019.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058520000028/ex991fixedincomeq42019.htm",
+    "sha256": "20d935273d97cf8651266ace39e31d24f3a228eb4eeaed2809ad605ef240abea"
+  },
+  "amendment": {
+    "adsh": "0001570585-20-000032",
+    "filed": "2020-02-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058520000032/0001570585-20-000032.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991lgq42019pressrele.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058520000032/ex991lgq42019pressrele.htm",
+    "sha256": "9ec2cfb3f9dd3b30fa9c8ab7a0c8e950fd1c8ed9c80316e2f4eccf0c788981df",
+    "main_filename": "a2-13x198xkalgq42019ea.htm"
+  },
+  "evidence": {
+    "adsh": "0001570585-20-000023",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-02-13",
+    "url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058520000023/0001570585-20-000023.txt",
+    "filename": "lg201910-k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058520000023/lg201910-k.htm",
+    "sha256": "feba28cb3542d911d1f71113eb0260bf4c0aade2045aad3ef9006ef18416586d",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "2 candidate original 8-Ks; took the latest",
+    "93% of numeric tokens changed",
+    "note mentions numbers in neither the diff nor the revision: 7.01",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

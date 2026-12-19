@@ -1,0 +1,44 @@
+{
+  "case_id": "medtronic-plc-2021-06-25",
+  "company": "Medtronic plc",
+  "tickers": [
+    "MDT"
+  ],
+  "cik": 1613103,
+  "report_date": "2021-05-27",
+  "original": {
+    "adsh": "0001613103-21-000020",
+    "filed": "2021-05-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310321000020/0001613103-21-000020.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-fy21q4earningsr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310321000020/exhibit991-fy21q4earningsr.htm",
+    "sha256": "3cf8861ca42a05d5c5342d1a3fdcac9ca56dd2228e10aabc442245480506bcea"
+  },
+  "amendment": {
+    "adsh": "0001613103-21-000028",
+    "filed": "2021-06-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310321000028/0001613103-21-000028.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991-fy21q4earningsr.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310321000028/exhibit991-fy21q4earningsr.htm",
+    "sha256": "66ae463756e3ac396f7047ee42689fdbd972b4cd152ba616140b3c1d3b090991",
+    "main_filename": "mdt-20210527.htm"
+  },
+  "evidence": {
+    "adsh": "0001613103-21-000027",
+    "form": "10-K",
+    "period": "2021-04-30",
+    "filed": "2021-06-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310321000027/0001613103-21-000027.txt",
+    "filename": "mdt-20210430.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310321000027/mdt-20210430.htm",
+    "sha256": "d63fc5764e44bea08d7643a4ef167ee6ba66aaa3e21d2a7814f1e71dbf9c3b3a",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

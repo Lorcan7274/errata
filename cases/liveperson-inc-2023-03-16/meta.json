@@ -1,0 +1,42 @@
+{
+  "case_id": "liveperson-inc-2023-03-16",
+  "company": "LIVEPERSON INC",
+  "tickers": [],
+  "cik": 1102993,
+  "report_date": "2023-03-15",
+  "original": {
+    "adsh": "0001102993-23-000014",
+    "filed": "2023-03-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1102993/000110299323000014/0001102993-23-000014.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991pressreleaseq42022.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1102993/000110299323000014/ex991pressreleaseq42022.htm",
+    "sha256": "1e1b5ff7cfc839536cb8d719ccf8e01bd77bd2662d5109318414f964899f5013"
+  },
+  "amendment": {
+    "adsh": "0001102993-23-000016",
+    "filed": "2023-03-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1102993/000110299323000016/0001102993-23-000016.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991pressreleaseq42022_8ka.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1102993/000110299323000016/ex991pressreleaseq42022_8ka.htm",
+    "sha256": "2318c2436256cba5d800193e786d73f1c31f7592a2df1d28a1b78314746ab254",
+    "main_filename": "lpsn-20230315.htm"
+  },
+  "evidence": {
+    "adsh": "0001102993-23-000019",
+    "form": "10-K",
+    "period": "2022-12-31",
+    "filed": "2023-03-16",
+    "url": "https://www.sec.gov/Archives/edgar/data/1102993/000110299323000019/0001102993-23-000019.txt",
+    "filename": "lpsn-20221231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1102993/000110299323000019/lpsn-20221231.htm",
+    "sha256": "8df80a4126827c6f716254ba62e783db45d1531c3035994198f3170ee92b22a3",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

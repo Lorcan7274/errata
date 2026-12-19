@@ -1,0 +1,79 @@
+{
+  "entries": [
+    {
+      "start": 26914,
+      "end": 26921,
+      "old": "$(0.38)",
+      "new": "$(0.39)",
+      "context": "| GAAP Diluted EPS | $(0.11) | $0.03 | $(0.38) | $0.02 |",
+      "checkable": true
+    },
+    {
+      "start": 27352,
+      "end": 27357,
+      "old": "$13.9",
+      "new": "$(1.9)",
+      "context": "| GAAP cash flow from operations | $13.9 | $45.6 | $13.9 | $45.6 |",
+      "checkable": true
+    },
+    {
+      "start": 27360,
+      "end": 27365,
+      "old": "$45.6",
+      "new": "$37.8",
+      "context": "| GAAP cash flow from operations | $13.9 | $45.6 | $13.9 | $45.6 |",
+      "checkable": false
+    },
+    {
+      "start": 27409,
+      "end": 27414,
+      "old": "(4.8)",
+      "new": "(3.4)",
+      "context": "| Capital expenditures | (4.8) | (2.8) | (4.8) | (4.1) |",
+      "checkable": true
+    },
+    {
+      "start": 27460,
+      "end": 27464,
+      "old": "$9.1",
+      "new": "$(5.3)",
+      "context": "| Free cash flow | $9.1 | $42.8 | $9.1 | $41.5 |",
+      "checkable": true
+    },
+    {
+      "start": 27467,
+      "end": 27472,
+      "old": "$42.8",
+      "new": "$35.0",
+      "context": "| Free cash flow | $9.1 | $42.8 | $9.1 | $41.5 |",
+      "checkable": true
+    },
+    {
+      "start": 27774,
+      "end": 27779,
+      "old": "$11.8",
+      "new": "$6.5",
+      "context": "| Non-GAAP Free cash flow | $11.8 | $45.4 | $14.5 | $54.0 |",
+      "checkable": false
+    },
+    {
+      "start": 27782,
+      "end": 27787,
+      "old": "$45.4",
+      "new": "$37.6",
+      "context": "| Non-GAAP Free cash flow | $11.8 | $45.4 | $14.5 | $54.0 |",
+      "checkable": false
+    },
+    {
+      "start": 27790,
+      "end": 27795,
+      "old": "$14.5",
+      "new": "$23.6",
+      "context": "| Non-GAAP Free cash flow | $11.8 | $45.4 | $14.5 | $54.0 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 564,
+  "share_changed": 0.016,
+  "review_reasons": []
+}

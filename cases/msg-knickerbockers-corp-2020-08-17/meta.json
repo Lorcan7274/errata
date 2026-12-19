@@ -1,0 +1,42 @@
+{
+  "case_id": "msg-knickerbockers-corp-2020-08-17",
+  "company": "MSG Knickerbockers Corp.",
+  "tickers": [
+    "MSGK"
+  ],
+  "cik": 1636519,
+  "report_date": "2020-08-14",
+  "original": {
+    "adsh": "0001636519-20-000019",
+    "filed": "2020-08-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1636519/000163651920000019/0001636519-20-000019.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991msgsearnings.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1636519/000163651920000019/exhibit991msgsearnings.htm",
+    "sha256": "0a778129dc54d6d9560a3578312d8350c1d8e5d046a38422ed6bd62cb204f161"
+  },
+  "amendment": {
+    "adsh": "0001636519-20-000021",
+    "filed": "2020-08-17",
+    "url": "https://www.sec.gov/Archives/edgar/data/1636519/000163651920000021/0001636519-20-000021.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit991amsgsearning.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1636519/000163651920000021/exhibit991amsgsearning.htm",
+    "sha256": "96ec310ce4ba0a8e428038b813e517be6414a54200ef2812ea53ae9f8c911330",
+    "main_filename": "msgs8-kaforearningsrel.htm"
+  },
+  "evidence": {
+    "adsh": "0001636519-20-000025",
+    "form": "10-K",
+    "period": "2020-06-30",
+    "filed": "2020-08-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1636519/000163651920000025/0001636519-20-000025.txt",
+    "filename": "msgs0630202010k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1636519/000163651920000025/msgs0630202010k.htm",
+    "sha256": "0d310ac0fb1af89512d361f7d6fa0dfa2a3ada5b780f8d8223ba3d257530b7e6",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

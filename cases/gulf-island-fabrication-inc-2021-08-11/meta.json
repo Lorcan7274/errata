@@ -1,0 +1,40 @@
+{
+  "case_id": "gulf-island-fabrication-inc-2021-08-11",
+  "company": "GULF ISLAND FABRICATION INC",
+  "tickers": [],
+  "cik": 1031623,
+  "report_date": "2021-08-10",
+  "original": {
+    "adsh": "0001564590-21-043079",
+    "filed": "2021-08-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1031623/000156459021043079/0001564590-21-043079.txt",
+    "exhibit": "EX-99.1",
+    "filename": "gifi-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1031623/000156459021043079/gifi-ex991_6.htm",
+    "sha256": "2c8320376cbd3fcf5dd608e367c5540ba4b9873aa6bb1bc8df636720f7ce068e"
+  },
+  "amendment": {
+    "adsh": "0001564590-21-043492",
+    "filed": "2021-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1031623/000156459021043492/0001564590-21-043492.txt",
+    "exhibit": "EX-99.1",
+    "filename": "gifi-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1031623/000156459021043492/gifi-ex991_6.htm",
+    "sha256": "7266ebe854c2046b1a6808d602e2d5f8e8a1f20f899f002c521fe6d28a761bba",
+    "main_filename": "gifi-8ka_20210810.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-21-043156",
+    "form": "10-Q",
+    "period": "2021-06-30",
+    "filed": "2021-08-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1031623/000156459021043156/0001564590-21-043156.txt",
+    "filename": "gifi-10q_20210630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1031623/000156459021043156/gifi-10q_20210630.htm",
+    "sha256": "01ab192d268af167d23666e55569023b06aa920d889c06056afacdca9adc3d71",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

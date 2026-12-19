@@ -1,0 +1,42 @@
+{
+  "case_id": "astrana-health-inc-2023-08-09",
+  "company": "Astrana Health, Inc.",
+  "tickers": [
+    "ASTH"
+  ],
+  "cik": 1083446,
+  "report_date": "2023-08-07",
+  "original": {
+    "adsh": "0001104659-23-088428",
+    "filed": "2023-08-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083446/000110465923088428/0001104659-23-088428.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2323017d2_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1083446/000110465923088428/tm2323017d2_ex99-1.htm",
+    "sha256": "ce64d634fd7e72d6b6197c9efde368d995d80f08dcc3777177313e49863b9ce3"
+  },
+  "amendment": {
+    "adsh": "0001104659-23-089366",
+    "filed": "2023-08-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083446/000110465923089366/0001104659-23-089366.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2323203d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1083446/000110465923089366/tm2323203d1_ex99-1.htm",
+    "sha256": "0873093959135991b650ec33cdc3d3b223abcd67e348d1e6519c75bc20458e61",
+    "main_filename": "tm2323203d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001628280-23-028672",
+    "form": "10-Q",
+    "period": "2023-06-30",
+    "filed": "2023-08-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083446/000162828023028672/0001628280-23-028672.txt",
+    "filename": "ameh-20230630.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1083446/000162828023028672/ameh-20230630.htm",
+    "sha256": "0ba5ad54b39c4acc440184c481132779b74ee7d23e99bbef3a68be16dffd1871",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

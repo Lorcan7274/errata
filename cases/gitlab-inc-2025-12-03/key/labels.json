@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 5086,
+      "end": 5091,
+      "old": "$0.95",
+      "new": "$0.88",
+      "context": "| Non-GAAP diluted net income per share assuming approximately 172 million and 171 million weighted average shares outstanding during Q4 FY 2026 and FY 2026, respectively. | $0.22 - $0.23 | $0.95 - $0.96 |",
+      "checkable": false
+    },
+    {
+      "start": 5094,
+      "end": 5099,
+      "old": "$0.96",
+      "new": "$0.89",
+      "context": "| Non-GAAP diluted net income per share assuming approximately 172 million and 171 million weighted average shares outstanding during Q4 FY 2026 and FY 2026, respectively. | $0.22 - $0.23 | $0.95 - $0.96 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 640,
+  "share_changed": 0.0031,
+  "review_reasons": []
+}

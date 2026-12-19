@@ -1,0 +1,42 @@
+{
+  "case_id": "adt-inc-2020-03-06",
+  "company": "ADT Inc.",
+  "tickers": [
+    "ADT"
+  ],
+  "cik": 1703056,
+  "report_date": "2020-03-05",
+  "original": {
+    "adsh": "0001703056-20-000005",
+    "filed": "2020-03-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1703056/000170305620000005/0001703056-20-000005.txt",
+    "exhibit": "EX-99.1",
+    "filename": "adt03-05x20ex99x1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1703056/000170305620000005/adt03-05x20ex99x1.htm",
+    "sha256": "b3e8ae9d02cdac65980180df6453ebe7a16f53065e14ef4ef1c228bd059e11a8"
+  },
+  "amendment": {
+    "adsh": "0001703056-20-000008",
+    "filed": "2020-03-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1703056/000170305620000008/0001703056-20-000008.txt",
+    "exhibit": "EX-99.1",
+    "filename": "adt03-05x20ex99x1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1703056/000170305620000008/adt03-05x20ex99x1.htm",
+    "sha256": "5a0c7a9e703269fbd8db90ea917a78a4abc27dd316376798737614a7db815bec",
+    "main_filename": "adt-20200305.htm"
+  },
+  "evidence": {
+    "adsh": "0001703056-20-000013",
+    "form": "10-K",
+    "period": "2019-12-31",
+    "filed": "2020-03-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1703056/000170305620000013/0001703056-20-000013.txt",
+    "filename": "adtinc10-k12x31x2019cl.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1703056/000170305620000013/adtinc10-k12x31x2019cl.htm",
+    "sha256": "4b60bdc44b8bfae5a845cea3aaff719ff52048f0230900c2d9cf18ecf49a7f01",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

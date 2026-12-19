@@ -1,0 +1,42 @@
+{
+  "case_id": "intellinetics-inc-2025-03-25",
+  "company": "INTELLINETICS, INC.",
+  "tickers": [
+    "INLX"
+  ],
+  "cik": 1081745,
+  "report_date": "2025-03-24",
+  "original": {
+    "adsh": "0001641172-25-000280",
+    "filed": "2025-03-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1081745/000164117225000280/0001641172-25-000280.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1081745/000164117225000280/ex99-1.htm",
+    "sha256": "fc2aa7835dbb86415f7b83dee53c75ed4ecdbdb482acb19b10bed2c16f52e0b2"
+  },
+  "amendment": {
+    "adsh": "0001641172-25-000618",
+    "filed": "2025-03-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1081745/000164117225000618/0001641172-25-000618.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1081745/000164117225000618/ex99-1.htm",
+    "sha256": "4b9d824faba76832c043119216f55b8ebefa5454cfee1a56e3abf18782cc5735",
+    "main_filename": "form8-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001641172-25-000274",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-03-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/1081745/000164117225000274/0001641172-25-000274.txt",
+    "filename": "form10-k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1081745/000164117225000274/form10-k.htm",
+    "sha256": "2001e77e7f739afa9e609130e676c0f31345dcaf1f0a30404ec05516f9189cdb",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

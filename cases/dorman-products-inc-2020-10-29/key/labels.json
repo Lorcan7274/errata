@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "start": 16376,
+      "end": 16383,
+      "old": "297,131",
+      "new": "36,051",
+      "context": "| Accrued expenses and other | 297,131 | 24,162 |",
+      "checkable": false
+    },
+    {
+      "start": 16425,
+      "end": 16432,
+      "old": "540,480",
+      "new": "279,400",
+      "context": "| Total current liabilities | 540,480 | 220,502 |",
+      "checkable": true
+    },
+    {
+      "start": 16487,
+      "end": 16492,
+      "old": "9,629",
+      "new": "34,433",
+      "context": "| Long-term operating lease liabilities | 9,629 | 29,730 |",
+      "checkable": true
+    },
+    {
+      "start": 16536,
+      "end": 16541,
+      "old": "4,006",
+      "new": "13,635",
+      "context": "| Other long-term liabilities | 4,006 | 17,256 |",
+      "checkable": false
+    },
+    {
+      "start": 16578,
+      "end": 16587,
+      "old": "1,158,833",
+      "new": "831,365",
+      "context": "| Shareholders\u2019 equity | 1,158,833 | 773,584 |",
+      "checkable": true
+    },
+    {
+      "start": 16633,
+      "end": 16643,
+      "old": "$1,712,948",
+      "new": "$1,158,833",
+      "context": "| Total liabilities and equity | $1,712,948 | $1,041,072 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 436,
+  "share_changed": 0.0138,
+  "review_reasons": []
+}

@@ -1,0 +1,1058 @@
+{
+  "entries": [
+    {
+      "start": 136,
+      "end": 142,
+      "old": "$339.2",
+      "new": "$342.6",
+      "context": "| \u25cf | Revenue of $339.2 million for 2024 and $87.4 million in the fourth quarter |",
+      "checkable": true
+    },
+    {
+      "start": 164,
+      "end": 169,
+      "old": "$87.4",
+      "new": "$88.2",
+      "context": "| \u25cf | Revenue of $339.2 million for 2024 and $87.4 million in the fourth quarter |",
+      "checkable": false
+    },
+    {
+      "start": 234,
+      "end": 239,
+      "old": "$23.1",
+      "new": "$20.4",
+      "context": "| \u25cf | Net loss of $23.1 million for 2024 and $5.7 million in the fourth quarter |",
+      "checkable": true
+    },
+    {
+      "start": 261,
+      "end": 265,
+      "old": "$5.7",
+      "new": "$5.0",
+      "context": "| \u25cf | Net loss of $23.1 million for 2024 and $5.7 million in the fourth quarter |",
+      "checkable": true
+    },
+    {
+      "start": 323,
+      "end": 328,
+      "old": "$53.1",
+      "new": "$56.6",
+      "context": "| \u25cf | Adjusted EBITDA of $53.1 million for 2024 and $17.2 million in the fourth quarter |",
+      "checkable": false
+    },
+    {
+      "start": 350,
+      "end": 355,
+      "old": "$17.2",
+      "new": "$18.1",
+      "context": "| \u25cf | Adjusted EBITDA of $53.1 million for 2024 and $17.2 million in the fourth quarter |",
+      "checkable": false
+    },
+    {
+      "start": 2906,
+      "end": 2911,
+      "old": "$87.4",
+      "new": "$88.2",
+      "context": "| \u25cf | Total revenue of $87.4 million compared to $85.9 million |",
+      "checkable": false
+    },
+    {
+      "start": 2932,
+      "end": 2937,
+      "old": "$85.9",
+      "new": "$85.0",
+      "context": "| \u25cf | Total revenue of $87.4 million compared to $85.9 million |",
+      "checkable": false
+    },
+    {
+      "start": 2999,
+      "end": 3004,
+      "old": "93.6%",
+      "new": "94.6%",
+      "context": "| o | Recurring revenue represented 93.6% of total revenue |",
+      "checkable": false
+    },
+    {
+      "start": 3073,
+      "end": 3078,
+      "old": "$54.7",
+      "new": "$55.1",
+      "context": "| \u25cf | Financial Health revenue of $54.7 million compared to $51.0 million |",
+      "checkable": true
+    },
+    {
+      "start": 3099,
+      "end": 3104,
+      "old": "$51.0",
+      "new": "$50.6",
+      "context": "| \u25cf | Financial Health revenue of $54.7 million compared to $51.0 million |",
+      "checkable": false
+    },
+    {
+      "start": 3173,
+      "end": 3178,
+      "old": "62.6%",
+      "new": "62.4%",
+      "context": "| o | Financial Health revenue represented 62.6% of TruBridge\u2019s total revenue |",
+      "checkable": false
+    },
+    {
+      "start": 3248,
+      "end": 3252,
+      "old": "$5.7",
+      "new": "$5.0",
+      "context": "| \u25cf | GAAP net loss of $5.7 million and non-GAAP net income of $0.7 million |",
+      "checkable": true
+    },
+    {
+      "start": 3288,
+      "end": 3292,
+      "old": "$0.7",
+      "new": "$1.4",
+      "context": "| \u25cf | GAAP net loss of $5.7 million and non-GAAP net income of $0.7 million |",
+      "checkable": true
+    },
+    {
+      "start": 3343,
+      "end": 3348,
+      "old": "$17.2",
+      "new": "$18.1",
+      "context": "| \u25cf | Adjusted EBITDA of $17.2 million compared to $12.0 million |",
+      "checkable": false
+    },
+    {
+      "start": 3369,
+      "end": 3374,
+      "old": "$12.0",
+      "new": "$11.1",
+      "context": "| \u25cf | Adjusted EBITDA of $17.2 million compared to $12.0 million |",
+      "checkable": true
+    },
+    {
+      "start": 3730,
+      "end": 3736,
+      "old": "$339.2",
+      "new": "$342.6",
+      "context": "| \u25cf | Total revenue of $339.2 million compared to $339.4 million |",
+      "checkable": true
+    },
+    {
+      "start": 3757,
+      "end": 3763,
+      "old": "$339.4",
+      "new": "$336.0",
+      "context": "| \u25cf | Total revenue of $339.2 million compared to $339.4 million |",
+      "checkable": true
+    },
+    {
+      "start": 3825,
+      "end": 3830,
+      "old": "94.4%",
+      "new": "95.5%",
+      "context": "| o | Recurring revenue represented 94.4% of total revenue |",
+      "checkable": false
+    },
+    {
+      "start": 3899,
+      "end": 3905,
+      "old": "$216.1",
+      "new": "$217.7",
+      "context": "| \u25cf | Financial Health revenue of $216.1 million compared to $193.9 million |",
+      "checkable": false
+    },
+    {
+      "start": 3926,
+      "end": 3932,
+      "old": "$193.9",
+      "new": "$192.3",
+      "context": "| \u25cf | Financial Health revenue of $216.1 million compared to $193.9 million |",
+      "checkable": false
+    },
+    {
+      "start": 4001,
+      "end": 4006,
+      "old": "63.7%",
+      "new": "63.5%",
+      "context": "| o | Financial Health revenue represented 63.7% of TruBridge\u2019s total revenue |",
+      "checkable": true
+    },
+    {
+      "start": 4076,
+      "end": 4081,
+      "old": "$23.1",
+      "new": "$20.4",
+      "context": "| \u25cf | GAAP net loss of $23.1 million and non-GAAP net income of $3.5 million |",
+      "checkable": true
+    },
+    {
+      "start": 4117,
+      "end": 4121,
+      "old": "$3.5",
+      "new": "$6.1",
+      "context": "| \u25cf | GAAP net loss of $23.1 million and non-GAAP net income of $3.5 million |",
+      "checkable": false
+    },
+    {
+      "start": 4172,
+      "end": 4177,
+      "old": "$53.1",
+      "new": "$56.6",
+      "context": "| \u25cf | Adjusted EBITDA of $53.1 million compared to $47.6 million |",
+      "checkable": false
+    },
+    {
+      "start": 4198,
+      "end": 4203,
+      "old": "$47.6",
+      "new": "$44.1",
+      "context": "| \u25cf | Adjusted EBITDA of $53.1 million compared to $47.6 million |",
+      "checkable": false
+    },
+    {
+      "start": 12472,
+      "end": 12479,
+      "old": "$54,652",
+      "new": "$55,053",
+      "context": "| Financial Health | $54,652 | $50,956 | $216,068 | $193,929 |",
+      "checkable": false
+    },
+    {
+      "start": 12482,
+      "end": 12489,
+      "old": "$50,956",
+      "new": "$50,555",
+      "context": "| Financial Health | $54,652 | $50,956 | $216,068 | $193,929 |",
+      "checkable": false
+    },
+    {
+      "start": 12492,
+      "end": 12500,
+      "old": "$216,068",
+      "new": "$217,672",
+      "context": "| Financial Health | $54,652 | $50,956 | $216,068 | $193,929 |",
+      "checkable": true
+    },
+    {
+      "start": 12503,
+      "end": 12511,
+      "old": "$193,929",
+      "new": "$192,325",
+      "context": "| Financial Health | $54,652 | $50,956 | $216,068 | $193,929 |",
+      "checkable": true
+    },
+    {
+      "start": 12531,
+      "end": 12537,
+      "old": "32,708",
+      "new": "33,177",
+      "context": "| Patient Care | 32,708 | 34,912 | 123,098 | 145,506 |",
+      "checkable": false
+    },
+    {
+      "start": 12540,
+      "end": 12546,
+      "old": "34,912",
+      "new": "34,443",
+      "context": "| Patient Care | 32,708 | 34,912 | 123,098 | 145,506 |",
+      "checkable": false
+    },
+    {
+      "start": 12549,
+      "end": 12556,
+      "old": "123,098",
+      "new": "124,974",
+      "context": "| Patient Care | 32,708 | 34,912 | 123,098 | 145,506 |",
+      "checkable": true
+    },
+    {
+      "start": 12559,
+      "end": 12566,
+      "old": "145,506",
+      "new": "143,630",
+      "context": "| Patient Care | 32,708 | 34,912 | 123,098 | 145,506 |",
+      "checkable": true
+    },
+    {
+      "start": 12588,
+      "end": 12594,
+      "old": "87,360",
+      "new": "88,230",
+      "context": "| Total revenues | 87,360 | 85,868 | 339,166 | 339,435 |",
+      "checkable": false
+    },
+    {
+      "start": 12597,
+      "end": 12603,
+      "old": "85,868",
+      "new": "84,998",
+      "context": "| Total revenues | 87,360 | 85,868 | 339,166 | 339,435 |",
+      "checkable": false
+    },
+    {
+      "start": 12606,
+      "end": 12613,
+      "old": "339,166",
+      "new": "342,646",
+      "context": "| Total revenues | 87,360 | 85,868 | 339,166 | 339,435 |",
+      "checkable": true
+    },
+    {
+      "start": 12616,
+      "end": 12623,
+      "old": "339,435",
+      "new": "335,955",
+      "context": "| Total revenues | 87,360 | 85,868 | 339,166 | 339,435 |",
+      "checkable": true
+    },
+    {
+      "start": 13434,
+      "end": 13439,
+      "old": "5,688",
+      "new": "6,558",
+      "context": "| Operating income (loss) | 5,688 | (41,781) | 3,155 | (42,604) |",
+      "checkable": false
+    },
+    {
+      "start": 13442,
+      "end": 13450,
+      "old": "(41,781)",
+      "new": "(42,651)",
+      "context": "| Operating income (loss) | 5,688 | (41,781) | 3,155 | (42,604) |",
+      "checkable": false
+    },
+    {
+      "start": 13453,
+      "end": 13458,
+      "old": "3,155",
+      "new": "6,635",
+      "context": "| Operating income (loss) | 5,688 | (41,781) | 3,155 | (42,604) |",
+      "checkable": true
+    },
+    {
+      "start": 13461,
+      "end": 13469,
+      "old": "(42,604)",
+      "new": "(46,084)",
+      "context": "| Operating income (loss) | 5,688 | (41,781) | 3,155 | (42,604) |",
+      "checkable": true
+    },
+    {
+      "start": 13738,
+      "end": 13740,
+      "old": "59",
+      "new": "929",
+      "context": "| Income (loss) before taxes | 59 | (45,721) | (13,684) | (54,380) |",
+      "checkable": false
+    },
+    {
+      "start": 13743,
+      "end": 13751,
+      "old": "(45,721)",
+      "new": "(46,591)",
+      "context": "| Income (loss) before taxes | 59 | (45,721) | (13,684) | (54,380) |",
+      "checkable": false
+    },
+    {
+      "start": 13754,
+      "end": 13762,
+      "old": "(13,684)",
+      "new": "(10,204)",
+      "context": "| Income (loss) before taxes | 59 | (45,721) | (13,684) | (54,380) |",
+      "checkable": true
+    },
+    {
+      "start": 13765,
+      "end": 13773,
+      "old": "(54,380)",
+      "new": "(57,860)",
+      "context": "| Income (loss) before taxes | 59 | (45,721) | (13,684) | (54,380) |",
+      "checkable": true
+    },
+    {
+      "start": 13817,
+      "end": 13822,
+      "old": "5,769",
+      "new": "5,978",
+      "context": "| Provision (benefit) for income taxes | 5,769 | (3,247) | 9,400 | (8,591) |",
+      "checkable": false
+    },
+    {
+      "start": 13825,
+      "end": 13832,
+      "old": "(3,247)",
+      "new": "(3,456)",
+      "context": "| Provision (benefit) for income taxes | 5,769 | (3,247) | 9,400 | (8,591) |",
+      "checkable": false
+    },
+    {
+      "start": 13835,
+      "end": 13840,
+      "old": "9,400",
+      "new": "10,235",
+      "context": "| Provision (benefit) for income taxes | 5,769 | (3,247) | 9,400 | (8,591) |",
+      "checkable": true
+    },
+    {
+      "start": 13843,
+      "end": 13850,
+      "old": "(8,591)",
+      "new": "(9,426)",
+      "context": "| Provision (benefit) for income taxes | 5,769 | (3,247) | 9,400 | (8,591) |",
+      "checkable": true
+    },
+    {
+      "start": 13866,
+      "end": 13874,
+      "old": "$(5,710)",
+      "new": "$(5,049)",
+      "context": "| Net loss | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": false
+    },
+    {
+      "start": 13877,
+      "end": 13886,
+      "old": "$(42,474)",
+      "new": "$(43,135)",
+      "context": "| Net loss | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": false
+    },
+    {
+      "start": 13889,
+      "end": 13898,
+      "old": "$(23,084)",
+      "new": "$(20,439)",
+      "context": "| Net loss | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": true
+    },
+    {
+      "start": 13901,
+      "end": 13910,
+      "old": "$(45,789)",
+      "new": "$(48,434)",
+      "context": "| Net loss | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": true
+    },
+    {
+      "start": 13951,
+      "end": 13958,
+      "old": "$(0.38)",
+      "new": "$(0.34)",
+      "context": "| Net loss per common share \u2014 basic | $(0.38) | $(2.92) | $(1.55) | $(3.15) |",
+      "checkable": false
+    },
+    {
+      "start": 13961,
+      "end": 13968,
+      "old": "$(2.92)",
+      "new": "$(2.96)",
+      "context": "| Net loss per common share \u2014 basic | $(0.38) | $(2.92) | $(1.55) | $(3.15) |",
+      "checkable": false
+    },
+    {
+      "start": 13971,
+      "end": 13978,
+      "old": "$(1.55)",
+      "new": "$(1.38)",
+      "context": "| Net loss per common share \u2014 basic | $(0.38) | $(2.92) | $(1.55) | $(3.15) |",
+      "checkable": true
+    },
+    {
+      "start": 13981,
+      "end": 13988,
+      "old": "$(3.15)",
+      "new": "$(3.34)",
+      "context": "| Net loss per common share \u2014 basic | $(0.38) | $(2.92) | $(1.55) | $(3.15) |",
+      "checkable": true
+    },
+    {
+      "start": 14031,
+      "end": 14038,
+      "old": "$(0.38)",
+      "new": "$(0.34)",
+      "context": "| Net loss per common share \u2014 diluted | $(0.38) | $(2.92) | $(1.55) | $(3.15) |",
+      "checkable": false
+    },
+    {
+      "start": 14041,
+      "end": 14048,
+      "old": "$(2.92)",
+      "new": "$(2.96)",
+      "context": "| Net loss per common share \u2014 diluted | $(0.38) | $(2.92) | $(1.55) | $(3.15) |",
+      "checkable": false
+    },
+    {
+      "start": 14051,
+      "end": 14058,
+      "old": "$(1.55)",
+      "new": "$(1.38)",
+      "context": "| Net loss per common share \u2014 diluted | $(0.38) | $(2.92) | $(1.55) | $(3.15) |",
+      "checkable": true
+    },
+    {
+      "start": 14061,
+      "end": 14068,
+      "old": "$(3.15)",
+      "new": "$(3.34)",
+      "context": "| Net loss per common share \u2014 diluted | $(0.38) | $(2.92) | $(1.55) | $(3.15) |",
+      "checkable": true
+    },
+    {
+      "start": 14705,
+      "end": 14711,
+      "old": "59,723",
+      "new": "56,243",
+      "context": "| Accounts receivable, net of allowance for expected credit losses of $5,861 and $3,631 | 53,753 | 59,723 |",
+      "checkable": true
+    },
+    {
+      "start": 14898,
+      "end": 14903,
+      "old": "1,628",
+      "new": "2,463",
+      "context": "| Prepaid income taxes | 2,886 | 1,628 |",
+      "checkable": true
+    },
+    {
+      "start": 15044,
+      "end": 15051,
+      "old": "111,455",
+      "new": "108,810",
+      "context": "| Total current assets | 90,274 | 111,455 |",
+      "checkable": true
+    },
+    {
+      "start": 15491,
+      "end": 15499,
+      "old": "$434,422",
+      "new": "$431,777",
+      "context": "| Total assets | $394,432 | $434,422 |",
+      "checkable": true
+    },
+    {
+      "start": 16381,
+      "end": 16386,
+      "old": "8,132",
+      "new": "5,487",
+      "context": "| Retained earnings (deficit) | (14,952) | 8,132 |",
+      "checkable": true
+    },
+    {
+      "start": 16543,
+      "end": 16550,
+      "old": "186,618",
+      "new": "183,973",
+      "context": "| Total stockholders' equity | 168,695 | 186,618 |",
+      "checkable": true
+    },
+    {
+      "start": 16611,
+      "end": 16619,
+      "old": "$434,422",
+      "new": null,
+      "context": "| Total liabilities and stockholders' equity | $394,432 | $434,422 |",
+      "checkable": false
+    },
+    {
+      "start": 16930,
+      "end": 16939,
+      "old": "$(23,084)",
+      "new": "$(20,439)",
+      "context": "| Net loss | $(23,084) | $(45,789) |",
+      "checkable": true
+    },
+    {
+      "start": 16942,
+      "end": 16951,
+      "old": "$(45,789)",
+      "new": "$(48,434)",
+      "context": "| Net loss | $(23,084) | $(45,789) |",
+      "checkable": true
+    },
+    {
+      "start": 17730,
+      "end": 17735,
+      "old": "3,574",
+      "new": "94",
+      "context": "| Accounts receivable | 3,574 | (11,319) |",
+      "checkable": true
+    },
+    {
+      "start": 17738,
+      "end": 17746,
+      "old": "(11,319)",
+      "new": "(7,839)",
+      "context": "| Accounts receivable | 3,574 | (11,319) |",
+      "checkable": true
+    },
+    {
+      "start": 18074,
+      "end": 18079,
+      "old": "2,248",
+      "new": "3,083",
+      "context": "| Income taxes, net | 2,248 | (927) |",
+      "checkable": true
+    },
+    {
+      "start": 18082,
+      "end": 18087,
+      "old": "(927)",
+      "new": "(1,762)",
+      "context": "| Income taxes, net | 2,248 | (927) |",
+      "checkable": true
+    },
+    {
+      "start": 22201,
+      "end": 22208,
+      "old": "$10,792",
+      "new": "$11,193",
+      "context": "| Financial Health | $10,792 | $6,596 | $34,559 | $24,800 |",
+      "checkable": false
+    },
+    {
+      "start": 22211,
+      "end": 22217,
+      "old": "$6,596",
+      "new": "$6,195",
+      "context": "| Financial Health | $10,792 | $6,596 | $34,559 | $24,800 |",
+      "checkable": false
+    },
+    {
+      "start": 22220,
+      "end": 22227,
+      "old": "$34,559",
+      "new": "$36,163",
+      "context": "| Financial Health | $10,792 | $6,596 | $34,559 | $24,800 |",
+      "checkable": true
+    },
+    {
+      "start": 22230,
+      "end": 22237,
+      "old": "$24,800",
+      "new": "$23,196",
+      "context": "| Financial Health | $10,792 | $6,596 | $34,559 | $24,800 |",
+      "checkable": true
+    },
+    {
+      "start": 22257,
+      "end": 22262,
+      "old": "6,448",
+      "new": "6,917",
+      "context": "| Patient Care | 6,448 | 5,388 | 18,531 | 22,776 |",
+      "checkable": false
+    },
+    {
+      "start": 22265,
+      "end": 22270,
+      "old": "5,388",
+      "new": "4,919",
+      "context": "| Patient Care | 6,448 | 5,388 | 18,531 | 22,776 |",
+      "checkable": false
+    },
+    {
+      "start": 22273,
+      "end": 22279,
+      "old": "18,531",
+      "new": "20,407",
+      "context": "| Patient Care | 6,448 | 5,388 | 18,531 | 22,776 |",
+      "checkable": true
+    },
+    {
+      "start": 22282,
+      "end": 22288,
+      "old": "22,776",
+      "new": "20,900",
+      "context": "| Patient Care | 6,448 | 5,388 | 18,531 | 22,776 |",
+      "checkable": true
+    },
+    {
+      "start": 22301,
+      "end": 22308,
+      "old": "$17,240",
+      "new": "$18,110",
+      "context": "| Total | $17,240 | $11,984 | $53,090 | $47,576 |",
+      "checkable": false
+    },
+    {
+      "start": 22311,
+      "end": 22318,
+      "old": "$11,984",
+      "new": "$11,113",
+      "context": "| Total | $17,240 | $11,984 | $53,090 | $47,576 |",
+      "checkable": false
+    },
+    {
+      "start": 22321,
+      "end": 22328,
+      "old": "$53,090",
+      "new": "$56,570",
+      "context": "| Total | $17,240 | $11,984 | $53,090 | $47,576 |",
+      "checkable": true
+    },
+    {
+      "start": 22331,
+      "end": 22338,
+      "old": "$47,576",
+      "new": null,
+      "context": "| Total | $17,240 | $11,984 | $53,090 | $47,576 |",
+      "checkable": false
+    },
+    {
+      "start": 22618,
+      "end": 22626,
+      "old": "$(5,710)",
+      "new": "$(5,049)",
+      "context": "| Net loss, as reported | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": false
+    },
+    {
+      "start": 22629,
+      "end": 22638,
+      "old": "$(42,474)",
+      "new": "$(43,135)",
+      "context": "| Net loss, as reported | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": false
+    },
+    {
+      "start": 22641,
+      "end": 22650,
+      "old": "$(23,084)",
+      "new": "$(20,439)",
+      "context": "| Net loss, as reported | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": true
+    },
+    {
+      "start": 22653,
+      "end": 22662,
+      "old": "$(45,789)",
+      "new": "$(48,434)",
+      "context": "| Net loss, as reported | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": true
+    },
+    {
+      "start": 22687,
+      "end": 22693,
+      "old": "(6.5%)",
+      "new": "(5.7%)",
+      "context": "| Net Income Margin | (6.5%) | (49.5%) | (6.8%) | (13.5%) |",
+      "checkable": false
+    },
+    {
+      "start": 22696,
+      "end": 22703,
+      "old": "(49.5%)",
+      "new": "(50.7%)",
+      "context": "| Net Income Margin | (6.5%) | (49.5%) | (6.8%) | (13.5%) |",
+      "checkable": false
+    },
+    {
+      "start": 22706,
+      "end": 22712,
+      "old": "(6.8%)",
+      "new": "(6.0%)",
+      "context": "| Net Income Margin | (6.5%) | (49.5%) | (6.8%) | (13.5%) |",
+      "checkable": true
+    },
+    {
+      "start": 22715,
+      "end": 22722,
+      "old": "(13.5%)",
+      "new": "(14.4%)",
+      "context": "| Net Income Margin | (6.5%) | (49.5%) | (6.8%) | (13.5%) |",
+      "checkable": true
+    },
+    {
+      "start": 23492,
+      "end": 23497,
+      "old": "5,769",
+      "new": "5,978",
+      "context": "| Provision (benefit) for income taxes | 5,769 | (3,247) | 9,400 | (8,591) |",
+      "checkable": false
+    },
+    {
+      "start": 23500,
+      "end": 23507,
+      "old": "(3,247)",
+      "new": "(3,456)",
+      "context": "| Provision (benefit) for income taxes | 5,769 | (3,247) | 9,400 | (8,591) |",
+      "checkable": false
+    },
+    {
+      "start": 23510,
+      "end": 23515,
+      "old": "9,400",
+      "new": "10,235",
+      "context": "| Provision (benefit) for income taxes | 5,769 | (3,247) | 9,400 | (8,591) |",
+      "checkable": true
+    },
+    {
+      "start": 23518,
+      "end": 23525,
+      "old": "(8,591)",
+      "new": "(9,426)",
+      "context": "| Provision (benefit) for income taxes | 5,769 | (3,247) | 9,400 | (8,591) |",
+      "checkable": true
+    },
+    {
+      "start": 23554,
+      "end": 23561,
+      "old": "$17,240",
+      "new": "$18,110",
+      "context": "| Total Adjusted EBITDA | $17,240 | $11,984 | $53,090 | $47,576 |",
+      "checkable": false
+    },
+    {
+      "start": 23564,
+      "end": 23571,
+      "old": "$11,984",
+      "new": "$11,113",
+      "context": "| Total Adjusted EBITDA | $17,240 | $11,984 | $53,090 | $47,576 |",
+      "checkable": false
+    },
+    {
+      "start": 23574,
+      "end": 23581,
+      "old": "$53,090",
+      "new": "$56,570",
+      "context": "| Total Adjusted EBITDA | $17,240 | $11,984 | $53,090 | $47,576 |",
+      "checkable": true
+    },
+    {
+      "start": 23584,
+      "end": 23591,
+      "old": "$47,576",
+      "new": "$44,096",
+      "context": "| Total Adjusted EBITDA | $17,240 | $11,984 | $53,090 | $47,576 |",
+      "checkable": true
+    },
+    {
+      "start": 23621,
+      "end": 23626,
+      "old": "19.7%",
+      "new": "20.5%",
+      "context": "| Adjusted EBITDA Margin | 19.7% | 14.0% | 15.7% | 14.0% |",
+      "checkable": true
+    },
+    {
+      "start": 23629,
+      "end": 23634,
+      "old": "14.0%",
+      "new": "13.1%",
+      "context": "| Adjusted EBITDA Margin | 19.7% | 14.0% | 15.7% | 14.0% |",
+      "checkable": false
+    },
+    {
+      "start": 23637,
+      "end": 23642,
+      "old": "15.7%",
+      "new": "16.5%",
+      "context": "| Adjusted EBITDA Margin | 19.7% | 14.0% | 15.7% | 14.0% |",
+      "checkable": true
+    },
+    {
+      "start": 23645,
+      "end": 23650,
+      "old": "14.0%",
+      "new": null,
+      "context": "| Adjusted EBITDA Margin | 19.7% | 14.0% | 15.7% | 14.0% |",
+      "checkable": false
+    },
+    {
+      "start": 24083,
+      "end": 24091,
+      "old": "$(5,710)",
+      "new": "$(5,049)",
+      "context": "| Net income (loss), as reported | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": false
+    },
+    {
+      "start": 24094,
+      "end": 24103,
+      "old": "$(42,474)",
+      "new": "$(43,135)",
+      "context": "| Net income (loss), as reported | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": false
+    },
+    {
+      "start": 24106,
+      "end": 24115,
+      "old": "$(23,084)",
+      "new": "$(20,439)",
+      "context": "| Net income (loss), as reported | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": true
+    },
+    {
+      "start": 24118,
+      "end": 24127,
+      "old": "$(45,789)",
+      "new": "$(48,434)",
+      "context": "| Net income (loss), as reported | $(5,710) | $(42,474) | $(23,084) | $(45,789) |",
+      "checkable": true
+    },
+    {
+      "start": 24889,
+      "end": 24893,
+      "old": "$715",
+      "new": "$1,376",
+      "context": "| Non-GAAP net income | $715 | $5,129 | $3,481 | $25,410 |",
+      "checkable": false
+    },
+    {
+      "start": 24896,
+      "end": 24902,
+      "old": "$5,129",
+      "new": "$4,468",
+      "context": "| Non-GAAP net income | $715 | $5,129 | $3,481 | $25,410 |",
+      "checkable": false
+    },
+    {
+      "start": 24905,
+      "end": 24911,
+      "old": "$3,481",
+      "new": "$6,126",
+      "context": "| Non-GAAP net income | $715 | $5,129 | $3,481 | $25,410 |",
+      "checkable": false
+    },
+    {
+      "start": 24914,
+      "end": 24921,
+      "old": "$25,410",
+      "new": "$22,765",
+      "context": "| Non-GAAP net income | $715 | $5,129 | $3,481 | $25,410 |",
+      "checkable": false
+    },
+    {
+      "start": 25026,
+      "end": 25031,
+      "old": "$0.05",
+      "new": "$0.10",
+      "context": "| Non-GAAP EPS | $0.05 | $0.36 | $0.24 | $1.79 |",
+      "checkable": true
+    },
+    {
+      "start": 25034,
+      "end": 25039,
+      "old": "$0.36",
+      "new": "$0.31",
+      "context": "| Non-GAAP EPS | $0.05 | $0.36 | $0.24 | $1.79 |",
+      "checkable": false
+    },
+    {
+      "start": 25042,
+      "end": 25047,
+      "old": "$0.24",
+      "new": "$0.43",
+      "context": "| Non-GAAP EPS | $0.05 | $0.36 | $0.24 | $1.79 |",
+      "checkable": false
+    },
+    {
+      "start": 25050,
+      "end": 25055,
+      "old": "$1.79",
+      "new": null,
+      "context": "| Non-GAAP EPS | $0.05 | $0.36 | $0.24 | $1.79 |",
+      "checkable": false
+    },
+    {
+      "start": 25345,
+      "end": 25352,
+      "old": "$28,193",
+      "new": "$28,662",
+      "context": "| Acute care | $28,193 | $28,640 | $108,918 | $117,060 |",
+      "checkable": false
+    },
+    {
+      "start": 25355,
+      "end": 25362,
+      "old": "$28,640",
+      "new": "$28,171",
+      "context": "| Acute care | $28,193 | $28,640 | $108,918 | $117,060 |",
+      "checkable": false
+    },
+    {
+      "start": 25365,
+      "end": 25373,
+      "old": "$108,918",
+      "new": "$110,794",
+      "context": "| Acute care | $28,193 | $28,640 | $108,918 | $117,060 |",
+      "checkable": true
+    },
+    {
+      "start": 25376,
+      "end": 25384,
+      "old": "$117,060",
+      "new": "$115,184",
+      "context": "| Acute care | $28,193 | $28,640 | $108,918 | $117,060 |",
+      "checkable": true
+    },
+    {
+      "start": 25478,
+      "end": 25484,
+      "old": "28,193",
+      "new": "28,662",
+      "context": "| Total recurring revenues - Patient Care | 28,193 | 32,122 | 109,515 | 131,772 |",
+      "checkable": false
+    },
+    {
+      "start": 25487,
+      "end": 25493,
+      "old": "32,122",
+      "new": "31,653",
+      "context": "| Total recurring revenues - Patient Care | 28,193 | 32,122 | 109,515 | 131,772 |",
+      "checkable": false
+    },
+    {
+      "start": 25496,
+      "end": 25503,
+      "old": "109,515",
+      "new": "111,391",
+      "context": "| Total recurring revenues - Patient Care | 28,193 | 32,122 | 109,515 | 131,772 |",
+      "checkable": true
+    },
+    {
+      "start": 25506,
+      "end": 25513,
+      "old": "131,772",
+      "new": "129,896",
+      "context": "| Total recurring revenues - Patient Care | 28,193 | 32,122 | 109,515 | 131,772 |",
+      "checkable": true
+    },
+    {
+      "start": 25776,
+      "end": 25783,
+      "old": "$32,708",
+      "new": "$33,177",
+      "context": "| Total Patient Care revenues | $32,708 | $34,912 | $123,098 | $145,506 |",
+      "checkable": false
+    },
+    {
+      "start": 25786,
+      "end": 25793,
+      "old": "$34,912",
+      "new": "$34,443",
+      "context": "| Total Patient Care revenues | $32,708 | $34,912 | $123,098 | $145,506 |",
+      "checkable": false
+    },
+    {
+      "start": 25796,
+      "end": 25804,
+      "old": "$123,098",
+      "new": "$124,974",
+      "context": "| Total Patient Care revenues | $32,708 | $34,912 | $123,098 | $145,506 |",
+      "checkable": true
+    },
+    {
+      "start": 25807,
+      "end": 25815,
+      "old": "$145,506",
+      "new": null,
+      "context": "| Total Patient Care revenues | $32,708 | $34,912 | $123,098 | $145,506 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 514,
+  "share_changed": 0.2549,
+  "review_reasons": [
+    "25% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

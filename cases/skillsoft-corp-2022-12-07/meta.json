@@ -1,0 +1,44 @@
+{
+  "case_id": "skillsoft-corp-2022-12-07",
+  "company": "Skillsoft Corp.",
+  "tickers": [
+    "SKIL"
+  ],
+  "cik": 1774675,
+  "report_date": "2022-12-06",
+  "original": {
+    "adsh": "0001558370-22-018407",
+    "filed": "2022-12-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1774675/000155837022018407/0001558370-22-018407.txt",
+    "exhibit": "EX-99.1",
+    "filename": "skil-20221206xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1774675/000155837022018407/skil-20221206xex99d1.htm",
+    "sha256": "bab6e0c9a92f3a84eba637229192d03dad50f2db2a3f30838248add144deebc6"
+  },
+  "amendment": {
+    "adsh": "0001558370-22-018459",
+    "filed": "2022-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1774675/000155837022018459/0001558370-22-018459.txt",
+    "exhibit": "EX-99.1",
+    "filename": "skil-20221206xex99d1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1774675/000155837022018459/skil-20221206xex99d1.htm",
+    "sha256": "90e8c65f0df2b5978c682911693574adff38d09d40fde79a61c4f38b95e647fa",
+    "main_filename": "skil-20221206x8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-22-018490",
+    "form": "10-Q",
+    "period": "2022-10-31",
+    "filed": "2022-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1774675/000155837022018490/0001558370-22-018490.txt",
+    "filename": "skil-20221031x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1774675/000155837022018490/skil-20221031x10q.htm",
+    "sha256": "1a54832fe4fba667c119e3437721f1d07740312d37180b92ba70a8eb01a2f323",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

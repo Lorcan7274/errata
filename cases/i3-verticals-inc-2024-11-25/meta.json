@@ -1,0 +1,42 @@
+{
+  "case_id": "i3-verticals-inc-2024-11-25",
+  "company": "i3 Verticals, Inc.",
+  "tickers": [
+    "IIIV"
+  ],
+  "cik": 1728688,
+  "report_date": "2024-11-19",
+  "original": {
+    "adsh": "0001728688-24-000094",
+    "filed": "2024-11-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/1728688/000172868824000094/0001728688-24-000094.txt",
+    "exhibit": "EX-99.1",
+    "filename": "iiivq42024earningsrelease.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1728688/000172868824000094/iiivq42024earningsrelease.htm",
+    "sha256": "5af8903e649b4e43d3e0f440f32e9fdc199a0aec22b9c3bfe7dc46e127e3d18e"
+  },
+  "amendment": {
+    "adsh": "0001728688-24-000099",
+    "filed": "2024-11-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1728688/000172868824000099/0001728688-24-000099.txt",
+    "exhibit": "EX-99.1",
+    "filename": "iiivq42024earningsreleasea.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1728688/000172868824000099/iiivq42024earningsreleasea.htm",
+    "sha256": "a616b798ff543d97d3f8ff87eae735bcca4bf620765f874297930e19f6a76aaa",
+    "main_filename": "iiiv-20241119.htm"
+  },
+  "evidence": {
+    "adsh": "0001728688-24-000102",
+    "form": "10-K",
+    "period": "2024-09-30",
+    "filed": "2024-11-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1728688/000172868824000102/0001728688-24-000102.txt",
+    "filename": "iiiv-20240930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1728688/000172868824000102/iiiv-20240930.htm",
+    "sha256": "5b34a271cd5b065d55ad373419d87cf6f214a89ff6e86549cbf7f8fe2ec9455f",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

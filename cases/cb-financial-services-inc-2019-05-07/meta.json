@@ -1,0 +1,44 @@
+{
+  "case_id": "cb-financial-services-inc-2019-05-07",
+  "company": "CB Financial Services, Inc.",
+  "tickers": [
+    "CBFV"
+  ],
+  "cik": 1605301,
+  "report_date": "2019-04-30",
+  "original": {
+    "adsh": "0001171843-19-002768",
+    "filed": "2019-04-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1605301/000117184319002768/0001171843-19-002768.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1605301/000117184319002768/exh_991.htm",
+    "sha256": "2931a92e717b03ca9649b0d038e99944346abbf7c34090edeebe0989a80f7510"
+  },
+  "amendment": {
+    "adsh": "0001171843-19-003030",
+    "filed": "2019-05-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1605301/000117184319003030/0001171843-19-003030.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exh_991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1605301/000117184319003030/exh_991.htm",
+    "sha256": "f3d4624fd7df5fa1436970a5accea9674141184122f9dfae04fc88bf10f39903",
+    "main_filename": "f8ka_050719.htm"
+  },
+  "evidence": {
+    "adsh": "0001171843-19-003385",
+    "form": "10-Q",
+    "period": "2019-03-31",
+    "filed": "2019-05-15",
+    "url": "https://www.sec.gov/Archives/edgar/data/1605301/000117184319003385/0001171843-19-003385.txt",
+    "filename": "f10q_050919p.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1605301/000117184319003385/f10q_050919p.htm",
+    "sha256": "33657b0f64b803ca5f3b589d43d8c186c532c3df7e9acb6c315a2d1d3ed84ee6",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

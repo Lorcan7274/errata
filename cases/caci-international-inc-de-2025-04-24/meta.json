@@ -1,0 +1,42 @@
+{
+  "case_id": "caci-international-inc-de-2025-04-24",
+  "company": "CACI INTERNATIONAL INC /DE/",
+  "tickers": [
+    "CACI"
+  ],
+  "cik": 16058,
+  "report_date": "2025-04-23",
+  "original": {
+    "adsh": "0000016058-25-000043",
+    "filed": "2025-04-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/16058/000001605825000043/0000016058-25-000043.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fy25-q3caci20250423ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/16058/000001605825000043/fy25-q3caci20250423ex991.htm",
+    "sha256": "8ebfe1500ded962d47ec688604ca4b14d8036c31ccb376eee18348e8db41bff3"
+  },
+  "amendment": {
+    "adsh": "0000016058-25-000049",
+    "filed": "2025-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/16058/000001605825000049/0000016058-25-000049.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fy25-q3caci20250423ex9918x.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/16058/000001605825000049/fy25-q3caci20250423ex9918x.htm",
+    "sha256": "6de6962df4f05e5bb79c2b4903edea6cbe578fdcaebf18bcccfc46b7aae9adf9",
+    "main_filename": "caci-20250423.htm"
+  },
+  "evidence": {
+    "adsh": "0000016058-25-000053",
+    "form": "10-Q",
+    "period": "2025-03-31",
+    "filed": "2025-04-24",
+    "url": "https://www.sec.gov/Archives/edgar/data/16058/000001605825000053/0000016058-25-000053.txt",
+    "filename": "caci-20250331.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/16058/000001605825000053/caci-20250331.htm",
+    "sha256": "eacf01a640a6f61e57321cba449819b2641e3b6e49bcff98eb804333886fb49c",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

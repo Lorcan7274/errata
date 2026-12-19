@@ -1,0 +1,135 @@
+{
+  "entries": [
+    {
+      "start": 13728,
+      "end": 13734,
+      "old": "15,088",
+      "new": "15,087",
+      "context": "| Prepaid expenses and other current assets | 15,088 | 14,798 |",
+      "checkable": true
+    },
+    {
+      "start": 13852,
+      "end": 13859,
+      "old": "465,064",
+      "new": "465,063",
+      "context": "| Total current assets | 465,064 | 428,125 |",
+      "checkable": true
+    },
+    {
+      "start": 14383,
+      "end": 14393,
+      "old": "$1,027,177",
+      "new": "$1,027,176",
+      "context": "| Total assets (1) | $1,027,177 | $966,213 |",
+      "checkable": true
+    },
+    {
+      "start": 14665,
+      "end": 14671,
+      "old": "19,628",
+      "new": "20,354",
+      "context": "| Income taxes payable | 19,628 | 4,279 |",
+      "checkable": true
+    },
+    {
+      "start": 14970,
+      "end": 14977,
+      "old": "185,068",
+      "new": "185,794",
+      "context": "| Total current liabilities | 185,068 | 148,610 |",
+      "checkable": true
+    },
+    {
+      "start": 15051,
+      "end": 15057,
+      "old": "12,383",
+      "new": "12,335",
+      "context": "| Deferred tax liability | 12,383 | 14,217 |",
+      "checkable": true
+    },
+    {
+      "start": 15389,
+      "end": 15396,
+      "old": "257,832",
+      "new": "257,784",
+      "context": "| Total non-current liabilities | 257,832 | 259,056 |",
+      "checkable": true
+    },
+    {
+      "start": 15435,
+      "end": 15442,
+      "old": "442,900",
+      "new": "443,578",
+      "context": "| Total liabilities (1) | 442,900 | 407,666 |",
+      "checkable": true
+    },
+    {
+      "start": 15582,
+      "end": 15588,
+      "old": "14,523",
+      "new": "13,845",
+      "context": "| Non-controlling interest in Allied Physicians of California, a Professional Medical Corporation | 14,523 | 14,237 |",
+      "checkable": true
+    },
+    {
+      "start": 16279,
+      "end": 16286,
+      "old": "208,720",
+      "new": "208,719",
+      "context": "| Retained earnings | 208,720 | 182,417 |",
+      "checkable": true
+    },
+    {
+      "start": 16330,
+      "end": 16337,
+      "old": "566,013",
+      "new": "566,012",
+      "context": "| Total stockholders\u2019 equity | 566,013 | 542,561 |",
+      "checkable": true
+    },
+    {
+      "start": 16412,
+      "end": 16419,
+      "old": "569,754",
+      "new": "569,753",
+      "context": "| Total equity | 569,754 | 544,310 |",
+      "checkable": true
+    },
+    {
+      "start": 16483,
+      "end": 16493,
+      "old": "$1,027,177",
+      "new": "$1,027,176",
+      "context": "| Total liabilities, mezzanine equity and equity | $1,027,177 | $966,213 |",
+      "checkable": true
+    },
+    {
+      "start": 16806,
+      "end": 16812,
+      "old": "$515.1",
+      "new": "$523.7",
+      "context": "that can be used only to settle obligations of the Company\u2019s consolidated VIEs totaling $520.8 million and $515.1 million",
+      "checkable": true
+    },
+    {
+      "start": 17028,
+      "end": 17034,
+      "old": "$145.8",
+      "new": "$136.2",
+      "context": "which creditors do not have recourse to the general credit of the primary beneficiary of $145.8 million and $133.5 million as",
+      "checkable": true
+    },
+    {
+      "start": 17047,
+      "end": 17053,
+      "old": "$133.5",
+      "new": "$131.8",
+      "context": "which creditors do not have recourse to the general credit of the primary beneficiary of $145.8 million and $133.5 million as",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 381,
+  "share_changed": 0.042,
+  "review_reasons": []
+}

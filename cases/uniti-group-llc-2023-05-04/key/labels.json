@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 4359,
+      "end": 4362,
+      "old": "365",
+      "new": "373",
+      "context": "| AFFO (1) | 365 | to | 385 |",
+      "checkable": false
+    },
+    {
+      "start": 4370,
+      "end": 4373,
+      "old": "385",
+      "new": "393",
+      "context": "| AFFO (1) | 365 | to | 385 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 440,
+  "share_changed": 0.0045,
+  "review_reasons": []
+}

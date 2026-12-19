@@ -1,0 +1,42 @@
+{
+  "case_id": "acadia-realty-trust-2025-02-12",
+  "company": "ACADIA REALTY TRUST",
+  "tickers": [
+    "AKR"
+  ],
+  "cik": 899629,
+  "report_date": "2025-02-11",
+  "original": {
+    "adsh": "0000950170-25-018054",
+    "filed": "2025-02-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/899629/000095017025018054/0000950170-25-018054.txt",
+    "exhibit": "EX-99.1",
+    "filename": "akr-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/899629/000095017025018054/akr-ex99_1.htm",
+    "sha256": "46bda6a541932233004c946b473c2571b95a0e0bd1a204c88333cdb0602d9b15"
+  },
+  "amendment": {
+    "adsh": "0000950170-25-018945",
+    "filed": "2025-02-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/899629/000095017025018945/0000950170-25-018945.txt",
+    "exhibit": "EX-99.1",
+    "filename": "akr-ex99_1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/899629/000095017025018945/akr-ex99_1.htm",
+    "sha256": "f45ee4cf3b85bf625e75b62accb166a561faea73c52d7adbc84f05e6572bb85b",
+    "main_filename": "akr-20250211.htm"
+  },
+  "evidence": {
+    "adsh": "0000950170-25-021145",
+    "form": "10-K",
+    "period": "2024-12-31",
+    "filed": "2025-02-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/899629/000095017025021145/0000950170-25-021145.txt",
+    "filename": "akr-20241231.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/899629/000095017025021145/akr-20241231.htm",
+    "sha256": "d2b999f8c57a2319126b666248283a5e595aff7fa78af67ca1c58b956877c9c0",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": false,
+  "review_reasons": []
+}

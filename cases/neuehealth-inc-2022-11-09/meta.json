@@ -1,0 +1,40 @@
+{
+  "case_id": "neuehealth-inc-2022-11-09",
+  "company": "NeueHealth, Inc.",
+  "tickers": [],
+  "cik": 1671284,
+  "report_date": "2022-11-04",
+  "original": {
+    "adsh": "0001671284-22-000060",
+    "filed": "2022-11-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1671284/000167128422000060/0001671284-22-000060.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991_1192022xearningsrele.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1671284/000167128422000060/ex991_1192022xearningsrele.htm",
+    "sha256": "9070d95d9980e82852cf3088e7df75a7f98543706751e6893144b013fe31a754"
+  },
+  "amendment": {
+    "adsh": "0001671284-22-000064",
+    "filed": "2022-11-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/1671284/000167128422000064/0001671284-22-000064.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex991_1192022xearningsrele.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1671284/000167128422000064/ex991_1192022xearningsrele.htm",
+    "sha256": "81d67c2059b19848673ce0757adb385b117212e0a8f9b3ff80d5bc82b023ee90",
+    "main_filename": "bhg-20221104.htm"
+  },
+  "evidence": {
+    "adsh": "0001671284-22-000068",
+    "form": "10-Q",
+    "period": "2022-09-30",
+    "filed": "2022-11-14",
+    "url": "https://www.sec.gov/Archives/edgar/data/1671284/000167128422000068/0001671284-22-000068.txt",
+    "filename": "bhg-20220930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1671284/000167128422000068/bhg-20220930.htm",
+    "sha256": "01d513945f2b4be25f026fe2b3e28ab1e7144156f0ccf18bf360c982397ac731",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

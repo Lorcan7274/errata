@@ -1,0 +1,39 @@
+{
+  "entries": [
+    {
+      "start": 4498,
+      "end": 4503,
+      "old": "$0.56",
+      "new": "$0.50",
+      "context": "\u2022Diluted non-GAAP net income per share in the range of $0.56 to $0.58, assuming a non-GAAP effective tax rate of 17%.",
+      "checkable": true
+    },
+    {
+      "start": 4507,
+      "end": 4512,
+      "old": "$0.58",
+      "new": "$0.52",
+      "context": "\u2022Diluted non-GAAP net income per share in the range of $0.56 to $0.58, assuming a non-GAAP effective tax rate of 17%.",
+      "checkable": false
+    },
+    {
+      "start": 5038,
+      "end": 5043,
+      "old": "$2.13",
+      "new": "$2.00",
+      "context": "\u2022Diluted non-GAAP net income per share in the range of $2.13 to $2.19, assuming a non-GAAP effective tax rate of 17%.",
+      "checkable": true
+    },
+    {
+      "start": 5047,
+      "end": 5052,
+      "old": "$2.19",
+      "new": "$2.04",
+      "context": "\u2022Diluted non-GAAP net income per share in the range of $2.13 to $2.19, assuming a non-GAAP effective tax rate of 17%.",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 369,
+  "share_changed": 0.0108,
+  "review_reasons": []
+}

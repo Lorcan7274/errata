@@ -1,0 +1,44 @@
+{
+  "case_id": "northeast-community-bancorp-inc-md-2021-11-03",
+  "company": "NorthEast Community Bancorp, Inc./MD/",
+  "tickers": [
+    "NECB"
+  ],
+  "cik": 1847398,
+  "report_date": "2021-10-29",
+  "original": {
+    "adsh": "0001104659-21-133527",
+    "filed": "2021-11-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1847398/000110465921133527/0001104659-21-133527.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2131447d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1847398/000110465921133527/tm2131447d1_ex99-1.htm",
+    "sha256": "139dcc1bf828270454d5638ced691cc1924eb107f4c41e2dc118739885e286f7"
+  },
+  "amendment": {
+    "adsh": "0001104659-21-133529",
+    "filed": "2021-11-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1847398/000110465921133529/0001104659-21-133529.txt",
+    "exhibit": "EX-99.1",
+    "filename": "tm2131768d1_ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1847398/000110465921133529/tm2131768d1_ex99-1.htm",
+    "sha256": "5e4509b6931c1a9b23c3a47016dee2ee4bee3c87afbb6fd88b23ea4f19050ba7",
+    "main_filename": "tm2131768d1_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001558370-21-015719",
+    "form": "10-Q",
+    "period": "2021-09-30",
+    "filed": "2021-11-12",
+    "url": "https://www.sec.gov/Archives/edgar/data/1847398/000155837021015719/0001558370-21-015719.txt",
+    "filename": "necb-20210930x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1847398/000155837021015719/necb-20210930x10q.htm",
+    "sha256": "1558b8fe3794dc147e5c49028f4b42d7a899b1a64cb90c7a14c08ec06daf6863",
+    "ex13": []
+  },
+  "split": "dev",
+  "needs_review": true,
+  "review_reasons": [
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

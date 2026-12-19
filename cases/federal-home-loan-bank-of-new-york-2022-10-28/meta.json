@@ -1,0 +1,42 @@
+{
+  "case_id": "federal-home-loan-bank-of-new-york-2022-10-28",
+  "company": "Federal Home Loan Bank of New York",
+  "tickers": [],
+  "cik": 1329842,
+  "report_date": "2022-10-27",
+  "original": {
+    "adsh": "0001654954-22-014310",
+    "filed": "2022-10-27",
+    "url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495422014310/0001654954-22-014310.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fhlbny_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495422014310/fhlbny_ex991.htm",
+    "sha256": "411b0b3f95d7eb7e978614c84fc98258e9501a9774fee8ebc7e7160fe5a3d0b6"
+  },
+  "amendment": {
+    "adsh": "0001654954-22-014365",
+    "filed": "2022-10-28",
+    "url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495422014365/0001654954-22-014365.txt",
+    "exhibit": "EX-99.1",
+    "filename": "fhlbny_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1329842/000165495422014365/fhlbny_ex991.htm",
+    "sha256": "6940a26ad24dbb025ab67ee31759c10daee96bdbbdaeed005fdf6c31178559b4",
+    "main_filename": "fhlbny_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001104659-22-116950",
+    "form": "10-Q",
+    "period": "2022-09-30",
+    "filed": "2022-11-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/1329842/000110465922116950/0001104659-22-116950.txt",
+    "filename": "fhlbny-20220930x10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1329842/000110465922116950/fhlbny-20220930x10q.htm",
+    "sha256": "2c7b17ef6d0e420a1b9d8573dc74f3d439703d4c4716b4d388bf3f36ffabea0c",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "no explanatory note found"
+  ]
+}

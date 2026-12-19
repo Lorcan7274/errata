@@ -1,0 +1,42 @@
+{
+  "case_id": "solaredge-technologies-inc-2023-05-05",
+  "company": "SOLAREDGE TECHNOLOGIES, INC.",
+  "tickers": [
+    "SEDG"
+  ],
+  "cik": 1419612,
+  "report_date": "2023-05-03",
+  "original": {
+    "adsh": "0001178913-23-001676",
+    "filed": "2023-05-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891323001676/0001178913-23-001676.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit_99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891323001676/exhibit_99-1.htm",
+    "sha256": "a4bdb8b9c6df3ea406b0ebfe78c0212bb36fb037af2aa3d6b471038bd8695025"
+  },
+  "amendment": {
+    "adsh": "0001178913-23-001710",
+    "filed": "2023-05-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891323001710/0001178913-23-001710.txt",
+    "exhibit": "EX-99.1",
+    "filename": "exhibit_99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891323001710/exhibit_99-1.htm",
+    "sha256": "ea95c07b75b306bab166b6317fc94293e75cb946babc2a8d79ab949ee1ae4051",
+    "main_filename": "zk2329657.htm"
+  },
+  "evidence": {
+    "adsh": "0001178913-23-001734",
+    "form": "10-Q",
+    "period": "2023-03-31",
+    "filed": "2023-05-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891323001734/0001178913-23-001734.txt",
+    "filename": "zk2329654.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1419612/000117891323001734/zk2329654.htm",
+    "sha256": "980b156179d417c53900043b533748fbbec9e91050b58861dd460c5de4fad749",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

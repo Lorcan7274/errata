@@ -1,0 +1,42 @@
+{
+  "case_id": "applied-optoelectronics-inc-2024-02-23",
+  "company": "APPLIED OPTOELECTRONICS, INC.",
+  "tickers": [
+    "AAOI"
+  ],
+  "cik": 1158114,
+  "report_date": "2024-02-22",
+  "original": {
+    "adsh": "0001683168-24-001123",
+    "filed": "2024-02-22",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158114/000168316824001123/0001683168-24-001123.txt",
+    "exhibit": "EX-99.1",
+    "filename": "aaoi_ex9901.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1158114/000168316824001123/aaoi_ex9901.htm",
+    "sha256": "ba0b9e1fa3a3bcc19a713e3f0effa9e3151448828765b89fab603e2c7c562991"
+  },
+  "amendment": {
+    "adsh": "0001683168-24-001140",
+    "filed": "2024-02-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158114/000168316824001140/0001683168-24-001140.txt",
+    "exhibit": "EX-99.1",
+    "filename": "aaoi_ex9901.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1158114/000168316824001140/aaoi_ex9901.htm",
+    "sha256": "0a6afabd29d3af27bffc6fbeea3d7b8223ab98534321746c27f53869372aaafd",
+    "main_filename": "appliedopto_8ka1.htm"
+  },
+  "evidence": {
+    "adsh": "0001437749-24-005367",
+    "form": "10-K",
+    "period": "2023-12-31",
+    "filed": "2024-02-23",
+    "url": "https://www.sec.gov/Archives/edgar/data/1158114/000143774924005367/0001437749-24-005367.txt",
+    "filename": "aaoi20231231_10k.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1158114/000143774924005367/aaoi20231231_10k.htm",
+    "sha256": "3edd9b026c5c068014f22c8e9b834e78c0bf1ecaf47129d6c9d08e038b300e04",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

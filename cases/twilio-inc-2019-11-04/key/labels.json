@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 5275,
+      "end": 5280,
+      "old": "$0.16",
+      "new": "$0.12",
+      "context": "| Non-GAAP earnings per share | $0.16 | to | $0.17 |",
+      "checkable": false
+    },
+    {
+      "start": 5288,
+      "end": 5293,
+      "old": "$0.17",
+      "new": "$0.13",
+      "context": "| Non-GAAP earnings per share | $0.16 | to | $0.17 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 406,
+  "share_changed": 0.0049,
+  "review_reasons": []
+}

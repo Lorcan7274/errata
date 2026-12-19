@@ -1,0 +1,44 @@
+{
+  "case_id": "scienture-holdings-inc-2022-07-26",
+  "company": "Scienture Holdings, Inc.",
+  "tickers": [
+    "SCNX"
+  ],
+  "cik": 1382574,
+  "report_date": "2022-07-25",
+  "original": {
+    "adsh": "0001493152-22-020254",
+    "filed": "2022-07-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1382574/000149315222020254/0001493152-22-020254.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1382574/000149315222020254/ex99-1.htm",
+    "sha256": "0517418034e80832f0e928b918885ec6f45bd315d171c471e3ca2c28e1ef6e91"
+  },
+  "amendment": {
+    "adsh": "0001493152-22-020299",
+    "filed": "2022-07-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/1382574/000149315222020299/0001493152-22-020299.txt",
+    "exhibit": "EX-99.1",
+    "filename": "ex99-1.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1382574/000149315222020299/ex99-1.htm",
+    "sha256": "c3025e09221d43c7027764d28c5d78865d755ac91e3926f3432bcee67b6724d8",
+    "main_filename": "form8-ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001493152-22-020255",
+    "form": "10-Q",
+    "period": "2022-06-30",
+    "filed": "2022-07-25",
+    "url": "https://www.sec.gov/Archives/edgar/data/1382574/000149315222020255/0001493152-22-020255.txt",
+    "filename": "form10-q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1382574/000149315222020255/form10-q.htm",
+    "sha256": "b3bc46bf2957638e71bb9fabcd3d1c4d0c1aca7861324e534ffc416bd7da9e15",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 10728, 99.2"
+  ]
+}

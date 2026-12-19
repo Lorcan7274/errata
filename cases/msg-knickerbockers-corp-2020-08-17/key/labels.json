@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "start": 16615,
+      "end": 16620,
+      "old": "(185)",
+      "new": "(504)",
+      "context": "| Income (loss) from discontinued operations, net of taxes | (185) | (36,257) | (66,089) | 57,149 |",
+      "checkable": true
+    },
+    {
+      "start": 16623,
+      "end": 16631,
+      "old": "(36,257)",
+      "new": "(41,717)",
+      "context": "| Income (loss) from discontinued operations, net of taxes | (185) | (36,257) | (66,089) | 57,149 |",
+      "checkable": true
+    },
+    {
+      "start": 16634,
+      "end": 16642,
+      "old": "(66,089)",
+      "new": "(90,222)",
+      "context": "| Income (loss) from discontinued operations, net of taxes | (185) | (36,257) | (66,089) | 57,149 |",
+      "checkable": true
+    },
+    {
+      "start": 16645,
+      "end": 16651,
+      "old": "57,149",
+      "new": "44,905",
+      "context": "| Income (loss) from discontinued operations, net of taxes | (185) | (36,257) | (66,089) | 57,149 |",
+      "checkable": true
+    },
+    {
+      "start": 16676,
+      "end": 16684,
+      "old": "(79,161)",
+      "new": "(79,480)",
+      "context": "| Net income (loss) | (79,161) | (73,740) | (184,730) | 9,127 |",
+      "checkable": true
+    },
+    {
+      "start": 16687,
+      "end": 16695,
+      "old": "(73,740)",
+      "new": "(79,200)",
+      "context": "| Net income (loss) | (79,161) | (73,740) | (184,730) | 9,127 |",
+      "checkable": true
+    },
+    {
+      "start": 16698,
+      "end": 16707,
+      "old": "(184,730)",
+      "new": "(208,863)",
+      "context": "| Net income (loss) | (79,161) | (73,740) | (184,730) | 9,127 |",
+      "checkable": true
+    },
+    {
+      "start": 16710,
+      "end": 16715,
+      "old": "9,127",
+      "new": "(3,117)",
+      "context": "| Net income (loss) | (79,161) | (73,740) | (184,730) | 9,127 |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 311,
+  "share_changed": 0.0257,
+  "review_reasons": []
+}

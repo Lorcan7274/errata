@@ -1,0 +1,42 @@
+{
+  "case_id": "marchex-inc-2019-11-07",
+  "company": "MARCHEX INC",
+  "tickers": [
+    "MCHX"
+  ],
+  "cik": 1224133,
+  "report_date": "2019-11-06",
+  "original": {
+    "adsh": "0001564590-19-041046",
+    "filed": "2019-11-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1224133/000156459019041046/0001564590-19-041046.txt",
+    "exhibit": "EX-99.1",
+    "filename": "mchx-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1224133/000156459019041046/mchx-ex991_6.htm",
+    "sha256": "ca4ee355c33af8c3835e839bf19de5c9a902e2a60501ab2a21ba06900185dcd5"
+  },
+  "amendment": {
+    "adsh": "0001564590-19-041388",
+    "filed": "2019-11-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/1224133/000156459019041388/0001564590-19-041388.txt",
+    "exhibit": "EX-99.1",
+    "filename": "mchx-ex991_6.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1224133/000156459019041388/mchx-ex991_6.htm",
+    "sha256": "47150597039fa60d65fa59d924ffdce314ad58c5e978fc0d28bde0382a4e21d0",
+    "main_filename": "mchx-8ka_20191106.htm"
+  },
+  "evidence": {
+    "adsh": "0001564590-19-042252",
+    "form": "10-Q",
+    "period": "2019-09-30",
+    "filed": "2019-11-08",
+    "url": "https://www.sec.gov/Archives/edgar/data/1224133/000156459019042252/0001564590-19-042252.txt",
+    "filename": "mchx-10q_20190930.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/1224133/000156459019042252/mchx-10q_20190930.htm",
+    "sha256": "85a81e8596ce754ab02034ea86faa7af52e9b59a9de5f25a441782e8c926081b",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": false,
+  "review_reasons": []
+}

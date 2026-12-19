@@ -1,0 +1,122 @@
+{
+  "entries": [
+    {
+      "start": 311,
+      "end": 315,
+      "old": "$4.9",
+      "new": "$4.7",
+      "context": "(NASDAQ:CMTV), the parent company of Community National Bank (the \u201cBank\u201d), reported consolidated earnings for the second quarter ended June 30, 2026, of $4.9 million or $0.84 per share, an increase of $621,097 or 14.41% compared to $4.3 million or $0.72 per share reported for the second quarter of 2025.",
+      "checkable": true
+    },
+    {
+      "start": 359,
+      "end": 367,
+      "old": "$621,097",
+      "new": "$628,008",
+      "context": "(NASDAQ:CMTV), the parent company of Community National Bank (the \u201cBank\u201d), reported consolidated earnings for the second quarter ended June 30, 2026, of $4.9 million or $0.84 per share, an increase of $621,097 or 14.41% compared to $4.3 million or $0.72 per share reported for the second quarter of 2025.",
+      "checkable": true
+    },
+    {
+      "start": 371,
+      "end": 377,
+      "old": "14.41%",
+      "new": "15.47%",
+      "context": "(NASDAQ:CMTV), the parent company of Community National Bank (the \u201cBank\u201d), reported consolidated earnings for the second quarter ended June 30, 2026, of $4.9 million or $0.84 per share, an increase of $621,097 or 14.41% compared to $4.3 million or $0.72 per share reported for the second quarter of 2025.",
+      "checkable": false
+    },
+    {
+      "start": 390,
+      "end": 394,
+      "old": "$4.3",
+      "new": "$4.1",
+      "context": "(NASDAQ:CMTV), the parent company of Community National Bank (the \u201cBank\u201d), reported consolidated earnings for the second quarter ended June 30, 2026, of $4.9 million or $0.84 per share, an increase of $621,097 or 14.41% compared to $4.3 million or $0.72 per share reported for the second quarter of 2025.",
+      "checkable": true
+    },
+    {
+      "start": 1170,
+      "end": 1176,
+      "old": "15.67%",
+      "new": "15.62%",
+      "context": "| Return on average shareholders' equity | 15.63% | 15.83% | 15.05% | 15.67% |",
+      "checkable": true
+    },
+    {
+      "start": 1211,
+      "end": 1216,
+      "old": "4.00%",
+      "new": "3.95%",
+      "context": "| Net Interest Margin | 3.88% | 4.00% | 3.36% | 3.47% |",
+      "checkable": true
+    },
+    {
+      "start": 1219,
+      "end": 1224,
+      "old": "3.36%",
+      "new": "3.56%",
+      "context": "| Net Interest Margin | 3.88% | 4.00% | 3.36% | 3.47% |",
+      "checkable": true
+    },
+    {
+      "start": 1227,
+      "end": 1232,
+      "old": "3.47%",
+      "new": "3.64%",
+      "context": "| Net Interest Margin | 3.88% | 4.00% | 3.36% | 3.47% |",
+      "checkable": true
+    },
+    {
+      "start": 1911,
+      "end": 1916,
+      "old": "$1.34",
+      "new": null,
+      "context": "| Earnings per common share | $1.62 | $0.84 | $0.72 | $1.34 |",
+      "checkable": false
+    },
+    {
+      "start": 5279,
+      "end": 5283,
+      "old": "$2.6",
+      "new": "$2.3",
+      "context": "Total non-interest income for the second quarter ended June 30, 2026, of $2.6 million increased $247,125, or 10.71%, compared to $2.3 million for the same period in 2025.",
+      "checkable": true
+    },
+    {
+      "start": 5302,
+      "end": 5310,
+      "old": "$247,125",
+      "new": "$254,036",
+      "context": "Total non-interest income for the second quarter ended June 30, 2026, of $2.6 million increased $247,125, or 10.71%, compared to $2.3 million for the same period in 2025.",
+      "checkable": true
+    },
+    {
+      "start": 5315,
+      "end": 5321,
+      "old": "10.71%",
+      "new": "12.34%",
+      "context": "Total non-interest income for the second quarter ended June 30, 2026, of $2.6 million increased $247,125, or 10.71%, compared to $2.3 million for the same period in 2025.",
+      "checkable": true
+    },
+    {
+      "start": 5335,
+      "end": 5339,
+      "old": "$2.3",
+      "new": null,
+      "context": "Total non-interest income for the second quarter ended June 30, 2026, of $2.6 million increased $247,125, or 10.71%, compared to $2.3 million for the same period in 2025.",
+      "checkable": false
+    },
+    {
+      "start": 7977,
+      "end": 7978,
+      "old": "2",
+      "new": null,
+      "context": "| 2 |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 439,
+  "share_changed": 0.0319,
+  "review_reasons": [
+    "note mentions numbers in neither the diff nor the revision: 2.1",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

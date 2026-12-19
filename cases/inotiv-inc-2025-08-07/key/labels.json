@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "start": 9587,
+      "end": 9593,
+      "old": "$3,000",
+      "new": "$3.0",
+      "context": "Recently, the Company has requested a draw of $3,000 on its revolving credit facility.",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 589,
+  "share_changed": 0.0017,
+  "review_reasons": []
+}

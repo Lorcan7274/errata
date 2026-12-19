@@ -1,0 +1,45 @@
+{
+  "case_id": "eastern-co-2020-08-03",
+  "company": "EASTERN CO",
+  "tickers": [
+    "EML"
+  ],
+  "cik": 31107,
+  "report_date": "2020-07-31",
+  "original": {
+    "adsh": "0001654954-20-008226",
+    "filed": "2020-07-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/31107/000165495420008226/0001654954-20-008226.txt",
+    "exhibit": "EX-99.1",
+    "filename": "eml_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/31107/000165495420008226/eml_ex991.htm",
+    "sha256": "e2ba36d3fe43f299c8085ba74f45270fc5dfa9a5e8aaf3540e59b2ed6273bd9d"
+  },
+  "amendment": {
+    "adsh": "0001654954-20-008278",
+    "filed": "2020-08-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/31107/000165495420008278/0001654954-20-008278.txt",
+    "exhibit": "EX-99.1",
+    "filename": "eml_ex991.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/31107/000165495420008278/eml_ex991.htm",
+    "sha256": "9d881e6682b4a95a5f0c304375e147495d6b664b7a47d61223994a10cf5bcc65",
+    "main_filename": "eml_8ka.htm"
+  },
+  "evidence": {
+    "adsh": "0001654954-20-008468",
+    "form": "10-Q",
+    "period": "2020-06-27",
+    "filed": "2020-08-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/31107/000165495420008468/0001654954-20-008468.txt",
+    "filename": "eml_10q.htm",
+    "doc_url": "https://www.sec.gov/Archives/edgar/data/31107/000165495420008468/eml_10q.htm",
+    "sha256": "b272e993d3fe641baa284c837749ab3871bd27730049af68ad010c5fc7a17273",
+    "ex13": []
+  },
+  "split": "test",
+  "needs_review": true,
+  "review_reasons": [
+    "17% of numeric tokens changed",
+    "some changed numbers have no single counterpart in the revision"
+  ]
+}

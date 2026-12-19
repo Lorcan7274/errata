@@ -1,0 +1,55 @@
+{
+  "entries": [
+    {
+      "start": 22537,
+      "end": 22542,
+      "old": "(442)",
+      "new": "1,610",
+      "context": "| Non-controlled, non-affiliated investments | (442) | (2,676) | 1,166 | (18,418) |",
+      "checkable": false
+    },
+    {
+      "start": 22632,
+      "end": 22640,
+      "old": "(35,474)",
+      "new": "475",
+      "context": "| Non-controlled and controlled, affiliated investments | (35,474) | \u2014 | (34,999) | (133,098) |",
+      "checkable": true
+    },
+    {
+      "start": 22855,
+      "end": 22863,
+      "old": "(35,553)",
+      "new": "2,448",
+      "context": "| Net realized gain (loss) on investments and debt | (35,553) | (5,211) | (33,647) | (156,757) |",
+      "checkable": false
+    },
+    {
+      "start": 23522,
+      "end": 23530,
+      "old": "(34,047)",
+      "new": "3,954",
+      "context": "| Net realized and unrealized gain (loss) from investments and debt | (34,047) | (3,338) | (11,219) | (99,340) |",
+      "checkable": false
+    },
+    {
+      "start": 23633,
+      "end": 23641,
+      "old": "(19,632)",
+      "new": "18,369",
+      "context": "| Net increase (decrease) in net assets resulting from operations | (19,632) | 12,267 | 48,851 | (33,807) |",
+      "checkable": false
+    },
+    {
+      "start": 23758,
+      "end": 23765,
+      "old": "$(0.30)",
+      "new": "$0.28",
+      "context": "| Net increase (decrease) in net assets resulting from operations per common share | $(0.30) | $0.19 | $0.75 | $(0.52) |",
+      "checkable": false
+    }
+  ],
+  "n_numeric_tokens": 453,
+  "share_changed": 0.0132,
+  "review_reasons": []
+}

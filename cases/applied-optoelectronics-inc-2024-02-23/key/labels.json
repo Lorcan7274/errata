@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "start": 3248,
+      "end": 3253,
+      "old": "$18.9",
+      "new": "$10.9",
+      "context": "| \u00b7 | Non-GAAP net profit in the range of a loss of $18.9 million to a loss of $20.8 million, and non-GAAP earnings per share in the range of a loss of $0.28 to loss of $0.33 using approximately 38.4 million shares. |",
+      "checkable": true
+    },
+    {
+      "start": 3275,
+      "end": 3280,
+      "old": "$20.8",
+      "new": "$12.6",
+      "context": "| \u00b7 | Non-GAAP net profit in the range of a loss of $18.9 million to a loss of $20.8 million, and non-GAAP earnings per share in the range of a loss of $0.28 to loss of $0.33 using approximately 38.4 million shares. |",
+      "checkable": true
+    }
+  ],
+  "n_numeric_tokens": 369,
+  "share_changed": 0.0054,
+  "review_reasons": []
+}
