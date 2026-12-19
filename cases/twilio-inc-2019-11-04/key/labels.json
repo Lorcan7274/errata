@@ -6,7 +6,8 @@
       "old": "$0.16",
       "new": "$0.12",
       "context": "| Non-GAAP earnings per share | $0.16 | to | $0.17 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5288,
@@ -14,7 +15,8 @@
       "old": "$0.17",
       "new": "$0.13",
       "context": "| Non-GAAP earnings per share | $0.16 | to | $0.17 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 405,

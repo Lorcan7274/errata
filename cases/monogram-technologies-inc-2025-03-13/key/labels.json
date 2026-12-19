@@ -6,7 +6,8 @@
       "old": "618",
       "new": "625",
       "context": "| Prepaid expenses and other current assets | 618 | 664 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12943,
@@ -14,7 +15,8 @@
       "old": "16,276",
       "new": "16,283",
       "context": "| Total current assets | 16,276 | 14,618 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13100,
@@ -22,7 +24,8 @@
       "old": "$17,763",
       "new": "$17,770",
       "context": "| Total assets | $17,763 | $16,579 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13261,
@@ -30,7 +33,8 @@
       "old": "209",
       "new": "229",
       "context": "| Accrued liabilities | 209 | 228 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13356,
@@ -38,7 +42,8 @@
       "old": "1,521",
       "new": "1,541",
       "context": "| Total current liabilities | 1,521 | 2,819 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13451,
@@ -46,7 +51,8 @@
       "old": "1,747",
       "new": "3,267",
       "context": "| Total liabilities | 1,747 | 3,183 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13964,
@@ -54,7 +60,8 @@
       "old": "(66,475)",
       "new": "(67,988)",
       "context": "| Accumulated deficit | (66,475) | (51,509) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14017,
@@ -62,7 +69,8 @@
       "old": "16,016",
       "new": "14,503",
       "context": "| Total stockholders\u2019 equity | 16,016 | 13,396 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14082,
@@ -70,7 +78,8 @@
       "old": "$17,763",
       "new": "$17,770",
       "context": "| Total liabilities and stockholders\u2019 equity | $17,763 | $16,579 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14395,
@@ -78,7 +87,8 @@
       "old": "8,777",
       "new": "8,790",
       "context": "| Research and development | 8,777 | 10,586 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14534,
@@ -86,7 +96,8 @@
       "old": "15,297",
       "new": "15,310",
       "context": "| Total operating expenses | 15,297 | 17,633 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14577,
@@ -94,7 +105,8 @@
       "old": "(15,297)",
       "new": "(15,310)",
       "context": "| Loss from operations | (15,297) | (17,268) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14716,
@@ -102,7 +114,8 @@
       "old": "482",
       "new": null,
       "context": "| Interest income and other, net | 482 | 434 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14722,
@@ -110,7 +123,8 @@
       "old": "434",
       "new": null,
       "context": "| Interest income and other, net | 482 | 434 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14756,
@@ -118,7 +132,8 @@
       "old": "482",
       "new": "(1,018)",
       "context": "| Total other income, net | 482 | 3,523 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14796,
@@ -126,7 +141,8 @@
       "old": "(14,815)",
       "new": "(16,328)",
       "context": "| Net loss before taxes | (14,815) | (13,745) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14856,
@@ -134,7 +150,8 @@
       "old": "(14,815)",
       "new": "(16,328)",
       "context": "| Net loss | (14,815) | (13,745) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14992,
@@ -142,7 +159,8 @@
       "old": "$(14,966)",
       "new": "$(16,479)",
       "context": "| Net loss allocable to common shareholders | $(14,966) | $(13,745) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15060,
@@ -150,7 +168,8 @@
       "old": "$(0.46)",
       "new": "$(0.51)",
       "context": "| Basic and diluted loss per common share | $(0.46) | $(0.61) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15393,
@@ -158,7 +177,8 @@
       "old": "$(14,815)",
       "new": "$(16,328)",
       "context": "| Net loss | $(14,815) | $(13,745) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15935,
@@ -166,7 +186,8 @@
       "old": "46",
       "new": "39",
       "context": "| Prepaid expenses and other current assets | 46 | 270 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16009,
@@ -174,7 +195,8 @@
       "old": "26",
       "new": "46",
       "context": "| Accrued liabilities | 26 | (565) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 151,

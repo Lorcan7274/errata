@@ -6,7 +6,8 @@
       "old": "15.0%",
       "new": "13.9%",
       "context": "| Greater than 30-days delinquency rate | 13.2% | 15.0% | 14.4% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3779,
@@ -14,7 +15,8 @@
       "old": "8.7%",
       "new": "7.5%",
       "context": "| Greater than 90-days delinquency rate | 6.6% | 8.7% | 7.9% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3822,
@@ -22,7 +24,8 @@
       "old": "15.8%",
       "new": "16.8%",
       "context": "| Forbearance rate | 16.0% | 15.8% | 16.9% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 1603,

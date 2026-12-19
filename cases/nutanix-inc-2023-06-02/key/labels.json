@@ -6,7 +6,8 @@
       "old": "81.4%",
       "new": "81.6%",
       "context": "| GAAP Gross Margin | 81.4% | 80.2% | 120 bps |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3579,
@@ -14,7 +15,8 @@
       "old": "120",
       "new": "140",
       "context": "| GAAP Gross Margin | 81.4% | 80.2% | 120 bps |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 3615,
@@ -22,7 +24,8 @@
       "old": "83.8%",
       "new": "84.0%",
       "context": "| Non-GAAP Gross Margin | 83.8% | 83.3% | 50 bps |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3631,
@@ -30,7 +33,8 @@
       "old": "50",
       "new": "70",
       "context": "| Non-GAAP Gross Margin | 83.8% | 83.3% | 50 bps |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 3668,
@@ -38,7 +42,8 @@
       "old": "$434.1",
       "new": "$424.8",
       "context": "| GAAP Operating Expenses | $434.1 million | $416.5 million | 4% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3702,
@@ -46,7 +51,8 @@
       "old": "4%",
       "new": "2%",
       "context": "| GAAP Operating Expenses | $434.1 million | $416.5 million | 4% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3739,
@@ -54,7 +60,8 @@
       "old": "$369.1",
       "new": "$359.8",
       "context": "| Non-GAAP Operating Expenses | $369.1 million | $342.1 million | 8% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3773,
@@ -62,7 +69,8 @@
       "old": "8%",
       "new": "5%",
       "context": "| Non-GAAP Operating Expenses | $369.1 million | $342.1 million | 8% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3802,
@@ -70,7 +78,8 @@
       "old": "$(68.9)",
       "new": "$(58.6)",
       "context": "| GAAP Operating Loss | $(68.9) million | $(92.7) million | $23.8 million |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3838,
@@ -78,7 +87,8 @@
       "old": "$23.8",
       "new": "$34.1",
       "context": "| GAAP Operating Loss | $(68.9) million | $(92.7) million | $23.8 million |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 3891,
@@ -86,7 +96,8 @@
       "old": "$7.0",
       "new": "$17.2",
       "context": "| Non-GAAP Operating Income (Loss) | $7.0 million | $(5.8) million | $12.8 million |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 3923,
@@ -94,7 +105,8 @@
       "old": "$12.8",
       "new": "$23.0",
       "context": "| Non-GAAP Operating Income (Loss) | $7.0 million | $(5.8) million | $12.8 million |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3965,
@@ -102,7 +114,8 @@
       "old": "(15.3)%",
       "new": "(13.1)%",
       "context": "| GAAP Operating Margin | (15.3)% | (23.0)% | 7.7% pts |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3985,
@@ -110,7 +123,8 @@
       "old": "7.7%",
       "new": "9.9%",
       "context": "| GAAP Operating Margin | (15.3)% | (23.0)% | 7.7% pts |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4026,
@@ -118,7 +132,8 @@
       "old": "1.6%",
       "new": "3.8%",
       "context": "| Non-GAAP Operating Margin | 1.6% | (1.4)% | 3.0% pts |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4042,
@@ -126,7 +141,8 @@
       "old": "3.0%",
       "new": "5.2%",
       "context": "| Non-GAAP Operating Margin | 1.6% | (1.4)% | 3.0% pts |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4109,
@@ -134,7 +150,8 @@
       "old": "$64.3",
       "new": "$74.5",
       "context": "| Net Cash Provided by (Used in) Operating Activities | $64.3 million | $(3.2) million | $67.5 million |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 4142,
@@ -142,7 +159,8 @@
       "old": "$67.5",
       "new": "$77.7",
       "context": "| Net Cash Provided by (Used in) Operating Activities | $64.3 million | $(3.2) million | $67.5 million |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4177,
@@ -150,7 +168,8 @@
       "old": "$42.5",
       "new": "$52.7",
       "context": "| Free Cash Flow | $42.5 million | $(20.1) million | $62.6 million |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 4211,
@@ -158,7 +177,8 @@
       "old": "$62.6",
       "new": "$72.8",
       "context": "| Free Cash Flow | $42.5 million | $(20.1) million | $62.6 million |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23608,
@@ -166,7 +186,8 @@
       "old": "3,845,059",
       "new": "3,834,845",
       "context": "| Additional paid-in capital | 3,583,928 | 3,845,059 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23721,
@@ -174,7 +195,8 @@
       "old": "(4,629,849)",
       "new": "(4,619,635)",
       "context": "| Accumulated deficit | (4,378,362) | (4,629,849) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24441,
@@ -182,7 +204,8 @@
       "old": "12,832",
       "new": "12,430",
       "context": "| Product (1)(2) | 13,739 | 12,832 | 43,056 | 40,854 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24459,
@@ -190,7 +213,8 @@
       "old": "40,854",
       "new": "40,452",
       "context": "| Product (1)(2) | 13,739 | 12,832 | 43,056 | 40,854 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24526,
@@ -198,7 +222,8 @@
       "old": "70,506",
       "new": "69,999",
       "context": "| Support, entitlements and other services (1) | 66,110 | 70,506 | 198,208 | 211,784 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24545,
@@ -206,7 +231,8 @@
       "old": "211,784",
       "new": "211,277",
       "context": "| Support, entitlements and other services (1) | 66,110 | 70,506 | 198,208 | 211,784 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24590,
@@ -214,7 +240,8 @@
       "old": "83,338",
       "new": "82,429",
       "context": "| Total cost of revenue | 79,849 | 83,338 | 241,264 | 252,638 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24609,
@@ -222,7 +249,8 @@
       "old": "252,638",
       "new": "251,729",
       "context": "| Total cost of revenue | 79,849 | 83,338 | 241,264 | 252,638 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24646,
@@ -230,7 +258,8 @@
       "old": "365,243",
       "new": "366,152",
       "context": "| Gross profit | 323,809 | 365,243 | 953,992 | 1,116,047 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24666,
@@ -238,7 +267,8 @@
       "old": "1,116,047",
       "new": "1,116,956",
       "context": "| Gross profit | 323,809 | 365,243 | 953,992 | 1,116,047 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24755,
@@ -246,7 +276,8 @@
       "old": "231,438",
       "new": "229,261",
       "context": "| Sales and marketing (1)(2) | 234,623 | 231,438 | 726,475 | 697,448 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24775,
@@ -254,7 +285,8 @@
       "old": "697,448",
       "new": "695,271",
       "context": "| Sales and marketing (1)(2) | 234,623 | 231,438 | 726,475 | 697,448 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24828,
@@ -262,7 +294,8 @@
       "old": "147,797",
       "new": "143,016",
       "context": "| Research and development (1) | 142,334 | 147,797 | 428,731 | 439,541 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24848,
@@ -270,7 +303,8 @@
       "old": "439,541",
       "new": "434,760",
       "context": "| Research and development (1) | 142,334 | 147,797 | 428,731 | 439,541 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24902,
@@ -278,7 +312,8 @@
       "old": "54,861",
       "new": "52,515",
       "context": "| General and administrative (1) | 39,552 | 54,861 | 123,871 | 185,074 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24921,
@@ -286,7 +321,8 @@
       "old": "185,074",
       "new": "182,728",
       "context": "| General and administrative (1) | 39,552 | 54,861 | 123,871 | 185,074 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24970,
@@ -294,7 +330,8 @@
       "old": "434,096",
       "new": "424,792",
       "context": "| Total operating expenses | 416,509 | 434,096 | 1,279,077 | 1,322,063 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24992,
@@ -302,7 +339,8 @@
       "old": "1,322,063",
       "new": "1,312,759",
       "context": "| Total operating expenses | 416,509 | 434,096 | 1,279,077 | 1,322,063 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25040,
@@ -310,7 +348,8 @@
       "old": "(68,853)",
       "new": "(58,640)",
       "context": "| Loss from operations | (92,700) | (68,853) | (325,085) | (206,016) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25063,
@@ -318,7 +357,8 @@
       "old": "(206,016)",
       "new": "(195,803)",
       "context": "| Loss from operations | (92,700) | (68,853) | (325,085) | (206,016) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25109,
@@ -326,7 +366,8 @@
       "old": "(7,169)",
       "new": "(7,168)",
       "context": "| Other expense, net | (15,676) | (7,169) | (309,557) | (30,697) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25131,
@@ -334,7 +375,8 @@
       "old": "(30,697)",
       "new": "(30,696)",
       "context": "| Other expense, net | (15,676) | (7,169) | (309,557) | (30,697) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25197,
@@ -342,7 +384,8 @@
       "old": "(76,022)",
       "new": "(65,808)",
       "context": "| Loss before provision for income taxes | (108,376) | (76,022) | (634,642) | (236,713) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25220,
@@ -350,7 +393,8 @@
       "old": "(236,713)",
       "new": "(226,499)",
       "context": "| Loss before provision for income taxes | (108,376) | (76,022) | (634,642) | (236,713) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25323,
@@ -358,7 +402,8 @@
       "old": "$(81,183)",
       "new": "$(70,969)",
       "context": "| Net loss | $(111,987) | $(81,183) | $(647,609) | $(251,487) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25348,
@@ -366,7 +411,8 @@
       "old": "$(251,487)",
       "new": "$(241,273)",
       "context": "| Net loss | $(111,987) | $(81,183) | $(647,609) | $(251,487) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25472,
@@ -374,7 +420,8 @@
       "old": "$(0.35)",
       "new": "$(0.30)",
       "context": "| Net loss per share attributable to Class A and Class B common stockholders\u2014basic and diluted (3) | $(0.50) | $(0.35) | $(2.96) | $(1.09) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 25492,
@@ -382,7 +429,8 @@
       "old": "$(1.09)",
       "new": "$(1.04)",
       "context": "| Net loss per share attributable to Class A and Class B common stockholders\u2014basic and diluted (3) | $(0.50) | $(0.35) | $(2.96) | $(1.09) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27333,
@@ -390,7 +438,8 @@
       "old": "$(251,487)",
       "new": "$(241,273)",
       "context": "| Net loss | $(647,609) | $(251,487) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28412,
@@ -398,7 +447,8 @@
       "old": "203,880",
       "new": "214,094",
       "context": "| Net cash provided by operating activities | 29,539 | 203,880 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29367,
@@ -406,7 +456,8 @@
       "old": "(126,147)",
       "new": "(136,361)",
       "context": "| Net cash provided by (used in) financing activities | 102,916 | (126,147) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35076,
@@ -414,7 +465,8 @@
       "old": "$365,243",
       "new": "$366,152",
       "context": "| Gross profit | $365,243 | $8,396 | $2,438 | $\u2014 | $\u2014 | $\u2014 | $376,077 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35120,
@@ -422,7 +474,8 @@
       "old": "$376,077",
       "new": "$376,986",
       "context": "| Gross profit | $365,243 | $8,396 | $2,438 | $\u2014 | $\u2014 | $\u2014 | $376,077 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35148,
@@ -430,7 +483,8 @@
       "old": "81.4%",
       "new": "81.6%",
       "context": "| Gross margin | 81.4% | 1.9% | 0.5% | \u2014 | \u2014 | \u2014 | 83.8% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35182,
@@ -438,7 +492,8 @@
       "old": "83.8%",
       "new": "84.0%",
       "context": "| Gross margin | 81.4% | 1.9% | 0.5% | \u2014 | \u2014 | \u2014 | 83.8% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35259,
@@ -446,7 +501,8 @@
       "old": "231,438",
       "new": "229,261",
       "context": "| Sales and marketing | 231,438 | (19,383) | (169) | \u2014 | \u2014 | \u2014 | 211,886 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35300,
@@ -454,7 +510,8 @@
       "old": "211,886",
       "new": "209,709",
       "context": "| Sales and marketing | 231,438 | (19,383) | (169) | \u2014 | \u2014 | \u2014 | 211,886 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35339,
@@ -462,7 +519,8 @@
       "old": "147,797",
       "new": "143,016",
       "context": "| Research and development | 147,797 | (32,003) | \u2014 | \u2014 | \u2014 | \u2014 | 115,794 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35376,
@@ -470,7 +528,8 @@
       "old": "115,794",
       "new": "111,013",
       "context": "| Research and development | 147,797 | (32,003) | \u2014 | \u2014 | \u2014 | \u2014 | 115,794 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35417,
@@ -478,7 +537,8 @@
       "old": "54,861",
       "new": "52,515",
       "context": "| General and administrative | 54,861 | (13,126) | \u2014 | (314) | \u2014 | \u2014 | 41,421 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35457,
@@ -486,7 +546,8 @@
       "old": "41,421",
       "new": "39,075",
       "context": "| General and administrative | 54,861 | (13,126) | \u2014 | (314) | \u2014 | \u2014 | 41,421 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35495,
@@ -494,7 +555,8 @@
       "old": "434,096",
       "new": "424,792",
       "context": "| Total operating expenses | 434,096 | (64,512) | (169) | (314) | \u2014 | \u2014 | 369,101 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35540,
@@ -502,7 +564,8 @@
       "old": "369,101",
       "new": "359,797",
       "context": "| Total operating expenses | 434,096 | (64,512) | (169) | (314) | \u2014 | \u2014 | 369,101 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35584,
@@ -510,7 +573,8 @@
       "old": "(68,853)",
       "new": "(58,640)",
       "context": "| (Loss) income from operations | (68,853) | 72,908 | 2,607 | 314 | \u2014 | \u2014 | 6,976 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35626,
@@ -518,7 +582,8 @@
       "old": "6,976",
       "new": "17,189",
       "context": "| (Loss) income from operations | (68,853) | 72,908 | 2,607 | 314 | \u2014 | \u2014 | 6,976 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35655,
@@ -526,7 +591,8 @@
       "old": "(15.3)%",
       "new": "(13.1)%",
       "context": "| Operating margin | (15.3)% | 16.2% | 0.6% | 0.1% | \u2014 | \u2014 | 1.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35695,
@@ -534,7 +600,8 @@
       "old": "1.6%",
       "new": "3.8%",
       "context": "| Operating margin | (15.3)% | 16.2% | 0.6% | 0.1% | \u2014 | \u2014 | 1.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35724,
@@ -542,7 +609,8 @@
       "old": "$(81,183)",
       "new": "$(70,969)",
       "context": "| Net (loss) income | $(81,183) | $72,908 | $2,607 | $314 | $16,188 | $669 | $11,503 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35779,
@@ -550,7 +618,8 @@
       "old": "$11,503",
       "new": "$21,717",
       "context": "| Net (loss) income | $(81,183) | $72,908 | $2,607 | $314 | $16,188 | $669 | $11,503 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35982,
@@ -558,7 +627,8 @@
       "old": "$(0.35)",
       "new": "$(0.30)",
       "context": "| Net (loss) income per share, basic | $(0.35) | $0.32 | $0.01 | $- | $0.07 | $- | $0.05 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35992,
@@ -566,7 +636,8 @@
       "old": "$0.32",
       "new": "$0.31",
       "context": "| Net (loss) income per share, basic | $(0.35) | $0.32 | $0.01 | $- | $0.07 | $- | $0.05 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36026,
@@ -574,7 +645,8 @@
       "old": "$0.05",
       "new": "$0.09",
       "context": "| Net (loss) income per share, basic | $(0.35) | $0.32 | $0.01 | $- | $0.07 | $- | $0.05 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 36075,
@@ -582,7 +654,8 @@
       "old": "$(0.35)",
       "new": "$(0.30)",
       "context": "| Net (loss) income per share, diluted | $(0.35) |  |  |  |  |  | $0.04 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36100,
@@ -590,7 +663,8 @@
       "old": "$0.04",
       "new": "$0.08",
       "context": "| Net (loss) income per share, diluted | $(0.35) |  |  |  |  |  | $0.04 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 36991,
@@ -598,7 +672,8 @@
       "old": "$1,116,047",
       "new": "$1,116,956",
       "context": "| Gross profit | $1,116,047 | $26,186 | $7,779 | $\u2014 | $230 | $\u2014 | $\u2014 | $\u2014 | $1,150,242 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37050,
@@ -606,7 +681,8 @@
       "old": "$1,150,242",
       "new": "$1,151,151",
       "context": "| Gross profit | $1,116,047 | $26,186 | $7,779 | $\u2014 | $230 | $\u2014 | $\u2014 | $\u2014 | $1,150,242 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37080,
@@ -614,7 +690,8 @@
       "old": "81.5%",
       "new": "81.6%",
       "context": "| Gross margin | 81.5% | 1.9% | 0.6% | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 84.0% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 37122,
@@ -622,7 +699,8 @@
       "old": "84.0%",
       "new": "84.1%",
       "context": "| Gross margin | 81.5% | 1.9% | 0.6% | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 84.0% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 37205,
@@ -630,7 +708,8 @@
       "old": "697,448",
       "new": "695,271",
       "context": "| Sales and marketing | 697,448 | (63,425) | (716) | \u2014 | (3,283) | \u2014 | \u2014 | \u2014 | 630,024 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37260,
@@ -638,7 +717,8 @@
       "old": "630,024",
       "new": "627,847",
       "context": "| Sales and marketing | 697,448 | (63,425) | (716) | \u2014 | (3,283) | \u2014 | \u2014 | \u2014 | 630,024 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37299,
@@ -646,7 +726,8 @@
       "old": "439,541",
       "new": "434,760",
       "context": "| Research and development | 439,541 | (107,116) | \u2014 | \u2014 | (1,661) | \u2014 | \u2014 | \u2014 | 330,764 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37351,
@@ -654,7 +735,8 @@
       "old": "330,764",
       "new": "325,983",
       "context": "| Research and development | 439,541 | (107,116) | \u2014 | \u2014 | (1,661) | \u2014 | \u2014 | \u2014 | 330,764 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37392,
@@ -662,7 +744,8 @@
       "old": "185,074",
       "new": "182,728",
       "context": "| General and administrative | 185,074 | (42,426) | \u2014 | (1,726) | (129) | (38,499) | \u2014 | \u2014 | 102,294 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37454,
@@ -670,7 +753,8 @@
       "old": "102,294",
       "new": "99,948",
       "context": "| General and administrative | 185,074 | (42,426) | \u2014 | (1,726) | (129) | (38,499) | \u2014 | \u2014 | 102,294 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37493,
@@ -678,7 +762,8 @@
       "old": "1,322,063",
       "new": "1,312,759",
       "context": "| Total operating expenses | 1,322,063 | (212,967) | (716) | (1,726) | (5,073) | (38,499) | \u2014 | \u2014 | 1,063,082 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37564,
@@ -686,7 +771,8 @@
       "old": "1,063,082",
       "new": "1,053,778",
       "context": "| Total operating expenses | 1,322,063 | (212,967) | (716) | (1,726) | (5,073) | (38,499) | \u2014 | \u2014 | 1,063,082 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37610,
@@ -694,7 +780,8 @@
       "old": "(206,016)",
       "new": "(195,803)",
       "context": "| (Loss) income from operations | (206,016) | 239,153 | 8,495 | 1,726 | 5,303 | 38,499 | \u2014 | \u2014 | 87,160 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37673,
@@ -702,7 +789,8 @@
       "old": "87,160",
       "new": "97,373",
       "context": "| (Loss) income from operations | (206,016) | 239,153 | 8,495 | 1,726 | 5,303 | 38,499 | \u2014 | \u2014 | 87,160 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37703,
@@ -710,7 +798,8 @@
       "old": "(15.1)%",
       "new": "(14.3)%",
       "context": "| Operating margin | (15.1)% | 17.6% | 0.6% | 0.1% | 0.4% | 2.8% | \u2014 | \u2014 | 6.4% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37713,
@@ -718,7 +807,8 @@
       "old": "17.6%",
       "new": "17.5%",
       "context": "| Operating margin | (15.1)% | 17.6% | 0.6% | 0.1% | 0.4% | 2.8% | \u2014 | \u2014 | 6.4% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 37757,
@@ -726,7 +816,8 @@
       "old": "6.4%",
       "new": "7.1%",
       "context": "| Operating margin | (15.1)% | 17.6% | 0.6% | 0.1% | 0.4% | 2.8% | \u2014 | \u2014 | 6.4% |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 37786,
@@ -734,7 +825,8 @@
       "old": "$(251,487)",
       "new": "$(241,273)",
       "context": "| Net (loss) income | $(251,487) | $239,153 | $8,495 | $1,726 | $5,303 | $38,499 | $47,805 | $1,716 | $91,210 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37866,
@@ -742,7 +834,8 @@
       "old": "$91,210",
       "new": "$101,424",
       "context": "| Net (loss) income | $(251,487) | $239,153 | $8,495 | $1,726 | $5,303 | $38,499 | $47,805 | $1,716 | $91,210 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 38081,
@@ -750,7 +843,8 @@
       "old": "$(1.09)",
       "new": "$(1.04)",
       "context": "| Net (loss) income per share, basic | $(1.09) | $1.02 | $0.04 | $0.01 | $0.02 | $0.17 | $0.21 | $0.01 | $0.39 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 38147,
@@ -758,7 +852,8 @@
       "old": "$0.39",
       "new": "$0.44",
       "context": "| Net (loss) income per share, basic | $(1.09) | $1.02 | $0.04 | $0.01 | $0.02 | $0.17 | $0.21 | $0.01 | $0.39 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 38196,
@@ -766,7 +861,8 @@
       "old": "$(1.09)",
       "new": "$(1.04)",
       "context": "| Net (loss) income per share, diluted | $(1.09) |  |  |  |  |  |  |  | $0.33 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 38227,
@@ -774,7 +870,8 @@
       "old": "$0.33",
       "new": "$0.36",
       "context": "| Net (loss) income per share, diluted | $(1.09) |  |  |  |  |  |  |  | $0.33 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 42709,
@@ -782,7 +879,8 @@
       "old": "$64,283",
       "new": "$74,497",
       "context": "| Net cash (used in) provided by operating activities | $(3,167) | $64,283 | $29,539 | $203,880 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 42729,
@@ -790,7 +888,8 @@
       "old": "$203,880",
       "new": "$214,094",
       "context": "| Net cash (used in) provided by operating activities | $(3,167) | $64,283 | $29,539 | $203,880 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 42855,
@@ -798,7 +897,8 @@
       "old": "$42,452",
       "new": "$52,666",
       "context": "| Free cash flow | $(20,056) | $42,452 | $(4,740) | $151,277 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 42876,
@@ -806,7 +906,8 @@
       "old": "$151,277",
       "new": "$161,491",
       "context": "| Free cash flow | $(20,056) | $42,452 | $(4,740) | $151,277 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 895,

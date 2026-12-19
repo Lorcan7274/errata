@@ -6,7 +6,8 @@
       "old": "$(3,971)",
       "new": "$(3,791)",
       "context": "| Net loss | $(4,031) | $(4,174) | $(6,615) | $(3,678) | $(4,738) | $(2,959) | $(4,116) | $(3,971) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 611,

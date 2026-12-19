@@ -6,7 +6,8 @@
       "old": "(0.10)",
       "new": "(0.02)",
       "context": "| Income tax benefit (c) | (0.10) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 101,

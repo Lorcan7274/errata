@@ -6,7 +6,8 @@
       "old": "(23%",
       "new": "(24%",
       "context": "and Fourth Quarter 2022 Revenue Increase of 20% Year-Over-Year (23% constant currency)",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 633,
@@ -14,7 +15,8 @@
       "old": "22.2%",
       "new": "22.5%",
       "context": "\u2022Full year 2022 revenue of $1.3 billion, up 18.8%, or 22.2% in constant currency, compared to $1.1 billion in the prior year, exceeds the guidance range of 18% to 19% in constant currency",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 833,
@@ -22,7 +24,8 @@
       "old": "27.0%",
       "new": "27.4%",
       "context": "\u25e6Total Omnipod revenue of $1.2 billion, an increase of 23.4%, or 27.0% in constant currency",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1915,
@@ -30,7 +33,8 @@
       "old": "$1.28",
       "new": "$1.30",
       "context": "Adjusted net income1 of $91.1 million, or $1.28 per diluted share excludes charges of $57.9 million, $25.2 million and $3.4 million noted above.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2380,
@@ -38,7 +42,8 @@
       "old": "22.6%",
       "new": "23.7%",
       "context": "\u2022Fourth quarter 2022 revenue of $369.7 million, up 20.1%, or 22.6% in constant currency, compared to $307.7 million in the prior year, exceeds the guidance range of 11% to 14% in constant currency",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2584,
@@ -46,7 +51,8 @@
       "old": "35.6%",
       "new": "36.8%",
       "context": "\u25e6Total Omnipod revenue of $366.4 million, an increase of 32.8%, or 35.6% in constant currency",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3616,
@@ -54,7 +60,8 @@
       "old": "$0.55",
       "new": "$0.52",
       "context": "Adjusted net income of $36.0 million, or $0.55 per diluted share, excludes the $21.1 million charge and $2.1 million of income noted above.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18630,
@@ -62,7 +69,8 @@
       "old": "(2.8)%",
       "new": "(4.0)%",
       "context": "| Total Omnipod | 366.4 | 275.8 | 32.8% | (2.8)% |  | 35.6% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18642,
@@ -70,7 +78,8 @@
       "old": "35.6%",
       "new": "36.8%",
       "context": "| Total Omnipod | 366.4 | 275.8 | 32.8% | (2.8)% |  | 35.6% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18745,
@@ -78,7 +87,8 @@
       "old": "(2.5)%",
       "new": "(3.6)%",
       "context": "| Total | $369.7 | $307.7 | 20.1% | (2.5)% |  | 22.6% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18757,
@@ -86,7 +96,8 @@
       "old": "22.6%",
       "new": "23.7%",
       "context": "| Total | $369.7 | $307.7 | 20.1% | (2.5)% |  | 22.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19161,
@@ -94,7 +105,8 @@
       "old": "(3.6)%",
       "new": "(4.0)%",
       "context": "| Total Omnipod | 1,247.8 | 1,011.4 | 23.4% | (3.6)% |  | 27.0% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19173,
@@ -102,7 +114,8 @@
       "old": "27.0%",
       "new": "27.4%",
       "context": "| Total Omnipod | 1,247.8 | 1,011.4 | 23.4% | (3.6)% |  | 27.0% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19281,
@@ -110,7 +123,8 @@
       "old": "(3.4)%",
       "new": "(3.7)%",
       "context": "| Total | $1,305.3 | $1,098.8 | 18.8% | (3.4)% |  | 22.2% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19293,
@@ -118,7 +132,8 @@
       "old": "22.2%",
       "new": "22.5%",
       "context": "| Total | $1,305.3 | $1,098.8 | 18.8% | (3.4)% |  | 22.2% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19798,
@@ -126,7 +141,8 @@
       "old": "0.28",
       "new": "0.30",
       "context": "| Voluntary MDCs (1) | 21.1 |  | 21.1 |  | 21.1 | 0.28 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19851,
@@ -134,7 +150,8 @@
       "old": "0.03",
       "new": "(0.03)",
       "context": "| Legal costs (2) | \u2014 |  | (2.1) |  | (2.1) | 0.03 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19912,
@@ -142,7 +159,8 @@
       "old": "$0.55",
       "new": "$0.52",
       "context": "| Non-GAAP | $238.4 | 64.5% | $42.5 | 11.5% | $36.0 | $0.55 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20262,
@@ -150,7 +168,8 @@
       "old": "0.80",
       "new": "0.83",
       "context": "| Voluntary MDCs (1) | 57.9 |  | 57.9 |  | 57.9 | 0.80 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20432,
@@ -158,7 +177,8 @@
       "old": "$1.28",
       "new": "$1.30",
       "context": "| Non-GAAP | $863.5 | 66.2% | $124.1 | 9.5% | $91.1 | $1.28 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 461,

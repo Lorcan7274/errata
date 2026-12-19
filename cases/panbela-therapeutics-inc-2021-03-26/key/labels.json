@@ -6,7 +6,8 @@
       "old": "$0.90",
       "new": null,
       "context": "Net loss in the fourth quarter of 2020 was $0.9 million, or $0.90 per diluted share, compared to a net loss of $1.0 million, or $0.15 per diluted share, in the fourth quarter of 2019.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 218,

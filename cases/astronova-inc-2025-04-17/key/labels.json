@@ -6,7 +6,8 @@
       "old": "9",
       "new": "874",
       "context": "| Deferred Income Tax provision (Benefit) | 9 | (78) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21817,
@@ -14,7 +15,8 @@
       "old": "(94)",
       "new": "(959)",
       "context": "| Other | (94) | (973) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32002,
@@ -22,7 +24,8 @@
       "old": "15,857",
       "new": "15,795",
       "context": "| Cost of Revenue | 17,108 | 1,313 | (62) |  | 1,251 | 15,857 | 17,215 | 75 | 210 | 17,500 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32086,
@@ -30,7 +33,8 @@
       "old": "8,165",
       "new": "8,227",
       "context": "| Gross Profit | 8,571 | 344 | 62 | \u2014 | 406 | 8,165 | 9,411 | (75) | (210) | 9,126 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32157,
@@ -38,7 +42,8 @@
       "old": "653",
       "new": "730",
       "context": "| Selling & Marketing | 5,439 | 653 |  |  | 653 | 4,785 | 5,121 |  |  | 5,121 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32169,
@@ -46,7 +51,8 @@
       "old": "653",
       "new": "730",
       "context": "| Selling & Marketing | 5,439 | 653 |  |  | 653 | 4,785 | 5,121 |  |  | 5,121 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32175,
@@ -54,7 +60,8 @@
       "old": "4,785",
       "new": "4,709",
       "context": "| Selling & Marketing | 5,439 | 653 |  |  | 653 | 4,785 | 5,121 |  |  | 5,121 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32394,
@@ -62,7 +69,8 @@
       "old": "14,254",
       "new": "14,331",
       "context": "| Operating Expenses | 19,746 | 14,254 | \u2014 | (13,403) | 851 | 5,491 | 6,172 | \u2014 | \u2014 | 6,172 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32418,
@@ -70,7 +78,8 @@
       "old": "851",
       "new": "928",
       "context": "| Operating Expenses | 19,746 | 14,254 | \u2014 | (13,403) | 851 | 5,491 | 6,172 | \u2014 | \u2014 | 6,172 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32424,
@@ -78,7 +87,8 @@
       "old": "5,491",
       "new": "5,415",
       "context": "| Operating Expenses | 19,746 | 14,254 | \u2014 | (13,403) | 851 | 5,491 | 6,172 | \u2014 | \u2014 | 6,172 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32504,
@@ -86,7 +96,8 @@
       "old": "$(13,910)",
       "new": "$(13,987)",
       "context": "| Segment Operating Profit (Loss) | $(11,175) | $(13,910) | $62 | $13,403 | $(445) | $2,674 | $3,239 | $(75) | $(210) | $2,954 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32532,
@@ -94,7 +105,8 @@
       "old": "$(445)",
       "new": "(522)",
       "context": "| Segment Operating Profit (Loss) | $(11,175) | $(13,910) | $62 | $13,403 | $(445) | $2,674 | $3,239 | $(75) | $(210) | $2,954 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 32541,
@@ -102,7 +114,8 @@
       "old": "$2,674",
       "new": "$2,812",
       "context": "| Segment Operating Profit (Loss) | $(11,175) | $(13,910) | $62 | $13,403 | $(445) | $2,674 | $3,239 | $(75) | $(210) | $2,954 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 33083,
@@ -110,7 +123,8 @@
       "old": "64,984",
       "new": "64,768",
       "context": "| Cost of Revenue | 68,420 | 3,652 | (216) |  | 3,436 | 64,984 | 69,064 | (2,494) | (642) | 65,928 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 33176,
@@ -118,7 +132,8 @@
       "old": "33,198",
       "new": "33,414",
       "context": "| Gross Profit | 33,925 | 511 | 216 | \u2014 | 727 | 33,198 | 34,977 | 2,494 | 642 | 38,113 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 33492,
@@ -126,7 +141,8 @@
       "old": "37,892",
       "new": "37,893",
       "context": "| Operating Expenses | 37,892 | 16,197 | \u2014 | (13,403) | 2,794 | 21,696 | 24,890 | \u2014 | \u2014 | 24,890 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 33604,
@@ -134,7 +150,8 @@
       "old": "$(3,967)",
       "new": "$(3,968)",
       "context": "| Segment Operating Profit (Loss) | $(3,967) | $(15,686) | $216 | $13,403 | $(2,067) | $11,502 | $10,087 | $2,494 | $642 | $13,223 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 33655,
@@ -142,7 +159,8 @@
       "old": "$11,502",
       "new": "$11,718",
       "context": "| Segment Operating Profit (Loss) | $(3,967) | $(15,686) | $216 | $13,403 | $(2,067) | $11,502 | $10,087 | $2,494 | $642 | $13,223 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 33819,
@@ -150,7 +168,8 @@
       "old": "$411,000",
       "new": null,
       "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 33876,
@@ -158,7 +177,8 @@
       "old": "$1,194,000",
       "new": null,
       "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 33976,
@@ -166,7 +186,8 @@
       "old": "$13,403,000",
       "new": null,
       "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 34012,
@@ -174,7 +195,8 @@
       "old": "$995,000",
       "new": null,
       "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 34069,
@@ -182,7 +204,8 @@
       "old": "$3,478,000",
       "new": null,
       "context": "ended January 31, 2025 and $3,478,000 for the twelve months ended January 31, 2025.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 786,

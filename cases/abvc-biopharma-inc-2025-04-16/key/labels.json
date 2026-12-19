@@ -6,7 +6,8 @@
       "old": "$702,000",
       "new": "$696,007",
       "context": "| Total |  | $702,000 | $18,298,000 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2662,
@@ -14,7 +15,8 @@
       "old": "$18,298,000",
       "new": "$18,304,000",
       "context": "| Total |  | $702,000 | $18,298,000 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2874,
@@ -22,7 +24,8 @@
       "old": "1",
       "new": null,
       "context": "| 1 | Estimated |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 33,

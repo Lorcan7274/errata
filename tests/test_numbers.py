@@ -29,7 +29,12 @@ def test_dates_times_phones_years_are_not_values():
 
 def test_signs_and_zero():
     assert texts("down -5% to (0) and 0.0") == [("-5%", "-5"), ("(0)", "0"), ("0.0", "0")]
-    assert texts("(see page 5)") == [("5)", "5")]
+    assert texts("(see page 5)") == [("5)", "-5")]
+
+
+def test_one_parenthesis_reads_like_two():
+    keys = {t.key for s in ["( 3)", "(3", "3)", "(3)", "$(3)"] for t in numbers(s)}
+    assert keys == {"-3"}
 
 
 def test_sentence_end_and_offsets():

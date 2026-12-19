@@ -6,7 +6,8 @@
       "old": "50%",
       "new": "45%",
       "context": "\u25aaOperating leverage of ~50%",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 1131,

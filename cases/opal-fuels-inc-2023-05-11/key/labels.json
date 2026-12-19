@@ -6,7 +6,8 @@
       "old": "5.9",
       "new": "4.2",
       "context": "Upon completion of certification, this RNG is anticipated to generate approximately 5.9 million RINs and 0.1 million LCFS credits.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 238,

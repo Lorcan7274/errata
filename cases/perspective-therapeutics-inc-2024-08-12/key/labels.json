@@ -6,7 +6,8 @@
       "old": "$177.2",
       "new": null,
       "context": "Raised $177.2 million in gross proceeds through various financing transactions and raised an additional $49.5 million subsequent to March 31st under our ATM Agreement.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 518,
@@ -14,7 +15,8 @@
       "old": "$49.5",
       "new": null,
       "context": "Raised $177.2 million in gross proceeds through various financing transactions and raised an additional $49.5 million subsequent to March 31st under our ATM Agreement.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2203,
@@ -22,7 +24,8 @@
       "old": "1",
       "new": null,
       "context": "As of May 15, 2024, the Company initiated dosing of nine patients in Cohorts 1 and 2 of its Phase 1/2a study of [212Pb]VMT-\u03b1-NET in patients with unresectable or metastatic SSTR2-expressing",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2209,
@@ -30,7 +33,8 @@
       "old": "2",
       "new": null,
       "context": "As of May 15, 2024, the Company initiated dosing of nine patients in Cohorts 1 and 2 of its Phase 1/2a study of [212Pb]VMT-\u03b1-NET in patients with unresectable or metastatic SSTR2-expressing",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2224,
@@ -38,7 +42,8 @@
       "old": "1",
       "new": null,
       "context": "As of May 15, 2024, the Company initiated dosing of nine patients in Cohorts 1 and 2 of its Phase 1/2a study of [212Pb]VMT-\u03b1-NET in patients with unresectable or metastatic SSTR2-expressing",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2377,
@@ -46,7 +51,8 @@
       "old": "185",
       "new": null,
       "context": "A total of seven patients received activities of 185 MBq (5mCi) of [212Pb]VMT-\u03b1-NET in Cohort 2.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2422,
@@ -54,7 +60,8 @@
       "old": "2",
       "new": null,
       "context": "A total of seven patients received activities of 185 MBq (5mCi) of [212Pb]VMT-\u03b1-NET in Cohort 2.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2893,
@@ -62,7 +69,8 @@
       "old": "1",
       "new": null,
       "context": "Updated results from Cohorts 1 and 2 of the Phase 1/2a trial are expected in the second half of 2024.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2899,
@@ -70,7 +78,8 @@
       "old": "2",
       "new": null,
       "context": "Updated results from Cohorts 1 and 2 of the Phase 1/2a trial are expected in the second half of 2024.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2914,
@@ -78,7 +87,8 @@
       "old": "1",
       "new": null,
       "context": "Updated results from Cohorts 1 and 2 of the Phase 1/2a trial are expected in the second half of 2024.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3821,
@@ -86,7 +96,8 @@
       "old": "12",
       "new": "1",
       "context": "The Company was informed by the investigator that updated results from 12 patients have been accepted for presentation at the Society of Nuclear Medicine and Molecular Imaging (SNMMI) meeting taking place during June 8-11, 2024 in Toronto.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3969,
@@ -94,7 +105,8 @@
       "old": "11",
       "new": "19502",
       "context": "The Company was informed by the investigator that updated results from 12 patients have been accepted for presentation at the Society of Nuclear Medicine and Molecular Imaging (SNMMI) meeting taking place during June 8-11, 2024 in Toronto.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6552,
@@ -102,7 +114,8 @@
       "old": "1",
       "new": null,
       "context": "The combination arm of the study will be an amendment to the Company\u2019s ongoing Phase 1/2a study of [212Pb]VMT01 in patients with metastatic melanoma which the Company anticipates submitting in the second quarter of 2024.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 10207,
@@ -110,7 +123,8 @@
       "old": "7",
       "new": null,
       "context": "In February 2024, the Company announced it entered into an exclusive license agreement with Stony Brook University for the rights to its Cuburbit[7]uril-admantane (\"CB7-Adma\") pre-targeting platform for the diagnosis and treatment of cancer.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 10562,
@@ -118,7 +132,8 @@
       "old": "$400,000",
       "new": null,
       "context": "The Company has applied for the Phase I tranche of a 2.5-year Fastrack Small Business Innovation Research grant (Phase I $400,000; total $2.4 million) from the National Institutes of Health National Cancer Institute to support the development of the pre-targeting program.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 10578,
@@ -126,7 +141,8 @@
       "old": "$2.4",
       "new": null,
       "context": "The Company has applied for the Phase I tranche of a 2.5-year Fastrack Small Business Innovation Research grant (Phase I $400,000; total $2.4 million) from the National Institutes of Health National Cancer Institute to support the development of the pre-targeting program.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 11878,
@@ -134,7 +150,8 @@
       "old": "$69.0",
       "new": null,
       "context": "In January 2024, the Company announced the closing of a $69.0 million public offering and a $20.8 million private offering.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 11914,
@@ -142,7 +159,8 @@
       "old": "$20.8",
       "new": null,
       "context": "In January 2024, the Company announced the closing of a $69.0 million public offering and a $20.8 million private offering.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 11991,
@@ -150,7 +168,8 @@
       "old": "156,399,542",
       "new": "5,151,588",
       "context": "The public offering included the issuance of 156,399,542 shares of common stock at $0.37 per share and pre-funded warrants of 30,086,944 shares at a price of $0.369 per pre-funded warrant.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12029,
@@ -158,7 +177,8 @@
       "old": "$0.37",
       "new": "$15.10",
       "context": "The public offering included the issuance of 156,399,542 shares of common stock at $0.37 per share and pre-funded warrants of 30,086,944 shares at a price of $0.369 per pre-funded warrant.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12072,
@@ -166,7 +186,8 @@
       "old": "30,086,944",
       "new": null,
       "context": "The public offering included the issuance of 156,399,542 shares of common stock at $0.37 per share and pre-funded warrants of 30,086,944 shares at a price of $0.369 per pre-funded warrant.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12104,
@@ -174,7 +195,8 @@
       "old": "$0.369",
       "new": "$15.09",
       "context": "The public offering included the issuance of 156,399,542 shares of common stock at $0.37 per share and pre-funded warrants of 30,086,944 shares at a price of $0.369 per pre-funded warrant.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12184,
@@ -182,7 +204,8 @@
       "old": "$0.001",
       "new": "$0.01",
       "context": "Each pre-funded warrant has an exercise price of $0.001 per share.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12281,
@@ -190,7 +213,8 @@
       "old": "56,342,355",
       "new": null,
       "context": "Concurrent with the public offering, the Company closed a private placement of 56,342,355 shares of common stock to Lantheus at a price of $0.37 per share.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12341,
@@ -198,7 +222,8 @@
       "old": "$0.37",
       "new": "67.4",
       "context": "Concurrent with the public offering, the Company closed a private placement of 56,342,355 shares of common stock to Lantheus at a price of $0.37 per share.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 12419,
@@ -206,7 +231,8 @@
       "old": "$87.4",
       "new": null,
       "context": "In March 2024, the Company announced a private placement of $87.4 million in which it sold 92,009,981 shares of its common stock at a price of $0.95 per share, representing the closing price per share of the Company's common stock on the NYSE American as of March 1, 2024.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12450,
@@ -214,7 +240,8 @@
       "old": "92,009,981",
       "new": null,
       "context": "In March 2024, the Company announced a private placement of $87.4 million in which it sold 92,009,981 shares of its common stock at a price of $0.95 per share, representing the closing price per share of the Company's common stock on the NYSE American as of March 1, 2024.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12502,
@@ -222,7 +249,8 @@
       "old": "$0.95",
       "new": "3.2",
       "context": "In March 2024, the Company announced a private placement of $87.4 million in which it sold 92,009,981 shares of its common stock at a price of $0.95 per share, representing the closing price per share of the Company's common stock on the NYSE American as of March 1, 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13081,
@@ -230,7 +258,8 @@
       "old": "$0.3",
       "new": "$0.5",
       "context": "Grant revenue for the three months ended March 31, 2024 was $0.3 million, compared to $0.2 million for the same period in 2023, an increase of approximately 50%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13107,
@@ -238,7 +267,8 @@
       "old": "$0.2",
       "new": null,
       "context": "Grant revenue for the three months ended March 31, 2024 was $0.3 million, compared to $0.2 million for the same period in 2023, an increase of approximately 50%.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 13178,
@@ -246,7 +276,8 @@
       "old": "50%",
       "new": "13%",
       "context": "Grant revenue for the three months ended March 31, 2024 was $0.3 million, compared to $0.2 million for the same period in 2023, an increase of approximately 50%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13298,
@@ -254,7 +285,8 @@
       "old": "$7.5",
       "new": "$9.3",
       "context": "Research and development expenses were $7.5 million for the three months ended March 31, 2024, compared to $3.3 million for the same period in 2023, an increase of approximately 127%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13366,
@@ -262,7 +294,8 @@
       "old": "$3.3",
       "new": "$5.4",
       "context": "Research and development expenses were $7.5 million for the three months ended March 31, 2024, compared to $3.3 million for the same period in 2023, an increase of approximately 127%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13437,
@@ -270,7 +303,8 @@
       "old": "127%",
       "new": null,
       "context": "Research and development expenses were $7.5 million for the three months ended March 31, 2024, compared to $3.3 million for the same period in 2023, an increase of approximately 127%.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 13747,
@@ -278,7 +312,8 @@
       "old": "$5.9",
       "new": "$5.5",
       "context": "General and administrative expenses were $5.9 million for the three months ended March 31, 2024, compared to $6.7 million for the same period in 2023, a decrease of approximately 12%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13815,
@@ -286,7 +321,8 @@
       "old": "$6.7",
       "new": null,
       "context": "General and administrative expenses were $5.9 million for the three months ended March 31, 2024, compared to $6.7 million for the same period in 2023, a decrease of approximately 12%.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 13885,
@@ -294,7 +330,8 @@
       "old": "12%",
       "new": "3%",
       "context": "General and administrative expenses were $5.9 million for the three months ended March 31, 2024, compared to $6.7 million for the same period in 2023, a decrease of approximately 12%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14142,
@@ -302,7 +339,8 @@
       "old": "$13.3",
       "new": "$14.8",
       "context": "Total operating expenses for the quarter ended March 31, 2024 were $13.3 million, compared to $10.0 million for the same period in 2023, an increase of approximately 33%.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 14169,
@@ -310,7 +348,8 @@
       "old": "$10.0",
       "new": "$10.3",
       "context": "Total operating expenses for the quarter ended March 31, 2024 were $13.3 million, compared to $10.0 million for the same period in 2023, an increase of approximately 33%.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 14241,
@@ -318,7 +357,8 @@
       "old": "33%",
       "new": null,
       "context": "Total operating expenses for the quarter ended March 31, 2024 were $13.3 million, compared to $10.0 million for the same period in 2023, an increase of approximately 33%.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14302,
@@ -326,7 +366,8 @@
       "old": "$12.3",
       "new": "$11.7",
       "context": "Net loss for the three months ended March 31, 2024 was $12.3 million, or $0.02 loss per basic and diluted share, compared to net loss of $0.4 million, or $0.00 per basic and diluted share, for the same period in 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14320,
@@ -334,7 +375,8 @@
       "old": "$0.02",
       "new": "$0.18",
       "context": "Net loss for the three months ended March 31, 2024 was $12.3 million, or $0.02 loss per basic and diluted share, compared to net loss of $0.4 million, or $0.00 per basic and diluted share, for the same period in 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14384,
@@ -342,7 +384,8 @@
       "old": "$0.4",
       "new": "$11.1",
       "context": "Net loss for the three months ended March 31, 2024 was $12.3 million, or $0.02 loss per basic and diluted share, compared to net loss of $0.4 million, or $0.00 per basic and diluted share, for the same period in 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14401,
@@ -350,7 +393,8 @@
       "old": "$0.00",
       "new": "$0.40",
       "context": "Net loss for the three months ended March 31, 2024 was $12.3 million, or $0.02 loss per basic and diluted share, compared to net loss of $0.4 million, or $0.00 per basic and diluted share, for the same period in 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14541,
@@ -358,7 +402,8 @@
       "old": "$180.6",
       "new": "$24.0",
       "context": "Cash, cash equivalents and short-term investments as of March 31, 2024 was $180.6 million as compared to $9.2 million on December 31, 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14571,
@@ -366,7 +411,8 @@
       "old": "$9.2",
       "new": "$11.5",
       "context": "Cash, cash equivalents and short-term investments as of March 31, 2024 was $180.6 million as compared to $9.2 million on December 31, 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14633,
@@ -374,7 +420,8 @@
       "old": "35,352,461",
       "new": null,
       "context": "On April 11, 2024, we sold 35,352,461 shares of our common stock under the ATM Agreement at an average price of approximately $1.40 per common share, resulting in gross proceeds of approximately $49.5 million.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14732,
@@ -382,7 +429,8 @@
       "old": "$1.40",
       "new": null,
       "context": "On April 11, 2024, we sold 35,352,461 shares of our common stock under the ATM Agreement at an average price of approximately $1.40 per common share, resulting in gross proceeds of approximately $49.5 million.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14801,
@@ -390,7 +438,8 @@
       "old": "$49.5",
       "new": null,
       "context": "On April 11, 2024, we sold 35,352,461 shares of our common stock under the ATM Agreement at an average price of approximately $1.40 per common share, resulting in gross proceeds of approximately $49.5 million.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15036,
@@ -398,7 +447,8 @@
       "old": "622,629,038",
       "new": null,
       "context": "As of May 10, 2024, the number of shares of common stock outstanding was 622,629,038.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18065,
@@ -406,7 +456,8 @@
       "old": "12",
       "new": null,
       "context": "Forward-looking statements in this press release include statements concerning, among other things, the Company\u2019s ability to pioneer advanced treatment applications for cancers throughout the body; the Company's prediction that complementary imaging diagnostics that incorporate certain targeting peptides provide the opportunity to personalize treatment and optimize patient outcomes; the Company\u2019s belief that it will continue to make progress with its clinical-stage proprietary radiopharmaceuticals; the Company\u2019s discovery team\u2019s ability to continue to generate additional novel molecular entities for future clinical development, in keeping with the Company\u2019s goal of developing potential innovative precision medicines based on alpha-emitting isotopes and peptide optimization; the Company\u2019s expectation that it will provide multiple updates on its progress in building a fully integrated radiopharmaceuticals company in the coming months; the Company\u2019s expectation that data informing its Safety Monitoring Committee\u2019s recommendation and FDA consultation will be submitted to an upcoming scientific forum; the Company\u2019s expectation that the updated [212Pb]VMT-\u03b1-NET results from 12 patients will be presented at the Society of Nuclear Medicine and Molecular Imaging (SNMMI) meeting taking place during June 8-11, 2024 in Toronto; the Company\u2019s belief that if the VMT01 study proceeds with the amendment, the first combination cohort would open shortly thereafter; the Company\u2019s expectation that it will submit the VMT01 study amendment in the second quarter of 2024; the Company\u2019s belief that it has developed a novel pre-IND stage asset as well as a new enabling technology platform that broadens the scope of targets addressable by radiopharmaceuticals; the Company\u2019s belief that preclinical imaging and therapy as well as human imaging results suggests its proprietary targeting ligand has differential levels of target engagement in tumors and healthy tissues that may result in a desirable therapeutic index; the Company\u2019s expectation that it will continue working to file an IND in late 2024 for PSV359; the Company\u2019s belief that if the PSV359 study proceeds, the U.S.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18195,
@@ -414,7 +465,8 @@
       "old": "11",
       "new": null,
       "context": "Forward-looking statements in this press release include statements concerning, among other things, the Company\u2019s ability to pioneer advanced treatment applications for cancers throughout the body; the Company's prediction that complementary imaging diagnostics that incorporate certain targeting peptides provide the opportunity to personalize treatment and optimize patient outcomes; the Company\u2019s belief that it will continue to make progress with its clinical-stage proprietary radiopharmaceuticals; the Company\u2019s discovery team\u2019s ability to continue to generate additional novel molecular entities for future clinical development, in keeping with the Company\u2019s goal of developing potential innovative precision medicines based on alpha-emitting isotopes and peptide optimization; the Company\u2019s expectation that it will provide multiple updates on its progress in building a fully integrated radiopharmaceuticals company in the coming months; the Company\u2019s expectation that data informing its Safety Monitoring Committee\u2019s recommendation and FDA consultation will be submitted to an upcoming scientific forum; the Company\u2019s expectation that the updated [212Pb]VMT-\u03b1-NET results from 12 patients will be presented at the Society of Nuclear Medicine and Molecular Imaging (SNMMI) meeting taking place during June 8-11, 2024 in Toronto; the Company\u2019s belief that if the VMT01 study proceeds with the amendment, the first combination cohort would open shortly thereafter; the Company\u2019s expectation that it will submit the VMT01 study amendment in the second quarter of 2024; the Company\u2019s belief that it has developed a novel pre-IND stage asset as well as a new enabling technology platform that broadens the scope of targets addressable by radiopharmaceuticals; the Company\u2019s belief that preclinical imaging and therapy as well as human imaging results suggests its proprietary targeting ligand has differential levels of target engagement in tumors and healthy tissues that may result in a desirable therapeutic index; the Company\u2019s expectation that it will continue working to file an IND in late 2024 for PSV359; the Company\u2019s belief that if the PSV359 study proceeds, the U.S.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 152,

@@ -6,7 +6,8 @@
       "old": "7",
       "new": "5",
       "context": "| New restaurant openings to include 7 company-owned restaurants and 2 franchise-owned restaurants |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6232,
@@ -14,7 +15,8 @@
       "old": "2",
       "new": "4",
       "context": "| New restaurant openings to include 7 company-owned restaurants and 2 franchise-owned restaurants |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 197,

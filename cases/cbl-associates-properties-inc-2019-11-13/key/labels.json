@@ -6,7 +6,8 @@
       "old": "$(0.26)",
       "new": "$(0.52)",
       "context": "| Net loss attributable to common shareholders per diluted share | $(0.26) | $(0.07) | (271.4)% | $(0.75) | $(0.34) | (120.6)% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2119,
@@ -14,7 +15,8 @@
       "old": "(271.4)%",
       "new": "(642.9)%",
       "context": "| Net loss attributable to common shareholders per diluted share | $(0.26) | $(0.07) | (271.4)% | $(0.75) | $(0.34) | (120.6)% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2130,
@@ -22,7 +24,8 @@
       "old": "$(0.75)",
       "new": "$(1.01)",
       "context": "| Net loss attributable to common shareholders per diluted share | $(0.26) | $(0.07) | (271.4)% | $(0.75) | $(0.34) | (120.6)% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2150,
@@ -30,7 +33,8 @@
       "old": "(120.6)%",
       "new": "(197.1)%",
       "context": "| Net loss attributable to common shareholders per diluted share | $(0.26) | $(0.07) | (271.4)% | $(0.75) | $(0.34) | (120.6)% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2620,
@@ -38,7 +42,8 @@
       "old": "9",
       "new": "10",
       "context": "| (1) For a reconciliation of FFO to FFO, as adjusted, for the periods presented, please refer to the footnotes to the Company's reconciliation of net loss attributable to common shareholders to FFO allocable to Operating Partnership common unitholders on page 9 of this news release. |  |  |  |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6529,
@@ -46,7 +51,8 @@
       "old": "$44.1",
       "new": "$90.1",
       "context": "Net loss attributable to common shareholders for the third quarter 2019 was $44.1 million, or a loss of $0.26 per diluted share, compared with a net loss of $12.6 million, or a loss of $0.07 per diluted share, for the third quarter 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6557,
@@ -54,7 +60,8 @@
       "old": "$0.26",
       "new": "$0.52",
       "context": "Net loss attributable to common shareholders for the third quarter 2019 was $44.1 million, or a loss of $0.26 per diluted share, compared with a net loss of $12.6 million, or a loss of $0.07 per diluted share, for the third quarter 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6746,
@@ -62,7 +69,8 @@
       "old": "$82.6",
       "new": "$135.7",
       "context": "Net loss for the third quarter 2019 was impacted by an $82.6 million loss on impairment of real estate to write down the carrying value of Mid Rivers Mall to the property's estimated fair value.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15649,
@@ -70,7 +78,8 @@
       "old": "$(0.83)",
       "new": "$(1.10)",
       "context": "| Expected diluted earnings per common share | $(0.83) | $(0.78) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15659,
@@ -78,7 +87,8 @@
       "old": "$(0.78)",
       "new": "$(1.05)",
       "context": "| Expected diluted earnings per common share | $(0.83) | $(0.78) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15725,
@@ -86,7 +96,8 @@
       "old": "0.11",
       "new": "0.15",
       "context": "| Adjust to fully converted shares from common shares | 0.11 | 0.11 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15732,
@@ -94,7 +105,8 @@
       "old": "0.11",
       "new": "0.15",
       "context": "| Adjust to fully converted shares from common shares | 0.11 | 0.11 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15803,
@@ -102,7 +114,8 @@
       "old": "(0.72)",
       "new": "(0.95)",
       "context": "| Expected earnings per diluted, fully converted common share | (0.72) | (0.67) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15812,
@@ -110,7 +123,8 @@
       "old": "(0.67)",
       "new": "(0.90)",
       "context": "| Expected earnings per diluted, fully converted common share | (0.72) | (0.67) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15959,
@@ -118,7 +132,8 @@
       "old": "0.74",
       "new": "1.01",
       "context": "| Add: loss on impairment | 0.74 | 0.74 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15966,
@@ -126,7 +141,8 @@
       "old": "0.74",
       "new": "1.01",
       "context": "| Add: loss on impairment | 0.74 | 0.74 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16039,
@@ -134,7 +150,8 @@
       "old": "(0.10)",
       "new": "(0.14)",
       "context": "| Add: noncontrolling interest in loss of Operating Partnership | (0.10) | (0.10) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16048,
@@ -142,7 +159,8 @@
       "old": "(0.10)",
       "new": "(0.14)",
       "context": "| Add: noncontrolling interest in loss of Operating Partnership | (0.10) | (0.10) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22684,
@@ -150,7 +168,8 @@
       "old": "9",
       "new": "10",
       "context": "Please refer to the reconciliation of net income (loss) attributable to common shareholders to FFO allocable to Operating Partnership common unitholders on page 9 of this news release for a description of these adjustments.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26454,
@@ -158,7 +177,8 @@
       "old": "$179,071",
       "new": "$180,616",
       "context": "| Rental revenues | $179,071 | $200,311 | $555,444 | $620,608 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26476,
@@ -166,7 +186,8 @@
       "old": "$555,444",
       "new": "$556,989",
       "context": "| Rental revenues | $179,071 | $200,311 | $555,444 | $620,608 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26585,
@@ -174,7 +195,8 @@
       "old": "5,964",
       "new": "4,419",
       "context": "| Other | 5,964 | 3,909 | 15,889 | 13,046 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26601,
@@ -182,7 +204,8 @@
       "old": "15,889",
       "new": "14,344",
       "context": "| Other | 5,964 | 3,909 | 15,889 | 13,046 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27097,
@@ -190,7 +213,8 @@
       "old": "(82,611)",
       "new": "(135,688)",
       "context": "| Loss on impairment | (82,611) | (14,600) | (149,044) | (84,644) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27119,
@@ -198,7 +222,8 @@
       "old": "(149,044)",
       "new": "(202,121)",
       "context": "| Loss on impairment | (82,611) | (14,600) | (149,044) | (84,644) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27263,
@@ -206,7 +231,8 @@
       "old": "(192,861)",
       "new": "(245,938)",
       "context": "| Total operating expenses | (192,861) | (163,546) | (636,835) | (540,934) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27287,
@@ -214,7 +240,8 @@
       "old": "(636,835)",
       "new": "(689,912)",
       "context": "| Total operating expenses | (192,861) | (163,546) | (636,835) | (540,934) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27926,
@@ -222,7 +249,8 @@
       "old": "(38,957)",
       "new": "(92,034)",
       "context": "| Net loss | (38,957) | (2,971) | (115,454) | (33,608) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27947,
@@ -230,7 +258,8 @@
       "old": "(115,454)",
       "new": "(168,531)",
       "context": "| Net loss | (38,957) | (2,971) | (115,454) | (33,608) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28075,
@@ -238,7 +267,8 @@
       "old": "6,808",
       "new": "13,904",
       "context": "| Operating Partnership | 6,808 | 1,628 | 20,020 | 8,978 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28091,
@@ -246,7 +276,8 @@
       "old": "20,020",
       "new": "27,116",
       "context": "| Operating Partnership | 6,808 | 1,628 | 20,020 | 8,978 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28214,
@@ -254,7 +285,8 @@
       "old": "(32,912)",
       "new": "(78,893)",
       "context": "| Net loss attributable to the Company | (32,912) | (1,367) | (96,065) | (24,261) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28235,
@@ -262,7 +294,8 @@
       "old": "(96,065)",
       "new": "(142,046)",
       "context": "| Net loss attributable to the Company | (32,912) | (1,367) | (96,065) | (24,261) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28374,
@@ -270,7 +303,8 @@
       "old": "$(44,135)",
       "new": "$(90,116)",
       "context": "| Net loss attributable to common shareholders | $(44,135) | $(12,590) | $(129,734) | $(57,930) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28398,
@@ -278,7 +312,8 @@
       "old": "$(129,734)",
       "new": "$(175,715)",
       "context": "| Net loss attributable to common shareholders | $(44,135) | $(12,590) | $(129,734) | $(57,930) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28558,
@@ -286,7 +321,8 @@
       "old": "$(0.26)",
       "new": "$(0.52)",
       "context": "| Net loss attributable to common shareholders | $(0.26) | $(0.07) | $(0.75) | $(0.34) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28578,
@@ -294,7 +330,8 @@
       "old": "$(0.75)",
       "new": "$(1.01)",
       "context": "| Net loss attributable to common shareholders | $(0.26) | $(0.07) | $(0.75) | $(0.34) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29460,
@@ -302,7 +339,8 @@
       "old": "$(44,135)",
       "new": "$(90,116)",
       "context": "| Net loss attributable to common shareholders | $(44,135) | $(12,590) | $(129,734) | $(57,930) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29484,
@@ -310,7 +348,8 @@
       "old": "$(129,734)",
       "new": "$(175,715)",
       "context": "| Net loss attributable to common shareholders | $(44,135) | $(12,590) | $(129,734) | $(57,930) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29570,
@@ -318,7 +357,8 @@
       "old": "(6,808)",
       "new": "(13,904)",
       "context": "| Noncontrolling interest in loss of Operating Partnership | (6,808) | (1,628) | (20,020) | (8,978) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29590,
@@ -326,7 +366,8 @@
       "old": "(20,020)",
       "new": "(27,116)",
       "context": "| Noncontrolling interest in loss of Operating Partnership | (6,808) | (1,628) | (20,020) | (8,978) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30031,
@@ -334,7 +375,8 @@
       "old": "82,611",
       "new": "135,688",
       "context": "| Loss on impairment | 82,611 | 14,600 | 149,044 | 84,644 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30049,
@@ -342,7 +384,8 @@
       "old": "149,044",
       "new": "202,121",
       "context": "| Loss on impairment | 82,611 | 14,600 | 149,044 | 84,644 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32949,
@@ -350,7 +393,8 @@
       "old": "$(0.26)",
       "new": "$(0.52)",
       "context": "| Diluted EPS attributable to common shareholders | $(0.26) | $(0.07) | $(0.75) | $(0.34) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32969,
@@ -358,7 +402,8 @@
       "old": "$(0.75)",
       "new": "$(1.01)",
       "context": "| Diluted EPS attributable to common shareholders | $(0.26) | $(0.07) | $(0.75) | $(0.34) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 33304,
@@ -366,7 +411,8 @@
       "old": "0.42",
       "new": "0.68",
       "context": "| Loss on impairment | 0.42 | 0.08 | 0.74 | 0.43 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 33318,
@@ -374,7 +420,8 @@
       "old": "0.74",
       "new": "1.00",
       "context": "| Loss on impairment | 0.42 | 0.08 | 0.74 | 0.43 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 37328,
@@ -382,7 +429,8 @@
       "old": "$(38,957)",
       "new": "$(92,034)",
       "context": "| Net loss | $(38,957) | $(2,971) | $(115,454) | $(33,608) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 37351,
@@ -390,7 +438,8 @@
       "old": "$(115,454)",
       "new": "$(168,531)",
       "context": "| Net loss | $(38,957) | $(2,971) | $(115,454) | $(33,608) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 38387,
@@ -398,7 +447,8 @@
       "old": "82,611",
       "new": "135,688",
       "context": "| Loss on impairment | 82,611 | 14,600 | 149,044 | 84,644 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 38405,
@@ -406,7 +456,8 @@
       "old": "149,044",
       "new": "202,121",
       "context": "| Loss on impairment | 82,611 | 14,600 | 149,044 | 84,644 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 44730,
@@ -414,7 +465,8 @@
       "old": "$747,218",
       "new": "$741,060",
       "context": "| Land | $747,218 | $793,944 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 44783,
@@ -422,7 +474,8 @@
       "old": "5,916,546",
       "new": "5,819,655",
       "context": "| Buildings and improvements | 5,916,546 | 6,414,886 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 44812,
@@ -430,7 +483,8 @@
       "old": "6,663,764",
       "new": "6,560,715",
       "context": "|  | 6,663,764 | 7,208,830 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 44865,
@@ -438,7 +492,8 @@
       "old": "(2,454,859)",
       "new": "(2,404,565)",
       "context": "| Accumulated depreciation | (2,454,859) | (2,493,082) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 44898,
@@ -446,7 +501,8 @@
       "old": "4,208,905",
       "new": "4,156,150",
       "context": "|  | 4,208,905 | 4,715,748 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45041,
@@ -454,7 +510,8 @@
       "old": "4,272,796",
       "new": "4,220,041",
       "context": "| Net investment in real estate assets | 4,272,796 | 4,785,526 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45471,
@@ -462,7 +519,8 @@
       "old": "146,358",
       "new": "146,036",
       "context": "| Intangible lease assets and other assets | 146,358 | 153,665 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45496,
@@ -470,7 +528,8 @@
       "old": "$4,822,995",
       "new": "$4,769,918",
       "context": "|  | $4,822,995 | $5,340,853 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45911,
@@ -478,7 +537,8 @@
       "old": "2,278",
       "new": "1,864",
       "context": "| Redeemable noncontrolling interests | 2,278 | 3,575 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46489,
@@ -486,7 +546,8 @@
       "old": "(1,148,639)",
       "new": "(1,194,620)",
       "context": "| Dividends in excess of cumulative earnings | (1,148,639) | (1,005,895) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46548,
@@ -494,7 +555,8 @@
       "old": "818,351",
       "new": "772,370",
       "context": "| Total shareholders' equity | 818,351 | 964,137 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46597,
@@ -502,7 +564,8 @@
       "old": "43,095",
       "new": "36,413",
       "context": "| Noncontrolling interests | 43,095 | 68,028 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46632,
@@ -510,7 +573,8 @@
       "old": "861,446",
       "new": "808,783",
       "context": "| Total equity | 861,446 | 1,032,165 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46659,
@@ -518,7 +582,8 @@
       "old": "$4,822,995",
       "new": "$4,769,918",
       "context": "|  | $4,822,995 | $5,340,853 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 51388,
@@ -526,7 +591,8 @@
       "old": "$(38,957)",
       "new": "$(92,034)",
       "context": "| Net loss | $(38,957) |  | $(2,971) |  | $(115,454) |  | $(33,608) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 51417,
@@ -534,7 +600,8 @@
       "old": "$(115,454)",
       "new": "$(168,531)",
       "context": "| Net loss | $(38,957) |  | $(2,971) |  | $(115,454) |  | $(33,608) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 51900,
@@ -542,7 +609,8 @@
       "old": "82,611",
       "new": "135,688",
       "context": "| Loss on impairment | 82,611 |  | 14,600 |  | 149,044 |  | 84,644 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 51924,
@@ -550,7 +618,8 @@
       "old": "149,044",
       "new": "202,121",
       "context": "| Loss on impairment | 82,611 |  | 14,600 |  | 149,044 |  | 84,644 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 55608,
@@ -558,7 +627,8 @@
       "old": "1,774",
       "new": "1,009",
       "context": "| Changes in operating assets and liabilities | 1,774 | 23,479 | 67,369 | 18,894 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55616,
@@ -566,7 +636,8 @@
       "old": "23,479",
       "new": "19,472",
       "context": "| Changes in operating assets and liabilities | 1,774 | 23,479 | 67,369 | 18,894 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55625,
@@ -574,7 +645,8 @@
       "old": "67,369",
       "new": "66,604",
       "context": "| Changes in operating assets and liabilities | 1,774 | 23,479 | 67,369 | 18,894 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55634,
@@ -582,7 +654,8 @@
       "old": "18,894",
       "new": "14,887",
       "context": "| Changes in operating assets and liabilities | 1,774 | 23,479 | 67,369 | 18,894 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55691,
@@ -590,7 +663,8 @@
       "old": "$99,976",
       "new": "$99,211",
       "context": "| Cash flows provided by operating activities | $99,976 | $104,532 | $226,008 | $284,414 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55701,
@@ -598,7 +672,8 @@
       "old": "$104,532",
       "new": "$100,525",
       "context": "| Cash flows provided by operating activities | $99,976 | $104,532 | $226,008 | $284,414 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55712,
@@ -606,7 +681,8 @@
       "old": "$226,008",
       "new": "$225,243",
       "context": "| Cash flows provided by operating activities | $99,976 | $104,532 | $226,008 | $284,414 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 55723,
@@ -614,7 +690,8 @@
       "old": "$284,414",
       "new": "$280,407",
       "context": "| Cash flows provided by operating activities | $99,976 | $104,532 | $226,008 | $284,414 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 56893,
@@ -622,7 +699,8 @@
       "old": "44,487",
       "new": "46,032",
       "context": "| Tenant reimbursements | 44,487 | 53,288 | 142,989 | 166,004 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 56911,
@@ -630,7 +708,8 @@
       "old": "142,989",
       "new": "144,534",
       "context": "| Tenant reimbursements | 44,487 | 53,288 | 142,989 | 166,004 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 57023,
@@ -638,7 +717,8 @@
       "old": "$179,071",
       "new": "$180,616",
       "context": "| Total rental revenues | $179,071 | $200,311 | $555,444 | $620,608 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 57045,
@@ -646,7 +726,8 @@
       "old": "$555,444",
       "new": "$556,989",
       "context": "| Total rental revenues | $179,071 | $200,311 | $555,444 | $620,608 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 71131,
@@ -654,7 +735,8 @@
       "old": "52%",
       "new": "53%",
       "context": "| Total debt to total assets | < 60% |  | 52% |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 71187,
@@ -662,7 +744,8 @@
       "old": "33%",
       "new": "34%",
       "context": "| Secured debt to total assets | < 40% | (2) | 33% |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 71256,
@@ -670,7 +753,8 @@
       "old": "177%",
       "new": "169%",
       "context": "| Total unencumbered assets to unsecured debt | > 150% |  | 177% |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 2391,

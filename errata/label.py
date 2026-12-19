@@ -1,6 +1,7 @@
 """Answer key: numeric tokens of the original release that the revised release changed."""
 
 import re
+from bisect import bisect_left
 from decimal import Decimal
 from difflib import SequenceMatcher
 
@@ -17,6 +18,9 @@ FORM_REF = re.compile(
     re.I,
 )
 SCALES = (1, 10**3, 10**6, 10**9)
+SCALE_WORD = re.compile(r"\s*(thousand|million|billion)\b", re.I)
+SCALE_EXP = {"thousand": 3, "million": 6, "billion": 9}
+LITERAL = re.compile(r"\d[\d,]*(?:\.\d+)?|\.\d+")
 
 
 def context(text: str, start: int) -> str:
@@ -68,8 +72,29 @@ def scaled_in(value: str, values: set[str]) -> bool:
     )
 
 
+def rounds_to(new: Token, rev: str, evidence_sorted: list[Decimal]) -> bool:
+    """Some evidence value rounds half-up to `new` at the precision the release wrote it.
+
+    Evidence values are scaled down by thousands only as far as the release's own scale word
+    (thousand, million, billion) allows.
+    """
+    m = LITERAL.search(new.text)
+    lit = m.group().replace(",", "") if m else "0"
+    places = len(lit.split(".")[1]) if "." in lit else 0
+    n, half = Decimal(lit), Decimal("0.5").scaleb(-places)
+    word = SCALE_WORD.match(rev, new.end)
+    steps = SCALE_EXP[word.group(1).lower()] // 3 if word else 0
+    for j in range(steps + 1):
+        lo, hi = (n - half) * 10 ** (3 * j), (n + half) * 10 ** (3 * j)
+        i = bisect_left(evidence_sorted, lo)
+        if i < len(evidence_sorted) and evidence_sorted[i] < hi:
+            return True
+    return False
+
+
 def label(orig: str, rev: str, evidence: str, note: str) -> dict:
     evidence_values = {magnitude(t.key) for t in numbers(evidence)}
+    evidence_sorted = sorted(Decimal(v) for v in evidence_values)
     entries = []
     for old, new in changed_numbers(orig, rev):
         entries.append(
@@ -79,7 +104,8 @@ def label(orig: str, rev: str, evidence: str, note: str) -> dict:
                 "old": old.text,
                 "new": new.text if new else None,
                 "context": context(orig, old.start),
-                "checkable": bool(new) and magnitude(new.key) in evidence_values,
+                "checkable": bool(new) and rounds_to(new, rev, evidence_sorted),
+                "checkable_exact": bool(new) and magnitude(new.key) in evidence_values,
             }
         )
     n_numeric = len(numbers(orig))

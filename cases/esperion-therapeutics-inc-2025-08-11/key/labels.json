@@ -6,7 +6,8 @@
       "old": "$4.8",
       "new": "$12.7",
       "context": "For the three and six months ended June 30, 2025, the Company had net losses of $4.8 million and $45.2 million, respectively, compared to net losses of $61.9 million and $0.9 million for the comparable periods in 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7443,
@@ -14,7 +15,8 @@
       "old": "$45.2",
       "new": "$53.2",
       "context": "For the three and six months ended June 30, 2025, the Company had net losses of $4.8 million and $45.2 million, respectively, compared to net losses of $61.9 million and $0.9 million for the comparable periods in 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7668,
@@ -22,7 +24,8 @@
       "old": "$15.0",
       "new": "$7.1",
       "context": "For the three months ended June 30, 2025, the Company achieved income from operations of approximately $15.0 million, marking the first quarter of operating income from ongoing operations in the Company\u2019s history and a significant year-over-year improvement.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7952,
@@ -30,7 +33,8 @@
       "old": "$0.02",
       "new": "$0.06",
       "context": "Basic and diluted net losses per share for the three and six months ended June 30, 2025 were $0.02 and $0.23, respectively, compared to basic and diluted losses per share of $0.33 and $0.01, for the comparable periods in 2024, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7962,
@@ -38,7 +42,8 @@
       "old": "$0.23",
       "new": "$0.27",
       "context": "Basic and diluted net losses per share for the three and six months ended June 30, 2025 were $0.02 and $0.23, respectively, compared to basic and diluted losses per share of $0.33 and $0.01, for the comparable periods in 2024, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16280,
@@ -46,7 +51,8 @@
       "old": "51,733",
       "new": "43,799",
       "context": "| Working capital | 51,733 | 91,765 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16315,
@@ -54,7 +60,8 @@
       "old": "355,019",
       "new": "347,085",
       "context": "| Total assets | 355,019 | 343,821 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16539,
@@ -62,7 +69,8 @@
       "old": "(1,646,275)",
       "new": "(1,654,209)",
       "context": "| Accumulated deficit | (1,646,275) | (1,601,029) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16599,
@@ -70,7 +78,8 @@
       "old": "(425,575)",
       "new": "(433,509)",
       "context": "| Total stockholders' deficit | (425,575) | (388,722) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17147,
@@ -78,7 +87,8 @@
       "old": "20,609",
       "new": "28,543",
       "context": "| Cost of goods sold | 20,609 | 15,609 | 52,147 | 25,684 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17165,
@@ -86,7 +96,8 @@
       "old": "52,147",
       "new": "60,081",
       "context": "| Cost of goods sold | 20,609 | 15,609 | 52,147 | 25,684 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17352,
@@ -94,7 +105,8 @@
       "old": "67,356",
       "new": "75,290",
       "context": "| Total operating expenses | 67,356 | 71,255 | 154,447 | 136,721 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17370,
@@ -102,7 +114,8 @@
       "old": "154,447",
       "new": "162,381",
       "context": "| Total operating expenses | 67,356 | 71,255 | 154,447 | 136,721 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17424,
@@ -110,7 +123,8 @@
       "old": "15,029",
       "new": "7,095",
       "context": "| Income (loss) from operations | 15,029 | 2,579 | (7,067) | 74,848 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17441,
@@ -118,7 +132,8 @@
       "old": "(7,067)",
       "new": "(15,001)",
       "context": "| Income (loss) from operations | 15,029 | 2,579 | (7,067) | 74,848 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17655,
@@ -126,7 +141,8 @@
       "old": "$(4,791)",
       "new": "$(12,725)",
       "context": "| Net loss | $(4,791) | $(61,925) | $(45,246) | $(903) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17678,
@@ -134,7 +150,8 @@
       "old": "$(45,246)",
       "new": "$(53,180)",
       "context": "| Net loss | $(4,791) | $(61,925) | $(45,246) | $(903) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17749,
@@ -142,7 +159,8 @@
       "old": "$(0.02)",
       "new": "$(0.06)",
       "context": "| Net loss per common share - basic and diluted | $(0.02) | $(0.33) | $(0.23) | $(0.01) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17769,
@@ -150,7 +168,8 @@
       "old": "$(0.23)",
       "new": "$(0.27)",
       "context": "| Net loss per common share - basic and diluted | $(0.02) | $(0.33) | $(0.23) | $(0.01) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 143,

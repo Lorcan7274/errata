@@ -6,7 +6,8 @@
       "old": "31",
       "new": "18",
       "context": "JULY 31, 2025",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1315,
@@ -14,7 +15,8 @@
       "old": "$14.7",
       "new": "$16.6",
       "context": "\u2022First Guaranty recorded a provision to the credit allowance of $14.7 million for the second quarter of 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1576,
@@ -22,7 +24,8 @@
       "old": "2.36%",
       "new": "2.44%",
       "context": "First Guaranty\u2019s allowance for credit losses was 2.36% of total loans as of June 30, 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3326,
@@ -30,7 +33,8 @@
       "old": "$1.6",
       "new": "$3.1",
       "context": "\u2022Total assets decreased $1.6 million and were $4.0 billion at June 30, 2025 compared to December 31, 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3674,
@@ -38,7 +42,8 @@
       "old": "$59.6",
       "new": "$58.1",
       "context": "Retained earnings were $59.6 million at June 30, 2025, a decrease of $13.4 million compared to $73.0 million at December 31, 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3720,
@@ -46,7 +51,8 @@
       "old": "$13.4",
       "new": "$14.9",
       "context": "Retained earnings were $59.6 million at June 30, 2025, a decrease of $13.4 million compared to $73.0 million at December 31, 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3807,
@@ -54,7 +60,8 @@
       "old": "$264.6",
       "new": "$263.1",
       "context": "Shareholders' equity was $264.6 million and $255.0 million at June 30, 2025 and December 31, 2024, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3969,
@@ -62,7 +69,8 @@
       "old": "$(5.8)",
       "new": "$(7.3)",
       "context": "\u2022Net (loss) income for the three months ended June 30, 2025 and 2024 was $(5.8) million and $7.2 million respectively, a decrease of $13.0 million or 181.0%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4029,
@@ -70,7 +78,8 @@
       "old": "$13.0",
       "new": "$14.5",
       "context": "\u2022Net (loss) income for the three months ended June 30, 2025 and 2024 was $(5.8) million and $7.2 million respectively, a decrease of $13.0 million or 181.0%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4046,
@@ -78,7 +87,8 @@
       "old": "181.0%",
       "new": null,
       "context": "\u2022Net (loss) income for the three months ended June 30, 2025 and 2024 was $(5.8) million and $7.2 million respectively, a decrease of $13.0 million or 181.0%.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4124,
@@ -86,7 +96,8 @@
       "old": "$(12.0)",
       "new": "$(13.5)",
       "context": "Net (loss) income for the six months ended June 30, 2025 and 2024 was $(12.0) million and $9.5 million, respectively, a decrease of $21.5 million or 226.1%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4186,
@@ -94,7 +105,8 @@
       "old": "$21.5",
       "new": "$23.0",
       "context": "Net (loss) income for the six months ended June 30, 2025 and 2024 was $(12.0) million and $9.5 million, respectively, a decrease of $21.5 million or 226.1%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4203,
@@ -102,7 +114,8 @@
       "old": "226.1%",
       "new": null,
       "context": "Net (loss) income for the six months ended June 30, 2025 and 2024 was $(12.0) million and $9.5 million, respectively, a decrease of $21.5 million or 226.1%.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4427,
@@ -110,7 +123,8 @@
       "old": "$(0.50)",
       "new": "$(0.61)",
       "context": "\u2022(Loss) earnings per common share were $(0.50) and $0.53 for the three months ended June 30, 2025 and 2024, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4686,
@@ -118,7 +132,8 @@
       "old": "$(1.04)",
       "new": "$(1.15)",
       "context": "(Loss) earnings per common share were $(1.04) and $0.67 for the six months ended June 30, 2025 and 2024, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5162,
@@ -126,7 +141,8 @@
       "old": "2.36%",
       "new": "2.44%",
       "context": "\u2022The allowance for credit losses was 2.36% of total loans at June 30, 2025 compared to 1.29% at December 31, 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5611,
@@ -134,7 +150,8 @@
       "old": "$14.7",
       "new": "$16.6",
       "context": "\u2022The provision for credit losses for the three months ended June 30, 2025 was $14.7 million compared to $6.8 million for the three months ended June 30, 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5767,
@@ -142,7 +159,8 @@
       "old": "$29.3",
       "new": "$31.2",
       "context": "The provision for credit losses for the six months ended June 30, 2025 was $29.3 million compared to $9.1 million for the six months ended June 30, 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8004,
@@ -150,7 +168,8 @@
       "old": "$57.0",
       "new": "$58.9",
       "context": "Total loans net of unearned income are reduced by the allowance for credit losses which totaled $57.0 million at June 30, 2025 and $34.8 million at December 31, 2024, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11432,
@@ -158,7 +177,8 @@
       "old": "(0.60)%",
       "new": "(0.75)%",
       "context": "\u2022Return on average assets for the three months ended June 30, 2025 and 2024 was (0.60)% and 0.81%, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11542,
@@ -166,7 +186,8 @@
       "old": "(0.61)%",
       "new": "(0.69)%",
       "context": "Return on average assets for the six months ended June 30, 2025 and 2024 was (0.61)% and 0.54%, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11661,
@@ -174,7 +195,8 @@
       "old": "(11.66)%",
       "new": "(14.33)%",
       "context": "Return on average common equity for the three months ended June 30, 2025 and 2024 was (11.66)% and 12.16%, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11780,
@@ -182,7 +204,8 @@
       "old": "(11.97)%",
       "new": "(13.31)%",
       "context": "Return on average common equity for the six months ended June 30, 2025 and 2024 was (11.97)% and 7.66% respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12045,
@@ -190,7 +213,8 @@
       "old": "$15.31",
       "new": "$15.21",
       "context": "\u2022Book value per common share was $15.31 as of June 30, 2025 compared to $17.75 as of December 31, 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17018,
@@ -198,7 +222,8 @@
       "old": "56,963",
       "new": "58,871",
       "context": "| Less: allowance for credit losses | 56,963 | 34,811 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17050,
@@ -206,7 +231,8 @@
       "old": "2,353,542",
       "new": "2,351,634",
       "context": "| Net loans | 2,353,542 | 2,658,969 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17306,
@@ -214,7 +240,8 @@
       "old": "69,795",
       "new": "70,196",
       "context": "| Other assets | 69,795 | 37,544 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17341,
@@ -222,7 +249,8 @@
       "old": "$3,971,088",
       "new": "$3,969,581",
       "context": "| Total Assets | $3,971,088 | $3,972,728 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18020,
@@ -230,7 +258,8 @@
       "old": "19,615",
       "new": "19,579",
       "context": "| Other liabilities | 19,615 | 19,059 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18060,
@@ -238,7 +267,8 @@
       "old": "3,706,529",
       "new": "3,706,493",
       "context": "| Total Liabilities | 3,706,529 | 3,717,679 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18468,
@@ -246,7 +276,8 @@
       "old": "59,550",
       "new": "58,078",
       "context": "| Retained earnings | 59,550 | 72,965 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18536,
@@ -254,7 +285,8 @@
       "old": "(10,210)",
       "new": "(10,209)",
       "context": "| Accumulated other comprehensive (loss) income | (10,210) | (12,868) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18589,
@@ -262,7 +294,8 @@
       "old": "264,559",
       "new": "263,088",
       "context": "| Total Shareholders' Equity | 264,559 | 255,049 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18656,
@@ -270,7 +303,8 @@
       "old": "$3,971,088",
       "new": "$3,969,581",
       "context": "| Total Liabilities and Shareholders' Equity | $3,971,088 | $3,972,728 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19740,
@@ -278,7 +312,8 @@
       "old": "14,703",
       "new": "16,610",
       "context": "| Less: Provision for credit losses | 14,703 | 6,805 | 29,251 | 9,109 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19757,
@@ -286,7 +321,8 @@
       "old": "29,251",
       "new": "31,158",
       "context": "| Less: Provision for credit losses | 14,703 | 6,805 | 29,251 | 9,109 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19832,
@@ -294,7 +330,8 @@
       "old": "7,537",
       "new": "5,630",
       "context": "| Net Interest Income after Provision for Credit Losses | 7,537 | 14,437 | 15,212 | 34,054 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19849,
@@ -302,7 +339,8 @@
       "old": "15,212",
       "new": "13,305",
       "context": "| Net Interest Income after Provision for Credit Losses | 7,537 | 14,437 | 15,212 | 34,054 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20344,
@@ -310,7 +348,8 @@
       "old": "9,693",
       "new": "7,786",
       "context": "| Total Business Revenue, Net of Provision for Credit Losses | 9,693 | 29,963 | 19,722 | 51,888 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20361,
@@ -318,7 +357,8 @@
       "old": "19,722",
       "new": "17,815",
       "context": "| Total Business Revenue, Net of Provision for Credit Losses | 9,693 | 29,963 | 19,722 | 51,888 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20702,
@@ -326,7 +366,8 @@
       "old": "(7,574)",
       "new": "(9,481)",
       "context": "| (Loss) Income Before Income Taxes | (7,574) | 9,354 | (15,562) | 12,345 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20720,
@@ -334,7 +375,8 @@
       "old": "(15,562)",
       "new": "(17,469)",
       "context": "| (Loss) Income Before Income Taxes | (7,574) | 9,354 | (15,562) | 12,345 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20787,
@@ -342,7 +384,8 @@
       "old": "(1,743)",
       "new": "(2,178)",
       "context": "| Less: (Benefit) provision for income taxes | (1,743) | 2,153 | (3,565) | 2,834 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20805,
@@ -350,7 +393,8 @@
       "old": "(3,565)",
       "new": "(4,000)",
       "context": "| Less: (Benefit) provision for income taxes | (1,743) | 2,153 | (3,565) | 2,834 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20845,
@@ -358,7 +402,8 @@
       "old": "(5,831)",
       "new": "(7,303)",
       "context": "| Net (Loss) Income | (5,831) | 7,201 | (11,997) | 9,511 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20863,
@@ -366,7 +411,8 @@
       "old": "(11,997)",
       "new": "(13,469)",
       "context": "| Net (Loss) Income | (5,831) | 7,201 | (11,997) | 9,511 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21001,
@@ -374,7 +420,8 @@
       "old": "$(6,413)",
       "new": "$(7,885)",
       "context": "| Net (Loss) Income Available to Common Shareholders | $(6,413) | $6,619 | $(13,161) | $8,347 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21021,
@@ -382,7 +429,8 @@
       "old": "$(13,161)",
       "new": "$(14,633)",
       "context": "| Net (Loss) Income Available to Common Shareholders | $(6,413) | $6,619 | $(13,161) | $8,347 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21096,
@@ -390,7 +438,8 @@
       "old": "$(0.50)",
       "new": "$(0.61)",
       "context": "| (Loss) Earnings | $(0.50) | $0.53 | $(1.04) | $0.67 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21114,
@@ -398,7 +447,8 @@
       "old": "$(1.04)",
       "new": "$(1.15)",
       "context": "| (Loss) Earnings | $(0.50) | $0.53 | $(1.04) | $0.67 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22595,
@@ -406,7 +456,8 @@
       "old": "22,893",
       "new": "22,876",
       "context": "| Other assets | 22,893 |  |  |  | 30,854 |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22648,
@@ -414,7 +465,8 @@
       "old": "$3,917,838",
       "new": "$3,917,821",
       "context": "| Total Assets | $3,917,838 |  |  |  | $3,571,808 |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 23494,
@@ -422,7 +474,8 @@
       "old": "253,745",
       "new": "253,728",
       "context": "| Shareholders' equity | 253,745 |  |  |  | 251,995 |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 23579,
@@ -430,7 +483,8 @@
       "old": "$3,917,838",
       "new": "$3,917,821",
       "context": "| Total Liabilities and Shareholders' Equity | $3,917,838 |  |  |  | $3,571,808 |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26054,
@@ -438,7 +492,8 @@
       "old": "26,855",
       "new": "26,847",
       "context": "| Other assets | 26,855 |  |  |  | 29,345 |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26107,
@@ -446,7 +501,8 @@
       "old": "$3,934,857",
       "new": "$3,934,849",
       "context": "| Total Assets | $3,934,857 |  |  |  | $3,552,419 |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26953,
@@ -454,7 +510,8 @@
       "old": "254,716",
       "new": "254,708",
       "context": "| Shareholders' equity | 254,716 |  |  |  | 252,172 |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27038,
@@ -462,7 +519,8 @@
       "old": "$3,934,857",
       "new": "$3,934,849",
       "context": "| Total Liabilities and Shareholders' Equity | $3,934,857 |  |  |  | $3,552,419 |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32923,
@@ -470,7 +528,8 @@
       "old": "47.80%",
       "new": "49.40%",
       "context": "| Allowance for credit losses to nonaccrual loans | 47.80% | 32.25% | 32.08% | 50.59% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35977,
@@ -478,7 +537,8 @@
       "old": "$264,559",
       "new": "$263,088",
       "context": "| Total shareholders' equity | $264,559 | $255,049 | $249,631 | $234,991 | $223,889 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36324,
@@ -486,7 +546,8 @@
       "old": "$215,887",
       "new": "$214,416",
       "context": "| Tangible common equity | $215,887 | $206,029 | $199,915 | $184,678 | $172,880 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 36506,
@@ -494,7 +555,8 @@
       "old": "$15.31",
       "new": "$15.21",
       "context": "| Book value per common share | $15.31 | $17.75 | $17.36 | $18.84 | $17.81 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36592,
@@ -502,7 +564,8 @@
       "old": "$14.28",
       "new": "$14.18",
       "context": "| Tangible book value per common share | $14.28 | $16.48 | $16.03 | $17.23 | $16.13 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 36689,
@@ -510,7 +573,8 @@
       "old": "$3,971,088",
       "new": "$3,969,581",
       "context": "| Total Assets | $3,971,088 | $3,972,728 | $3,552,772 | $3,151,347 | $2,878,120 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36980,
@@ -518,7 +582,8 @@
       "old": "$3,955,474",
       "new": "$3,953,967",
       "context": "| Tangible Assets | $3,955,474 | $3,956,766 | $3,536,114 | $3,134,092 | $2,860,169 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37091,
@@ -526,7 +591,8 @@
       "old": "5.46%",
       "new": "5.42%",
       "context": "| Tangible common equity to tangible assets | 5.46% | 5.21% | 5.65% | 5.89% | 6.04% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 1024,

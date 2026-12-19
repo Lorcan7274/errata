@@ -6,7 +6,8 @@
       "old": "2,912,484",
       "new": "1,912,484",
       "context": "| Sales and marketing | 2,912,484 | 1,865,940 | 5,900,501 | 5,651,106 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 256,

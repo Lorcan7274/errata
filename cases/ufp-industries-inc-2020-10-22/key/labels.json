@@ -6,7 +6,8 @@
       "old": "2",
       "new": null,
       "context": "**Page** 2",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3715,
@@ -14,7 +15,8 @@
       "old": "$70",
       "new": "$700",
       "context": "The company\u2019s long-term credit facilities and cash currently provide more than $70 million in available liquidity.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6416,
@@ -22,7 +24,8 @@
       "old": "3",
       "new": null,
       "context": "**Page** 3",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 440,

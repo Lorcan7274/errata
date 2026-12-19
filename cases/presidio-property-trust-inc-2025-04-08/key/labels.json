@@ -6,7 +6,8 @@
       "old": "$12.3",
       "new": "$127.6",
       "context": "| \u25cf | Total revenue were approximately $18.9 million for the year ended December 31, 2024, compared to approximately $17.6 million for the same period in 2023, an increase of approximately $1.3 million or 7.3%. As of December 31, 2024, we had approximately $12.3 million in net real estate assets including 78 model homes, compared to approximately $144.2 million in net real estate assets including 110 model homes at December 31, 2024. The average number of model homes held during the years ended December 31, 2024 and 2023 was 94 and 101, respectively. The change in revenue is directly related to the increase in model home transaction fees during the current period, new commercial real estate leases, mainly at Grand Pacific Center, and the management fees earned from Conduit during the current period, which was terminated in June 2024. |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 306,

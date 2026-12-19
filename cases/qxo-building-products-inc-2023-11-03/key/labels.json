@@ -6,7 +6,8 @@
       "old": "(26.8)",
       "new": "(46.0)",
       "context": "| Undistributed income allocated to participating securities | (7.6) | (0.3)% | (19.3) | (0.8)% | (34.3) | (0.5)% | (26.8) | (0.4)% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16612,
@@ -14,7 +15,8 @@
       "old": "(0.4)%",
       "new": "(0.7)%",
       "context": "| Undistributed income allocated to participating securities | (7.6) | (0.3)% | (19.3) | (0.8)% | (34.3) | (0.5)% | (26.8) | (0.4)% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16820,
@@ -22,7 +24,8 @@
       "old": "$340.3",
       "new": "$321.1",
       "context": "| Net income (loss) attributable to common stockholders | $(262.8) | (10.2)% | $129.5 | 5.4% | $(122.9) | (1.8)% | $340.3 | 5.3% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16829,
@@ -30,7 +33,8 @@
       "old": "5.3%",
       "new": "5.0%",
       "context": "| Net income (loss) attributable to common stockholders | $(262.8) | (10.2)% | $129.5 | 5.4% | $(122.9) | (1.8)% | $340.3 | 5.3% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 764,

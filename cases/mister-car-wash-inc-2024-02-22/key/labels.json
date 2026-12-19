@@ -6,7 +6,8 @@
       "old": "-0.5%",
       "new": "0.5%",
       "context": "| Comparable-store sales growth % | -0.5% to 2.5% | 0.3% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 404,

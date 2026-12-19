@@ -6,7 +6,8 @@
       "old": "659",
       "new": "695",
       "context": "\u2022Adjusted Expenses: $670 - 659 million",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 866,

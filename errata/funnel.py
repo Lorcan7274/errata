@@ -17,6 +17,7 @@ def main() -> None:
     drops = lines(ROOT / "data" / "drops.jsonl")
     manifest = lines(ROOT / "manifest.jsonl")
     metas = [json.loads(p.read_text()) for p in sorted((ROOT / "cases").glob("*/meta.json"))]
+    excluded = sum("excluded" in r for r in lines(ROOT / "data" / "build.jsonl"))
     item_202 = disc["union"]["item_202"]
     paired = item_202 - sum(d["stage"] == "item_202" for d in drops)
     rows = [
@@ -25,6 +26,7 @@ def main() -> None:
         ("with Item 2.02", item_202),
         ("paired with an original 8-K and a 10-Q/10-K", paired),
         ("with a full revised release", len(manifest)),
+        ("excluded as rewritten releases (Liberty Global, Primis, Ashford)", excluded),
         ("with a non-empty answer key", len(metas)),
         ("of which needs_review", sum(m["needs_review"] for m in metas)),
     ]

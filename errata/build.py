@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CASES = ROOT / "cases"
 DEV_CIKS = {1655210}
 DEV_SHARE = 3  # out of 10 buckets
+REWRITTEN = "rewritten release, not a correction"
+EXCLUDED = {1570585: REWRITTEN, 1325670: REWRITTEN, 1232582: REWRITTEN}
 
 
 def split(cik: int) -> str:
@@ -52,8 +54,12 @@ def main() -> None:
     shutil.rmtree(CASES, ignore_errors=True)
     log, used = [], set()
     for i, row in enumerate(rows, 1):
-        files, labels = build(row)
         a = row["amendment"]
+        if row["cik"] in EXCLUDED:
+            log.append({"adsh": a["adsh"], "company": row["company"], "case_id": None,
+                        "excluded": EXCLUDED[row["cik"]]})  # fmt: skip
+            continue
+        files, labels = build(row)
         print(f"[{i}/{len(rows)}] {row['company'][:40]}: {len(labels['entries'])} entries")
         if not labels["entries"]:
             log.append({"adsh": a["adsh"], "company": row["company"], "case_id": None})

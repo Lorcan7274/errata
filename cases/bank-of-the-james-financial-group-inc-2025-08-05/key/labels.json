@@ -6,7 +6,8 @@
       "old": "$1.04",
       "new": "$1.004",
       "context": "Total assets were $1.04 billion at June 30, 2025 compared with $979.24 million at December 31, 2024.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 638,

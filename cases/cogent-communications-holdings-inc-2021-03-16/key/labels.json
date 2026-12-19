@@ -6,7 +6,8 @@
       "old": "000",
       "new": null,
       "context": "| Metric ($ in 000\u2019s, except share and per share data) \u2013 unaudited |  |  |  |  |  |  |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 43568,
@@ -14,7 +15,8 @@
       "old": "(34,460)",
       "new": "(29,776)",
       "context": "| Dividends paid | (34,460) | (34,460) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 1467,

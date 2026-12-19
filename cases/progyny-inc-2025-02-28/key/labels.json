@@ -6,7 +6,8 @@
       "old": "59,350",
       "new": "61,600",
       "context": "| ART Cycles | 28,413 | 42,598 | 58,013 | 61,114 | 59,350 | 61,850 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37273,
@@ -14,7 +15,8 @@
       "old": "61,850",
       "new": "64,300",
       "context": "| ART Cycles | 28,413 | 42,598 | 58,013 | 61,114 | 59,350 | 61,850 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 595,

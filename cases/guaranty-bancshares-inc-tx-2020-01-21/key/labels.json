@@ -6,7 +6,8 @@
       "old": "1.26%",
       "new": "1.25%",
       "context": "Return on average assets and average equity for the fourth quarter of 2019 were 1.26% and 11.40%, respectively, compared to 1.28% and 11.73%, respectively, for the third quarter of 2019 and 1.15% and 10.67%, respectively, for the fourth quarter of 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1036,
@@ -14,7 +15,8 @@
       "old": "11.40%",
       "new": "11.24%",
       "context": "Return on average assets and average equity for the fourth quarter of 2019 were 1.26% and 11.40%, respectively, compared to 1.28% and 11.73%, respectively, for the third quarter of 2019 and 1.15% and 10.67%, respectively, for the fourth quarter of 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2862,
@@ -22,7 +24,8 @@
       "old": "3.79%",
       "new": "3.77%",
       "context": "Net interest margin, on a taxable equivalent basis, for the fourth quarter of 2019 and 2018 was 3.79% and 3.58%, respectively.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3093,
@@ -30,7 +33,8 @@
       "old": "5.41%",
       "new": "5.32%",
       "context": "During the period, loan yield increased from 5.25% for the fourth quarter of 2018 to 5.41% for the fourth quarter of 2019, a change of 16 basis points, while the cost of interest bearing deposits decreased from 1.44% to 1.33% during the same period, a change of eleven basis points.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3143,
@@ -38,7 +42,8 @@
       "old": "16",
       "new": null,
       "context": "During the period, loan yield increased from 5.25% for the fourth quarter of 2018 to 5.41% for the fourth quarter of 2019, a change of 16 basis points, while the cost of interest bearing deposits decreased from 1.44% to 1.33% during the same period, a change of eleven basis points.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3228,
@@ -46,7 +51,8 @@
       "old": "1.33%",
       "new": "1.35%",
       "context": "During the period, loan yield increased from 5.25% for the fourth quarter of 2018 to 5.41% for the fourth quarter of 2019, a change of 16 basis points, while the cost of interest bearing deposits decreased from 1.44% to 1.33% during the same period, a change of eleven basis points.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3365,
@@ -54,7 +60,8 @@
       "old": "3.79%",
       "new": "3.77%",
       "context": "Net interest margin increased from 3.71% in the third quarter of 2019 to 3.79% in the fourth quarter of 2019, primarily due to decreases in the cost of interest-bearing liabilities.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14330,
@@ -62,7 +69,8 @@
       "old": "1.26%",
       "new": "1.25%",
       "context": "| Return on average assets (annualized) | 1.26% | 1.28% | 1.05% | 0.94% | 1.15% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14412,
@@ -70,7 +78,8 @@
       "old": "11.40",
       "new": "11.24",
       "context": "| Return on average equity (annualized) | 11.40 | 11.73 | 9.97 | 9.11 | 10.67 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14491,
@@ -78,7 +87,8 @@
       "old": "3.79",
       "new": "3.77",
       "context": "| Net interest margin (annualized) (2) | 3.79 | 3.71 | 3.61 | 3.64 | 3.58 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18444,
@@ -86,7 +96,8 @@
       "old": "0.05",
       "new": "0.04",
       "context": "| Net charge-offs / average loans (annualized) | 0.05 | (0.13) | 0.01 | 0.01 | 0.07 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21815,
@@ -94,7 +105,8 @@
       "old": "$1,698,742",
       "new": "$1,727,866",
       "context": "| Total loans (1) | $1,698,742 | $23,159 | 5.41% | $1,645,952 | $21,793 | 5.25% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21838,
@@ -102,7 +114,8 @@
       "old": "5.41%",
       "new": "5.32%",
       "context": "| Total loans (1) | $1,698,742 | $23,159 | 5.41% | $1,645,952 | $21,793 | 5.25% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21911,
@@ -110,7 +123,8 @@
       "old": "225,714",
       "new": "225,002",
       "context": "| Securities available for sale | 225,714 | 1,343 | 2.36 | 234,367 | 1,527 | 2.58 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21929,
@@ -118,7 +132,8 @@
       "old": "2.36",
       "new": "2.37",
       "context": "| Securities available for sale | 225,714 | 1,343 | 2.36 | 234,367 | 1,527 | 2.58 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21993,
@@ -126,7 +141,8 @@
       "old": "158,000",
       "new": "156,263",
       "context": "| Securities held to maturity | 158,000 | 989 | 2.48 | 164,084 | 1,035 | 2.50 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22009,
@@ -134,7 +150,8 @@
       "old": "2.48",
       "new": "2.51",
       "context": "| Securities held to maturity | 158,000 | 989 | 2.48 | 164,084 | 1,035 | 2.50 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22077,
@@ -142,7 +159,8 @@
       "old": "12,011",
       "new": "9,078",
       "context": "| Nonmarketable equity securities | 12,011 | 169 | 5.58 | 11,994 | 132 | 4.37 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22092,
@@ -150,7 +168,8 @@
       "old": "5.58",
       "new": "7.39",
       "context": "| Nonmarketable equity securities | 12,011 | 169 | 5.58 | 11,994 | 132 | 4.37 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22166,
@@ -158,7 +177,8 @@
       "old": "56,174",
       "new": "44,962",
       "context": "| Interest-bearing deposits in other banks | 56,174 | 188 | 1.33 | 35,770 | 232 | 2.57 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22181,
@@ -166,7 +186,8 @@
       "old": "1.33",
       "new": "1.66",
       "context": "| Interest-bearing deposits in other banks | 56,174 | 188 | 1.33 | 35,770 | 232 | 2.57 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22244,
@@ -174,7 +195,8 @@
       "old": "2,150,641",
       "new": "2,163,171",
       "context": "| Total interest-earning assets | 2,150,641 | 25,848 | 4.77 | 2,092,167 | 24,719 | 4.69 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22265,
@@ -182,7 +204,8 @@
       "old": "4.77",
       "new": "4.74",
       "context": "| Total interest-earning assets | 2,150,641 | 25,848 | 4.77 | 2,092,167 | 24,719 | 4.69 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22330,
@@ -190,7 +213,8 @@
       "old": "(16,082)",
       "new": "(16,312)",
       "context": "| Allowance for loan losses | (16,082) |  |  | (14,525) |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22396,
@@ -198,7 +222,8 @@
       "old": "194,345",
       "new": "194,907",
       "context": "| Noninterest-earnings assets | 194,345 |  |  | 185,179 |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22445,
@@ -206,7 +231,8 @@
       "old": "$2,328,904",
       "new": "$2,341,766",
       "context": "| Total assets | $2,328,904 |  |  | $2,262,821 |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22624,
@@ -214,7 +240,8 @@
       "old": "$1,467,502",
       "new": "$1,450,592",
       "context": "| Interest-bearing deposits | $1,467,502 | $4,930 | 1.33% | $1,379,641 | $4,993 | 1.44% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22646,
@@ -222,7 +249,8 @@
       "old": "1.33%",
       "new": "1.35%",
       "context": "| Interest-bearing deposits | $1,467,502 | $4,930 | 1.33% | $1,379,641 | $4,993 | 1.44% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22731,
@@ -230,7 +258,8 @@
       "old": "50,016",
       "new": "45,614",
       "context": "| Advances from FHLB and fed funds purchased | 50,016 | 263 | 2.09 | 112,551 | 684 | 2.41 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22746,
@@ -238,7 +267,8 @@
       "old": "2.09",
       "new": "2.29",
       "context": "| Advances from FHLB and fed funds purchased | 50,016 | 263 | 2.09 | 112,551 | 684 | 2.41 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22899,
@@ -246,7 +276,8 @@
       "old": "10,549",
       "new": "11,469",
       "context": "| Securities sold under agreements to repurchase | 10,549 | 7 | 0.26 | 14,002 | 15 | 0.43 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22912,
@@ -254,7 +285,8 @@
       "old": "0.26",
       "new": "0.24",
       "context": "| Securities sold under agreements to repurchase | 10,549 | 7 | 0.26 | 14,002 | 15 | 0.43 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22979,
@@ -262,7 +294,8 @@
       "old": "1,539,372",
       "new": "1,518,980",
       "context": "| Total interest-bearing liabilities | 1,539,372 | 5,354 | 1.38 | 1,519,015 | 5,863 | 1.53 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22999,
@@ -270,7 +303,8 @@
       "old": "1.38",
       "new": "1.40",
       "context": "| Total interest-bearing liabilities | 1,539,372 | 5,354 | 1.38 | 1,519,015 | 5,863 | 1.53 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 23121,
@@ -278,7 +312,8 @@
       "old": "510,477",
       "new": "532,965",
       "context": "| Noninterest-bearing deposits | 510,477 |  |  | 487,180 |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23196,
@@ -286,7 +321,8 @@
       "old": "22,645",
       "new": "29,661",
       "context": "| Accrued interest and other liabilities | 22,645 |  |  | 12,534 |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23268,
@@ -294,7 +330,8 @@
       "old": "533,122",
       "new": "562,626",
       "context": "| Total noninterest-bearing liabilities | 533,122 |  |  | 499,714 |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23325,
@@ -302,7 +339,8 @@
       "old": "256,410",
       "new": "260,160",
       "context": "| Shareholders\u2019 equity | 256,410 |  |  | 244,092 |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23404,
@@ -310,7 +348,8 @@
       "old": "$2,328,904",
       "new": "$2,341,766",
       "context": "| Total liabilities and shareholders\u2019 equity | $2,328,904 |  |  | $2,262,821 |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23481,
@@ -318,7 +357,8 @@
       "old": "3.39%",
       "new": "3.34%",
       "context": "| Net interest rate spread (2) |  |  | 3.39% |  |  | 3.16% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23593,
@@ -326,7 +366,8 @@
       "old": "3.79%",
       "new": "3.77%",
       "context": "| Net interest margin (3) |  |  | 3.79% |  |  | 3.58% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23685,
@@ -334,7 +375,8 @@
       "old": "$3.0",
       "new": "$3.8",
       "context": "| (1) Includes average outstanding balances of loans held for sale of $3.0 million and $1.2 million for the three months ended December 31, 2019 and 2018, respectively. |  |  |  |  |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 24122,
@@ -342,7 +384,8 @@
       "old": "3.79%",
       "new": "3.77%",
       "context": "| (3) Net interest margin is equal to net interest income divided by average interest-earning assets, annualized. Net interest margin on a taxable equivalent basis was 3.79% and 3.58% for the three months ended December 31, 2019 and 2018, respectively, using a marginal tax rate of 21%. |  |  |  |  |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 911,

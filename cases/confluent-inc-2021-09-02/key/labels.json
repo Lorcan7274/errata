@@ -6,7 +6,8 @@
       "old": "$(0.17)",
       "new": "$(0.60)",
       "context": "| Non-GAAP net loss per share attributable to common stockholders, basic and diluted | $(0.31) | $(0.19) | $(0.17) | $(0.18) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 24992,
@@ -14,7 +15,8 @@
       "old": "$(0.18)",
       "new": "$(0.44)",
       "context": "| Non-GAAP net loss per share attributable to common stockholders, basic and diluted | $(0.31) | $(0.19) | $(0.17) | $(0.18) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 575,

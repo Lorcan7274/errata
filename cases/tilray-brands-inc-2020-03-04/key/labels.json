@@ -6,7 +6,8 @@
       "old": "$7.90",
       "new": "$3.01",
       "context": "| \u2022 | Average cannabis net selling price per gram (exluding bulk sales) increased to $7.90 (C$10.28) compared to $6.63 (C$8.63) in the prior year. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3154,
@@ -14,7 +15,8 @@
       "old": "10.28)",
       "new": "3.90)",
       "context": "| \u2022 | Average cannabis net selling price per gram (exluding bulk sales) increased to $7.90 (C$10.28) compared to $6.63 (C$8.63) in the prior year. |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4956,
@@ -22,7 +24,8 @@
       "old": "$8.78",
       "new": "$1.87",
       "context": "| \u2022 | Average cannabis net selling price per gram (excluding bulk sales) increased to $8.78 (C$11.43) compared to $7.52 (C$9.79) in the prior year period. The average net selling price excluding excise taxes for adult-use was $3.19 (C$4.16) per gram for the fourth quarter of 2019. The increase was due to a shift in product and channel mix. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4965,
@@ -30,7 +33,8 @@
       "old": "11.43)",
       "new": "2.43)",
       "context": "| \u2022 | Average cannabis net selling price per gram (excluding bulk sales) increased to $8.78 (C$11.43) compared to $7.52 (C$9.79) in the prior year period. The average net selling price excluding excise taxes for adult-use was $3.19 (C$4.16) per gram for the fourth quarter of 2019. The increase was due to a shift in product and channel mix. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4993,
@@ -38,7 +42,8 @@
       "old": "9.79)",
       "new": "10.05)",
       "context": "| \u2022 | Average cannabis net selling price per gram (excluding bulk sales) increased to $8.78 (C$11.43) compared to $7.52 (C$9.79) in the prior year period. The average net selling price excluding excise taxes for adult-use was $3.19 (C$4.16) per gram for the fourth quarter of 2019. The increase was due to a shift in product and channel mix. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20722,
@@ -46,7 +51,8 @@
       "old": "$(219,148)",
       "new": null,
       "context": "| Net loss | $(219,148) |  | $(31,010) |  | $(321,169) | $(67,723) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20738,
@@ -54,7 +60,8 @@
       "old": "$(31,010)",
       "new": null,
       "context": "| Net loss | $(219,148) |  | $(31,010) |  | $(321,169) | $(67,723) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20753,
@@ -62,7 +69,8 @@
       "old": "$(321,169)",
       "new": null,
       "context": "| Net loss | $(219,148) |  | $(31,010) |  | $(321,169) | $(67,723) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20766,
@@ -70,7 +78,8 @@
       "old": "$(67,723)",
       "new": null,
       "context": "| Net loss | $(219,148) |  | $(31,010) |  | $(321,169) | $(67,723) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20814,
@@ -78,7 +87,8 @@
       "old": "68,073",
       "new": null,
       "context": "| Inventory valuation adjustments | 68,073 |  | 4,280 |  | 68,583 | 4,561 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20826,
@@ -86,7 +96,8 @@
       "old": "4,280",
       "new": null,
       "context": "| Inventory valuation adjustments | 68,073 |  | 4,280 |  | 68,583 | 4,561 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20837,
@@ -94,7 +105,8 @@
       "old": "68,583",
       "new": null,
       "context": "| Inventory valuation adjustments | 68,073 |  | 4,280 |  | 68,583 | 4,561 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20846,
@@ -102,7 +114,8 @@
       "old": "4,561",
       "new": null,
       "context": "| Inventory valuation adjustments | 68,073 |  | 4,280 |  | 68,583 | 4,561 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20897,
@@ -110,7 +123,8 @@
       "old": "5,421",
       "new": null,
       "context": "| Depreciation and amortization expenses | 5,421 |  | 1,009 |  | 15,849 | 3,562 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20908,
@@ -118,7 +132,8 @@
       "old": "1,009",
       "new": null,
       "context": "| Depreciation and amortization expenses | 5,421 |  | 1,009 |  | 15,849 | 3,562 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20919,
@@ -126,7 +141,8 @@
       "old": "15,849",
       "new": null,
       "context": "| Depreciation and amortization expenses | 5,421 |  | 1,009 |  | 15,849 | 3,562 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20928,
@@ -134,7 +150,8 @@
       "old": "3,562",
       "new": null,
       "context": "| Depreciation and amortization expenses | 5,421 |  | 1,009 |  | 15,849 | 3,562 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20974,
@@ -142,7 +159,8 @@
       "old": "9,539",
       "new": null,
       "context": "| Stock-based compensation expenses | 9,539 |  | 4,111 |  | 31,842 | 20,988 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20985,
@@ -150,7 +168,8 @@
       "old": "4,111",
       "new": null,
       "context": "| Stock-based compensation expenses | 9,539 |  | 4,111 |  | 31,842 | 20,988 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20996,
@@ -158,7 +177,8 @@
       "old": "31,842",
       "new": null,
       "context": "| Stock-based compensation expenses | 9,539 |  | 4,111 |  | 31,842 | 20,988 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21005,
@@ -166,7 +186,8 @@
       "old": "20,988",
       "new": null,
       "context": "| Stock-based compensation expenses | 9,539 |  | 4,111 |  | 31,842 | 20,988 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21066,
@@ -174,7 +195,8 @@
       "old": "8,411",
       "new": null,
       "context": "| Other stock-based compensation related expenses | 8,411 |  | \u2014 |  | 8,411 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21077,
@@ -182,7 +204,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Other stock-based compensation related expenses | 8,411 |  | \u2014 |  | 8,411 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21084,
@@ -190,7 +213,8 @@
       "old": "8,411",
       "new": null,
       "context": "| Other stock-based compensation related expenses | 8,411 |  | \u2014 |  | 8,411 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21092,
@@ -198,7 +222,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Other stock-based compensation related expenses | 8,411 |  | \u2014 |  | 8,411 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21121,
@@ -206,7 +231,8 @@
       "old": "112,070",
       "new": null,
       "context": "| Impairment of assets | 112,070 |  | \u2014 |  | 112,070 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21134,
@@ -214,7 +240,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Impairment of assets | 112,070 |  | \u2014 |  | 112,070 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21141,
@@ -222,7 +249,8 @@
       "old": "112,070",
       "new": null,
       "context": "| Impairment of assets | 112,070 |  | \u2014 |  | 112,070 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21151,
@@ -230,7 +258,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Impairment of assets | 112,070 |  | \u2014 |  | 112,070 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21202,
@@ -238,7 +267,8 @@
       "old": "(24,861)",
       "new": null,
       "context": "| Acquisition-related (income) expenses, net | (24,861) |  | 239 |  | (31,427) | 248 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21216,
@@ -246,7 +276,8 @@
       "old": "239",
       "new": null,
       "context": "| Acquisition-related (income) expenses, net | (24,861) |  | 239 |  | (31,427) | 248 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21225,
@@ -254,7 +285,8 @@
       "old": "(31,427)",
       "new": null,
       "context": "| Acquisition-related (income) expenses, net | (24,861) |  | 239 |  | (31,427) | 248 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21236,
@@ -262,7 +294,8 @@
       "old": "248",
       "new": null,
       "context": "| Acquisition-related (income) expenses, net | (24,861) |  | 239 |  | (31,427) | 248 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21282,
@@ -270,7 +303,8 @@
       "old": "2,667",
       "new": null,
       "context": "| Loss from equity method investments | 2,667 |  | \u2014 |  | 4,504 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21293,
@@ -278,7 +312,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Loss from equity method investments | 2,667 |  | \u2014 |  | 4,504 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21300,
@@ -286,7 +321,8 @@
       "old": "4,504",
       "new": null,
       "context": "| Loss from equity method investments | 2,667 |  | \u2014 |  | 4,504 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21308,
@@ -294,7 +330,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Loss from equity method investments | 2,667 |  | \u2014 |  | 4,504 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21350,
@@ -302,7 +339,8 @@
       "old": "(7,097)",
       "new": null,
       "context": "| Foreign exchange (gain) loss, net | (7,097) |  | 6,321 |  | (5,944) | 7,234 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21363,
@@ -310,7 +348,8 @@
       "old": "6,321",
       "new": null,
       "context": "| Foreign exchange (gain) loss, net | (7,097) |  | 6,321 |  | (5,944) | 7,234 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21374,
@@ -318,7 +357,8 @@
       "old": "(5,944)",
       "new": null,
       "context": "| Foreign exchange (gain) loss, net | (7,097) |  | 6,321 |  | (5,944) | 7,234 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21384,
@@ -326,7 +366,8 @@
       "old": "7,234",
       "new": null,
       "context": "| Foreign exchange (gain) loss, net | (7,097) |  | 6,321 |  | (5,944) | 7,234 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21419,
@@ -334,7 +375,8 @@
       "old": "8,685",
       "new": null,
       "context": "| Interest expenses, net | 8,685 |  | 7,717 |  | 34,690 | 9,110 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21430,
@@ -342,7 +384,8 @@
       "old": "7,717",
       "new": null,
       "context": "| Interest expenses, net | 8,685 |  | 7,717 |  | 34,690 | 9,110 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21441,
@@ -350,7 +393,8 @@
       "old": "34,690",
       "new": null,
       "context": "| Interest expenses, net | 8,685 |  | 7,717 |  | 34,690 | 9,110 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21450,
@@ -358,7 +402,8 @@
       "old": "9,110",
       "new": null,
       "context": "| Interest expenses, net | 8,685 |  | 7,717 |  | 34,690 | 9,110 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21486,
@@ -366,7 +411,8 @@
       "old": "(207)",
       "new": null,
       "context": "| Finance income from ABG | (207) |  | \u2014 |  | (764) | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21497,
@@ -374,7 +420,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Finance income from ABG | (207) |  | \u2014 |  | (764) | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21504,
@@ -382,7 +429,8 @@
       "old": "(764)",
       "new": null,
       "context": "| Finance income from ABG | (207) |  | \u2014 |  | (764) | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21512,
@@ -390,7 +438,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Finance income from ABG | (207) |  | \u2014 |  | (764) | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21563,
@@ -398,7 +447,8 @@
       "old": "2,436",
       "new": null,
       "context": "| Loss on disposal of property and equipment | 2,436 |  | 190 |  | 2,436 | 190 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21574,
@@ -406,7 +456,8 @@
       "old": "190",
       "new": null,
       "context": "| Loss on disposal of property and equipment | 2,436 |  | 190 |  | 2,436 | 190 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21583,
@@ -414,7 +465,8 @@
       "old": "2,436",
       "new": null,
       "context": "| Loss on disposal of property and equipment | 2,436 |  | 190 |  | 2,436 | 190 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21591,
@@ -422,7 +474,8 @@
       "old": "190",
       "new": null,
       "context": "| Loss on disposal of property and equipment | 2,436 |  | 190 |  | 2,436 | 190 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21619,
@@ -430,7 +483,8 @@
       "old": "3,572",
       "new": null,
       "context": "| Other income, net | 3,572 |  | (1,588) |  | (2,501) | (2,010) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21630,
@@ -438,7 +492,8 @@
       "old": "(1,588)",
       "new": null,
       "context": "| Other income, net | 3,572 |  | (1,588) |  | (2,501) | (2,010) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21643,
@@ -446,7 +501,8 @@
       "old": "(2,501)",
       "new": null,
       "context": "| Other income, net | 3,572 |  | (1,588) |  | (2,501) | (2,010) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21653,
@@ -454,7 +510,8 @@
       "old": "(2,010)",
       "new": null,
       "context": "| Other income, net | 3,572 |  | (1,588) |  | (2,501) | (2,010) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21701,
@@ -462,7 +519,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Amortization of inventory step-up | \u2014 |  | \u2014 |  | 2,041 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21708,
@@ -470,7 +528,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Amortization of inventory step-up | \u2014 |  | \u2014 |  | 2,041 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21715,
@@ -478,7 +537,8 @@
       "old": "2,041",
       "new": null,
       "context": "| Amortization of inventory step-up | \u2014 |  | \u2014 |  | 2,041 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21723,
@@ -486,7 +546,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Amortization of inventory step-up | \u2014 |  | \u2014 |  | 2,041 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21773,
@@ -494,7 +555,8 @@
       "old": "(4,860)",
       "new": null,
       "context": "| Deferred income tax (recoveries) expenses | (4,860) |  | (4,485) |  | (8,847) | (4,485) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21786,
@@ -502,7 +564,8 @@
       "old": "(4,485)",
       "new": null,
       "context": "| Deferred income tax (recoveries) expenses | (4,860) |  | (4,485) |  | (8,847) | (4,485) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21799,
@@ -510,7 +573,8 @@
       "old": "(8,847)",
       "new": null,
       "context": "| Deferred income tax (recoveries) expenses | (4,860) |  | (4,485) |  | (8,847) | (4,485) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21809,
@@ -518,7 +582,8 @@
       "old": "(4,485)",
       "new": null,
       "context": "| Deferred income tax (recoveries) expenses | (4,860) |  | (4,485) |  | (8,847) | (4,485) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21851,
@@ -526,7 +591,8 @@
       "old": "(5)",
       "new": null,
       "context": "| Current income tax expenses | (5) |  | (53) |  | 397 | 34 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21860,
@@ -534,7 +600,8 @@
       "old": "(53)",
       "new": null,
       "context": "| Current income tax expenses | (5) |  | (53) |  | 397 | 34 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21870,
@@ -542,7 +609,8 @@
       "old": "397",
       "new": null,
       "context": "| Current income tax expenses | (5) |  | (53) |  | 397 | 34 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21876,
@@ -550,7 +618,8 @@
       "old": "34",
       "new": null,
       "context": "| Current income tax expenses | (5) |  | (53) |  | 397 | 34 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21901,
@@ -558,7 +627,8 @@
       "old": "$(35,304)",
       "new": null,
       "context": "| Adjusted EBITDA | $(35,304) |  | $(13,269) |  | $(89,829) | $(28,291) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21916,
@@ -566,7 +636,8 @@
       "old": "$(13,269)",
       "new": null,
       "context": "| Adjusted EBITDA | $(35,304) |  | $(13,269) |  | $(89,829) | $(28,291) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21931,
@@ -574,7 +645,8 @@
       "old": "$(89,829)",
       "new": null,
       "context": "| Adjusted EBITDA | $(35,304) |  | $(13,269) |  | $(89,829) | $(28,291) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21943,
@@ -582,7 +654,8 @@
       "old": "$(28,291)",
       "new": null,
       "context": "| Adjusted EBITDA | $(35,304) |  | $(13,269) |  | $(89,829) | $(28,291) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 449,

@@ -6,7 +6,8 @@
       "old": "62,926",
       "new": "62,296",
       "context": "| Total liabilities | 44,044 | 62,926 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 118,

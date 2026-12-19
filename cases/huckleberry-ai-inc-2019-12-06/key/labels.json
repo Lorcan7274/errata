@@ -6,7 +6,8 @@
       "old": "$3.88",
       "new": "$3.85",
       "context": "\u2022Non-GAAP net loss per share is expected to be between $3.88 and $3.92 based on 27.5 million weighted-average shares outstanding",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3974,
@@ -14,7 +15,8 @@
       "old": "$3.92",
       "new": "$3.89",
       "context": "\u2022Non-GAAP net loss per share is expected to be between $3.88 and $3.92 based on 27.5 million weighted-average shares outstanding",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 497,

@@ -6,7 +6,8 @@
       "old": "144.3",
       "new": "141.3",
       "context": "| Other assets and deferred charges |  | 144.3 |  | 116.2 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29920,
@@ -14,7 +15,8 @@
       "old": "$3,396.9",
       "new": "$3,393.9",
       "context": "| Total assets |  | $3,396.9 |  | $3,346.6 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 785,

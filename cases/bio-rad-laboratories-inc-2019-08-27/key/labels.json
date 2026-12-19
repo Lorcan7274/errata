@@ -6,7 +6,8 @@
       "old": "11.7%",
       "new": "11.1%",
       "context": "| Operating Margin | 11.7% | 10.0% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3780,
@@ -14,7 +15,8 @@
       "old": "$47.4",
       "new": "$44.8",
       "context": "| Net Income (Millions) | $47.4 | $49.5 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3825,
@@ -22,7 +24,8 @@
       "old": "$1.57",
       "new": "$1.49",
       "context": "| Income per Diluted Share | $1.57 | $1.64 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4652,
@@ -30,7 +33,8 @@
       "old": "$47.4",
       "new": "$44.8",
       "context": "Non-GAAP net income for the second quarter of 2019 was $47.4 million, or $1.57 per share on a diluted basis, compared to $49.5 million, or $1.64 per share on a diluted basis, during the same period in 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4670,
@@ -38,7 +42,8 @@
       "old": "$1.57",
       "new": "$1.49",
       "context": "Non-GAAP net income for the second quarter of 2019 was $47.4 million, or $1.57 per share on a diluted basis, compared to $49.5 million, or $1.64 per share on a diluted basis, during the same period in 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4871,
@@ -46,7 +51,8 @@
       "old": "26.4",
       "new": "26.5",
       "context": "The non-GAAP effective tax rate for the second quarter of 2019 was 26.4 percent compared to 27.1 percent for the same period in 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5487,
@@ -54,7 +60,8 @@
       "old": "5,422",
       "new": "2,053",
       "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5503,
@@ -62,7 +69,8 @@
       "old": "9,862",
       "new": "6,493",
       "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5919,
@@ -70,7 +78,8 @@
       "old": "153,798",
       "new": "154,598",
       "context": "| Income tax effect on non-GAAP adjustments | 153,798 | 53,647 | 396,130 | 247,398 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5938,
@@ -78,7 +87,8 @@
       "old": "396,130",
       "new": "396,930",
       "context": "| Income tax effect on non-GAAP adjustments | 153,798 | 53,647 | 396,130 | 247,398 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5982,
@@ -86,7 +96,8 @@
       "old": "$47,374",
       "new": "$44,805",
       "context": "| Non-GAAP net income | $47,374 | $49,540 | $97,014 | 84,899 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6002,
@@ -94,7 +105,8 @@
       "old": "$97,014",
       "new": "$94,445",
       "context": "| Non-GAAP net income | $47,374 | $49,540 | $97,014 | 84,899 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6128,
@@ -102,7 +114,8 @@
       "old": "$1.57",
       "new": "$1.49",
       "context": "| Non-GAAP diluted income per share | $1.57 | $1.64 | $3.22 | $2.81 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6144,
@@ -110,7 +123,8 @@
       "old": "$3.22",
       "new": "$3.14",
       "context": "| Non-GAAP diluted income per share | $1.57 | $1.64 | $3.22 | $2.81 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25072,
@@ -118,7 +132,8 @@
       "old": "(5,422)",
       "new": "(2,053)",
       "context": "| Legal matters | (5,422) | (5,110) | (9,862) | (8,789) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25092,
@@ -126,7 +141,8 @@
       "old": "(9,862)",
       "new": "(6,493)",
       "context": "| Legal matters | (5,422) | (5,110) | (9,862) | (8,789) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25306,
@@ -134,7 +150,8 @@
       "old": "$194,108",
       "new": "$197,477",
       "context": "| Non-GAAP selling, general and administrative expense | $194,108 | $202,241 | $395,942 | $406,902 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25328,
@@ -142,7 +159,8 @@
       "old": "$395,942",
       "new": "$399,311",
       "context": "| Non-GAAP selling, general and administrative expense | $194,108 | $202,241 | $395,942 | $406,902 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25514,
@@ -150,7 +168,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Acquisition related benefits (costs) (1) | \u2014 | \u2014 | \u2014 | (512) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25939,
@@ -158,7 +177,8 @@
       "old": "5,422",
       "new": "2,053",
       "context": "| Legal matters | 5,422 |  | 5,110 |  | 9,862 |  | 8,789 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25961,
@@ -166,7 +186,8 @@
       "old": "9,862",
       "new": "6,493",
       "context": "| Legal matters | 5,422 |  | 5,110 |  | 9,862 |  | 8,789 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26183,
@@ -174,7 +195,8 @@
       "old": "$67,201",
       "new": "$63,832",
       "context": "| Non-GAAP income from operations | $67,201 | 11.7% | $57,635 | 10.0% | $125,592 | 11.1% | $111,259 | 9.9% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26193,
@@ -182,7 +204,8 @@
       "old": "11.7%",
       "new": "11.1%",
       "context": "| Non-GAAP income from operations | $67,201 | 11.7% | $57,635 | 10.0% | $125,592 | 11.1% | $111,259 | 9.9% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26219,
@@ -190,7 +213,8 @@
       "old": "$125,592",
       "new": "$122,223",
       "context": "| Non-GAAP income from operations | $67,201 | 11.7% | $57,635 | 10.0% | $125,592 | 11.1% | $111,259 | 9.9% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26230,
@@ -198,7 +222,8 @@
       "old": "11.1%",
       "new": "10.8%",
       "context": "| Non-GAAP income from operations | $67,201 | 11.7% | $57,635 | 10.0% | $125,592 | 11.1% | $111,259 | 9.9% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26566,
@@ -206,7 +231,8 @@
       "old": "$\u2014",
       "new": null,
       "context": "| Non-GAAP change in fair market value of equity securities | $\u2014 | $\u2014 | $\u2014 | $\u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27087,
@@ -214,7 +240,8 @@
       "old": "5,354",
       "new": null,
       "context": "| Amortization of purchased intangibles | 5,354 | 6,771 | 10,681 | 13,650 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27095,
@@ -222,7 +249,8 @@
       "old": "6,771",
       "new": null,
       "context": "| Amortization of purchased intangibles | 5,354 | 6,771 | 10,681 | 13,650 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27103,
@@ -230,7 +258,8 @@
       "old": "10,681",
       "new": null,
       "context": "| Amortization of purchased intangibles | 5,354 | 6,771 | 10,681 | 13,650 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27112,
@@ -238,7 +267,8 @@
       "old": "13,650",
       "new": null,
       "context": "| Amortization of purchased intangibles | 5,354 | 6,771 | 10,681 | 13,650 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27139,
@@ -246,7 +276,8 @@
       "old": "5,422",
       "new": null,
       "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27147,
@@ -254,7 +285,8 @@
       "old": "5,110",
       "new": null,
       "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27155,
@@ -262,7 +294,8 @@
       "old": "9,862",
       "new": null,
       "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27163,
@@ -270,7 +303,8 @@
       "old": "8,789",
       "new": null,
       "context": "| Legal matters | 5,422 | 5,110 | 9,862 | 8,789 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27210,
@@ -278,7 +312,8 @@
       "old": "(1)",
       "new": null,
       "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27216,
@@ -286,7 +321,8 @@
       "old": "(10)",
       "new": null,
       "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27223,
@@ -294,7 +330,8 @@
       "old": "1,512",
       "new": null,
       "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27231,
@@ -302,7 +339,8 @@
       "old": "(7,768)",
       "new": null,
       "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27241,
@@ -310,7 +348,8 @@
       "old": "(106)",
       "new": null,
       "context": "| Acquisition related (benefits) costs (1) | (10) | 1,512 | (7,768) | (106) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27284,
@@ -318,7 +357,8 @@
       "old": "45",
       "new": null,
       "context": "| Restructuring (benefits) costs | 45 | 450 | (179) | 1,488 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27289,
@@ -326,7 +366,8 @@
       "old": "450",
       "new": null,
       "context": "| Restructuring (benefits) costs | 45 | 450 | (179) | 1,488 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27295,
@@ -334,7 +375,8 @@
       "old": "(179)",
       "new": null,
       "context": "| Restructuring (benefits) costs | 45 | 450 | (179) | 1,488 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27303,
@@ -342,7 +384,8 @@
       "old": "1,488",
       "new": null,
       "context": "| Restructuring (benefits) costs | 45 | 450 | (179) | 1,488 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27357,
@@ -350,7 +393,8 @@
       "old": "(2)",
       "new": null,
       "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27363,
@@ -358,7 +402,8 @@
       "old": "(716,389)",
       "new": null,
       "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27375,
@@ -366,7 +411,8 @@
       "old": "(286,398)",
       "new": null,
       "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27387,
@@ -374,7 +420,8 @@
       "old": "(1,775,619)",
       "new": null,
       "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27401,
@@ -382,7 +429,8 @@
       "old": "(1,102,332)",
       "new": null,
       "context": "| Valuation change in equity-owned securities (2) | (716,389) | (286,398) | (1,775,619) | (1,102,332) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27460,
@@ -390,7 +438,8 @@
       "old": "344",
       "new": null,
       "context": "| Loss (gain) on equity-method investments | 344 | 405 | 661 | 403 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27466,
@@ -398,7 +447,8 @@
       "old": "405",
       "new": null,
       "context": "| Loss (gain) on equity-method investments | 344 | 405 | 661 | 403 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27472,
@@ -406,7 +456,8 @@
       "old": "661",
       "new": null,
       "context": "| Loss (gain) on equity-method investments | 344 | 405 | 661 | 403 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27478,
@@ -414,7 +465,8 @@
       "old": "403",
       "new": null,
       "context": "| Loss (gain) on equity-method investments | 344 | 405 | 661 | 403 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27512,
@@ -422,7 +474,8 @@
       "old": "(3)",
       "new": null,
       "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27518,
@@ -430,7 +483,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27522,
@@ -438,7 +492,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27526,
@@ -446,7 +501,8 @@
       "old": "(759)",
       "new": null,
       "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27534,
@@ -454,7 +510,8 @@
       "old": "(9,208)",
       "new": null,
       "context": "| Other non-recurring items (3) | \u2014 | \u2014 | (759) | (9,208) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27584,
@@ -462,7 +519,8 @@
       "old": "$64,367",
       "new": null,
       "context": "| Non-GAAP income before income taxes | $64,367 | $67,936 | $133,746 | $116,459 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27594,
@@ -470,7 +528,8 @@
       "old": "$67,936",
       "new": null,
       "context": "| Non-GAAP income before income taxes | $64,367 | $67,936 | $133,746 | $116,459 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27604,
@@ -478,7 +537,8 @@
       "old": "$133,746",
       "new": null,
       "context": "| Non-GAAP income before income taxes | $64,367 | $67,936 | $133,746 | $116,459 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27615,
@@ -486,7 +546,8 @@
       "old": "$116,459",
       "new": null,
       "context": "| Non-GAAP income before income taxes | $64,367 | $67,936 | $133,746 | $116,459 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27663,
@@ -494,7 +555,8 @@
       "old": "$(170,791)",
       "new": null,
       "context": "| GAAP provision for income taxes | $(170,791) | $(72,043) | $(432,862) | $(278,958) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27676,
@@ -502,7 +564,8 @@
       "old": "$(72,043)",
       "new": null,
       "context": "| GAAP provision for income taxes | $(170,791) | $(72,043) | $(432,862) | $(278,958) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27688,
@@ -510,7 +573,8 @@
       "old": "$(432,862)",
       "new": null,
       "context": "| GAAP provision for income taxes | $(170,791) | $(72,043) | $(432,862) | $(278,958) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27701,
@@ -518,7 +582,8 @@
       "old": "$(278,958)",
       "new": null,
       "context": "| GAAP provision for income taxes | $(170,791) | $(72,043) | $(432,862) | $(278,958) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27790,
@@ -526,7 +591,8 @@
       "old": "(4)",
       "new": null,
       "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27796,
@@ -534,7 +600,8 @@
       "old": "153,798",
       "new": null,
       "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27806,
@@ -542,7 +609,8 @@
       "old": "53,647",
       "new": null,
       "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27815,
@@ -550,7 +618,8 @@
       "old": "396,130",
       "new": null,
       "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27825,
@@ -558,7 +627,8 @@
       "old": "247,398",
       "new": null,
       "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 | 53,647 | 396,130 | 247,398 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27875,
@@ -566,7 +636,8 @@
       "old": "$(16,993)",
       "new": null,
       "context": "| Non-GAAP provision for income taxes | $(16,993) | $(18,396) | $(36,732) | $(31,560) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27887,
@@ -574,7 +645,8 @@
       "old": "$(18,396)",
       "new": null,
       "context": "| Non-GAAP provision for income taxes | $(16,993) | $(18,396) | $(36,732) | $(31,560) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27899,
@@ -582,7 +654,8 @@
       "old": "$(36,732)",
       "new": null,
       "context": "| Non-GAAP provision for income taxes | $(16,993) | $(18,396) | $(36,732) | $(31,560) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27911,
@@ -590,7 +663,8 @@
       "old": "$(31,560)",
       "new": null,
       "context": "| Non-GAAP provision for income taxes | $(16,993) | $(18,396) | $(36,732) | $(31,560) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27944,
@@ -598,7 +672,8 @@
       "old": "$598,810",
       "new": null,
       "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27955,
@@ -606,7 +681,8 @@
       "old": "104.6%",
       "new": null,
       "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27964,
@@ -614,7 +690,8 @@
       "old": "$268,043",
       "new": null,
       "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27975,
@@ -622,7 +699,8 @@
       "old": "46.5%",
       "new": null,
       "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27983,
@@ -630,7 +708,8 @@
       "old": "$1,464,005",
       "new": null,
       "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27996,
@@ -638,7 +717,8 @@
       "old": "129.9%",
       "new": null,
       "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28005,
@@ -646,7 +726,8 @@
       "old": "$924,817",
       "new": null,
       "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28016,
@@ -654,7 +735,8 @@
       "old": "82.0%",
       "new": null,
       "context": "| GAAP net income | $598,810 | 104.6% | $268,043 | 46.5% | $1,464,005 | 129.9% | $924,817 | 82.0% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28186,
@@ -662,7 +744,8 @@
       "old": "5,422",
       "new": "2,053",
       "context": "| Legal matters | 5,422 |  | 5,110 |  | 9,862 |  | 8,789 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28208,
@@ -670,7 +753,8 @@
       "old": "9,862",
       "new": null,
       "context": "| Legal matters | 5,422 |  | 5,110 |  | 9,862 |  | 8,789 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28713,
@@ -678,7 +762,8 @@
       "old": "153,798",
       "new": "154,598",
       "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 |  | 53,647 |  | 396,130 |  | 247,398 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28738,
@@ -686,7 +771,8 @@
       "old": "396,130",
       "new": "396,930",
       "context": "| Income tax effect of non-GAAP adjustments (4) | 153,798 |  | 53,647 |  | 396,130 |  | 247,398 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28788,
@@ -694,7 +780,8 @@
       "old": "$47,374",
       "new": "$44,805",
       "context": "| Non-GAAP net income | $47,374 | 8.3% | $49,540 | 8.6% | $97,014 | 8.6% | $84,899 | 7.5% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28798,
@@ -702,7 +789,8 @@
       "old": "8.3%",
       "new": "7.8%",
       "context": "| Non-GAAP net income | $47,374 | 8.3% | $49,540 | 8.6% | $97,014 | 8.6% | $84,899 | 7.5% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28822,
@@ -710,7 +798,8 @@
       "old": "$97,014",
       "new": "$94,445",
       "context": "| Non-GAAP net income | $47,374 | 8.3% | $49,540 | 8.6% | $97,014 | 8.6% | $84,899 | 7.5% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28832,
@@ -718,7 +807,8 @@
       "old": "8.6%",
       "new": "8.4%",
       "context": "| Non-GAAP net income | $47,374 | 8.3% | $49,540 | 8.6% | $97,014 | 8.6% | $84,899 | 7.5% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29055,
@@ -726,7 +816,8 @@
       "old": "0.18",
       "new": "0.07",
       "context": "| Legal matters | 0.18 | 0.17 | 0.33 | 0.29 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29069,
@@ -734,7 +825,8 @@
       "old": "0.33",
       "new": "0.22",
       "context": "| Legal matters | 0.18 | 0.17 | 0.33 | 0.29 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29488,
@@ -742,7 +834,8 @@
       "old": "5.10",
       "new": "5.13",
       "context": "| Income tax effect of non-GAAP adjustments (4) | 5.10 | 1.79 | 13.16 | 8.18 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29502,
@@ -750,7 +843,8 @@
       "old": "13.16",
       "new": "13.19",
       "context": "| Income tax effect of non-GAAP adjustments (4) | 5.10 | 1.79 | 13.16 | 8.18 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29555,
@@ -758,7 +852,8 @@
       "old": "$1.57",
       "new": "$1.49",
       "context": "| Non-GAAP diluted income per share | $1.57 | $1.64 | $3.22 | $2.81 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29571,
@@ -766,7 +861,8 @@
       "old": "$3.22",
       "new": "$3.14",
       "context": "| Non-GAAP diluted income per share | $1.57 | $1.64 | $3.22 | $2.81 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29864,
@@ -774,7 +870,8 @@
       "old": "\u2014",
       "new": null,
       "context": "| Shares included in non-GAAP net income per share, but excluded from GAAP net loss per share as they would have been anti-dilutive | \u2014 | \u2014 | \u2014 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 599,

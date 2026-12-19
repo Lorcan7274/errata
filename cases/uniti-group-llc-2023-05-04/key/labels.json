@@ -6,7 +6,8 @@
       "old": "365",
       "new": "373",
       "context": "| AFFO (1) | 365 | to | 385 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4370,
@@ -14,7 +15,8 @@
       "old": "385",
       "new": "393",
       "context": "| AFFO (1) | 365 | to | 385 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 439,

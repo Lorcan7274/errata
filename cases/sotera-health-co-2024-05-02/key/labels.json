@@ -6,7 +6,8 @@
       "old": "73,941",
       "new": null,
       "context": "| Impairment of long-lived assets | 73,941 | 78,137 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16261,
@@ -14,7 +15,8 @@
       "old": "78,137",
       "new": null,
       "context": "| Impairment of long-lived assets | 73,941 | 78,137 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 326,

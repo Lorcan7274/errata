@@ -6,7 +6,8 @@
       "old": "(185)",
       "new": "(504)",
       "context": "| Income (loss) from discontinued operations, net of taxes | (185) | (36,257) | (66,089) | 57,149 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16623,
@@ -14,7 +15,8 @@
       "old": "(36,257)",
       "new": "(41,717)",
       "context": "| Income (loss) from discontinued operations, net of taxes | (185) | (36,257) | (66,089) | 57,149 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16634,
@@ -22,7 +24,8 @@
       "old": "(66,089)",
       "new": "(90,222)",
       "context": "| Income (loss) from discontinued operations, net of taxes | (185) | (36,257) | (66,089) | 57,149 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16645,
@@ -30,7 +33,8 @@
       "old": "57,149",
       "new": "44,905",
       "context": "| Income (loss) from discontinued operations, net of taxes | (185) | (36,257) | (66,089) | 57,149 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16676,
@@ -38,7 +42,8 @@
       "old": "(79,161)",
       "new": "(79,480)",
       "context": "| Net income (loss) | (79,161) | (73,740) | (184,730) | 9,127 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16687,
@@ -46,7 +51,8 @@
       "old": "(73,740)",
       "new": "(79,200)",
       "context": "| Net income (loss) | (79,161) | (73,740) | (184,730) | 9,127 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16698,
@@ -54,7 +60,8 @@
       "old": "(184,730)",
       "new": "(208,863)",
       "context": "| Net income (loss) | (79,161) | (73,740) | (184,730) | 9,127 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16710,
@@ -62,7 +69,8 @@
       "old": "9,127",
       "new": "(3,117)",
       "context": "| Net income (loss) | (79,161) | (73,740) | (184,730) | 9,127 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 310,

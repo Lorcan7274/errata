@@ -6,7 +6,8 @@
       "old": "$2.6",
       "new": "$1.3",
       "context": "* Net loss attributable to RE/MAX Holdings, Inc. of $2.6 million and loss per diluted share (GAAP EPS) of $0.14",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 641,
@@ -14,7 +15,8 @@
       "old": "$0.14",
       "new": "$0.07",
       "context": "* Net loss attributable to RE/MAX Holdings, Inc. of $2.6 million and loss per diluted share (GAAP EPS) of $0.14",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 1412,
@@ -22,7 +24,8 @@
       "old": "$4.8",
       "new": "$6.1",
       "context": "* Net income attributable to RE/MAX Holdings, Inc. of $4.8 million and income per diluted share (GAAP EPS) of $0.26",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1468,
@@ -30,7 +33,8 @@
       "old": "$0.26",
       "new": "$0.32",
       "context": "* Net income attributable to RE/MAX Holdings, Inc. of $4.8 million and income per diluted share (GAAP EPS) of $0.26",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6509,
@@ -38,7 +42,8 @@
       "old": "$2.6",
       "new": "$1.3",
       "context": "Net loss attributable to RE/MAX Holdings was $2.6 million for the fourth quarter of 2022 compared to net income of $3.1 million for the fourth quarter of 2021.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6681,
@@ -46,7 +51,8 @@
       "old": "$0.14",
       "new": "$0.07",
       "context": "Reported basic and diluted GAAP loss per share were each $0.14 for the fourth quarter of 2022 compared to basic and diluted GAAP earnings per share of $0.17 and $0.16, respectively, in the fourth quarter of 2021.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18479,
@@ -54,7 +60,8 @@
       "old": "(4,284)",
       "new": "(3,012)",
       "context": "| Provision for income taxes | (4,284) | (1,005) | (8,643) | (2,459) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18499,
@@ -62,7 +69,8 @@
       "old": "(8,643)",
       "new": "(7,371)",
       "context": "| Provision for income taxes | (4,284) | (1,005) | (8,643) | (2,459) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18541,
@@ -70,7 +78,8 @@
       "old": "$(2,825)",
       "new": "$(1,553)",
       "context": "| Net income (loss) | $(2,825) | $5,620 | $9,485 | $(24,620) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18561,
@@ -78,7 +87,8 @@
       "old": "$9,485",
       "new": "$10,757",
       "context": "| Net income (loss) | $(2,825) | $5,620 | $9,485 | $(24,620) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18745,
@@ -86,7 +96,8 @@
       "old": "$(2,582)",
       "new": "$(1,310)",
       "context": "| Net income (loss) attributable to RE/MAX Holdings, Inc. | $(2,582) | $3,109 | $4,838 | $(15,616) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18765,
@@ -94,7 +105,8 @@
       "old": "$4,838",
       "new": "$6,110",
       "context": "| Net income (loss) attributable to RE/MAX Holdings, Inc. | $(2,582) | $3,109 | $4,838 | $(15,616) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18902,
@@ -102,7 +114,8 @@
       "old": "$(0.14)",
       "new": "$(0.07)",
       "context": "| Basic | $(0.14) | $0.17 | $0.26 | $(0.84) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18920,
@@ -110,7 +123,8 @@
       "old": "$0.26",
       "new": "$0.33",
       "context": "| Basic | $(0.14) | $0.17 | $0.26 | $(0.84) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18950,
@@ -118,7 +132,8 @@
       "old": "$(0.14)",
       "new": "$(0.07)",
       "context": "| Diluted | $(0.14) | $0.16 | $0.26 | $(0.84) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18968,
@@ -126,7 +141,8 @@
       "old": "$0.26",
       "new": "$0.32",
       "context": "| Diluted | $(0.14) | $0.16 | $0.26 | $(0.84) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19291,
@@ -134,7 +150,8 @@
       "old": "2",
       "new": null,
       "context": "| TABLE 2 |  |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20143,
@@ -142,7 +159,8 @@
       "old": "50,169",
       "new": "51,441",
       "context": "| Deferred tax assets, net | 50,169 | 51,314 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20302,
@@ -150,7 +168,8 @@
       "old": "$693,962",
       "new": "$695,234",
       "context": "| Total assets | $693,962 | $776,133 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21762,
@@ -158,7 +177,8 @@
       "old": "(55,271)",
       "new": "(53,999)",
       "context": "| Accumulated deficit | (55,271) | (7,821) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21931,
@@ -166,7 +186,8 @@
       "old": "479,902",
       "new": "481,174",
       "context": "| Total stockholders' equity attributable to RE/MAX Holdings, Inc. | 479,902 | 508,274 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22035,
@@ -174,7 +195,8 @@
       "old": "30,430",
       "new": "31,702",
       "context": "| Total stockholders' equity | 30,430 | 69,067 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22100,
@@ -182,7 +204,8 @@
       "old": "$693,962",
       "new": "$695,234",
       "context": "| Total liabilities and stockholders' equity | $693,962 | $776,133 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22393,
@@ -190,7 +213,8 @@
       "old": "$9,485",
       "new": "$10,757",
       "context": "| Net income (loss) | $9,485 | $(24,620) | $20,546 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22741,
@@ -198,7 +222,8 @@
       "old": "1,089",
       "new": "(183)",
       "context": "| Deferred income tax expense (benefit) | 1,089 | (2,528) | 1,899 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27287,
@@ -206,7 +231,8 @@
       "old": "$(2,825)",
       "new": "$(1,553)",
       "context": "| Net income (loss) | $(2,825) | $5,620 | $9,485 | $(24,620) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27307,
@@ -214,7 +240,8 @@
       "old": "$9,485",
       "new": "$10,757",
       "context": "| Net income (loss) | $(2,825) | $5,620 | $9,485 | $(24,620) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27535,
@@ -222,7 +249,8 @@
       "old": "4,284",
       "new": "3,012",
       "context": "| Provision for income taxes | 4,284 | 1,005 | 8,643 | 2,459 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27551,
@@ -230,7 +258,8 @@
       "old": "8,643",
       "new": "7,371",
       "context": "| Provision for income taxes | 4,284 | 1,005 | 8,643 | 2,459 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30457,
@@ -238,7 +267,8 @@
       "old": "$(2,825)",
       "new": "$(1,553)",
       "context": "| Net income (loss) | $(2,825) | $5,620 | $9,485 | $(24,620) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30477,
@@ -246,7 +276,8 @@
       "old": "$9,485",
       "new": "$10,757",
       "context": "| Net income (loss) | $(2,825) | $5,620 | $9,485 | $(24,620) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30610,
@@ -254,7 +285,8 @@
       "old": "4,284",
       "new": "3,012",
       "context": "| Provision for income taxes | 4,284 | 1,005 | 8,643 | 2,459 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30626,
@@ -262,7 +294,8 @@
       "old": "8,643",
       "new": "7,371",
       "context": "| Provision for income taxes | 4,284 | 1,005 | 8,643 | 2,459 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 852,

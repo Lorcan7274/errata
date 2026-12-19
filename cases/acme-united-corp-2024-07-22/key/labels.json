@@ -6,7 +6,8 @@
       "old": "$55,336",
       "new": "$53,336",
       "context": "| Net sales | $55,425 | $55,336 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 164,

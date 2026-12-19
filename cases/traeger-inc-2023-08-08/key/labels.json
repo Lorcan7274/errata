@@ -6,7 +6,8 @@
       "old": "$32.9",
       "new": "$30.2",
       "context": "\u2022Net loss of $32.9 million compared to a loss of $133.1 million in the prior year",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4071,
@@ -14,7 +15,8 @@
       "old": "$32.9",
       "new": "$30.2",
       "context": "Net loss was $32.9 million in the second quarter, or a loss of $0.27 per diluted share, as compared to net loss of $133.1 million in the second quarter of last year, or a loss of $1.13 per diluted share.1",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4121,
@@ -22,7 +24,8 @@
       "old": "$0.27",
       "new": "$0.25",
       "context": "Net loss was $32.9 million in the second quarter, or a loss of $0.27 per diluted share, as compared to net loss of $133.1 million in the second quarter of last year, or a loss of $1.13 per diluted share.1",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6476,
@@ -30,7 +33,8 @@
       "old": "583097",
       "new": null,
       "context": "To participate, please dial (833) 470-1428 or +1 (404) 975-4839 for international callers, conference ID 583097.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6780,
@@ -38,7 +42,8 @@
       "old": "475764",
       "new": null,
       "context": "To access the replay, please dial (866) 813-9403 or +1 (929) 458-6194 for international callers, conference ID 475764.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12181,
@@ -46,7 +51,8 @@
       "old": "(595,392)",
       "new": "(611,571)",
       "context": "| Accumulated deficit | (595,392) | (570,475) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12255,
@@ -54,7 +60,8 @@
       "old": "(143)",
       "new": "16,036",
       "context": "| Accumulated other comprehensive income (loss) | (143) | 23,263 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13427,
@@ -62,7 +69,8 @@
       "old": "(10,579)",
       "new": "(7,810)",
       "context": "| Interest expense | (10,579) | (7,064) | (21,033) | (12,901) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13448,
@@ -70,7 +78,8 @@
       "old": "(21,033)",
       "new": "(15,891)",
       "context": "| Interest expense | (10,579) | (7,064) | (21,033) | (12,901) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13520,
@@ -78,7 +87,8 @@
       "old": "27,349",
       "new": "6,028",
       "context": "| Other income (expense), net | 5,450 | (5,350) | 27,349 | (4,806) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13572,
@@ -86,7 +96,8 @@
       "old": "(5,129)",
       "new": "(2,360)",
       "context": "| Total other income (expense) | (5,129) | (12,414) | 6,316 | (17,707) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13593,
@@ -94,7 +105,8 @@
       "old": "6,316",
       "new": "(9,863)",
       "context": "| Total other income (expense) | (5,129) | (12,414) | 6,316 | (17,707) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13655,
@@ -102,7 +114,8 @@
       "old": "(32,737)",
       "new": "(29,968)",
       "context": "| Loss before provision for income taxes | (32,737) | (133,088) | (24,555) | (141,896) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13678,
@@ -110,7 +123,8 @@
       "old": "(24,555)",
       "new": "(40,734)",
       "context": "| Loss before provision for income taxes | (32,737) | (133,088) | (24,555) | (141,896) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13768,
@@ -118,7 +132,8 @@
       "old": "$(32,935)",
       "new": "$(30,166)",
       "context": "| Net loss | $(32,935) | $(133,134) | $(24,917) | $(142,094) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13793,
@@ -126,7 +141,8 @@
       "old": "$(24,917)",
       "new": "$(41,096)",
       "context": "| Net loss | $(32,935) | $(133,134) | $(24,917) | $(142,094) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13860,
@@ -134,7 +150,8 @@
       "old": "$(0.27)",
       "new": "$(0.25)",
       "context": "| Net loss per share, basic and diluted | $(0.27) | $(1.13) | $(0.20) | $(1.20) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13880,
@@ -142,7 +159,8 @@
       "old": "$(0.20)",
       "new": "$(0.33)",
       "context": "| Net loss per share, basic and diluted | $(0.27) | $(1.13) | $(0.20) | $(1.20) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14182,
@@ -150,7 +168,8 @@
       "old": "(23,409)",
       "new": "(2,088)",
       "context": "| Change in cash flow hedge | \u2014 | 5,735 | (23,409) | 12,324 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14246,
@@ -158,7 +177,8 @@
       "old": "35",
       "new": "(2,734)",
       "context": "| Total other comprehensive income (loss) | 35 | 5,747 | (23,406) | 12,333 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14259,
@@ -166,7 +186,8 @@
       "old": "(23,406)",
       "new": "(7,227)",
       "context": "| Total other comprehensive income (loss) | 35 | 5,747 | (23,406) | 12,333 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14589,
@@ -174,7 +195,8 @@
       "old": "$(24,917)",
       "new": "$(41,096)",
       "context": "| Net loss | $(24,917) | $(142,094) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15106,
@@ -182,7 +204,8 @@
       "old": "(23,387)",
       "new": "(2,066)",
       "context": "| Unrealized loss (gain) on derivative contracts | (23,387) | 2,864 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20680,
@@ -190,7 +213,8 @@
       "old": "$(32,935)",
       "new": "$(30,166)",
       "context": "| Net loss | $(32,935) | $(133,134) | $(24,917) | $(142,094) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20705,
@@ -198,7 +222,8 @@
       "old": "$(24,917)",
       "new": "$(41,096)",
       "context": "| Net loss | $(32,935) | $(133,134) | $(24,917) | $(142,094) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20790,
@@ -206,7 +231,8 @@
       "old": "(6,529)",
       "new": "(9,298)",
       "context": "| Other (income) expense (1) | (6,529) | 3,401 | (26,837) | 4,075 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20808,
@@ -214,7 +240,8 @@
       "old": "(26,837)",
       "new": "(10,658)",
       "context": "| Other (income) expense (1) | (6,529) | 3,401 | (26,837) | 4,075 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21362,
@@ -222,7 +249,8 @@
       "old": "$(32,935)",
       "new": "$(30,166)",
       "context": "| Net loss | $(32,935) | $(133,134) | $(24,917) | $(142,094) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21387,
@@ -230,7 +258,8 @@
       "old": "$(24,917)",
       "new": "$(41,096)",
       "context": "| Net loss | $(32,935) | $(133,134) | $(24,917) | $(142,094) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21516,
@@ -238,7 +267,8 @@
       "old": "10,579",
       "new": "7,810",
       "context": "| Interest expense | 10,579 | 7,064 | 21,033 | 12,901 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21533,
@@ -246,7 +276,8 @@
       "old": "21,033",
       "new": "15,891",
       "context": "| Interest expense | 10,579 | 7,064 | 21,033 | 12,901 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21646,
@@ -254,7 +285,8 @@
       "old": "(1)",
       "new": "(6)",
       "context": "| Other (income) expense (1) | (6,529) | 3,401 | (26,837) | 4,075 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21670,
@@ -262,7 +294,8 @@
       "old": "(26,837)",
       "new": "(5,516)",
       "context": "| Other (income) expense (1) | (6,529) | 3,401 | (26,837) | 4,075 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22145,
@@ -270,7 +303,8 @@
       "old": "(19.2)%",
       "new": "(17.6)%",
       "context": "| Net loss margin | (19.2)% | (66.5)% | (7.7)% | (33.5)% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22165,
@@ -278,7 +312,8 @@
       "old": "(7.7)%",
       "new": "(12.7)%",
       "context": "| Net loss margin | (19.2)% | (66.5)% | (7.7)% | (33.5)% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22332,
@@ -286,7 +321,8 @@
       "old": "$(0.27)",
       "new": "$(0.25)",
       "context": "| Net loss per diluted share | $(0.27) | $(1.13) | $(0.20) | $(1.20) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22352,
@@ -294,7 +330,8 @@
       "old": "$(0.20)",
       "new": "$(0.33)",
       "context": "| Net loss per diluted share | $(0.27) | $(1.13) | $(0.20) | $(1.20) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 413,

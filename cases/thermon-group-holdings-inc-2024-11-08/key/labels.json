@@ -6,7 +6,8 @@
       "old": "$510",
       "new": "$515",
       "context": "| Total Revenue | $494.6 | $527 to $553 | $495 to $510 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 570,

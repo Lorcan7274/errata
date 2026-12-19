@@ -6,7 +6,8 @@
       "old": "$0.26",
       "new": "$0.29",
       "context": "Accordingly, GAAP diluted earnings per share was ($0.03), and diluted adjusted earnings per share was $0.26 based on the weighted-average common shares outstanding during the quarter.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 30502,
@@ -14,7 +15,8 @@
       "old": "$0.26",
       "new": "$0.29",
       "context": "| Diluted | $(0.11) | $0.26 | $(0.56) | $(0.20) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 30677,
@@ -22,7 +24,8 @@
       "old": "116,330,130",
       "new": "103,118,327",
       "context": "| Diluted | 85,569,351 | 116,330,130 | 83,765,896 | 89,450,038 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 520,

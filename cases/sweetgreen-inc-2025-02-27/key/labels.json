@@ -6,7 +6,8 @@
       "old": "5",
       "new": "(5)",
       "context": "\u2022Same-Store Sales Change of approximately 5-3%",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8086,
@@ -14,7 +15,8 @@
       "old": "3%",
       "new": "(3)%",
       "context": "\u2022Same-Store Sales Change of approximately 5-3%",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 614,

@@ -6,7 +6,8 @@
       "old": "$6.8",
       "new": "$5.7",
       "context": "(NASDAQ: HWBK), (the \u201cCompany\u201d), the bank holding company for Hawthorn Bank, reported first quarter 2026 net income of $6.8 million, or earnings per diluted share (\u201cEPS\u201d) of $0.98.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 308,
@@ -14,7 +15,8 @@
       "old": "$0.98",
       "new": "$0.83",
       "context": "(NASDAQ: HWBK), (the \u201cCompany\u201d), the bank holding company for Hawthorn Bank, reported first quarter 2026 net income of $6.8 million, or earnings per diluted share (\u201cEPS\u201d) of $0.98.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 365,
@@ -22,7 +24,8 @@
       "old": "$1.4",
       "new": "$0.4",
       "context": "\u2022Net income improved $1.4 million, or 25.9%, to $6.8 million from the first quarter 2025 (the \"prior year quarter\") and the efficiency ratio improved to 60.46% compared to 66.64% for the prior year quarter",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 382,
@@ -30,7 +33,8 @@
       "old": "25.9%",
       "new": "6.7%",
       "context": "\u2022Net income improved $1.4 million, or 25.9%, to $6.8 million from the first quarter 2025 (the \"prior year quarter\") and the efficiency ratio improved to 60.46% compared to 66.64% for the prior year quarter",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 392,
@@ -38,7 +42,8 @@
       "old": "$6.8",
       "new": "$5.7",
       "context": "\u2022Net income improved $1.4 million, or 25.9%, to $6.8 million from the first quarter 2025 (the \"prior year quarter\") and the efficiency ratio improved to 60.46% compared to 66.64% for the prior year quarter",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 497,
@@ -46,7 +51,8 @@
       "old": "60.46%",
       "new": "64.29%",
       "context": "\u2022Net income improved $1.4 million, or 25.9%, to $6.8 million from the first quarter 2025 (the \"prior year quarter\") and the efficiency ratio improved to 60.46% compared to 66.64% for the prior year quarter",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 559,
@@ -54,7 +60,8 @@
       "old": "$0.98",
       "new": "$0.83",
       "context": "\u2022EPS of $0.98, an improvement of $0.21 per share, or 27%, from the prior year quarter",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 584,
@@ -62,7 +69,8 @@
       "old": "$0.21",
       "new": "$0.06",
       "context": "\u2022EPS of $0.98, an improvement of $0.21 per share, or 27%, from the prior year quarter",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 604,
@@ -70,7 +78,8 @@
       "old": "27%",
       "new": "8%",
       "context": "\u2022EPS of $0.98, an improvement of $0.21 per share, or 27%, from the prior year quarter",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 984,
@@ -78,7 +87,8 @@
       "old": "1.49%",
       "new": "1.26%",
       "context": "\u2022Return on average assets and equity of 1.49% and 15.41%, respectively",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 994,
@@ -86,7 +96,8 @@
       "old": "15.41%",
       "new": "13.07%",
       "context": "\u2022Return on average assets and equity of 1.49% and 15.41%, respectively",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1289,
@@ -94,7 +105,8 @@
       "old": "0.47%",
       "new": null,
       "context": "\u2022Credit quality remained stable with non-performing assets to total loans of 0.47% compared to 0.21% in the prior year quarter",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 1307,
@@ -102,7 +114,8 @@
       "old": "0.21%",
       "new": null,
       "context": "\u2022Credit quality remained stable with non-performing assets to total loans of 0.47% compared to 0.21% in the prior year quarter",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 1402,
@@ -110,7 +123,8 @@
       "old": "15.91%",
       "new": "15.84%",
       "context": "\u2022Remained \"well capitalized\" with total risk-based capital of 15.91%",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1436,
@@ -118,7 +132,8 @@
       "old": "$25.58",
       "new": "$25.43",
       "context": "\u2022Book value per share was $25.58, an increase of $0.45, or 1.8%, compared to the prior quarter and $3.61, or 16.4%, compared to the prior year quarter",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1459,
@@ -126,7 +141,8 @@
       "old": "$0.45",
       "new": "$0.30",
       "context": "\u2022Book value per share was $25.58, an increase of $0.45, or 1.8%, compared to the prior quarter and $3.61, or 16.4%, compared to the prior year quarter",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1469,
@@ -134,7 +150,8 @@
       "old": "1.8%",
       "new": "1.2%",
       "context": "\u2022Book value per share was $25.58, an increase of $0.45, or 1.8%, compared to the prior quarter and $3.61, or 16.4%, compared to the prior year quarter",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1509,
@@ -142,7 +159,8 @@
       "old": "$3.61",
       "new": "$3.46",
       "context": "\u2022Book value per share was $25.58, an increase of $0.45, or 1.8%, compared to the prior quarter and $3.61, or 16.4%, compared to the prior year quarter",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 1519,
@@ -150,7 +168,8 @@
       "old": "16.4%",
       "new": "15.7%",
       "context": "\u2022Book value per share was $25.58, an increase of $0.45, or 1.8%, compared to the prior quarter and $3.61, or 16.4%, compared to the prior year quarter",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 1764,
@@ -158,7 +177,8 @@
       "old": "$1,855,229",
       "new": "$1,855,860",
       "context": "| Total assets | $1,855,229 | $1,894,850 | $1,883,423 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2005,
@@ -166,7 +186,8 @@
       "old": "176,419",
       "new": "175,386",
       "context": "| Total stockholders\u2019 equity | 176,419 | 174,229 | 153,411 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2099,
@@ -174,7 +195,8 @@
       "old": "$25.58",
       "new": "$25.43",
       "context": "| Book value per share | $25.58 | $25.13 | $21.97 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2214,
@@ -182,7 +204,8 @@
       "old": "0.98",
       "new": "0.83",
       "context": "| Diluted earnings per share (QTR) | 0.98 | 0.90 | 0.77 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2334,
@@ -190,7 +213,8 @@
       "old": "$6.8",
       "new": "$5.7",
       "context": "Net income for the first quarter 2026 was $6.8 million, an increase of $0.59 million, or 9.6%, from the prior quarter, and an increase of $1.4 million, or 25.9%, from the prior year quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2363,
@@ -198,7 +222,8 @@
       "old": "$0.59",
       "new": "$0.44",
       "context": "Net income for the first quarter 2026 was $6.8 million, an increase of $0.59 million, or 9.6%, from the prior quarter, and an increase of $1.4 million, or 25.9%, from the prior year quarter.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 2381,
@@ -206,7 +231,8 @@
       "old": "9.6%",
       "new": "7.1%",
       "context": "Net income for the first quarter 2026 was $6.8 million, an increase of $0.59 million, or 9.6%, from the prior quarter, and an increase of $1.4 million, or 25.9%, from the prior year quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2430,
@@ -214,7 +240,8 @@
       "old": "$1.4",
       "new": "$0.4",
       "context": "Net income for the first quarter 2026 was $6.8 million, an increase of $0.59 million, or 9.6%, from the prior quarter, and an increase of $1.4 million, or 25.9%, from the prior year quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2447,
@@ -222,7 +249,8 @@
       "old": "25.9%",
       "new": "6.7%",
       "context": "Net income for the first quarter 2026 was $6.8 million, an increase of $0.59 million, or 9.6%, from the prior quarter, and an increase of $1.4 million, or 25.9%, from the prior year quarter.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 2499,
@@ -230,7 +258,8 @@
       "old": "$0.98",
       "new": null,
       "context": "EPS improved to $0.98 for the first quarter 2026 compared to $0.90 for the prior quarter and $0.77 for the prior year quarter.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3879,
@@ -238,7 +267,8 @@
       "old": "$4.4",
       "new": "$3.1",
       "context": "Total non-interest income for the first quarter 2026 was $4.4 million, an increase of $0.8 million, or 21.0%, from the prior quarter, and an increase of $0.9 million, or 25.3%, from the prior year quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3908,
@@ -246,7 +276,8 @@
       "old": "$0.8",
       "new": "$0.5",
       "context": "Total non-interest income for the first quarter 2026 was $4.4 million, an increase of $0.8 million, or 21.0%, from the prior quarter, and an increase of $0.9 million, or 25.3%, from the prior year quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3925,
@@ -254,7 +285,8 @@
       "old": "21.0%",
       "new": "14.6%",
       "context": "Total non-interest income for the first quarter 2026 was $4.4 million, an increase of $0.8 million, or 21.0%, from the prior quarter, and an increase of $0.9 million, or 25.3%, from the prior year quarter.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 3975,
@@ -262,7 +294,8 @@
       "old": "$0.9",
       "new": "$0.4",
       "context": "Total non-interest income for the first quarter 2026 was $4.4 million, an increase of $0.8 million, or 21.0%, from the prior quarter, and an increase of $0.9 million, or 25.3%, from the prior year quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3992,
@@ -270,7 +303,8 @@
       "old": "25.3%",
       "new": "10.5%",
       "context": "Total non-interest income for the first quarter 2026 was $4.4 million, an increase of $0.8 million, or 21.0%, from the prior quarter, and an increase of $0.9 million, or 25.3%, from the prior year quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4221,
@@ -278,7 +312,8 @@
       "old": "3.7%",
       "new": "4.0%",
       "context": "Total non-interest expense for the first quarter 2026 was $13.0 million, a decrease of $0.3 million, or 2.2%, from the prior quarter, and an increase of $0.5 million, or 3.7%, from the prior year quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4301,
@@ -286,7 +321,8 @@
       "old": "60.46%",
       "new": "64.29%",
       "context": "The first quarter 2026 efficiency ratio was 60.46% compared to 62.64% and 66.64% for the prior quarter and prior year quarter, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7206,
@@ -294,7 +330,8 @@
       "old": "15.91%",
       "new": "15.84%",
       "context": "At March 31, 2026, capital ratios were as follows: total risk-based capital to risk-weighted assets 15.91%; tier 1 capital to risk-weighted assets 14.66%; common equity tier 1 11.61%; tier 1 leverage 12.40%; and common equity to assets 9.51%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7253,
@@ -302,7 +339,8 @@
       "old": "14.66%",
       "new": "14.59%",
       "context": "At March 31, 2026, capital ratios were as follows: total risk-based capital to risk-weighted assets 15.91%; tier 1 capital to risk-weighted assets 14.66%; common equity tier 1 11.61%; tier 1 leverage 12.40%; and common equity to assets 9.51%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7282,
@@ -310,7 +348,8 @@
       "old": "11.61%",
       "new": "11.54%",
       "context": "At March 31, 2026, capital ratios were as follows: total risk-based capital to risk-weighted assets 15.91%; tier 1 capital to risk-weighted assets 14.66%; common equity tier 1 11.61%; tier 1 leverage 12.40%; and common equity to assets 9.51%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7306,
@@ -318,7 +357,8 @@
       "old": "12.40%",
       "new": "12.34%",
       "context": "At March 31, 2026, capital ratios were as follows: total risk-based capital to risk-weighted assets 15.91%; tier 1 capital to risk-weighted assets 14.66%; common equity tier 1 11.61%; tier 1 leverage 12.40%; and common equity to assets 9.51%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7342,
@@ -326,7 +366,8 @@
       "old": "9.51%",
       "new": "9.45%",
       "context": "At March 31, 2026, capital ratios were as follows: total risk-based capital to risk-weighted assets 15.91%; tier 1 capital to risk-weighted assets 14.66%; common equity tier 1 11.61%; tier 1 leverage 12.40%; and common equity to assets 9.51%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8633,
@@ -334,7 +375,8 @@
       "old": "4,338",
       "new": "3,101",
       "context": "| Non-interest income | 4,338 | 3,585 | 3,463 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8743,
@@ -342,7 +384,8 @@
       "old": "12,963",
       "new": "13,003",
       "context": "| Non-interest expense | 12,963 | 13,258 | 12,499 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8789,
@@ -350,7 +393,8 @@
       "old": "8,409",
       "new": "7,132",
       "context": "| Pre-tax income | 8,409 | 7,545 | 6,596 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8830,
@@ -358,7 +402,8 @@
       "old": "1,633",
       "new": "1,389",
       "context": "| Income taxes | 1,633 | 1,360 | 1,213 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8869,
@@ -366,7 +411,8 @@
       "old": "$6,776",
       "new": "$5,743",
       "context": "| Net income | $6,776 | $6,185 | $5,383 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8940,
@@ -374,7 +420,8 @@
       "old": "$0.98",
       "new": "$0.83",
       "context": "| Basic: | $0.98 | $0.90 | $0.77 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8977,
@@ -382,7 +429,8 @@
       "old": "$0.98",
       "new": "$0.83",
       "context": "| Diluted: | $0.98 | $0.90 | $0.77 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 9266,
@@ -390,7 +438,8 @@
       "old": "1.49%",
       "new": "1.26%",
       "context": "| Return on average assets | 1.49% | 1.33% | 1.20% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 9326,
@@ -398,7 +447,8 @@
       "old": "15.41",
       "new": "13.07",
       "context": "| Return on average common equity | 15.41 | 14.47 | 14.29 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 9422,
@@ -406,7 +456,8 @@
       "old": "60.46",
       "new": "64.29",
       "context": "| Efficiency ratio | 60.46 | 62.64 | 66.64 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 9681,
@@ -414,7 +465,8 @@
       "old": "0.00%",
       "new": "0.01%",
       "context": "| Net charge-offs to average loans (b) | 0.02% | 0.30% | 0.00% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 10195,
@@ -422,7 +474,8 @@
       "old": "9.51",
       "new": "9.45",
       "context": "| Period-end stockholders' equity to period-end assets | 9.51 | 9.19 | 8.15 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 10251,
@@ -430,7 +483,8 @@
       "old": "15.91",
       "new": "15.84",
       "context": "| Total risk-based capital ratio | 15.91 | 15.49 | 14.94 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 10311,
@@ -438,7 +492,8 @@
       "old": "14.66",
       "new": "14.59",
       "context": "| Tier 1 risk-based capital ratio | 14.66 | 14.24 | 13.69 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 10368,
@@ -446,7 +501,8 @@
       "old": "11.61",
       "new": "11.54",
       "context": "| Common equity Tier 1 capital | 11.61 | 11.23 | 10.64 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 10418,
@@ -454,7 +510,8 @@
       "old": "12.40",
       "new": "12.34",
       "context": "| Tier 1 leverage ratio | 12.40 | 12.12 | 11.64 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 245,

@@ -48,7 +48,7 @@
 {"adsh": "0001433642-20-000010", "company": "Hamilton Lane INC", "case_id": null}
 {"adsh": "0001558370-20-000578", "company": "EMCORE CORP", "case_id": "emcore-corp-2020-02-06"}
 {"adsh": "0001564590-20-003893", "company": "MYRIAD GENETICS INC", "case_id": "myriad-genetics-inc-2020-02-07"}
-{"adsh": "0001570585-20-000032", "company": "Liberty Global Ltd.", "case_id": "liberty-global-ltd-2020-02-14"}
+{"adsh": "0001570585-20-000032", "company": "Liberty Global Ltd.", "case_id": null, "excluded": "rewritten release, not a correction"}
 {"adsh": "0000842518-20-000005", "company": "EVANS BANCORP INC", "case_id": "evans-bancorp-inc-2020-02-18"}
 {"adsh": "0001410384-20-000013", "company": "Q2 Holdings, Inc.", "case_id": "q2-holdings-inc-2020-02-20"}
 {"adsh": "0001458412-20-000008", "company": "CROSSFIRST BANKSHARES, INC.", "case_id": "crossfirst-bankshares-inc-2020-02-24"}
@@ -198,7 +198,7 @@
 {"adsh": "0001437749-23-014716", "company": "Planet 13 Holdings Inc.", "case_id": null}
 {"adsh": "0001157523-23-000933", "company": "Nutanix, Inc.", "case_id": "nutanix-inc-2023-06-02"}
 {"adsh": "0001171843-23-004280", "company": "WORTHINGTON ENTERPRISES, INC.", "case_id": null}
-{"adsh": "0001232582-23-000076", "company": "ASHFORD HOSPITALITY TRUST INC", "case_id": "ashford-hospitality-trust-inc-2023-08-02"}
+{"adsh": "0001232582-23-000076", "company": "ASHFORD HOSPITALITY TRUST INC", "case_id": null, "excluded": "rewritten release, not a correction"}
 {"adsh": "0001436126-23-000034", "company": "Mistras Group, Inc.", "case_id": null}
 {"adsh": "0001171843-23-004984", "company": "Clearfield, Inc.", "case_id": "clearfield-inc-2023-08-04"}
 {"adsh": "0001857853-23-000087", "company": "Traeger, Inc.", "case_id": "traeger-inc-2023-08-08"}
@@ -273,9 +273,9 @@
 {"adsh": "0001213900-25-032468", "company": "ABVC BIOPHARMA, INC.", "case_id": "abvc-biopharma-inc-2025-04-16"}
 {"adsh": "0001193125-25-084294", "company": "AstroNova, Inc.", "case_id": "astronova-inc-2025-04-17"}
 {"adsh": "0000016058-25-000049", "company": "CACI INTERNATIONAL INC /DE/", "case_id": "caci-international-inc-de-2025-04-24"}
-{"adsh": "0001104659-25-041314", "company": "Primis Financial Corp.", "case_id": "primis-financial-corp-2025-04-29"}
+{"adsh": "0001104659-25-041314", "company": "Primis Financial Corp.", "case_id": null, "excluded": "rewritten release, not a correction"}
 {"adsh": "0001567925-25-000045", "company": "Sila Realty Trust, Inc.", "case_id": "sila-realty-trust-inc-2025-05-09"}
-{"adsh": "0001104659-25-047951", "company": "Primis Financial Corp.", "case_id": "primis-financial-corp-2025-05-14"}
+{"adsh": "0001104659-25-047951", "company": "Primis Financial Corp.", "case_id": null, "excluded": "rewritten release, not a correction"}
 {"adsh": "0000950170-25-072653", "company": "Drilling Tools International Corp", "case_id": null}
 {"adsh": "0001628280-25-025996", "company": "SPRUCE POWER HOLDING CORP", "case_id": "spruce-power-holding-corp-2025-05-15"}
 {"adsh": "0001628280-25-026019", "company": "Katapult Holdings, Inc.", "case_id": "katapult-holdings-inc-2025-05-15"}
@@ -289,7 +289,7 @@
 {"adsh": "0001647639-25-000099", "company": "Upstart Holdings, Inc.", "case_id": "upstart-holdings-inc-2025-08-06"}
 {"adsh": "0001628280-25-038604", "company": "Inotiv, Inc.", "case_id": "inotiv-inc-2025-08-07"}
 {"adsh": "0001655210-25-000156", "company": "BEYOND MEAT, INC.", "case_id": "beyond-meat-inc-2025-08-08"}
-{"adsh": "0001104659-25-076231", "company": "Primis Financial Corp.", "case_id": "primis-financial-corp-2025-08-11"}
+{"adsh": "0001104659-25-076231", "company": "Primis Financial Corp.", "case_id": null, "excluded": "rewritten release, not a correction"}
 {"adsh": "0001628280-25-039392", "company": "Esperion Therapeutics, Inc.", "case_id": "esperion-therapeutics-inc-2025-08-11"}
 {"adsh": "0001628280-25-039959", "company": "Absci Corp", "case_id": null}
 {"adsh": "0000950170-25-109637", "company": "HCW Biologics Inc.", "case_id": "hcw-biologics-inc-2025-08-18"}
@@ -304,7 +304,7 @@
 {"adsh": "0001819810-26-000019", "company": "Redwire Corp", "case_id": "redwire-corp-2026-02-26"}
 {"adsh": "0001753539-26-000014", "company": "BlackSky Technology Inc.", "case_id": "blacksky-technology-inc-2026-03-02"}
 {"adsh": "0001104659-26-023572", "company": "Latham Group, Inc.", "case_id": "latham-group-inc-2026-03-04"}
-{"adsh": "0001562762-26-000039", "company": "CATO CORP", "case_id": "cato-corp-2026-03-25"}
+{"adsh": "0001562762-26-000039", "company": "CATO CORP", "case_id": null}
 {"adsh": "0000737875-26-000013", "company": "FIRST KEYSTONE CORP", "case_id": "first-keystone-corp-2026-03-31"}
 {"adsh": "0001493152-26-014536", "company": "Quality Industrial Corp.", "case_id": "quality-industrial-corp-2026-04-01"}
 {"adsh": "0001655210-26-000027", "company": "BEYOND MEAT, INC.", "case_id": "beyond-meat-inc-2026-04-09"}

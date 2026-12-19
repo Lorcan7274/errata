@@ -6,7 +6,8 @@
       "old": "1",
       "new": null,
       "context": "EBITDA WC, Cash Restructuring & Deferred Payments Cash Taxes Cash Interest Cash CapEx Free Cash Flow before Dividends before CapEx & Other Actions 1 = Change vs.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 673,

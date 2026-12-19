@@ -6,7 +6,8 @@
       "old": "42",
       "new": "13",
       "context": "| Natural Gas Liquids \u201cNGL\u201d (MBbl) | 42 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2639,
@@ -14,7 +15,8 @@
       "old": "13",
       "new": "42",
       "context": "| Natural Gas (MMcf) | 13 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 25,

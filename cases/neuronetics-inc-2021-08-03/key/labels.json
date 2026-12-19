@@ -6,7 +6,8 @@
       "old": "37",
       "new": "36",
       "context": "For the three months ended June 30, 2021 and 2020, the Company sold 37 and 35 systems, respectively, during each period.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 281,

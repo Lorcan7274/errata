@@ -6,7 +6,8 @@
       "old": "77",
       "new": null,
       "context": "\u00b7                  Adjusted EBITDA of $436 million$77 million",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 757,

@@ -6,7 +6,8 @@
       "old": "$59.6",
       "new": "$19.6",
       "context": "The aggregate purchase price was $59.6 million in cash and an amount of contingent consideration, which is still being valued.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 551,

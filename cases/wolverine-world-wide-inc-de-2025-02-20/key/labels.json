@@ -6,7 +6,8 @@
       "old": "44.5%",
       "new": "45.5%",
       "context": "| Gross Margin - Fiscal 2025 Full Year | 44.5% |  | 44.5% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 38897,
@@ -14,7 +15,8 @@
       "old": "44.5%",
       "new": "45.5%",
       "context": "| Gross Margin - Fiscal 2025 Full Year | 44.5% |  | 44.5% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 751,

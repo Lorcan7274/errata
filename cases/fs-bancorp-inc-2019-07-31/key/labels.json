@@ -6,7 +6,8 @@
       "old": "$1.15",
       "new": "$0.98",
       "context": "| Diluted earnings per share (GAAP) | $1.15 | $2.35 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 43602,
@@ -14,7 +15,8 @@
       "old": "$2.35",
       "new": "$2.12",
       "context": "| Diluted earnings per share (GAAP) | $1.15 | $2.35 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 1161,

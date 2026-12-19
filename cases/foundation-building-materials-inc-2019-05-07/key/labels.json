@@ -6,7 +6,8 @@
       "old": "$112.46",
       "new": "$0.11",
       "context": "| Earnings (loss) from continuing operations per share - basic | $112.46 | $(52.80) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11423,
@@ -14,7 +15,8 @@
       "old": "$(52.80)",
       "new": "$(0.05)",
       "context": "| Earnings (loss) from continuing operations per share - basic | $112.46 | $(52.80) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11501,
@@ -22,7 +24,8 @@
       "old": "$112.42",
       "new": "$0.11",
       "context": "| Earnings (loss) from continuing operations per share - diluted | $112.42 | $(52.80) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11511,
@@ -30,7 +33,8 @@
       "old": "$(52.80)",
       "new": "$(0.05)",
       "context": "| Earnings (loss) from continuing operations per share - diluted | $112.42 | $(52.80) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11589,
@@ -38,7 +42,8 @@
       "old": "$(31.35)",
       "new": "$(0.03)",
       "context": "| (Loss) earnings from discontinued operations per share - basic | $(31.35) | $28.24 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11600,
@@ -46,7 +51,8 @@
       "old": "$28.24",
       "new": "$0.03",
       "context": "| (Loss) earnings from discontinued operations per share - basic | $(31.35) | $28.24 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11678,
@@ -54,7 +60,8 @@
       "old": "$(31.34)",
       "new": "$(0.03)",
       "context": "| (Loss) earnings from discontinued operations per share - diluted | $(31.34) | $28.24 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11689,
@@ -62,7 +69,8 @@
       "old": "$28.24",
       "new": "$0.03",
       "context": "| (Loss) earnings from discontinued operations per share - diluted | $(31.34) | $28.24 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11745,
@@ -70,7 +78,8 @@
       "old": "$81.10",
       "new": "$0.08",
       "context": "| Earnings (loss) earnings per share - basic | $81.10 | $(24.56) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11754,
@@ -78,7 +87,8 @@
       "old": "$(24.56)",
       "new": "$(0.02)",
       "context": "| Earnings (loss) earnings per share - basic | $81.10 | $(24.56) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11805,
@@ -86,7 +96,8 @@
       "old": "$81.08",
       "new": "$0.08",
       "context": "| Earnings (loss) per share - diluted | $81.08 | $(24.56) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11814,
@@ -94,7 +105,8 @@
       "old": "$(24.56)",
       "new": "$(0.02)",
       "context": "| Earnings (loss) per share - diluted | $81.08 | $(24.56) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11882,
@@ -102,7 +114,8 @@
       "old": "42,932.024",
       "new": "42,932,024",
       "context": "| Basic | 42,932.024 | 42,879.874 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11895,
@@ -110,7 +123,8 @@
       "old": "42,879.874",
       "new": "42,879,874",
       "context": "| Basic | 42,932.024 | 42,879.874 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11920,
@@ -118,7 +132,8 @@
       "old": "42,944.829",
       "new": "42,944,829",
       "context": "| Diluted | 42,944.829 | 42,879.874 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11933,
@@ -126,7 +141,8 @@
       "old": "42,879.874",
       "new": "42,879,874",
       "context": "| Diluted | 42,944.829 | 42,879.874 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26299,
@@ -134,7 +150,8 @@
       "old": "$112.46",
       "new": "$0.11",
       "context": "| Basic | $112.46 | $(52.80) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26309,
@@ -142,7 +159,8 @@
       "old": "$(52.80)",
       "new": "$(0.05)",
       "context": "| Basic | $112.46 | $(52.80) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26332,
@@ -150,7 +168,8 @@
       "old": "$112.42",
       "new": "$0.11",
       "context": "| Diluted | $112.42 | $(52.80) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26342,
@@ -158,7 +177,8 @@
       "old": "$(52.80)",
       "new": "$(0.05)",
       "context": "| Diluted | $112.42 | $(52.80) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26417,
@@ -166,7 +186,8 @@
       "old": "$141.32",
       "new": "$0.14",
       "context": "| Basic | $141.32 | $(25.14) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26427,
@@ -174,7 +195,8 @@
       "old": "$(25.14)",
       "new": "$(0.03)",
       "context": "| Basic | $141.32 | $(25.14) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26450,
@@ -182,7 +204,8 @@
       "old": "$141.27",
       "new": "$0.14",
       "context": "| Diluted | $141.27 | $(25.14) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26460,
@@ -190,7 +213,8 @@
       "old": "$(25.14)",
       "new": "$(0.03)",
       "context": "| Diluted | $141.27 | $(25.14) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26528,
@@ -198,7 +222,8 @@
       "old": "42,932.024",
       "new": "42,932,024",
       "context": "| Basic | 42,932.024 | 42,879.874 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26541,
@@ -206,7 +231,8 @@
       "old": "42,879.874",
       "new": "42,879,874",
       "context": "| Basic | 42,932.024 | 42,879.874 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26566,
@@ -214,7 +240,8 @@
       "old": "42,944.829",
       "new": "42,944,829",
       "context": "| Diluted | 42,944.829 | 42,879.874 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26579,
@@ -222,7 +249,8 @@
       "old": "42,879.874",
       "new": "42,879,874",
       "context": "| Diluted | 42,944.829 | 42,879.874 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 458,

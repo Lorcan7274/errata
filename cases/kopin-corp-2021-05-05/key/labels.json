@@ -6,7 +6,8 @@
       "old": "3,523,377",
       "new": null,
       "context": "| Selling, general and administration | 3,523,377 | 3,342,736 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15515,
@@ -14,7 +15,8 @@
       "old": "3,342,736",
       "new": null,
       "context": "| Selling, general and administration | 3,523,377 | 3,342,736 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15532,
@@ -22,7 +24,8 @@
       "old": "13,483,348",
       "new": null,
       "context": "|  | 13,483,348 | 11,330,331 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15545,
@@ -30,7 +33,8 @@
       "old": "11,330,331",
       "new": null,
       "context": "|  | 13,483,348 | 11,330,331 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15583,
@@ -38,7 +42,8 @@
       "old": "(1,806,979)",
       "new": null,
       "context": "| Loss from operations | (1,806,979) | (3,451,726) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15597,
@@ -46,7 +51,8 @@
       "old": "(3,451,726)",
       "new": null,
       "context": "| Loss from operations | (1,806,979) | (3,451,726) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15643,
@@ -54,7 +60,8 @@
       "old": "36,585",
       "new": null,
       "context": "| Other income (expense), net | 36,585 | (86,909) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15652,
@@ -62,7 +69,8 @@
       "old": "(86,909)",
       "new": null,
       "context": "| Other income (expense), net | 36,585 | (86,909) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15728,
@@ -70,7 +78,8 @@
       "old": "(1,770,394)",
       "new": null,
       "context": "| Loss before provision for income taxes and net loss (income) | (1,770,394) | (3,538,635) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15742,
@@ -78,7 +87,8 @@
       "old": "(3,538,635)",
       "new": null,
       "context": "| Loss before provision for income taxes and net loss (income) | (1,770,394) | (3,538,635) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15813,
@@ -86,7 +96,8 @@
       "old": "(33,000)",
       "new": null,
       "context": "| Tax provision | (33,000) | (29,000) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15824,
@@ -94,7 +105,8 @@
       "old": "(29,000)",
       "new": null,
       "context": "| Tax provision | (33,000) | (29,000) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15848,
@@ -102,7 +114,8 @@
       "old": "(1,803,394)",
       "new": null,
       "context": "| Net loss | (1,803,394) | (3,567,635) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15862,
@@ -110,7 +123,8 @@
       "old": "(3,567,635)",
       "new": null,
       "context": "| Net loss | (1,803,394) | (3,567,635) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15938,
@@ -118,7 +132,8 @@
       "old": "39,485",
       "new": null,
       "context": "| Net loss (income) attributable to noncontrolling interest | 39,485 | 61,472 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15947,
@@ -126,7 +141,8 @@
       "old": "61,472",
       "new": null,
       "context": "| Net loss (income) attributable to noncontrolling interest | 39,485 | 61,472 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16003,
@@ -134,7 +150,8 @@
       "old": "$(1,763,909)",
       "new": null,
       "context": "| Net loss attributable to Kopin Corporation | $(1,763,909) | $(3,506,163) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16018,
@@ -142,7 +159,8 @@
       "old": "$(3,506,163)",
       "new": null,
       "context": "| Net loss attributable to Kopin Corporation | $(1,763,909) | $(3,506,163) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16085,
@@ -150,7 +168,8 @@
       "old": "$(0.02)",
       "new": null,
       "context": "| Basic and diluted | $(0.02) | $(0.04) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16095,
@@ -158,7 +177,8 @@
       "old": "$(0.04)",
       "new": null,
       "context": "| Basic and diluted | $(0.02) | $(0.04) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16191,
@@ -166,7 +186,8 @@
       "old": "87,378,288",
       "new": null,
       "context": "| Basic and diluted | 87,378,288 | 82,536,416 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16204,
@@ -174,7 +195,8 @@
       "old": "82,536,416",
       "new": null,
       "context": "| Basic and diluted | 87,378,288 | 82,536,416 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16464,
@@ -182,7 +204,8 @@
       "old": "$7,568,845",
       "new": null,
       "context": "| Net product revenues | $7,568,845 | $5,919,206 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16477,
@@ -190,7 +213,8 @@
       "old": "$5,919,206",
       "new": null,
       "context": "| Net product revenues | $7,568,845 | $5,919,206 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16519,
@@ -198,7 +222,8 @@
       "old": "3,560,743",
       "new": null,
       "context": "| Research and development | 3,560,743 | 1,959,399 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16531,
@@ -206,7 +231,8 @@
       "old": "1,959,399",
       "new": null,
       "context": "| Research and development | 3,560,743 | 1,959,399 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16562,
@@ -214,7 +240,8 @@
       "old": "546,781",
       "new": null,
       "context": "| Other revenues | 546,781 | - |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16572,
@@ -222,7 +249,8 @@
       "old": "-",
       "new": null,
       "context": "| Other revenues | 546,781 | - |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16581,
@@ -230,7 +258,8 @@
       "old": "11,676,369",
       "new": null,
       "context": "|  | 11,676,369 | 7,878,605 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16594,
@@ -238,7 +267,8 @@
       "old": "7,878,605",
       "new": null,
       "context": "|  | 11,676,369 | 7,878,605 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16655,
@@ -246,7 +276,8 @@
       "old": "6,396,671",
       "new": null,
       "context": "| Cost of product revenues | 6,396,671 | 5,647,847 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16667,
@@ -254,7 +285,8 @@
       "old": "5,647,847",
       "new": null,
       "context": "| Cost of product revenues | 6,396,671 | 5,647,847 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16708,
@@ -262,7 +294,8 @@
       "old": "3,563,300",
       "new": null,
       "context": "| Research and development | 3,563,300 | 2,339,748 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16720,
@@ -270,7 +303,8 @@
       "old": "2,339,748",
       "new": null,
       "context": "| Research and development | 3,563,300 | 2,339,748 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 184,

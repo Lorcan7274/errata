@@ -45,7 +45,8 @@ def canonical(text: str, core: str) -> str:
     d = Decimal(core.replace(",", ""))
     if d == 0:
         return "0"
-    neg = ("(" in text and ")" in text) or any(c in text for c in MINUS)
+    # One parenthesis is enough, so "(1", "1)" and "(1)" all read the same.
+    neg = "(" in text or ")" in text or any(c in text for c in MINUS)
     return format((-d if neg else d).normalize(), "f")
 
 

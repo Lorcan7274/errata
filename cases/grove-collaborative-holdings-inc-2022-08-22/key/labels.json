@@ -6,7 +6,8 @@
       "old": "$(3.97)",
       "new": "$(3.38)",
       "context": "| Net loss per share attributable to common stockholders, basic and diluted | $(1.06) | $(3.97) | $(3.86) | $(9.13) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18854,
@@ -14,7 +15,8 @@
       "old": "$(9.13)",
       "new": "$(8.17)",
       "context": "| Net loss per share attributable to common stockholders, basic and diluted | $(1.06) | $(3.97) | $(3.86) | $(9.13) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18997,
@@ -22,7 +24,8 @@
       "old": "7,182,025",
       "new": "8,446,353",
       "context": "| Weighted-average shares used in computing net loss per share attributable to common stockholders, basic and diluted | 33,384,292 | 7,182,025 | 21,419,222 | 7,277,677 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19022,
@@ -30,7 +33,8 @@
       "old": "7,277,677",
       "new": "8,125,747",
       "context": "| Weighted-average shares used in computing net loss per share attributable to common stockholders, basic and diluted | 33,384,292 | 7,182,025 | 21,419,222 | 7,277,677 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 310,

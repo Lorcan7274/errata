@@ -6,7 +6,8 @@
       "old": "130,130",
       "new": "15,086",
       "context": "| Mortgage-backed securities | 130,130 | 14,693 | 24,772 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3591,
@@ -14,7 +15,8 @@
       "old": "24,772",
       "new": "393",
       "context": "| Mortgage-backed securities | 130,130 | 14,693 | 24,772 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 134,

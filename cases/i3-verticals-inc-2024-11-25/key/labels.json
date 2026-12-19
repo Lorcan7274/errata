@@ -6,7 +6,8 @@
       "old": "$11.2",
       "new": "$6.3",
       "context": "\u2022Fourth quarter net income from continuing operations attributable to i3 Verticals, Inc. was $11.2 million, compared to net income from continuing operations attributable to i3 Verticals, Inc. of $1.3 million in the prior year's quarter; full year net loss from continuing operations attributable to i3 Verticals, Inc. was $5.3 million, compared to a net loss from continuing operations attributable to i3 Verticals, Inc. of $15.5 million for the year ended September 30, 2023.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 1237,
@@ -14,7 +15,8 @@
       "old": "$1.3",
       "new": "$0.6",
       "context": "\u2022Fourth quarter net income from continuing operations attributable to i3 Verticals, Inc. was $11.2 million, compared to net income from continuing operations attributable to i3 Verticals, Inc. of $1.3 million in the prior year's quarter; full year net loss from continuing operations attributable to i3 Verticals, Inc. was $5.3 million, compared to a net loss from continuing operations attributable to i3 Verticals, Inc. of $15.5 million for the year ended September 30, 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1364,
@@ -22,7 +24,8 @@
       "old": "$5.3",
       "new": "$8.9",
       "context": "\u2022Fourth quarter net income from continuing operations attributable to i3 Verticals, Inc. was $11.2 million, compared to net income from continuing operations attributable to i3 Verticals, Inc. of $1.3 million in the prior year's quarter; full year net loss from continuing operations attributable to i3 Verticals, Inc. was $5.3 million, compared to a net loss from continuing operations attributable to i3 Verticals, Inc. of $15.5 million for the year ended September 30, 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1466,
@@ -30,7 +33,8 @@
       "old": "$15.5",
       "new": "$15.8",
       "context": "\u2022Fourth quarter net income from continuing operations attributable to i3 Verticals, Inc. was $11.2 million, compared to net income from continuing operations attributable to i3 Verticals, Inc. of $1.3 million in the prior year's quarter; full year net loss from continuing operations attributable to i3 Verticals, Inc. was $5.3 million, compared to a net loss from continuing operations attributable to i3 Verticals, Inc. of $15.5 million for the year ended September 30, 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2299,
@@ -38,7 +42,8 @@
       "old": "$0.23",
       "new": "$0.20",
       "context": "\u2022Fourth quarter diluted net income per share attributable to Class A common stock from continuing operations was $0.23, compared to a diluted net loss per share of $0.02 in the prior year's fourth quarter; full year diluted net loss per share attributable to Class A common stock from continuing operations was $0.34, compared to a diluted net loss per share of $0.67 in the prior year.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2497,
@@ -46,7 +51,8 @@
       "old": "$0.34",
       "new": "$0.38",
       "context": "\u2022Fourth quarter diluted net income per share attributable to Class A common stock from continuing operations was $0.23, compared to a diluted net loss per share of $0.02 in the prior year's fourth quarter; full year diluted net loss per share attributable to Class A common stock from continuing operations was $0.34, compared to a diluted net loss per share of $0.67 in the prior year.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2548,
@@ -54,7 +60,8 @@
       "old": "$0.67",
       "new": "$0.68",
       "context": "\u2022Fourth quarter diluted net income per share attributable to Class A common stock from continuing operations was $0.23, compared to a diluted net loss per share of $0.02 in the prior year's fourth quarter; full year diluted net loss per share attributable to Class A common stock from continuing operations was $0.34, compared to a diluted net loss per share of $0.67 in the prior year.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16695,
@@ -62,7 +69,8 @@
       "old": "(4,134)",
       "new": "689",
       "context": "| Net loss from continuing operations attributable to non-controlling interest | (4,134) | (2,506) |  | (8,078) | (8,208) |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16705,
@@ -70,7 +78,8 @@
       "old": "(2,506)",
       "new": "(1,811)",
       "context": "| Net loss from continuing operations attributable to non-controlling interest | (4,134) | (2,506) |  | (8,078) | (8,208) |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16718,
@@ -78,7 +87,8 @@
       "old": "(8,078)",
       "new": "(4,424)",
       "context": "| Net loss from continuing operations attributable to non-controlling interest | (4,134) | (2,506) |  | (8,078) | (8,208) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16728,
@@ -86,7 +96,8 @@
       "old": "(8,208)",
       "new": "(7,863)",
       "context": "| Net loss from continuing operations attributable to non-controlling interest | (4,134) | (2,506) |  | (8,078) | (8,208) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16826,
@@ -94,7 +105,8 @@
       "old": "64,768",
       "new": "59,945",
       "context": "| Net income from discontinued operations attributable to non-controlling interest | 64,768 | 1,407 |  | 69,867 | 6,367 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16835,
@@ -102,7 +114,8 @@
       "old": "1,407",
       "new": "712",
       "context": "| Net income from discontinued operations attributable to non-controlling interest | 64,768 | 1,407 |  | 69,867 | 6,367 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16846,
@@ -110,7 +123,8 @@
       "old": "69,867",
       "new": "66,213",
       "context": "| Net income from discontinued operations attributable to non-controlling interest | 64,768 | 1,407 |  | 69,867 | 6,367 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16855,
@@ -118,7 +132,8 @@
       "old": "6,367",
       "new": "6,022",
       "context": "| Net income from discontinued operations attributable to non-controlling interest | 64,768 | 1,407 |  | 69,867 | 6,367 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17063,
@@ -126,7 +141,8 @@
       "old": "11,152",
       "new": "6,329",
       "context": "| Net income (loss) from continuing operations attributable to i3 Verticals, Inc. | 11,152 | 1,264 |  | (5,268) | (15,477) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17072,
@@ -134,7 +150,8 @@
       "old": "1,264",
       "new": "569",
       "context": "| Net income (loss) from continuing operations attributable to i3 Verticals, Inc. | 11,152 | 1,264 |  | (5,268) | (15,477) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17083,
@@ -142,7 +159,8 @@
       "old": "(5,268)",
       "new": "(8,922)",
       "context": "| Net income (loss) from continuing operations attributable to i3 Verticals, Inc. | 11,152 | 1,264 |  | (5,268) | (15,477) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17093,
@@ -150,7 +168,8 @@
       "old": "(15,477)",
       "new": "(15,822)",
       "context": "| Net income (loss) from continuing operations attributable to i3 Verticals, Inc. | 11,152 | 1,264 |  | (5,268) | (15,477) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17186,
@@ -158,7 +177,8 @@
       "old": "106,758",
       "new": "111,581",
       "context": "| Net income from discontinued operations attributable to i3 Verticals, Inc. | 106,758 | 3,284 |  | 118,609 | 14,666 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17196,
@@ -166,7 +186,8 @@
       "old": "3,284",
       "new": "3,979",
       "context": "| Net income from discontinued operations attributable to i3 Verticals, Inc. | 106,758 | 3,284 |  | 118,609 | 14,666 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17207,
@@ -174,7 +195,8 @@
       "old": "118,609",
       "new": "122,263",
       "context": "| Net income from discontinued operations attributable to i3 Verticals, Inc. | 106,758 | 3,284 |  | 118,609 | 14,666 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17217,
@@ -182,7 +204,8 @@
       "old": "14,666",
       "new": "15,011",
       "context": "| Net income from discontinued operations attributable to i3 Verticals, Inc. | 106,758 | 3,284 |  | 118,609 | 14,666 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17464,
@@ -190,7 +213,8 @@
       "old": "$0.47",
       "new": "$0.27",
       "context": "| Basic | $0.47 | $0.05 |  | $(0.22) | $(0.67) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17472,
@@ -198,7 +222,8 @@
       "old": "$0.05",
       "new": "$0.02",
       "context": "| Basic | $0.47 | $0.05 |  | $(0.22) | $(0.67) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17483,
@@ -206,7 +231,8 @@
       "old": "$(0.22)",
       "new": "$(0.38)",
       "context": "| Basic | $0.47 | $0.05 |  | $(0.22) | $(0.67) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17493,
@@ -214,7 +240,8 @@
       "old": "$(0.67)",
       "new": "$(0.68)",
       "context": "| Basic | $0.47 | $0.05 |  | $(0.22) | $(0.67) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17518,
@@ -222,7 +249,8 @@
       "old": "$0.23",
       "new": "$0.20",
       "context": "| Diluted | $0.23 | $(0.02) |  | $(0.34) | $(0.67) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17539,
@@ -230,7 +258,8 @@
       "old": "$(0.34)",
       "new": "$(0.38)",
       "context": "| Diluted | $0.23 | $(0.02) |  | $(0.34) | $(0.67) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17549,
@@ -238,7 +267,8 @@
       "old": "$(0.67)",
       "new": "$(0.68)",
       "context": "| Diluted | $0.23 | $(0.02) |  | $(0.34) | $(0.67) |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17689,
@@ -246,7 +276,8 @@
       "old": "$4.51",
       "new": "$4.72",
       "context": "| Basic | $4.51 | $0.14 |  | $5.06 | $0.63 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17697,
@@ -254,7 +285,8 @@
       "old": "$0.14",
       "new": "$0.17",
       "context": "| Basic | $4.51 | $0.14 |  | $5.06 | $0.63 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17708,
@@ -262,7 +294,8 @@
       "old": "$5.06",
       "new": "$5.22",
       "context": "| Basic | $4.51 | $0.14 |  | $5.06 | $0.63 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17716,
@@ -270,7 +303,8 @@
       "old": "$0.63",
       "new": "$0.65",
       "context": "| Basic | $4.51 | $0.14 |  | $5.06 | $0.63 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17739,
@@ -278,7 +312,8 @@
       "old": "$4.42",
       "new": "$4.60",
       "context": "| Diluted | $4.42 | $0.13 |  | $4.98 | $0.57 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17758,
@@ -286,7 +321,8 @@
       "old": "$4.98",
       "new": "$5.09",
       "context": "| Diluted | $4.42 | $0.13 |  | $4.98 | $0.57 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17766,
@@ -294,7 +330,8 @@
       "old": "$0.57",
       "new": "$0.58",
       "context": "| Diluted | $4.42 | $0.13 |  | $4.98 | $0.57 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18023,
@@ -302,7 +339,8 @@
       "old": "33,486,820",
       "new": "23,419,421",
       "context": "| Diluted, for continuing operations | 34,169,684 | 34,011,302 |  | 33,486,820 | 23,137,586 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18190,
@@ -310,7 +348,8 @@
       "old": "24,137,008",
       "new": "34,169,684",
       "context": "| Diluted, for discontinued operations | 24,137,008 | 34,011,302 |  | 23,811,764 | 33,970,731 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18219,
@@ -318,7 +357,8 @@
       "old": "23,811,764",
       "new": "33,879,163",
       "context": "| Diluted, for discontinued operations | 24,137,008 | 34,011,302 |  | 23,811,764 | 33,970,731 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28620,
@@ -326,7 +366,8 @@
       "old": "$11,152",
       "new": "$6,329",
       "context": "| Net income (loss) from continuing operations attributable to i3 Verticals, Inc. | $11,152 | $1,264 | $(5,268) | $(15,477) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28630,
@@ -334,7 +375,8 @@
       "old": "$1,264",
       "new": "$569",
       "context": "| Net income (loss) from continuing operations attributable to i3 Verticals, Inc. | $11,152 | $1,264 | $(5,268) | $(15,477) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28639,
@@ -342,7 +384,8 @@
       "old": "$(5,268)",
       "new": "$(8,922)",
       "context": "| Net income (loss) from continuing operations attributable to i3 Verticals, Inc. | $11,152 | $1,264 | $(5,268) | $(15,477) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28650,
@@ -350,7 +393,8 @@
       "old": "$(15,477)",
       "new": "$(15,822)",
       "context": "| Net income (loss) from continuing operations attributable to i3 Verticals, Inc. | $11,152 | $1,264 | $(5,268) | $(15,477) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28744,
@@ -358,7 +402,8 @@
       "old": "(4,134)",
       "new": "689",
       "context": "| Net loss from continuing operations attributable to non-controlling interests | (4,134) | (2,506) | (8,078) | (8,208) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28754,
@@ -366,7 +411,8 @@
       "old": "(2,506)",
       "new": "(1,811)",
       "context": "| Net loss from continuing operations attributable to non-controlling interests | (4,134) | (2,506) | (8,078) | (8,208) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28764,
@@ -374,7 +420,8 @@
       "old": "(8,078)",
       "new": "(4,424)",
       "context": "| Net loss from continuing operations attributable to non-controlling interests | (4,134) | (2,506) | (8,078) | (8,208) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28774,
@@ -382,7 +429,8 @@
       "old": "(8,208)",
       "new": "(7,863)",
       "context": "| Net loss from continuing operations attributable to non-controlling interests | (4,134) | (2,506) | (8,078) | (8,208) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34683,
@@ -390,7 +438,8 @@
       "old": "$0.23",
       "new": "$0.20",
       "context": "| Diluted net income (loss) attributable to Class A common stock per share from continuing operations | $0.23 | $(0.02) | $(0.34) | $(0.67) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34701,
@@ -398,7 +447,8 @@
       "old": "$(0.34)",
       "new": "$(0.38)",
       "context": "| Diluted net income (loss) attributable to Class A common stock per share from continuing operations | $0.23 | $(0.02) | $(0.34) | $(0.67) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34711,
@@ -406,7 +456,8 @@
       "old": "$(0.67)",
       "new": "$(0.68)",
       "context": "| Diluted net income (loss) attributable to Class A common stock per share from continuing operations | $0.23 | $(0.02) | $(0.34) | $(0.67) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 552,

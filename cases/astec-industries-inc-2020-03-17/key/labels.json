@@ -6,7 +6,8 @@
       "old": "12.2%",
       "new": "9.7%",
       "context": "| \u2022 | Gross profit of 12.2%; adjusted gross profit of 21.5% decreased 250bps |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 369,
@@ -14,7 +15,8 @@
       "old": "21.5%",
       "new": "21.2%",
       "context": "| \u2022 | Gross profit of 12.2%; adjusted gross profit of 21.5% decreased 250bps |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 427,
@@ -22,7 +24,8 @@
       "old": "$0.85",
       "new": "$0.81",
       "context": "| \u2022 | EPS loss of $0.85; adjusted EPS of $0.40 decreased from $0.61 a year ago |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 450,
@@ -30,7 +33,8 @@
       "old": "$0.40",
       "new": "$0.36",
       "context": "| \u2022 | EPS loss of $0.85; adjusted EPS of $0.40 decreased from $0.61 a year ago |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 547,
@@ -38,7 +42,8 @@
       "old": "46.6%",
       "new": "51.0%",
       "context": "| \u2022 | Adjusted EBITDA of $15.0M decreased 46.6%; adjusted EBITDA margin of 5.3% declined 350bps |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 580,
@@ -46,7 +51,8 @@
       "old": "5.3%",
       "new": "4.9%",
       "context": "| \u2022 | Adjusted EBITDA of $15.0M decreased 46.6%; adjusted EBITDA margin of 5.3% declined 350bps |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 802,
@@ -54,7 +60,8 @@
       "old": "21.1%",
       "new": "20.5%",
       "context": "| \u2022 | Gross profit of 21.1%; adjusted gross profit of 22.0% decreased 180bps |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 834,
@@ -62,7 +69,8 @@
       "old": "22.0%",
       "new": "21.9%",
       "context": "| \u2022 | Gross profit of 21.1%; adjusted gross profit of 22.0% decreased 180bps |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 887,
@@ -70,7 +78,8 @@
       "old": "$0.95",
       "new": "$0.98",
       "context": "| \u2022 | EPS of $0.95; adjusted EPS of $1.59 decreased from $2.94 a year ago |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 910,
@@ -78,7 +87,8 @@
       "old": "$1.59",
       "new": "$1.55",
       "context": "| \u2022 | EPS of $0.95; adjusted EPS of $1.59 decreased from $2.94 a year ago |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 1007,
@@ -86,7 +96,8 @@
       "old": "41.3%",
       "new": "42.3%",
       "context": "| \u2022 | Adjusted EBITDA of $68.3M decreased 41.3%; adjusted EBITDA margin of 5.9% declined 340bps |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 1040,
@@ -94,7 +105,8 @@
       "old": "5.9%",
       "new": "5.8%",
       "context": "| \u2022 | Adjusted EBITDA of $68.3M decreased 41.3%; adjusted EBITDA margin of 5.9% declined 340bps |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2351,
@@ -102,7 +114,8 @@
       "old": "$28.1",
       "new": "$26.9",
       "context": "An operating loss of $28.1 million compared to a loss of $69.4 million in the fourth quarter 2018.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 2520,
@@ -110,7 +123,8 @@
       "old": "$9.9",
       "new": "$1.8",
       "context": "organization, the company incurred a $9.9 million pre-tax restructuring charge, or $0.34 per diluted share for the fourth quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2566,
@@ -118,7 +132,8 @@
       "old": "$0.34",
       "new": "$0.06",
       "context": "organization, the company incurred a $9.9 million pre-tax restructuring charge, or $0.34 per diluted share for the fourth quarter.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3267,
@@ -126,7 +141,8 @@
       "old": "$26.5",
       "new": "$32.6",
       "context": "The fourth quarter results include a pre-tax inventory write-down of $26.5 million or $0.91 per diluted share.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3284,
@@ -134,7 +150,8 @@
       "old": "$0.91",
       "new": "$1.11",
       "context": "The fourth quarter results include a pre-tax inventory write-down of $26.5 million or $0.91 per diluted share.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3353,
@@ -142,7 +159,8 @@
       "old": "$8.4",
       "new": "$7.4",
       "context": "Fourth quarter adjusted operating income of $8.4 million decreased 60.5%",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 3376,
@@ -150,7 +168,8 @@
       "old": "60.5%",
       "new": "65.0%",
       "context": "Fourth quarter adjusted operating income of $8.4 million decreased 60.5%",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3450,
@@ -158,7 +177,8 @@
       "old": "3.0%",
       "new": "2.6%",
       "context": "Adjusted operating margin of 3.0% declined 370 basis points from 6.7% in fourth quarter 2018.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 3464,
@@ -166,7 +186,8 @@
       "old": "370",
       "new": "410",
       "context": "Adjusted operating margin of 3.0% declined 370 basis points from 6.7% in fourth quarter 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3788,
@@ -174,7 +195,8 @@
       "old": "$15.0",
       "new": "$13.7",
       "context": "Adjusted EBITDA of $15.0 million decreased 46.6% compared to $28.0 million a year ago.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3812,
@@ -182,7 +204,8 @@
       "old": "46.6%",
       "new": "51.0%",
       "context": "Adjusted EBITDA of $15.0 million decreased 46.6% compared to $28.0 million a year ago.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3883,
@@ -190,7 +213,8 @@
       "old": "5.3%",
       "new": "4.9%",
       "context": "Adjusted EBITDA margin of 5.3% declined 350 basis points from 8.8%",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3897,
@@ -198,7 +222,8 @@
       "old": "350",
       "new": "390",
       "context": "Adjusted EBITDA margin of 5.3% declined 350 basis points from 8.8%",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3961,
@@ -206,7 +231,8 @@
       "old": "$19.2",
       "new": "$18.4",
       "context": "Net loss of $19.2 million or $0.85 per diluted share, compared to a net loss of $47.0 million or $2.08 per diluted share for the fourth quarter of 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3978,
@@ -214,7 +240,8 @@
       "old": "$0.85",
       "new": "$0.81",
       "context": "Net loss of $19.2 million or $0.85 per diluted share, compared to a net loss of $47.0 million or $2.08 per diluted share for the fourth quarter of 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 4192,
@@ -222,7 +249,8 @@
       "old": "$9.0",
       "new": "$8.3",
       "context": "Excluding unusual items and restructuring charges mentioned above, adjusted net income of $9.0 million decreased 35.4% compared to the same period a year ago.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 4215,
@@ -230,7 +258,8 @@
       "old": "35.4%",
       "new": "40.8%",
       "context": "Excluding unusual items and restructuring charges mentioned above, adjusted net income of $9.0 million decreased 35.4% compared to the same period a year ago.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4278,
@@ -238,7 +267,8 @@
       "old": "$0.40",
       "new": "$0.36",
       "context": "Adjusted EPS of $0.40 decreased 34.4% compared to $0.61 last year.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4294,
@@ -246,7 +276,8 @@
       "old": "34.4%",
       "new": "41.0%",
       "context": "Adjusted EPS of $0.40 decreased 34.4% compared to $0.61 last year.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5550,
@@ -254,7 +285,8 @@
       "old": "0.5%",
       "new": "0.6%",
       "context": "Excluding the impact of foreign currency, net sales increased 0.5%.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 5577,
@@ -262,7 +294,8 @@
       "old": "$23.9",
       "new": "$25.1",
       "context": "Operating income of $23.9 million compares to a loss of $86.4 million in 2018.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 5669,
@@ -270,7 +303,8 @@
       "old": "$37.9",
       "new": "$35.8",
       "context": "The company incurred a total of $37.9 million in pre-tax restructuring",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5755,
@@ -278,7 +312,8 @@
       "old": "$1.36",
       "new": "$1.24",
       "context": "charges and inventory write-downs for 2019, or $1.36 per diluted share.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5810,
@@ -286,7 +321,8 @@
       "old": "$41.8",
       "new": "$40.9",
       "context": "Adjusted operating income of $41.8 million decreased 52.4% compared to $87.8 million in 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5834,
@@ -294,7 +330,8 @@
       "old": "52.4%",
       "new": "53.4%",
       "context": "Adjusted operating income of $41.8 million decreased 52.4% compared to $87.8 million in 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6042,
@@ -302,7 +339,8 @@
       "old": "180",
       "new": "190",
       "context": "Adjusted operating income declined primarily because of a reduction in gross margin of 180 basis points to 22.0% from 23.8% in 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6062,
@@ -310,7 +348,8 @@
       "old": "22.0%",
       "new": "21.9%",
       "context": "Adjusted operating income declined primarily because of a reduction in gross margin of 180 basis points to 22.0% from 23.8% in 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6108,
@@ -318,7 +357,8 @@
       "old": "$68.3",
       "new": "$67.1",
       "context": "Adjusted EBITDA of $68.3 million decreased 41.3% compared to $116.3 million in 2018.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 6132,
@@ -326,7 +366,8 @@
       "old": "41.3%",
       "new": "42.3%",
       "context": "Adjusted EBITDA of $68.3 million decreased 41.3% compared to $116.3 million in 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6201,
@@ -334,7 +375,8 @@
       "old": "5.9%",
       "new": "5.8%",
       "context": "Adjusted EBITDA margin of 5.9% declined 340 basis points from 9.3% in",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6215,
@@ -342,7 +384,8 @@
       "old": "340",
       "new": "350",
       "context": "Adjusted EBITDA margin of 5.9% declined 340 basis points from 9.3% in",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6266,
@@ -350,7 +393,8 @@
       "old": "$21.5",
       "new": "$22.3",
       "context": "Net income of $21.5 million or $0.95 per diluted share, compared to a net loss of $60.4 million or $2.64 per diluted share in 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6283,
@@ -358,7 +402,8 @@
       "old": "$0.95",
       "new": "$0.98",
       "context": "Net income of $21.5 million or $0.95 per diluted share, compared to a net loss of $60.4 million or $2.64 per diluted share in 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6408,
@@ -366,7 +411,8 @@
       "old": "$36.0",
       "new": "$35.2",
       "context": "$36.0 million decreased 46.6% compared to 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6432,
@@ -374,7 +420,8 @@
       "old": "46.6%",
       "new": "47.7%",
       "context": "$36.0 million decreased 46.6% compared to 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6473,
@@ -382,7 +429,8 @@
       "old": "$1.59",
       "new": "$1.55",
       "context": "Adjusted EPS of $1.59 decreased 45.9% compared to $2.94 last year.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6489,
@@ -390,7 +438,8 @@
       "old": "45.9%",
       "new": "47.3%",
       "context": "Adjusted EPS of $1.59 decreased 45.9% compared to $2.94 last year.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 7481,
@@ -398,7 +447,8 @@
       "old": "10",
       "new": null,
       "context": "The number to call for this interactive teleconference is (877) 407-9210 (at least 10 minutes prior to the scheduled time for the call).",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 7683,
@@ -406,7 +456,8 @@
       "old": "2146",
       "new": null,
       "context": "live webcast of the call by visiting https//www.webcaster4.com/Webcast/Page/2146/33412.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 7688,
@@ -414,7 +465,8 @@
       "old": "33412",
       "new": null,
       "context": "live webcast of the call by visiting https//www.webcaster4.com/Webcast/Page/2146/33412.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 8028,
@@ -422,7 +474,8 @@
       "old": "33412",
       "new": null,
       "context": "ID #33412.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 8176,
@@ -430,7 +483,8 @@
       "old": "5",
       "new": null,
       "context": "A transcript of the conference call will be made available under the Investor Relations section of the Astec Industries, Inc. website within 5 business days after the call.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 11137,
@@ -438,7 +492,8 @@
       "old": "124,103",
       "new": "124,847",
       "context": "| Receivables and contract assets, net | 124,103 | 133,978 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 11173,
@@ -446,7 +501,8 @@
       "old": "278,863",
       "new": "294,536",
       "context": "| Inventories | 278,863 | 355,944 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11224,
@@ -454,7 +510,8 @@
       "old": "59,603",
       "new": "36,517",
       "context": "| Prepaid expenses and other | 59,603 | 43,302 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 11267,
@@ -462,7 +519,8 @@
       "old": "512,973",
       "new": "506,304",
       "context": "| Total current assets | 512,973 | 560,991 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11319,
@@ -470,7 +528,8 @@
       "old": "182,404",
       "new": "190,363",
       "context": "| Property and equipment, net | 182,404 | 192,448 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11356,
@@ -478,7 +537,8 @@
       "old": "104,387",
       "new": "103,831",
       "context": "| Other assets | 104,387 | 102,018 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 11393,
@@ -486,7 +546,8 @@
       "old": "$799,764",
       "new": "$800,498",
       "context": "| Total assets | $799,764 | $855,457 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11507,
@@ -494,7 +555,8 @@
       "old": "$55,055",
       "new": "$57,162",
       "context": "| Accounts payable - trade | $55,055 | $70,614 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11557,
@@ -502,7 +564,8 @@
       "old": "117,873",
       "new": "115,605",
       "context": "| Other current liabilities | 117,873 | 118,617 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 11607,
@@ -510,7 +573,8 @@
       "old": "172,928",
       "new": "172,767",
       "context": "| Total current liabilities | 172,928 | 189,231 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11714,
@@ -518,7 +582,8 @@
       "old": "24,490",
       "new": "24,554",
       "context": "| Non-current liabilities | 24,490 | 21,227 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 11749,
@@ -526,7 +591,8 @@
       "old": "601,656",
       "new": "602,487",
       "context": "| Total equity | 601,656 | 585,290 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11802,
@@ -534,7 +600,8 @@
       "old": "$799,764",
       "new": "$800,498",
       "context": "| Total liabilities and equity | $799,764 | $855,457 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12233,
@@ -542,7 +609,8 @@
       "old": "248,797",
       "new": "255,843",
       "context": "| Cost of sales | 248,797 | 318,636 | 923,159 | 1,035,833 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12253,
@@ -550,7 +618,8 @@
       "old": "923,159",
       "new": "930,205",
       "context": "| Cost of sales | 248,797 | 318,636 | 923,159 | 1,035,833 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12299,
@@ -558,7 +627,8 @@
       "old": "34,427",
       "new": "27,381",
       "context": "| Gross profit (loss) | 34,427 | (1,631) | 246,454 | 135,766 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12318,
@@ -566,7 +636,8 @@
       "old": "246,454",
       "new": "239,408",
       "context": "| Gross profit (loss) | 34,427 | (1,631) | 246,454 | 135,766 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12483,
@@ -574,7 +645,8 @@
       "old": "9,942",
       "new": "1,773",
       "context": "| Restructuring and asset impairment charges | 9,942 | 13,060 | 11,373 | 13,060 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12500,
@@ -582,7 +654,8 @@
       "old": "11,373",
       "new": "3,204",
       "context": "| Restructuring and asset impairment charges | 9,942 | 13,060 | 11,373 | 13,060 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12552,
@@ -590,7 +663,8 @@
       "old": "(28,069)",
       "new": "(26,946)",
       "context": "| Income (loss) from operations | (28,069) | (69,423) | 23,933 | (86,421) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12574,
@@ -598,7 +672,8 @@
       "old": "23,933",
       "new": "25,056",
       "context": "| Income (loss) from operations | (28,069) | (69,423) | 23,933 | (86,421) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12725,
@@ -606,7 +681,8 @@
       "old": "(27,887)",
       "new": "(26,764)",
       "context": "| Income (loss) before income taxes | (27,887) | (69,969) | 24,195 | (85,683) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12747,
@@ -614,7 +690,8 @@
       "old": "24,195",
       "new": "25,318",
       "context": "| Income (loss) before income taxes | (27,887) | (69,969) | 24,195 | (85,683) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12784,
@@ -622,7 +699,8 @@
       "old": "(8,701)",
       "new": "(8,409)",
       "context": "| Income taxes | (8,701) | (22,932) | 2,720 | (25,234) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 12805,
@@ -630,7 +708,8 @@
       "old": "2,720",
       "new": "3,012",
       "context": "| Income taxes | (8,701) | (22,932) | 2,720 | (25,234) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12883,
@@ -638,7 +717,8 @@
       "old": "$(19,186)",
       "new": "$(18,355)",
       "context": "| Net income (loss) attributable to controlling interest | $(19,186) | $(47,037) | $21,475 | $(60,449) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 12907,
@@ -646,7 +726,8 @@
       "old": "$21,475",
       "new": "$22,306",
       "context": "| Net income (loss) attributable to controlling interest | $(19,186) | $(47,037) | $21,475 | $(60,449) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13059,
@@ -654,7 +735,8 @@
       "old": "$(0.85)",
       "new": "$(0.81)",
       "context": "| Basic | $(0.85) | $(2.08) | $0.95 | $(2.64) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13079,
@@ -662,7 +744,8 @@
       "old": "$0.95",
       "new": "$0.99",
       "context": "| Basic | $(0.85) | $(2.08) | $0.95 | $(2.64) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13109,
@@ -670,7 +753,8 @@
       "old": "$(0.85)",
       "new": "$(0.81)",
       "context": "| Diluted | $(0.85) | $(2.08) | $0.95 | $(2.64) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13129,
@@ -678,7 +762,8 @@
       "old": "$0.95",
       "new": "$0.98",
       "context": "| Diluted | $(0.85) | $(2.08) | $0.95 | $(2.64) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13950,
@@ -686,7 +771,8 @@
       "old": "8,511",
       "new": "1,465",
       "context": "| 2019 Gross Profit | 11,220 | 13,041 | 8,511 | 1,655 | 34,427 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 13966,
@@ -694,7 +780,8 @@
       "old": "34,427",
       "new": "27,381",
       "context": "| 2019 Gross Profit | 11,220 | 13,041 | 8,511 | 1,655 | 34,427 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14014,
@@ -702,7 +789,8 @@
       "old": "11.3%",
       "new": "1.9%",
       "context": "| 2019 Gross Profit % | 9.7% | 14.2% | 11.3% | 411.7% | 12.2% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14031,
@@ -710,7 +798,8 @@
       "old": "12.2%",
       "new": "9.7%",
       "context": "| 2019 Gross Profit % | 9.7% | 14.2% | 11.3% | 411.7% | 12.2% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14213,
@@ -718,7 +807,8 @@
       "old": "(864)",
       "new": "(7,910)",
       "context": "| Change | 52,682 | (17,306) | (864) | 1,546 | 36,058 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14229,
@@ -726,7 +816,8 @@
       "old": "36,058",
       "new": "29,012",
       "context": "| Change | 52,682 | (17,306) | (864) | 1,546 | 36,058 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14252,
@@ -734,7 +825,8 @@
       "old": "(3,815)",
       "new": "(3,158)",
       "context": "| 2019 Loss | (3,815) | (179) | (12,192) | (3,070) | (19,256) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14270,
@@ -742,7 +834,8 @@
       "old": "(12,192)",
       "new": "(11,069)",
       "context": "| 2019 Loss | (3,815) | (179) | (12,192) | (3,070) | (19,256) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14281,
@@ -750,7 +843,8 @@
       "old": "(3,070)",
       "new": "(4,019)",
       "context": "| 2019 Loss | (3,815) | (179) | (12,192) | (3,070) | (19,256) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14291,
@@ -758,7 +852,8 @@
       "old": "(19,256)",
       "new": "(18,425)",
       "context": "| 2019 Loss | (3,815) | (179) | (12,192) | (3,070) | (19,256) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14389,
@@ -766,7 +861,8 @@
       "old": "66,018",
       "new": "66,675",
       "context": "| Change $ | 66,018 | (10,975) | 1,144 | (25,085) | 31,102 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14409,
@@ -774,7 +870,8 @@
       "old": "1,144",
       "new": "2,267",
       "context": "| Change $ | 66,018 | (10,975) | 1,144 | (25,085) | 31,102 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14417,
@@ -782,7 +879,8 @@
       "old": "(25,085)",
       "new": "(26,034)",
       "context": "| Change $ | 66,018 | (10,975) | 1,144 | (25,085) | 31,102 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14428,
@@ -790,7 +888,8 @@
       "old": "31,102",
       "new": "31,933",
       "context": "| Change $ | 66,018 | (10,975) | 1,144 | (25,085) | 31,102 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14450,
@@ -798,7 +897,8 @@
       "old": "94.5%",
       "new": "95.5%",
       "context": "| Change % | 94.5% | (101.7%) | 8.6% | (113.9%) | 61.8% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14469,
@@ -806,7 +906,8 @@
       "old": "8.6%",
       "new": "17.0%",
       "context": "| Change % | 94.5% | (101.7%) | 8.6% | (113.9%) | 61.8% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14476,
@@ -814,7 +915,8 @@
       "old": "(113.9%)",
       "new": "(118.3%)",
       "context": "| Change % | 94.5% | (101.7%) | 8.6% | (113.9%) | 61.8% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14487,
@@ -822,7 +924,8 @@
       "old": "61.8%",
       "new": "63.4%",
       "context": "| Change % | 94.5% | (101.7%) | 8.6% | (113.9%) | 61.8% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14900,
@@ -830,7 +933,8 @@
       "old": "$(19,256)",
       "new": "$(18,425)",
       "context": "| Total loss for all segments |  | $(19,256) | $(50,358) | $31,102 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14924,
@@ -838,7 +942,8 @@
       "old": "$31,102",
       "new": "$31,933",
       "context": "| Total loss for all segments |  | $(19,256) | $(50,358) | $31,102 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15132,
@@ -846,7 +951,8 @@
       "old": "$(19,186)",
       "new": "$(18,355)",
       "context": "| Net loss attributable to controlling interest |  | $(19,186) | $(47,037) | $27,851 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15156,
@@ -854,7 +960,8 @@
       "old": "$27,851",
       "new": "$28,682",
       "context": "| Net loss attributable to controlling interest |  | $(19,186) | $(47,037) | $27,851 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15817,
@@ -862,7 +969,8 @@
       "old": "54,719",
       "new": "47,673",
       "context": "| 2019 Gross Profit | 105,012 | 84,917 | 54,719 | 1,806 | 246,454 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15834,
@@ -870,7 +978,8 @@
       "old": "246,454",
       "new": "239,408",
       "context": "| 2019 Gross Profit | 105,012 | 84,917 | 54,719 | 1,806 | 246,454 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15884,
@@ -878,7 +987,8 @@
       "old": "20.1%",
       "new": "17.5%",
       "context": "| 2019 Gross Profit % | 21.3% | 21.0% | 20.1% | 449.3% | 21.1% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 15901,
@@ -886,7 +996,8 @@
       "old": "21.1%",
       "new": "20.5%",
       "context": "| 2019 Gross Profit % | 21.3% | 21.0% | 20.1% | 449.3% | 21.1% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16084,
@@ -894,7 +1005,8 @@
       "old": "(5,032)",
       "new": "(12,078)",
       "context": "| Change | 142,369 | (28,055) | (5,032) | 1,406 | 110,688 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16102,
@@ -902,7 +1014,8 @@
       "old": "110,688",
       "new": "103,642",
       "context": "| Change | 142,369 | (28,055) | (5,032) | 1,406 | 110,688 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16135,
@@ -910,7 +1023,8 @@
       "old": "35,449",
       "new": "36,106",
       "context": "| 2019 Profit (Loss) | 35,449 | 22,790 | (567) | (37,491) | 20,181 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16153,
@@ -918,7 +1032,8 @@
       "old": "(567)",
       "new": "556",
       "context": "| 2019 Profit (Loss) | 35,449 | 22,790 | (567) | (37,491) | 20,181 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16161,
@@ -926,7 +1041,8 @@
       "old": "(37,491)",
       "new": "(38,440)",
       "context": "| 2019 Profit (Loss) | 35,449 | 22,790 | (567) | (37,491) | 20,181 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16172,
@@ -934,7 +1050,8 @@
       "old": "20,181",
       "new": "21,012",
       "context": "| 2019 Profit (Loss) | 35,449 | 22,790 | (567) | (37,491) | 20,181 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16265,
@@ -942,7 +1059,8 @@
       "old": "148,403",
       "new": "149,060",
       "context": "| Change $ | 148,403 | (22,674) | (3,637) | (39,077) | 83,015 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16286,
@@ -950,7 +1068,8 @@
       "old": "(3,637)",
       "new": "(2,514)",
       "context": "| Change $ | 148,403 | (22,674) | (3,637) | (39,077) | 83,015 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16296,
@@ -958,7 +1077,8 @@
       "old": "(39,077)",
       "new": "(40,026)",
       "context": "| Change $ | 148,403 | (22,674) | (3,637) | (39,077) | 83,015 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16307,
@@ -966,7 +1086,8 @@
       "old": "83,015",
       "new": "83,846",
       "context": "| Change $ | 148,403 | (22,674) | (3,637) | (39,077) | 83,015 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16329,
@@ -974,7 +1095,8 @@
       "old": "131.4%",
       "new": "132.0%",
       "context": "| Change % | 131.4% | (49.9%) | (118.5%) | (2463.9%) | 132.1% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16348,
@@ -982,7 +1104,8 @@
       "old": "(118.5%)",
       "new": "(81.9%)",
       "context": "| Change % | 131.4% | (49.9%) | (118.5%) | (2463.9%) | 132.1% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16359,
@@ -990,7 +1113,8 @@
       "old": "(2463.9%)",
       "new": "(2523.7%)",
       "context": "| Change % | 131.4% | (49.9%) | (118.5%) | (2463.9%) | 132.1% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16371,
@@ -998,7 +1122,8 @@
       "old": "132.1%",
       "new": "133.4%",
       "context": "| Change % | 131.4% | (49.9%) | (118.5%) | (2463.9%) | 132.1% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16805,
@@ -1006,7 +1131,8 @@
       "old": "$20,181",
       "new": "$21,012",
       "context": "| Total profit (loss) for all segments |  | $20,181 | $(62,834) | $83,015 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16827,
@@ -1014,7 +1140,8 @@
       "old": "$83,015",
       "new": "$83,846",
       "context": "| Total profit (loss) for all segments |  | $20,181 | $(62,834) | $83,015 |  |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 17049,
@@ -1022,7 +1149,8 @@
       "old": "$21,475",
       "new": "$22,306",
       "context": "| Net income (loss) attributable to controlling interest |  | $21,475 | $(60,449) | $81,924 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17071,
@@ -1030,7 +1158,8 @@
       "old": "$81,924",
       "new": "$82,755",
       "context": "| Net income (loss) attributable to controlling interest |  | $21,475 | $(60,449) | $81,924 |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18534,
@@ -1038,7 +1167,8 @@
       "old": "34,427",
       "new": "27,381",
       "context": "| GP | 34,427 | 26,509 | 60,936 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18543,
@@ -1046,7 +1176,8 @@
       "old": "26,509",
       "new": "32,605",
       "context": "| GP | 34,427 | 26,509 | 60,936 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18552,
@@ -1054,7 +1185,8 @@
       "old": "60,936",
       "new": "59,986",
       "context": "| GP | 34,427 | 26,509 | 60,936 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18569,
@@ -1062,7 +1194,8 @@
       "old": "12.2%",
       "new": "9.7%",
       "context": "| GP% | 12.2% |  | 21.5% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18580,
@@ -1070,7 +1203,8 @@
       "old": "21.5%",
       "new": "21.2%",
       "context": "| GP% | 12.2% |  | 21.5% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18609,
@@ -1078,7 +1212,8 @@
       "old": "(28,069)",
       "new": "(26,946)",
       "context": "| Op Income (Loss) | (28,069) | 36,453 | 8,384 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18620,
@@ -1086,7 +1221,8 @@
       "old": "36,453",
       "new": "34,378",
       "context": "| Op Income (Loss) | (28,069) | 36,453 | 8,384 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18629,
@@ -1094,7 +1230,8 @@
       "old": "8,384",
       "new": "7,432",
       "context": "| Op Income (Loss) | (28,069) | 36,453 | 8,384 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18670,
@@ -1102,7 +1239,8 @@
       "old": "(8,701)",
       "new": "(8,409)",
       "context": "| Income Tax (Benefit) Expense | (8,701) | 8,245 | (456) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18680,
@@ -1110,7 +1248,8 @@
       "old": "8,245",
       "new": "7,760",
       "context": "| Income Tax (Benefit) Expense | (8,701) | 8,245 | (456) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18688,
@@ -1118,7 +1257,8 @@
       "old": "(456)",
       "new": "(649)",
       "context": "| Income Tax (Benefit) Expense | (8,701) | 8,245 | (456) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18718,
@@ -1126,7 +1266,8 @@
       "old": "(19,186)",
       "new": "(18,355)",
       "context": "| Net Income (Loss) | (19,186) | 28,208 | 9,022 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18729,
@@ -1134,7 +1275,8 @@
       "old": "28,208",
       "new": "26,618",
       "context": "| Net Income (Loss) | (19,186) | 28,208 | 9,022 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18738,
@@ -1142,7 +1284,8 @@
       "old": "9,022",
       "new": "8,263",
       "context": "| Net Income (Loss) | (19,186) | 28,208 | 9,022 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18754,
@@ -1150,7 +1293,8 @@
       "old": "$(0.85)",
       "new": "(0.81)",
       "context": "| EPS | $(0.85) | $1.25 | $0.40 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18764,
@@ -1158,7 +1302,8 @@
       "old": "$1.25",
       "new": "1.17",
       "context": "| EPS | $(0.85) | $1.25 | $0.40 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18772,
@@ -1166,7 +1311,8 @@
       "old": "$0.40",
       "new": "0.36",
       "context": "| EPS | $(0.85) | $1.25 | $0.40 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18791,
@@ -1174,7 +1320,8 @@
       "old": "(21,495)",
       "new": "(20,630)",
       "context": "| EBITDA | (21,495) | 36,452 | 14,957 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18802,
@@ -1182,7 +1329,8 @@
       "old": "36,452",
       "new": "34,378",
       "context": "| EBITDA | (21,495) | 36,452 | 14,957 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18811,
@@ -1190,7 +1338,8 @@
       "old": "14,957",
       "new": "13,748",
       "context": "| EBITDA | (21,495) | 36,452 | 14,957 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18848,
@@ -1198,7 +1347,8 @@
       "old": "10,494",
       "new": "1,892",
       "context": "| Free Cash Flow | 22,870 | 10,494 | 33,364 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18857,
@@ -1206,7 +1356,8 @@
       "old": "33,364",
       "new": "24,762",
       "context": "| Free Cash Flow | 22,870 | 10,494 | 33,364 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19116,
@@ -1214,7 +1365,8 @@
       "old": "4,261",
       "new": "4,260",
       "context": "| GP | 13,041 | 4,261 | 17,302 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19124,
@@ -1222,7 +1374,8 @@
       "old": "17,302",
       "new": "17,301",
       "context": "| GP | 13,041 | 4,261 | 17,302 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19255,
@@ -1230,7 +1383,8 @@
       "old": "8,511",
       "new": "1,465",
       "context": "| GP | 8,511 | 10,150 | 18,661 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19263,
@@ -1238,7 +1392,8 @@
       "old": "10,150",
       "new": "16,247",
       "context": "| GP | 8,511 | 10,150 | 18,661 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19272,
@@ -1246,7 +1401,8 @@
       "old": "18,661",
       "new": "17,712",
       "context": "| GP | 8,511 | 10,150 | 18,661 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19289,
@@ -1254,7 +1410,8 @@
       "old": "11.3%",
       "new": "1.9%",
       "context": "| GP% | 11.3% |  | 24.8% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19300,
@@ -1262,7 +1419,8 @@
       "old": "24.8%",
       "new": "23.6%",
       "context": "| GP% | 11.3% |  | 24.8% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 19319,
@@ -1270,7 +1428,8 @@
       "old": "(10,046)",
       "new": "(9,180)",
       "context": "| EBITDA | (10,046) | 19,463 | 9,417 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19330,
@@ -1278,7 +1437,8 @@
       "old": "19,463",
       "new": "17,388",
       "context": "| EBITDA | (10,046) | 19,463 | 9,417 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19339,
@@ -1286,7 +1446,8 @@
       "old": "9,417",
       "new": "8,208",
       "context": "| EBITDA | (10,046) | 19,463 | 9,417 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20739,
@@ -1294,7 +1455,8 @@
       "old": "246,454",
       "new": "239,408",
       "context": "| GP | 246,454 | 6,533 | 252,987 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20749,
@@ -1302,7 +1464,8 @@
       "old": "6,533",
       "new": "12,630",
       "context": "| GP | 246,454 | 6,533 | 252,987 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20757,
@@ -1310,7 +1473,8 @@
       "old": "252,987",
       "new": "252,038",
       "context": "| GP | 246,454 | 6,533 | 252,987 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20775,
@@ -1318,7 +1482,8 @@
       "old": "21.1%",
       "new": "20.5%",
       "context": "| GP% | 21.1% |  | 22.0% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20786,
@@ -1326,7 +1491,8 @@
       "old": "22.0%",
       "new": "21.9%",
       "context": "| GP% | 21.1% |  | 22.0% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20808,
@@ -1334,7 +1500,8 @@
       "old": "23,933",
       "new": "25,056",
       "context": "| Op Income | 23,933 | 17,906 | 41,839 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20817,
@@ -1342,7 +1509,8 @@
       "old": "17,906",
       "new": "15,833",
       "context": "| Op Income | 23,933 | 17,906 | 41,839 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20826,
@@ -1350,7 +1518,8 @@
       "old": "41,839",
       "new": "40,889",
       "context": "| Op Income | 23,933 | 17,906 | 41,839 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20868,
@@ -1358,7 +1527,8 @@
       "old": "2,720",
       "new": "3,012",
       "context": "| Income Tax (Benefit) Expense | 2,720 | 3,420 | 6,140 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20876,
@@ -1366,7 +1536,8 @@
       "old": "3,420",
       "new": "2,938",
       "context": "| Income Tax (Benefit) Expense | 2,720 | 3,420 | 6,140 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20884,
@@ -1374,7 +1545,8 @@
       "old": "6,140",
       "new": "5,950",
       "context": "| Income Tax (Benefit) Expense | 2,720 | 3,420 | 6,140 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20907,
@@ -1382,7 +1554,8 @@
       "old": "21,475",
       "new": "22,306",
       "context": "| Net Income | 21,475 | 14,487 | 35,962 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20916,
@@ -1390,7 +1563,8 @@
       "old": "14,487",
       "new": "12,895",
       "context": "| Net Income | 21,475 | 14,487 | 35,962 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20925,
@@ -1398,7 +1572,8 @@
       "old": "35,962",
       "new": "35,201",
       "context": "| Net Income | 21,475 | 14,487 | 35,962 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20942,
@@ -1406,7 +1581,8 @@
       "old": "0.95",
       "new": "0.98",
       "context": "| EPS | 0.95 | 0.64 | 1.59 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 20949,
@@ -1414,7 +1590,8 @@
       "old": "0.64",
       "new": "0.57",
       "context": "| EPS | 0.95 | 0.64 | 1.59 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20956,
@@ -1422,7 +1599,8 @@
       "old": "1.59",
       "new": "1.55",
       "context": "| EPS | 0.95 | 0.64 | 1.59 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20974,
@@ -1430,7 +1608,8 @@
       "old": "50,440",
       "new": "51,306",
       "context": "| EBITDA | 50,440 | 17,906 | 68,346 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20983,
@@ -1438,7 +1617,8 @@
       "old": "17,906",
       "new": "15,833",
       "context": "| EBITDA | 50,440 | 17,906 | 68,346 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 20992,
@@ -1446,7 +1626,8 @@
       "old": "68,346",
       "new": "67,139",
       "context": "| EBITDA | 50,440 | 17,906 | 68,346 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21020,
@@ -1454,7 +1635,8 @@
       "old": "90,287",
       "new": "90,278",
       "context": "| Free Cash Flow | 90,287 | (7,413) | 82,874 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21029,
@@ -1462,7 +1644,8 @@
       "old": "(7,413)",
       "new": "(14,380)",
       "context": "| Free Cash Flow | 90,287 | (7,413) | 82,874 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 21039,
@@ -1470,7 +1653,8 @@
       "old": "82,874",
       "new": "75,898",
       "context": "| Free Cash Flow | 90,287 | (7,413) | 82,874 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 549,

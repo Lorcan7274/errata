@@ -6,7 +6,8 @@
       "old": "$1.81",
       "new": "$1.18",
       "context": "Total deposits were $1.20 billion as of March 31, 2026 compared to $1.81 billion as of March 31, 2025, and included purchased brokered deposits of $31.8 million as of March 31, 2026 and $30.5million as of March 31, 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 72,

@@ -6,7 +6,8 @@
       "old": "$0.39",
       "new": "$0.37",
       "context": "company for United Business Bank (the \u201cBank\u201d), announced earnings of $4.6 million, or $0.39 per diluted share,",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1031,
@@ -14,7 +15,8 @@
       "old": "$0.16",
       "new": "$0.15",
       "context": "The impact of acquisition-related expenses was $0.16 per diluted share for the quarter ended",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1259,
@@ -22,7 +24,8 @@
       "old": "$1.37",
       "new": "$1.47",
       "context": "The Company had net income of $17.3 million, or $1.37 per diluted common share, for the year ended December 31,",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1485,
@@ -30,7 +33,8 @@
       "old": "$0.39",
       "new": "$0.42",
       "context": "acquisition-related expenses for 2019 was $0.39 per diluted share compared to $0.15 for 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23954,
@@ -38,7 +42,8 @@
       "old": "$0.39",
       "new": "$0.37",
       "context": "| Basic | $0.39 | $0.46 | $0.24 | $1.37 | $1.50 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 23978,
@@ -46,7 +51,8 @@
       "old": "$1.37",
       "new": "$1.47",
       "context": "| Basic | $0.39 | $0.46 | $0.24 | $1.37 | $1.50 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 24006,
@@ -54,7 +60,8 @@
       "old": "0.39",
       "new": "0.37",
       "context": "| Diluted | 0.39 | 0.46 | 0.24 | 1.37 | 1.50 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 24027,
@@ -62,7 +69,8 @@
       "old": "1.37",
       "new": "1.47",
       "context": "| Diluted | 0.39 | 0.46 | 0.24 | 1.37 | 1.50 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 24139,
@@ -70,7 +78,8 @@
       "old": "11,759,334",
       "new": "12,361,368",
       "context": "| Basic | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24178,
@@ -78,7 +87,8 @@
       "old": "12,631,368",
       "new": "11,759,334",
       "context": "| Basic | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 24215,
@@ -86,7 +96,8 @@
       "old": "11,759,334",
       "new": "12,361,368",
       "context": "| Diluted | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24254,
@@ -94,7 +105,8 @@
       "old": "12,631,368",
       "new": "11,759,334",
       "context": "| Diluted | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27256,
@@ -102,7 +114,8 @@
       "old": "0.97%",
       "new": "1.01%",
       "context": "| Return on average assets (1) | 0.92% | 1.25% | 0.75% | 0.97% | 1.10% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27329,
@@ -110,7 +123,8 @@
       "old": "7.22%",
       "new": "7.53%",
       "context": "| Return on average equity (1) | 7.10% | 9.32% | 5.24% | 7.22% | 8.48% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28062,
@@ -118,7 +132,8 @@
       "old": "11,759,334",
       "new": "12,361,368",
       "context": "| Average diluted shares outstanding | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28101,
@@ -126,7 +141,8 @@
       "old": "12,631,368",
       "new": "11,759,334",
       "context": "| Average diluted shares outstanding | 11,759,334 | 12,061,616 | 10,869,275 | 12,631,368 | 9,692,009 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28157,
@@ -134,7 +150,8 @@
       "old": "$0.39",
       "new": "$0.37",
       "context": "| Diluted earnings per share | $0.39 | $0.46 | $0.24 | $1.37 | $1.50 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28181,
@@ -142,7 +159,8 @@
       "old": "$1.37",
       "new": "$1.47",
       "context": "| Diluted earnings per share | $0.39 | $0.46 | $0.24 | $1.37 | $1.50 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 626,

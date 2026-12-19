@@ -6,7 +6,8 @@
       "old": "140",
       "new": null,
       "context": "* Franchised clinic openings are expected to be between 130 and 140, compared to 110 in 2020",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 418,

@@ -6,7 +6,8 @@
       "old": "$32.0",
       "new": "$61.2",
       "context": "| \u2022 | Net revenue from the sale of non-PuraPly products of $32.0 million, an increase of 109% from the first quarter of 2020. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 328,

@@ -6,7 +6,8 @@
       "old": "5,586,845",
       "new": "5,568,845",
       "context": "| Operating lease liabilities, net | 5,586,845 | 4,101,236 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17473,
@@ -14,7 +15,8 @@
       "old": "12,836,304",
       "new": "12,818,304",
       "context": "| Total liabilities | 12,836,304 | 9,591,190 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17604,
@@ -22,7 +24,8 @@
       "old": "$140,141,251",
       "new": "$140,123,251",
       "context": "| Total liabilities and stockholders' equity | $140,141,251 | $135,872,538 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 138,

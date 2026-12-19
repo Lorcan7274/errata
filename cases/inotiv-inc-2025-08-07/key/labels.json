@@ -6,7 +6,8 @@
       "old": "$3,000",
       "new": "$3.0",
       "context": "Recently, the Company has requested a draw of $3,000 on its revolving credit facility.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 588,

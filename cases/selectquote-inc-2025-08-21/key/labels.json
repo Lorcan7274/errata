@@ -6,7 +6,8 @@
       "old": "9,594",
       "new": "41,591",
       "context": "| Selling, general, and administrative | 9,594 | 43,993 | 164,442 | 141,042 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27151,
@@ -14,7 +15,8 @@
       "old": "41,591",
       "new": "9,594",
       "context": "| Technical development | 41,591 | 9,233 | 38,681 | 33,524 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 633,

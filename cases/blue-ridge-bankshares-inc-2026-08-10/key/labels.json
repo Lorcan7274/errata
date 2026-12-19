@@ -6,7 +6,8 @@
       "old": "$0.2",
       "new": "$1.3",
       "context": "For the quarter ended June 30, 2026, the Company reported a net loss of $0.2 million, or $0.00 per diluted common share, compared to net income of $0.8 million, or $0.01 per diluted common share, for the quarter ended March 31, 2026, and net income of $1.3 million, or $0.01 per diluted common share, for the quarter ended June 30, 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 569,
@@ -14,7 +15,8 @@
       "old": "$0.00",
       "new": "($0.01)",
       "context": "For the quarter ended June 30, 2026, the Company reported a net loss of $0.2 million, or $0.00 per diluted common share, compared to net income of $0.8 million, or $0.01 per diluted common share, for the quarter ended March 31, 2026, and net income of $1.3 million, or $0.01 per diluted common share, for the quarter ended June 30, 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 880,
@@ -22,7 +24,8 @@
       "old": "$2.1",
       "new": "$3.2",
       "context": "Net loss for the second quarter of 2026 included an after-tax $2.1 million provision for credit losses, compared to an after-tax benefit for recovery of credit losses of $0.5 million for both the first quarter of 2026 and second quarter of 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1240,
@@ -30,7 +33,8 @@
       "old": "$1.5",
       "new": "$2.9",
       "context": "Loans from a single out-of-market relationship originated prior to 2024 were placed on nonaccrual at June 30, 2026, and a reserve was established for the loan in the amount of $1.5 million ($1.2 million after tax).",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1253,
@@ -38,7 +42,8 @@
       "old": "($1.2",
       "new": "($2.3",
       "context": "Loans from a single out-of-market relationship originated prior to 2024 were placed on nonaccrual at June 30, 2026, and a reserve was established for the loan in the amount of $1.5 million ($1.2 million after tax).",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1904,
@@ -46,7 +51,8 @@
       "old": "$0.6",
       "new": "$0.5",
       "context": "For the first half of 2026, the Company reported net income of $0.6 million, or $0.01 per diluted common share, compared to net income of $0.9 million, or $0.01 per diluted common share for the first half of 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1921,
@@ -54,7 +60,8 @@
       "old": "$0.01",
       "new": "($0.01)",
       "context": "For the first half of 2026, the Company reported net income of $0.6 million, or $0.01 per diluted common share, compared to net income of $0.9 million, or $0.01 per diluted common share for the first half of 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3188,
@@ -62,7 +69,8 @@
       "old": "$0.2",
       "new": "$1.3",
       "context": "Net loss for the quarter was $0.2 million, or $0.00 per diluted common share, compared to net income of $0.8 million, or $0.01 per diluted common share, for the prior quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3205,
@@ -70,7 +78,8 @@
       "old": "$0.00",
       "new": "($0.01)",
       "context": "Net loss for the quarter was $0.2 million, or $0.00 per diluted common share, compared to net income of $0.8 million, or $0.01 per diluted common share, for the prior quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3431,
@@ -78,7 +87,8 @@
       "old": "$2.1",
       "new": "$3.2",
       "context": "After-tax severance expense and provision for (recovery of) credit losses were $0.3 million and $2.1 million, respectively, for the quarter, compared to $1.3 million and ($0.5) million, respectively, for the prior quarter.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5093,
@@ -86,7 +96,8 @@
       "old": "$3.101",
       "new": "$3.091",
       "context": "The ratio of tangible common stockholders\u2019 equity to tangible total assets was 11.8%1 at the second quarter end compared to 11.4%1 at the prior quarter end, while tangible book value per common share was $3.101 compared to $3.111 as of the respective dates.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5312,
@@ -94,7 +105,8 @@
       "old": "11.27%",
       "new": "11.23%",
       "context": "At June 30, 2026, the Bank\u2019s tier 1 leverage ratio, tier 1 risk-based capital ratio, common equity tier 1 capital ratio, and total risk-based capital ratio were 11.27%, 15.16%, 15.16%, and 16.40%, respectively, compared to 11.01%, 15.33%, 15.33%, and 16.47% respectively, at the prior quarter end.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5320,
@@ -102,7 +114,8 @@
       "old": "15.16%",
       "new": "15.10%",
       "context": "At June 30, 2026, the Bank\u2019s tier 1 leverage ratio, tier 1 risk-based capital ratio, common equity tier 1 capital ratio, and total risk-based capital ratio were 11.27%, 15.16%, 15.16%, and 16.40%, respectively, compared to 11.01%, 15.33%, 15.33%, and 16.47% respectively, at the prior quarter end.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5328,
@@ -110,7 +123,8 @@
       "old": "15.16%",
       "new": "15.10%",
       "context": "At June 30, 2026, the Bank\u2019s tier 1 leverage ratio, tier 1 risk-based capital ratio, common equity tier 1 capital ratio, and total risk-based capital ratio were 11.27%, 15.16%, 15.16%, and 16.40%, respectively, compared to 11.01%, 15.33%, 15.33%, and 16.47% respectively, at the prior quarter end.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5340,
@@ -118,7 +132,8 @@
       "old": "16.40%",
       "new": "16.36%",
       "context": "At June 30, 2026, the Bank\u2019s tier 1 leverage ratio, tier 1 risk-based capital ratio, common equity tier 1 capital ratio, and total risk-based capital ratio were 11.27%, 15.16%, 15.16%, and 16.40%, respectively, compared to 11.01%, 15.33%, 15.33%, and 16.47% respectively, at the prior quarter end.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6559,
@@ -126,7 +141,8 @@
       "old": "$0",
       "new": "($0.3",
       "context": "Income tax expense for the second and first quarters was $0 and $0.3 million, respectively, with effective income tax rates for the respective periods of 11.4% and 24.9%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6656,
@@ -134,7 +150,8 @@
       "old": "11.4%",
       "new": "20.5%",
       "context": "Income tax expense for the second and first quarters was $0 and $0.3 million, respectively, with effective income tax rates for the respective periods of 11.4% and 24.9%.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6941,
@@ -142,7 +159,8 @@
       "old": "$85.3",
       "new": "$86.7",
       "context": "Total assets decreased to $2.33 billion at quarter end from $2.41 billion at the prior quarter end, a reduction of $85.3 million.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 7668,
@@ -150,7 +168,8 @@
       "old": "$276.5",
       "new": "$275.4",
       "context": "Total stockholders' equity was $276.5 million at quarter end compared to $277.0 million at the prior quarter end, a decrease of $0.5 million.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7765,
@@ -158,7 +177,8 @@
       "old": "$0.5",
       "new": "$1.6",
       "context": "Total stockholders' equity was $276.5 million at quarter end compared to $277.0 million at the prior quarter end, a decrease of $0.5 million.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8246,
@@ -166,7 +186,8 @@
       "old": "$1.5",
       "new": "$2.9",
       "context": "$11.4 million that were placed on nonaccrual in the second quarter and for which a $1.5 million reserve was established.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 8757,
@@ -174,7 +195,8 @@
       "old": "$2.1",
       "new": "$3.5",
       "context": "Provision for credit losses on loans of $2.1 million for the quarter was primarily due to $0.6 million of net loan charge-offs, an increase in specific loan reserves for out-of-market credits, and loan portfolio growth.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 9456,
@@ -182,7 +204,8 @@
       "old": "1.11%",
       "new": "1.19%",
       "context": "Allowance for credit losses as a percentage of total loans held for investment was 1.11% at June 30, 2026, compared to 1.05% at March 31, 2026.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13336,
@@ -190,7 +213,8 @@
       "old": "$2.1",
       "new": "$3.5",
       "context": "Provision for (recoveries of) credit losses on loans of $2.1 million, ($0.6) million, and ($0.7) million were reported in the second quarter of 2026, first quarter of 2026, and second quarter of 2025, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 13554,
@@ -198,7 +222,8 @@
       "old": "$2.1",
       "new": "$3.5",
       "context": "The second quarter provision for credit losses on loans of $2.1 million was primarily due to additions to specific loan reserves, net loan charge-offs, and loan portfolio growth of $19.6 million during the second quarter of 2026.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18138,
@@ -206,7 +231,8 @@
       "old": "7.86%",
       "new": "7.48%",
       "context": "The effective interest rate on the 2029 Notes, inclusive of the amortization of the purchase accounting adjustment (premium), was 7.43%, 7.92%, and 7.86%, in the second quarter of 2026, first quarter of 2026, and second quarter of 2025, respectively.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28638,
@@ -214,7 +240,8 @@
       "old": "(20,639)",
       "new": "(22,039)",
       "context": "| Less: allowance for credit losses | (20,639) | (19,444) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28695,
@@ -222,7 +249,8 @@
       "old": "1,832,822",
       "new": "1,831,422",
       "context": "| Loans held for investment, net | 1,832,822 | 1,846,273 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29050,
@@ -230,7 +258,8 @@
       "old": "$2,328,717",
       "new": "$2,327,317",
       "context": "| Total assets | $2,328,717 | $2,432,589 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29527,
@@ -238,7 +267,8 @@
       "old": "18,623",
       "new": "18,315",
       "context": "| Other liabilities | 18,623 | 25,787 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29567,
@@ -246,7 +276,8 @@
       "old": "2,052,228",
       "new": "2,051,920",
       "context": "| Total liabilities | 2,052,228 | 2,108,898 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29985,
@@ -254,7 +285,8 @@
       "old": "(47,643)",
       "new": "(48,735)",
       "context": "| Accumulated deficit | (47,643) | (659) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30110,
@@ -262,7 +294,8 @@
       "old": "276,489",
       "new": "275,397",
       "context": "| Total stockholders\u2019 equity | 276,489 | 323,691 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30177,
@@ -270,7 +303,8 @@
       "old": "$2,328,717",
       "new": "$2,327,317",
       "context": "| Total liabilities and stockholders\u2019 equity | $2,328,717 | $2,432,589 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 31161,
@@ -278,7 +312,8 @@
       "old": "2,100",
       "new": "3,500",
       "context": "| Provision for (recovery of) credit losses - loans | 2,100 | (600) | (700) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 31306,
@@ -286,7 +321,8 @@
       "old": "2,650",
       "new": "4,050",
       "context": "| Total provision for (recovery of) credit losses | 2,650 | (600) | (700) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 31402,
@@ -294,7 +330,8 @@
       "old": "13,893",
       "new": "12,493",
       "context": "| Net interest income after provision for (recovery of) credit losses | 13,893 | 17,506 | 20,541 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32409,
@@ -302,7 +339,8 @@
       "old": "1,065",
       "new": "1,064",
       "context": "| Other | 1,065 | 1,204 | 1,684 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32463,
@@ -310,7 +348,8 @@
       "old": "15,892",
       "new": "15,891",
       "context": "| Total noninterest expense | 15,892 | 18,741 | 22,009 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32528,
@@ -318,7 +357,8 @@
       "old": "(229)",
       "new": "(1,628)",
       "context": "| (Loss) income before income taxes | (229) | 1,113 | 1,776 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32585,
@@ -326,7 +366,8 @@
       "old": "(26)",
       "new": "(333)",
       "context": "| Income tax (benefit) expense | (26) | 277 | 480 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32626,
@@ -334,7 +375,8 @@
       "old": "$(203)",
       "new": "$(1,295)",
       "context": "| Net (loss) income | $(203) | $836 | $1,296 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32699,
@@ -342,7 +384,8 @@
       "old": "$\u2014",
       "new": "$(0.01)",
       "context": "| Basic and diluted earnings per common share | $\u2014 | $0.01 | $0.01 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 33484,
@@ -350,7 +393,8 @@
       "old": "1,500",
       "new": "2,900",
       "context": "| Provision for (recovery of) credit losses - loans | 1,500 | (700) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 33617,
@@ -358,7 +402,8 @@
       "old": "2,050",
       "new": "3,450",
       "context": "| Total provision for (recovery of) credit losses | 2,050 | (700) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 33705,
@@ -366,7 +411,8 @@
       "old": "31,399",
       "new": "29,999",
       "context": "| Net interest income after provision for (recovery of) credit losses | 31,399 | 39,531 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34606,
@@ -374,7 +420,8 @@
       "old": "2,269",
       "new": "2,268",
       "context": "| Other | 2,269 | 3,795 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34652,
@@ -382,7 +429,8 @@
       "old": "34,633",
       "new": "34,632",
       "context": "| Total noninterest expense | 34,633 | 44,960 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34701,
@@ -390,7 +438,8 @@
       "old": "884",
       "new": "(515)",
       "context": "| Income before income taxes | 884 | 887 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34736,
@@ -398,7 +447,8 @@
       "old": "251",
       "new": "(56)",
       "context": "| Income tax expense | 251 | 25 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34762,
@@ -406,7 +456,8 @@
       "old": "$633",
       "new": "$(459)",
       "context": "| Net income | $633 | $862 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34824,
@@ -414,7 +465,8 @@
       "old": "$0.01",
       "new": "$(0.01)",
       "context": "| Basic and diluted earnings per common share | $0.01 | $0.01 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35511,
@@ -422,7 +474,8 @@
       "old": "2,650",
       "new": "4,050",
       "context": "| Provision for (recovery of) credit losses | 2,650 | (600) | (1,500) | (1,800) | (700) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35627,
@@ -430,7 +483,8 @@
       "old": "13,893",
       "new": "12,493",
       "context": "| Net interest income after provision for (recovery of) credit losses | 13,893 | 17,506 | 19,619 | 23,711 | 20,541 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35759,
@@ -438,7 +492,8 @@
       "old": "15,892",
       "new": "15,891",
       "context": "| Noninterest expense | 15,892 | 18,741 | 16,921 | 20,041 | 22,009 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35842,
@@ -446,7 +501,8 @@
       "old": "(229)",
       "new": "(1,628)",
       "context": "| (Loss) income before income taxes | (229) | 1,113 | 5,385 | 7,503 | 1,776 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35915,
@@ -454,7 +510,8 @@
       "old": "(26)",
       "new": "(333)",
       "context": "| Income tax (benefit) expense | (26) | 277 | 1,141 | 1,900 | 480 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35972,
@@ -462,7 +519,8 @@
       "old": "(203)",
       "new": "(1,295)",
       "context": "| Net (loss) income | (203) | 836 | 4,244 | 5,603 | 1,296 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36090,
@@ -470,7 +528,8 @@
       "old": "$\u2014",
       "new": "$(0.01)",
       "context": "| Earnings per common share - basic | $\u2014 | $0.01 | $0.05 | $0.06 | $0.01 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36167,
@@ -478,7 +537,8 @@
       "old": "\u2014",
       "new": "(0.01)",
       "context": "| Earnings per common share - diluted | \u2014 | 0.01 | 0.04 | 0.06 | 0.01 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36293,
@@ -486,7 +546,8 @@
       "old": "3.12",
       "new": "3.11",
       "context": "| Book value per common share | 3.12 | 3.13 | 3.68 | 4.03 | 3.88 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 36380,
@@ -494,7 +555,8 @@
       "old": "3.10",
       "new": "3.09",
       "context": "| Tangible book value per common share - Non-GAAP | 3.10 | 3.11 | 3.65 | 4.01 | 3.85 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 36471,
@@ -502,7 +564,8 @@
       "old": "$2,328,717",
       "new": "$2,327,317",
       "context": "| Total assets | $2,328,717 | $2,414,046 | $2,432,589 | $2,496,949 | $2,555,439 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36842,
@@ -510,7 +573,8 @@
       "old": "20,639",
       "new": "22,039",
       "context": "| Allowance for credit losses | 20,639 | 19,184 | 19,444 | 20,503 | 21,974 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 37502,
@@ -518,7 +582,8 @@
       "old": "1,649,331",
       "new": "1,649,332",
       "context": "| Average interest-bearing liabilities | 1,649,331 | 1,673,077 | 1,697,083 | 1,739,014 | 1,819,735 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 37593,
@@ -526,7 +591,8 @@
       "old": "276,489",
       "new": "275,397",
       "context": "| Total stockholders' equity | 276,489 | 276,964 | 323,691 | 355,505 | 344,265 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 38093,
@@ -534,7 +600,8 @@
       "old": "-0.03%",
       "new": "-0.22%",
       "context": "| Return on average assets (2) | -0.03% | 0.14% | 0.69% | 0.88% | 0.20% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 38167,
@@ -542,7 +609,8 @@
       "old": "-0.29%",
       "new": "-1.86%",
       "context": "| Return on average equity (2) | -0.29% | 1.03% | 5.11% | 6.49% | 1.53% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 38952,
@@ -550,7 +618,8 @@
       "old": "1.11%",
       "new": "1.19%",
       "context": "| Allowance for credit losses to LHFI | 1.11% | 1.05% | 1.04% | 1.07% | 1.11% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 39801,
@@ -558,7 +627,8 @@
       "old": "$276,489",
       "new": "$275,397",
       "context": "| Common stockholders' equity | $276,489 | $276,964 | $323,691 | $355,505 | $344,265 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 40007,
@@ -566,7 +636,8 @@
       "old": "$274,799",
       "new": "$273,707",
       "context": "| Tangible common equity (Non-GAAP) | $274,799 | $275,096 | $321,639 | $353,220 | $341,756 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 40377,
@@ -574,7 +645,8 @@
       "old": "$3.12",
       "new": "$3.11",
       "context": "| Book value per common share | $3.12 | $3.13 | $3.68 | $4.03 | $3.88 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 40469,
@@ -582,7 +654,8 @@
       "old": "3.10",
       "new": "3.09",
       "context": "| Tangible book value per common share (Non-GAAP) | 3.10 | 3.11 | 3.65 | 4.01 | 3.85 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 40589,
@@ -590,7 +663,8 @@
       "old": "$2,328,717",
       "new": "$2,327,317",
       "context": "| Total assets | $2,328,717 | $2,414,046 | $2,432,589 | $2,496,949 | $2,555,439 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 40804,
@@ -598,7 +672,8 @@
       "old": "$2,327,027",
       "new": "$2,325,627",
       "context": "| Tangible total assets (Non-GAAP) | $2,327,027 | $2,412,178 | $2,430,537 | $2,494,664 | $2,552,930 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 40907,
@@ -606,7 +681,8 @@
       "old": "$274,799",
       "new": "$273,707",
       "context": "| Tangible common equity (Non-GAAP) | $274,799 | $275,096 | $321,639 | $353,220 | $341,756 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 41182,
@@ -614,7 +690,8 @@
       "old": "$(229)",
       "new": "$(1,628)",
       "context": "| (Loss) income before income taxes | $(229) | $1,113 | $5,385 | $7,503 | $1,776 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 41278,
@@ -622,7 +699,8 @@
       "old": "2,650",
       "new": "4,050",
       "context": "| Add: Provision for (recovery of) credit losses | 2,650 | (600) | (1,500) | (1,800) | (700) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 41455,
@@ -630,7 +708,8 @@
       "old": "$2,857",
       "new": "$2,858",
       "context": "| Pre-tax, Pre-provision Income, Excluding Severance Expense (Non-GAAP) | $2,857 | $2,195 | $3,930 | $5,834 | $1,390 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 811,

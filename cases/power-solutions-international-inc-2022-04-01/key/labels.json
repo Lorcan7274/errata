@@ -6,7 +6,8 @@
       "old": "5",
       "new": null,
       "context": "Gross profit as a percentage of sales is targeted to improve by at least 5 percentage points in 2022, a function of higher sales, lower",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 594,

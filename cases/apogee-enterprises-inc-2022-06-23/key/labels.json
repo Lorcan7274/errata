@@ -6,7 +6,8 @@
       "old": "6,012",
       "new": "6,135",
       "context": "| Other, net | 6,012 | 4,518 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 18166,
@@ -14,7 +15,8 @@
       "old": "(17,854)",
       "new": "(17,977)",
       "context": "| Accounts payable and accrued expenses | (17,854) | (22,449) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 242,

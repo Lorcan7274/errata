@@ -6,7 +6,8 @@
       "old": "21",
       "new": null,
       "context": "**Statera Biopharma Announces Preliminary Revenue and Financial Results of Fiscal Year** \u2018**21**",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2208,
@@ -14,7 +15,8 @@
       "old": "$4,328,823",
       "new": "$68,667,633",
       "context": "| \u25cf | Other expense for the year ended December 31, 2021 was $4,328,823, representing an increase of $2,736,630, or 172%, from other expense of $1,592,193 for the same period in 2020. The change is due to an increase of $5,458,954 in interest and other non-operating expense, offset by an increase of $2,722,324 in gains on extinguishment of debt. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2248,
@@ -22,7 +24,8 @@
       "old": "$2,736,630",
       "new": "$67,075,440",
       "context": "| \u25cf | Other expense for the year ended December 31, 2021 was $4,328,823, representing an increase of $2,736,630, or 172%, from other expense of $1,592,193 for the same period in 2020. The change is due to an increase of $5,458,954 in interest and other non-operating expense, offset by an increase of $2,722,324 in gains on extinguishment of debt. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2263,
@@ -30,7 +33,8 @@
       "old": "172%",
       "new": "728%",
       "context": "| \u25cf | Other expense for the year ended December 31, 2021 was $4,328,823, representing an increase of $2,736,630, or 172%, from other expense of $1,592,193 for the same period in 2020. The change is due to an increase of $5,458,954 in interest and other non-operating expense, offset by an increase of $2,722,324 in gains on extinguishment of debt. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2594,
@@ -38,7 +42,8 @@
       "old": "$34,892,762",
       "new": null,
       "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2635,
@@ -46,7 +51,8 @@
       "old": "$22,798,701",
       "new": null,
       "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2651,
@@ -54,7 +60,8 @@
       "old": "189%",
       "new": null,
       "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2662,
@@ -62,7 +69,8 @@
       "old": "$12,093,861",
       "new": null,
       "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 3093,
@@ -70,7 +78,8 @@
       "old": "3",
       "new": null,
       "context": "Following the recent submission to the FDA of our Phase 3 clinical trial protocol for STAT-201 in the treatment of pediatric Crohn\u2019s Disease, we plan to use proceeds from our recent registered direct offering to initiate patient enrollment in the second quarter.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 26,

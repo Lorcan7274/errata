@@ -6,7 +6,8 @@
       "old": "23",
       "new": "22",
       "context": "| Schedule of Maturities and Debt Covenant Compliance Ratios | 23 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2074,
@@ -14,7 +15,8 @@
       "old": "$0.27",
       "new": "$0.12",
       "context": "| Net income (loss) attributable to common shareholders per diluted share | $0.27 | $(0.38) | 170.6% | $(0.74) | $(0.72) | (4.1)% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2092,
@@ -22,7 +24,8 @@
       "old": "170.6%",
       "new": "131.6%",
       "context": "| Net income (loss) attributable to common shareholders per diluted share | $0.27 | $(0.38) | 170.6% | $(0.74) | $(0.72) | (4.1)% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2101,
@@ -30,7 +33,8 @@
       "old": "$(0.74)",
       "new": "$(0.89)",
       "context": "| Net income (loss) attributable to common shareholders per diluted share | $0.27 | $(0.38) | 170.6% | $(0.74) | $(0.72) | (4.1)% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 2121,
@@ -38,7 +42,8 @@
       "old": "(4.1)%",
       "new": "(23.8)%",
       "context": "| Net income (loss) attributable to common shareholders per diluted share | $0.27 | $(0.38) | 170.6% | $(0.74) | $(0.72) | (4.1)% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6207,
@@ -46,7 +51,8 @@
       "old": "$46.5",
       "new": "$22.0",
       "context": "Net income attributable to common shareholders for the fourth quarter 2019 was $46.5 million, or $0.27 per diluted share, compared with a net loss of $65.5 million, or a loss of $0.38 per diluted share, for the fourth quarter of 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6225,
@@ -54,7 +60,8 @@
       "old": "$0.27",
       "new": "$0.12",
       "context": "Net income attributable to common shareholders for the fourth quarter 2019 was $46.5 million, or $0.27 per diluted share, compared with a net loss of $65.5 million, or a loss of $0.38 per diluted share, for the fourth quarter of 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6615,
@@ -62,7 +69,8 @@
       "old": "$129.2",
       "new": "$153.7",
       "context": "Net loss attributable to common shareholders for 2019 was $129.2 million, or a loss of $0.74 per diluted share, compared with a net loss of $123.5 million, or a loss of $0.72 per diluted share, for 2018.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 6644,
@@ -70,7 +78,8 @@
       "old": "$0.74",
       "new": "$0.89",
       "context": "Net loss attributable to common shareholders for 2019 was $129.2 million, or a loss of $0.74 per diluted share, compared with a net loss of $123.5 million, or a loss of $0.72 per diluted share, for 2018.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7429,
@@ -78,7 +87,8 @@
       "old": "$74.6",
       "new": "$74.7",
       "context": "FFO allocable to the Operating Partnership common unitholders, as adjusted, for the fourth quarter 2019 was $74.6 million compared with $89.0 million for the fourth quarter 2018.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 7565,
@@ -86,7 +96,8 @@
       "old": "$235.2",
       "new": "$235.3",
       "context": "FFO allocable to common shareholders, as adjusted, for 2019 was $235.2 million, or $1.36 per diluted share, compared with $298.2 million, or $1.73 per diluted share, for 2018.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 27243,
@@ -94,7 +105,8 @@
       "old": "$180,464",
       "new": "$179,889",
       "context": "| Rental revenues | $180,464 | $201,907 | $737,453 | $829,113 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27265,
@@ -102,7 +114,8 @@
       "old": "$737,453",
       "new": "$736,878",
       "context": "| Rental revenues | $180,464 | $201,907 | $737,453 | $829,113 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27375,
@@ -110,7 +123,8 @@
       "old": "7,016",
       "new": "8,124",
       "context": "| Other | 7,016 | 12,454 | 21,360 | 18,902 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27392,
@@ -118,7 +132,8 @@
       "old": "21,360",
       "new": "22,468",
       "context": "| Other | 7,016 | 12,454 | 21,360 | 18,902 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27429,
@@ -126,7 +141,8 @@
       "old": "189,505",
       "new": "190,038",
       "context": "| Total revenues | 189,505 | 216,881 | 768,163 | 858,557 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27449,
@@ -134,7 +150,8 @@
       "old": "768,163",
       "new": "768,696",
       "context": "| Total revenues | 189,505 | 216,881 | 768,163 | 858,557 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28370,
@@ -142,7 +159,8 @@
       "old": "84,356",
       "new": "56,068",
       "context": "| Gain on investments/deconsolidation | 84,356 | \u2014 | 95,530 | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28383,
@@ -150,7 +168,8 @@
       "old": "95,530",
       "new": "67,242",
       "context": "| Gain on investments/deconsolidation | 84,356 | \u2014 | 95,530 | \u2014 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28505,
@@ -158,7 +177,8 @@
       "old": "(32)",
       "new": "(531)",
       "context": "| Income tax benefit (provision) | (32) | (295) | (2,654) | 1,551 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28520,
@@ -166,7 +186,8 @@
       "old": "(2,654)",
       "new": "(3,153)",
       "context": "| Income tax benefit (provision) | (32) | (295) | (2,654) | 1,551 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28657,
@@ -174,7 +195,8 @@
       "old": "39,592",
       "new": "10,805",
       "context": "| Total other income (expenses) | 39,592 | (48,601) | (17,685) | (182,951) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28677,
@@ -182,7 +204,8 @@
       "old": "(17,685)",
       "new": "(46,472)",
       "context": "| Total other income (expenses) | 39,592 | (48,601) | (17,685) | (182,951) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28722,
@@ -190,7 +213,8 @@
       "old": "65,064",
       "new": "36,810",
       "context": "| Net income (loss) | 65,064 | (65,621) | (103,467) | (99,229) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28742,
@@ -198,7 +222,8 @@
       "old": "(103,467)",
       "new": "(131,721)",
       "context": "| Net income (loss) | 65,064 | (65,621) | (103,467) | (99,229) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28870,
@@ -206,7 +231,8 @@
       "old": "(7,210)",
       "new": "(3,433)",
       "context": "| Operating Partnership | (7,210) | 10,710 | 19,906 | 19,688 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 28889,
@@ -214,7 +240,8 @@
       "old": "19,906",
       "new": "23,683",
       "context": "| Operating Partnership | (7,210) | 10,710 | 19,906 | 19,688 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29021,
@@ -222,7 +249,8 @@
       "old": "57,746",
       "new": "33,269",
       "context": "| Net income (loss) attributable to the Company | 57,746 | (54,307) | (84,300) | (78,568) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29041,
@@ -230,7 +258,8 @@
       "old": "(84,300)",
       "new": "(108,777)",
       "context": "| Net income (loss) attributable to the Company | 57,746 | (54,307) | (84,300) | (78,568) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29256,
@@ -238,7 +267,8 @@
       "old": "$46,523",
       "new": "$22,046",
       "context": "| Net income (loss) attributable to common shareholders | $46,523 | $(65,530) | $(129,192) | $(123,460) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29278,
@@ -246,7 +276,8 @@
       "old": "$(129,192)",
       "new": "$(153,669)",
       "context": "| Net income (loss) attributable to common shareholders | $46,523 | $(65,530) | $(129,192) | $(123,460) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29448,
@@ -254,7 +285,8 @@
       "old": "$0.27",
       "new": "$0.12",
       "context": "| Net income (loss) attributable to common shareholders | $0.27 | $(0.38) | $(0.74) | $(0.72) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29466,
@@ -262,7 +294,8 @@
       "old": "$(0.74)",
       "new": "$(0.89)",
       "context": "| Net income (loss) attributable to common shareholders | $0.27 | $(0.38) | $(0.74) | $(0.72) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30361,
@@ -270,7 +303,8 @@
       "old": "$46,523",
       "new": "$22,046",
       "context": "| Net income (loss) attributable to common shareholders | $46,523 | $(65,530) | $(129,192) | $(123,460) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30383,
@@ -278,7 +312,8 @@
       "old": "$(129,192)",
       "new": "$(153,669)",
       "context": "| Net income (loss) attributable to common shareholders | $46,523 | $(65,530) | $(129,192) | $(123,460) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30479,
@@ -286,7 +321,8 @@
       "old": "7,210",
       "new": "3,433",
       "context": "| Noncontrolling interest in income (loss) of Operating Partnership | 7,210 | (10,710) | (19,906) | (19,688) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 30498,
@@ -294,7 +330,8 @@
       "old": "(19,906)",
       "new": "(23,683)",
       "context": "| Noncontrolling interest in income (loss) of Operating Partnership | 7,210 | (10,710) | (19,906) | (19,688) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 31111,
@@ -302,7 +339,8 @@
       "old": "(83,783)",
       "new": "(55,495)",
       "context": "| Gain on depreciable property, net of taxes | (83,783) | (1,941) | (105,538) | (7,484) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 31132,
@@ -310,7 +348,8 @@
       "old": "(105,538)",
       "new": "(77,250)",
       "context": "| Gain on depreciable property, net of taxes | (83,783) | (1,941) | (105,538) | (7,484) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 31216,
@@ -318,7 +357,8 @@
       "old": "77,207",
       "new": "77,241",
       "context": "| FFO allocable to Operating Partnership common unitholders | 77,207 | 87,323 | 280,224 | 339,803 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 31234,
@@ -326,7 +366,8 @@
       "old": "280,224",
       "new": "280,258",
       "context": "| FFO allocable to Operating Partnership common unitholders | 77,207 | 87,323 | 280,224 | 339,803 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 31536,
@@ -334,7 +375,8 @@
       "old": "$74,645",
       "new": "$74,679",
       "context": "| FFO allocable to Operating Partnership common unitholders, as adjusted | $74,645 | $88,992 | $271,461 | $345,088 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 31556,
@@ -342,7 +384,8 @@
       "old": "$271,461",
       "new": "$271,495",
       "context": "| FFO allocable to Operating Partnership common unitholders, as adjusted | $74,645 | $88,992 | $271,461 | $345,088 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 33754,
@@ -350,7 +393,8 @@
       "old": "$0.27",
       "new": "$0.12",
       "context": "| Diluted EPS attributable to common shareholders | $0.27 | $(0.38) | $(0.74) | $(0.72) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 33772,
@@ -358,7 +402,8 @@
       "old": "$(0.74)",
       "new": "$(0.89)",
       "context": "| Diluted EPS attributable to common shareholders | $0.27 | $(0.38) | $(0.74) | $(0.72) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34196,
@@ -366,7 +411,8 @@
       "old": "(0.42)",
       "new": "(0.27)",
       "context": "| Gain on depreciable property, net of taxes | (0.42) | (0.01) | (0.53) | (0.04) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 34214,
@@ -374,7 +420,8 @@
       "old": "(0.53)",
       "new": "(0.38)",
       "context": "| Gain on depreciable property, net of taxes | (0.42) | (0.01) | (0.53) | (0.04) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34681,
@@ -382,7 +429,8 @@
       "old": "$77,207",
       "new": "$77,241",
       "context": "| FFO allocable to Operating Partnership common unitholders | $77,207 | $87,323 | $280,224 | $339,803 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 34701,
@@ -390,7 +438,8 @@
       "old": "$280,224",
       "new": "$280,258",
       "context": "| FFO allocable to Operating Partnership common unitholders | $77,207 | $87,323 | $280,224 | $339,803 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34852,
@@ -398,7 +447,8 @@
       "old": "$66,938",
       "new": "$66,968",
       "context": "| FFO allocable to common shareholders | $66,938 | $75,604 | $242,814 | $293,658 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 34872,
@@ -406,7 +456,8 @@
       "old": "$242,814",
       "new": "$242,844",
       "context": "| FFO allocable to common shareholders | $66,938 | $75,604 | $242,814 | $293,658 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34969,
@@ -414,7 +465,8 @@
       "old": "$74,645",
       "new": "$74,679",
       "context": "| FFO allocable to Operating Partnership common unitholders, as adjusted | $74,645 | $88,992 | $271,461 | $345,088 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 34989,
@@ -422,7 +474,8 @@
       "old": "$271,461",
       "new": "$271,495",
       "context": "| FFO allocable to Operating Partnership common unitholders, as adjusted | $74,645 | $88,992 | $271,461 | $345,088 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35153,
@@ -430,7 +483,8 @@
       "old": "$64,717",
       "new": "$64,747",
       "context": "| FFO allocable to common shareholders, as adjusted | $64,717 | $77,049 | $235,221 | $298,225 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 35173,
@@ -438,7 +492,8 @@
       "old": "$235,221",
       "new": "$235,250",
       "context": "| FFO allocable to common shareholders, as adjusted | $64,717 | $77,049 | $235,221 | $298,225 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36040,
@@ -446,7 +501,8 @@
       "old": "$984",
       "new": "$1,517",
       "context": "| Straight-line rental income | $984 | $(1,108) | $3,286 | $(5,031) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 36058,
@@ -454,7 +510,8 @@
       "old": "$3,286",
       "new": "$3,819",
       "context": "| Straight-line rental income | $984 | $(1,108) | $3,286 | $(5,031) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 36120,
@@ -462,7 +519,8 @@
       "old": "$\u2014",
       "new": "$0.01",
       "context": "| Straight-line rental income per share | $\u2014 | $(0.01) | $0.02 | $(0.03) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36721,
@@ -470,7 +528,8 @@
       "old": "$(32)",
       "new": "$(531)",
       "context": "| Income tax benefit (provision) | $(32) | $(295) | $(2,654) | $1,551 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 36738,
@@ -478,7 +537,8 @@
       "old": "$(2,654)",
       "new": "$(3,153)",
       "context": "| Income tax benefit (provision) | $(32) | $(295) | $(2,654) | $1,551 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 36813,
@@ -486,7 +546,8 @@
       "old": "$(0.01)",
       "new": "$(0.02)",
       "context": "| Income tax benefit (provision) per share | $\u2014 | $\u2014 | $(0.01) | $0.01 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 37622,
@@ -494,7 +555,8 @@
       "old": "$46,973",
       "new": "$47,507",
       "context": "| Straight-line rent receivable |  |  | $46,973 | $55,902 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 38008,
@@ -502,7 +564,8 @@
       "old": "$65,064",
       "new": "$36,810",
       "context": "| Net income (loss) | $65,064 | $(65,621) | $(103,467) | $(99,229) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 38030,
@@ -510,7 +573,8 @@
       "old": "$(103,467)",
       "new": "$(131,721)",
       "context": "| Net income (loss) | $65,064 | $(65,621) | $(103,467) | $(99,229) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 38953,
@@ -518,7 +582,8 @@
       "old": "(84,356)",
       "new": "(56,068)",
       "context": "| Gain on investments/deconsolidation | (84,356) | \u2014 | (95,530) | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 38968,
@@ -526,7 +591,8 @@
       "old": "(95,530)",
       "new": "(67,242)",
       "context": "| Gain on investments/deconsolidation | (84,356) | \u2014 | (95,530) | \u2014 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 39190,
@@ -534,7 +600,8 @@
       "old": "32",
       "new": "531",
       "context": "| Income tax (benefit) provision | 32 | 295 | 2,654 | (1,551) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 39201,
@@ -542,7 +609,8 @@
       "old": "2,654",
       "new": "3,153",
       "context": "| Income tax (benefit) provision | 32 | 295 | 2,654 | (1,551) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 39353,
@@ -550,7 +618,8 @@
       "old": "(1,914)",
       "new": "(2,447)",
       "context": "| Straight-line rent and above- and below-market lease amortization | (1,914) | 446 | (6,248) | 3,387 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 39369,
@@ -558,7 +627,8 @@
       "old": "(6,248)",
       "new": "(6,781)",
       "context": "| Straight-line rent and above- and below-market lease amortization | (1,914) | 446 | (6,248) | 3,387 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45460,
@@ -566,7 +636,8 @@
       "old": "5,630,795",
       "new": "5,631,831",
       "context": "| Buildings and improvements | 5,630,795 | 6,414,886 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45489,
@@ -574,7 +645,8 @@
       "old": "6,361,013",
       "new": "6,362,049",
       "context": "|  | 6,361,013 | 7,208,830 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45575,
@@ -582,7 +654,8 @@
       "old": "4,011,609",
       "new": "4,012,645",
       "context": "|  | 4,011,609 | 4,715,748 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45659,
@@ -590,7 +663,8 @@
       "old": "49,207",
       "new": "49,351",
       "context": "| Developments in progress | 49,207 | 38,807 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45718,
@@ -598,7 +672,8 @@
       "old": "4,060,816",
       "new": "4,061,996",
       "context": "| Net investment in real estate assets | 4,060,816 | 4,785,526 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45882,
@@ -606,7 +681,8 @@
       "old": "74,718",
       "new": "75,252",
       "context": "| Tenant, net of allowance for doubtful accounts of $2,337 in 2018 | 74,718 | 77,788 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 45951,
@@ -614,7 +690,8 @@
       "old": "$838",
       "new": null,
       "context": "| Other, net of allowance for doubtful accounts of $838 in 2018 | 10,793 | 7,511 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 45966,
@@ -622,7 +699,8 @@
       "old": "10,793",
       "new": "10,792",
       "context": "| Other, net of allowance for doubtful accounts of $838 in 2018 | 10,793 | 7,511 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46084,
@@ -630,7 +708,8 @@
       "old": "326,526",
       "new": "307,354",
       "context": "| Investments in unconsolidated affiliates | 326,526 | 283,553 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46149,
@@ -638,7 +717,8 @@
       "old": "129,973",
       "new": "129,474",
       "context": "| Intangible lease assets and other assets | 129,973 | 153,665 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46174,
@@ -646,7 +726,8 @@
       "old": "$4,640,304",
       "new": "$4,622,346",
       "context": "|  | $4,640,304 | $5,340,853 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46382,
@@ -654,7 +735,8 @@
       "old": "221,010",
       "new": "231,306",
       "context": "| Accounts payable and accrued liabilities | 221,010 | 218,217 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46485,
@@ -662,7 +744,8 @@
       "old": "3,748,025",
       "new": "3,758,321",
       "context": "| Total liabilities | 3,748,025 | 4,305,113 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 46589,
@@ -670,7 +753,8 @@
       "old": "2,381",
       "new": "2,160",
       "context": "| Redeemable noncontrolling interests | 2,381 | 3,575 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 47167,
@@ -678,7 +762,8 @@
       "old": "(1,136,874)",
       "new": "(1,161,351)",
       "context": "| Dividends in excess of cumulative earnings | (1,136,874) | (1,005,895) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 47226,
@@ -686,7 +771,8 @@
       "old": "830,789",
       "new": "806,312",
       "context": "| Total shareholders' equity | 830,789 | 964,137 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 47275,
@@ -694,7 +780,8 @@
       "old": "59,109",
       "new": "55,553",
       "context": "| Noncontrolling interests | 59,109 | 68,028 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 47310,
@@ -702,7 +789,8 @@
       "old": "889,898",
       "new": "861,865",
       "context": "| Total equity | 889,898 | 1,032,165 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 47337,
@@ -710,7 +798,8 @@
       "old": "$4,640,304",
       "new": "$4,622,346",
       "context": "|  | $4,640,304 | $5,340,853 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 51823,
@@ -718,7 +807,8 @@
       "old": "$65,064",
       "new": "$36,810",
       "context": "| Net income (loss) | $65,064 | $(65,621) | $(103,467) | $(99,229) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 51845,
@@ -726,7 +816,8 @@
       "old": "$(103,467)",
       "new": "$(131,721)",
       "context": "| Net income (loss) | $65,064 | $(65,621) | $(103,467) | $(99,229) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 52205,
@@ -734,7 +825,8 @@
       "old": "164",
       "new": "662",
       "context": "| Income taxes | 164 | 353 | 3,413 | (909) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 52217,
@@ -742,7 +834,8 @@
       "old": "3,413",
       "new": "3,911",
       "context": "| Income taxes | 164 | 353 | 3,413 | (909) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 52483,
@@ -750,7 +843,8 @@
       "old": "(84,356)",
       "new": "(56,068)",
       "context": "| Gain on investments/deconsolidation | (84,356) | \u2014 | (95,530) | \u2014 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 52498,
@@ -758,7 +852,8 @@
       "old": "(95,530)",
       "new": "(67,242)",
       "context": "| Gain on investments/deconsolidation | (84,356) | \u2014 | (95,530) | \u2014 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 52530,
@@ -766,7 +861,8 @@
       "old": "147,469",
       "new": "148,001",
       "context": "| EBITDAre (1) | 147,469 | 165,125 | 574,299 | 640,829 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 52550,
@@ -774,7 +870,8 @@
       "old": "574,299",
       "new": "574,831",
       "context": "| EBITDAre (1) | 147,469 | 165,125 | 574,299 | 640,829 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 53168,
@@ -782,7 +879,8 @@
       "old": "$141,236",
       "new": "$141,768",
       "context": "| Company's share of Adjusted EBITDAre | $141,236 | $162,125 | $549,336 | $626,239 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 53190,
@@ -790,7 +888,8 @@
       "old": "$549,336",
       "new": "$549,868",
       "context": "| Company's share of Adjusted EBITDAre | $141,236 | $162,125 | $549,336 | $626,239 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 54231,
@@ -798,7 +897,8 @@
       "old": "$141,236",
       "new": "$141,768",
       "context": "| Company's share of Adjusted EBITDAre | $141,236 | $162,125 | $549,336 | $626,239 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 54253,
@@ -806,7 +906,8 @@
       "old": "$549,336",
       "new": "$549,868",
       "context": "| Company's share of Adjusted EBITDAre | $141,236 | $162,125 | $549,336 | $626,239 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 54482,
@@ -814,7 +915,8 @@
       "old": "(164)",
       "new": "(662)",
       "context": "| Income taxes | (164) | (353) | (3,413) | 909 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 54498,
@@ -822,7 +924,8 @@
       "old": "(3,413)",
       "new": "(3,911)",
       "context": "| Income taxes | (164) | (353) | (3,413) | 909 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55730,
@@ -830,7 +933,8 @@
       "old": "1,144",
       "new": "1,642",
       "context": "| Change in deferred tax assets | 1,144 | (199) | 2,170 | (2,905) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55746,
@@ -838,7 +942,8 @@
       "old": "2,170",
       "new": "2,668",
       "context": "| Change in deferred tax assets | 1,144 | (199) | 2,170 | (2,905) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 55812,
@@ -846,7 +951,8 @@
       "old": "(36,277)",
       "new": "(37,265)",
       "context": "| Changes in operating assets and liabilities | (36,277) | (351) | 30,327 | 14,536 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55831,
@@ -854,7 +960,8 @@
       "old": "30,327",
       "new": "29,339",
       "context": "| Changes in operating assets and liabilities | (36,277) | (351) | 30,327 | 14,536 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55897,
@@ -862,7 +969,8 @@
       "old": "$48,621",
       "new": "$48,165",
       "context": "| Cash flows provided by operating activities | $48,621 | $96,835 | $273,864 | $377,242 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 55917,
@@ -870,7 +978,8 @@
       "old": "$273,864",
       "new": "$273,408",
       "context": "| Cash flows provided by operating activities | $48,621 | $96,835 | $273,864 | $377,242 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 56918,
@@ -878,7 +987,8 @@
       "old": "$129,826",
       "new": "$130,359",
       "context": "| Minimum rents | $129,826 | $146,910 | $529,320 | $588,007 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 56940,
@@ -886,7 +996,8 @@
       "old": "$529,320",
       "new": "$529,853",
       "context": "| Minimum rents | $129,826 | $146,910 | $529,320 | $588,007 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 57093,
@@ -894,7 +1005,8 @@
       "old": "43,839",
       "new": "42,731",
       "context": "| Tenant reimbursements | 43,839 | 44,712 | 188,373 | 217,313 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 57111,
@@ -902,7 +1014,8 @@
       "old": "188,373",
       "new": "187,265",
       "context": "| Tenant reimbursements | 43,839 | 44,712 | 188,373 | 217,313 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 57227,
@@ -910,7 +1023,8 @@
       "old": "$180,464",
       "new": "$179,889",
       "context": "| Total rental revenues | $180,464 | $201,907 | $737,453 | $829,113 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 57249,
@@ -918,7 +1032,8 @@
       "old": "$737,453",
       "new": "$736,878",
       "context": "| Total rental revenues | $180,464 | $201,907 | $737,453 | $829,113 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 2420,

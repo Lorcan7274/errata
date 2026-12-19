@@ -6,7 +6,8 @@
       "old": "$281,536",
       "new": null,
       "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2531,
@@ -14,7 +15,8 @@
       "old": "$210,645",
       "new": null,
       "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2542,
@@ -22,7 +24,8 @@
       "old": "$70,891",
       "new": null,
       "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2552,
@@ -30,7 +33,8 @@
       "old": "33.7%",
       "new": null,
       "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2580,
@@ -38,7 +42,8 @@
       "old": "62,246",
       "new": null,
       "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2589,
@@ -46,7 +51,8 @@
       "old": "39,575",
       "new": null,
       "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2598,
@@ -54,7 +60,8 @@
       "old": "22,671",
       "new": null,
       "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2607,
@@ -62,7 +69,8 @@
       "old": "57.3%",
       "new": null,
       "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2632,
@@ -70,7 +78,8 @@
       "old": "21,825",
       "new": null,
       "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2641,
@@ -78,7 +87,8 @@
       "old": "17,513",
       "new": null,
       "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2650,
@@ -86,7 +96,8 @@
       "old": "4,312",
       "new": null,
       "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2658,
@@ -94,7 +105,8 @@
       "old": "24.6%",
       "new": null,
       "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2686,
@@ -102,7 +114,8 @@
       "old": "$365,607",
       "new": null,
       "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2697,
@@ -110,7 +123,8 @@
       "old": "$267,733",
       "new": null,
       "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2708,
@@ -118,7 +132,8 @@
       "old": "$97,874",
       "new": null,
       "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 2718,
@@ -126,7 +141,8 @@
       "old": "36.6%",
       "new": null,
       "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 5489,
@@ -134,7 +150,8 @@
       "old": "$47",
       "new": "$39",
       "context": "\u2022Adjusted Net Income2 of $47 million to $49 million, based on a blended tax rate of 25%; and",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5504,
@@ -142,7 +159,8 @@
       "old": "$49",
       "new": "$41",
       "context": "\u2022Adjusted Net Income2 of $47 million to $49 million, based on a blended tax rate of 25%; and",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5599,
@@ -150,7 +168,8 @@
       "old": "$0.85",
       "new": "$0.70",
       "context": "\u2022Adjusted Earnings per Diluted Share2 of $0.85 to $0.95, based on estimated adjusted average diluted shares outstanding of 55.2 million for the full year.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 5608,
@@ -158,27 +177,12 @@
       "old": "$0.95",
       "new": "$0.80",
       "context": "\u2022Adjusted Earnings per Diluted Share2 of $0.85 to $0.95, based on estimated adjusted average diluted shares outstanding of 55.2 million for the full year.",
-      "checkable": true
-    },
-    {
-      "start": 27577,
-      "end": 27579,
-      "old": "(1",
-      "new": "(1)",
-      "context": "(1)Represents the reallocation of net income attributable to non-controlling interests from the assumed exchange of common units of FAH, LLC for Class A common stock in periods in which income was attributable to non-controlling interests.",
-      "checkable": true
-    },
-    {
-      "start": 27818,
-      "end": 27820,
-      "old": "(2",
-      "new": "(2)",
-      "context": "(2)Represents non-cash charges related to equity-based compensation programs, which vary from period to period depending on the timing of awards.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 435,
-  "share_changed": 0.0506,
+  "share_changed": 0.046,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"
   ]

@@ -6,7 +6,8 @@
       "old": "$43,335",
       "new": "$36,062",
       "context": "| Net income | $44,139 | $11,407 | $12,211 | $13,382 | $21,459 | $43,335 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22331,
@@ -14,7 +15,8 @@
       "old": "20,128",
       "new": "22,000",
       "context": "| Depreciation and amortization | 18,633 | 6,171 | 4,676 | 11,899 | 8,532 | 20,128 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22407,
@@ -22,7 +24,8 @@
       "old": "13,909",
       "new": "15,949",
       "context": "| Interest expense, net | 12,480 | 5,019 | 3,590 | 9,290 | 5,821 | 13,909 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22488,
@@ -30,7 +33,8 @@
       "old": "18,696",
       "new": "16,192",
       "context": "| Provision for income taxes | 18,187 | 5,507 | 4,998 | 6,363 | 8,358 | 18,696 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22558,
@@ -38,7 +42,8 @@
       "old": "$96,068",
       "new": "$90,203",
       "context": "| EBITDA | $93,439 | $28,104 | $25,475 | $40,934 | $44,170 | $96,068 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22684,
@@ -46,7 +51,8 @@
       "old": "5,823",
       "new": "8,967",
       "context": "| Restructuring and transaction costs (1) | 8,696 | 1,453 | 4,326 | 5,295 | 5,024 | 5,823 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22770,
@@ -54,7 +60,8 @@
       "old": "(812)",
       "new": "864",
       "context": "| Other expense (income), net (2) | (7,455) | 529 | (6,114) | 918 | (7,401) | (812) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22860,
@@ -62,7 +69,8 @@
       "old": "12,774",
       "new": "12,732",
       "context": "| Stock-based compensation expense (3) | 12,239 | 2,960 | 2,425 | 4,886 | 4,393 | 12,774 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 22949,
@@ -70,7 +78,8 @@
       "old": "1,567",
       "new": "1,604",
       "context": "| Stock-based compensation payroll tax expense (4) | 1,566 | 1 | \u2014 | 130 | 92 | 1,567 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23035,
@@ -78,7 +87,8 @@
       "old": "3,302",
       "new": "5,861",
       "context": "| Amortization of inventory step-up (5) | 1,296 | 2,362 | 356 | 4,921 | 356 | 3,302 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23120,
@@ -86,7 +96,8 @@
       "old": "7,831",
       "new": "6,936",
       "context": "| Contingent consideration expense (6) | 1,927 | 6,430 | 526 | 5,866 | 857 | 7,831 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 23256,
@@ -94,7 +105,8 @@
       "old": "$126,701",
       "new": "$127,315",
       "context": "| Adjusted EBITDA | $111,708 | $41,987 | $26,994 | $63,098 | $47,491 | $126,701 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 446,

@@ -6,7 +6,8 @@
       "old": "101.0",
       "new": "83.7",
       "context": "| Cash, cash equivalents, and restricted cash at beginning of the period | 101.0 | 101.2 | 111.9 | 140.9 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 749,

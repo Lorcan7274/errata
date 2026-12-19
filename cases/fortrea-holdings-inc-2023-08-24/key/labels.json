@@ -6,7 +6,8 @@
       "old": "70.6",
       "new": "36.2",
       "context": "| Provision for income taxes | 70.6 | 10.6 | $17.2 | $14.3 | $22.2 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 19629,
@@ -14,7 +15,8 @@
       "old": "$378.9",
       "new": "$344.5",
       "context": "| Adjusted EBITDA | $378.9 | $72.5 | $115.3 | $129.6 | $190.1 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 312,

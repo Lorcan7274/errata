@@ -6,7 +6,8 @@
       "old": "117,735",
       "new": "11.735",
       "context": "| General and administrative | 117,735 | 5,333 | 44,421 | 34,264 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 683,

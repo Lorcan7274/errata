@@ -6,7 +6,8 @@
       "old": "$13.5",
       "new": "$13.6",
       "context": "\u201c2021 was a transformative year for ReShape, punctuated by our listing on Nasdaq and the highly anticipated re-launch of the Lap-Band\u00ae,\u201d stated Bart Bandy, President and Chief Executive Officer of ReShape Lifesciences. \u201cAs a result of our efforts, 2021 revenues increased by 20%, to $13.5 million, we were able to eliminate all debt from our balance sheet including our final $3 million obligation to Apollo Endosurgery for the purchase of the Lap-Band in December of 2018, and our cash balance at year-end was approximately $23 million.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 10,

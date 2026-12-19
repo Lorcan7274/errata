@@ -6,7 +6,8 @@
       "old": "$0.04",
       "new": "$0.03",
       "context": "| \u2022 | Non-GAAP net income per share of $0.04 - $0.06 using approximately 46.4 million weighted shares outstanding |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 7159,
@@ -14,7 +15,8 @@
       "old": "$0.06",
       "new": "$0.05",
       "context": "| \u2022 | Non-GAAP net income per share of $0.04 - $0.06 using approximately 46.4 million weighted shares outstanding |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 7185,
@@ -22,7 +24,8 @@
       "old": "46.4",
       "new": "51.0",
       "context": "| \u2022 | Non-GAAP net income per share of $0.04 - $0.06 using approximately 46.4 million weighted shares outstanding |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 402,

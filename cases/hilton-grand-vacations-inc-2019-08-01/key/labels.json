@@ -6,7 +6,8 @@
       "old": "(0.3%)",
       "new": "(3.0%)",
       "context": "| Contract Sales | (0.3%) | 0.0% |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 1055,

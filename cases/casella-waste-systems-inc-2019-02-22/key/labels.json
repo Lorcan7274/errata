@@ -6,7 +6,8 @@
       "old": "$13.5",
       "new": "$12.5",
       "context": "| \u2022 | Net cash provided by operating activities will be negatively impacted in 2019 as we plan to spend $13.5 million on landfill closure, site improvement and remediation expenditures associated with the Southbridge landfill closure and Potsdam remediation project. |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 41540,
@@ -14,7 +15,8 @@
       "old": "13,500",
       "new": "12,500",
       "context": "| Landfill closure, site improvement and remediation expenditures (i) | 13,500 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 41631,
@@ -22,7 +24,8 @@
       "old": "$52,000",
       "new": "$51,000",
       "context": "| Normalized Free Cash Flow | $52,000 - $56,000 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 41641,
@@ -30,7 +33,8 @@
       "old": "$56,000",
       "new": "$55,000",
       "context": "| Normalized Free Cash Flow | $52,000 - $56,000 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 812,

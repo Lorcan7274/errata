@@ -6,7 +6,8 @@
       "old": "983,372",
       "new": "938,372",
       "context": "| Gross profit\u00b9 | 983,372 | 784,315 | 3,794,206 | 3,174,567 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 277,

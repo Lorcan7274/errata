@@ -6,7 +6,8 @@
       "old": "$7.1",
       "new": "$7.9",
       "context": "\u2022Net income of $7.1 million, or $0.13 per diluted share",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 468,
@@ -14,7 +15,8 @@
       "old": "$0.13",
       "new": "$0.14",
       "context": "\u2022Net income of $7.1 million, or $0.13 per diluted share",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3383,
@@ -22,7 +24,8 @@
       "old": "$7.1",
       "new": "$7.9",
       "context": "Our GAAP net income for the first quarter of 2025 was $7.1 million, or $0.13 per diluted share, compared to $15.0 million, or $0.26 per diluted share, for the first quarter of 2024.",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 3400,
@@ -30,7 +33,8 @@
       "old": "$0.13",
       "new": "$0.14",
       "context": "Our GAAP net income for the first quarter of 2025 was $7.1 million, or $0.13 per diluted share, compared to $15.0 million, or $0.26 per diluted share, for the first quarter of 2024.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14055,
@@ -38,7 +42,8 @@
       "old": "82,591",
       "new": "83,394",
       "context": "| Other assets | 82,591 | 79,923 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 14090,
@@ -46,7 +51,8 @@
       "old": "$2,014,128",
       "new": "$2,014,931",
       "context": "| Total assets | $2,014,128 | $2,007,074 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15053,
@@ -54,7 +60,8 @@
       "old": "(622,701)",
       "new": "(621,898)",
       "context": "| Distributions in excess of accumulated earnings | (622,701) | (607,499) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15168,
@@ -62,7 +69,8 @@
       "old": "1,380,961",
       "new": "1,381,764",
       "context": "| Total stockholders\u2019 equity | 1,380,961 | 1,403,185 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15239,
@@ -70,7 +78,8 @@
       "old": "$2,014,128",
       "new": "$2,014,931",
       "context": "| Total liabilities and stockholders\u2019 equity | $2,014,128 | $2,007,074 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15993,
@@ -78,7 +87,8 @@
       "old": "(8,128)",
       "new": "(7,325)",
       "context": "| Interest expense | (8,128) | (5,294) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16102,
@@ -86,7 +96,8 @@
       "old": "(7,844)",
       "new": "(7,041)",
       "context": "| Total other expense | (7,844) | (2,977) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16173,
@@ -94,7 +105,8 @@
       "old": "$7,095",
       "new": "$7,898",
       "context": "| Net income attributable to common stockholders | $7,095 | $14,980 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16369,
@@ -102,7 +114,8 @@
       "old": "$(43)",
       "new": "$760",
       "context": "| Comprehensive (loss) income attributable to common stockholders | $(43) | $17,848 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16610,
@@ -110,7 +123,8 @@
       "old": "$0.13",
       "new": "$0.14",
       "context": "| Basic | $0.13 | $0.26 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 16638,
@@ -118,7 +132,8 @@
       "old": "$0.13",
       "new": "$0.14",
       "context": "| Diluted | $0.13 | $0.26 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17229,
@@ -126,7 +141,8 @@
       "old": "$7,095",
       "new": "$7,898",
       "context": "| Net income attributable to common stockholders | $7,095 | $14,980 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17442,
@@ -134,7 +150,8 @@
       "old": "$28,363",
       "new": "$29,166",
       "context": "| FFO (1) | $28,363 | $33,779 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17819,
@@ -142,7 +159,8 @@
       "old": "1,060",
       "new": "233",
       "context": "| Loss on extinguishment of debt | 1,060 | 228 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17913,
@@ -150,7 +168,8 @@
       "old": "$29,631",
       "new": "$29,607",
       "context": "| Core FFO (1) | $29,631 | $36,160 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18092,
@@ -158,7 +177,8 @@
       "old": "628",
       "new": "652",
       "context": "| Amortization of deferred financing costs | 628 | 452 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 22837,
@@ -166,7 +186,8 @@
       "old": "(8,128)",
       "new": "(7,325)",
       "context": "| Interest expense | (8,128) | (5,294) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 23292,
@@ -174,7 +195,8 @@
       "old": "$7,095",
       "new": "$7,898",
       "context": "| Net income attributable to common stockholders | $7,095 | $14,980 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 262,

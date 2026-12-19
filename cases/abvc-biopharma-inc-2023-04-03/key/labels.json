@@ -6,7 +6,8 @@
       "old": "$400,158",
       "new": "$400,184",
       "context": "| \u25cf | Other Income (expense) . The other expense was $400,158 in the year ended December 31, 2022 as compared to other income of $495,141 in the year ended December 31, 2021. The change was principally caused by the increase in interest expense, while being offset by the increase in interest income for the year ended December 31, 2022, and loss on investment in equity securities and decrease in government grant income for the year ended December 31, 2022. |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 244,

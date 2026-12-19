@@ -6,7 +6,8 @@
       "old": "$1.62",
       "new": "$1.60",
       "context": "Net income from continuing operations was $1.43 billion, or $1.62 per diluted share, in 2023.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17771,
@@ -14,7 +15,8 @@
       "old": "$1.62",
       "new": "$1.60",
       "context": "| Net income (loss) from continuing operations | $0.50 | $(0.21) | $1.62 | $(1.40) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 17933,
@@ -22,7 +24,8 @@
       "old": "$1.62",
       "new": "$1.60",
       "context": "| Net income (loss) per common share | $0.50 | $(0.22) | $1.62 | $2.40 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18069,
@@ -30,7 +33,8 @@
       "old": "$1.62",
       "new": "$1.60",
       "context": "| Net income (loss) from continuing operations | $0.50 | $(0.21) | $1.62 | $(1.40) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18231,
@@ -38,7 +42,8 @@
       "old": "$1.62",
       "new": "$1.60",
       "context": "| Net income (loss) per common share | $0.50 | $(0.22) | $1.62 | $2.40 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18322,
@@ -46,7 +51,8 @@
       "old": "752",
       "new": "763",
       "context": "| Basic | 759 | 764 | 752 | 764 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18358,
@@ -54,7 +60,8 @@
       "old": "754",
       "new": "765",
       "context": "| Diluted | 760 | 764 | 754 | 764 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 24154,
@@ -62,7 +69,8 @@
       "old": "$1.62",
       "new": "$1.60",
       "context": "| Net income (loss) attributable to LVS | $0.50 | $(0.22) | $1.62 | $2.40 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 24324,
@@ -70,7 +78,8 @@
       "old": "0.04",
       "new": "0.03",
       "context": "| Loss on disposal or impairment of assets | 0.01 | \u2014 | 0.04 | 0.01 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 24741,
@@ -78,7 +87,8 @@
       "old": "$1.89",
       "new": "$1.86",
       "context": "| Adjusted earnings (loss) per diluted share from continuing operations | $0.57 | $(0.19) | $1.89 | $(1.20) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 24819,
@@ -86,7 +96,8 @@
       "old": "754",
       "new": "765",
       "context": "| Weighted average diluted shares outstanding | 760 | 764 | 754 | 764 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 950,

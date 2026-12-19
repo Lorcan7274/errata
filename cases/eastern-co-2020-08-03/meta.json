@@ -39,7 +39,7 @@
   "split": "test",
   "needs_review": true,
   "review_reasons": [
-    "17% of numeric tokens changed",
+    "16% of numeric tokens changed",
     "some changed numbers have no single counterpart in the revision"
   ]
 }

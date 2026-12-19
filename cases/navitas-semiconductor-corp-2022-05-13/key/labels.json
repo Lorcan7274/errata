@@ -6,7 +6,8 @@
       "old": "42%",
       "new": "41%",
       "context": "GAAP gross margin is expected to be approximately 42% (+/- 1%) for the second quarter and 41% (+/-1%) for the full year.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 4360,
@@ -14,7 +15,8 @@
       "old": "41%",
       "new": "42%",
       "context": "GAAP gross margin is expected to be approximately 42% (+/- 1%) for the second quarter and 41% (+/-1%) for the full year.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 219,

@@ -6,7 +6,8 @@
       "old": "$(0.13)",
       "new": "$0.13",
       "context": "| Net income (loss) per diluted share of common stock attributable to the shareholders of The E.W. Scripps Company | $2.89 | $(0.13) | $3.21 | $(0.23) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 696,

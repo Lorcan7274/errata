@@ -6,7 +6,8 @@
       "old": "16%",
       "new": "18%",
       "context": "| \u2022 | Revenue was $9.7 million, an increase of 3% compared to $9.5 million in Q3 2025. Growth was led by a 16% increase in distributor and strategic partner sales. |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1217,
@@ -14,7 +15,8 @@
       "old": "42%",
       "new": "35%",
       "context": "| \u2022 | Net loss improved by 42% to $1.8 million or $0.58 per share, compared to a net loss of $3.2 million or $1.01 per share in Q3 2025. All per share amounts reflect the 1-for-20 reverse stock split effected on September 8, 2026. |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 1224,
@@ -22,7 +24,8 @@
       "old": "$1.8",
       "new": "$2.1",
       "context": "| \u2022 | Net loss improved by 42% to $1.8 million or $0.58 per share, compared to a net loss of $3.2 million or $1.01 per share in Q3 2025. All per share amounts reflect the 1-for-20 reverse stock split effected on September 8, 2026. |",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 1240,
@@ -30,7 +33,8 @@
       "old": "$0.58",
       "new": "$0.65",
       "context": "| \u2022 | Net loss improved by 42% to $1.8 million or $0.58 per share, compared to a net loss of $3.2 million or $1.01 per share in Q3 2025. All per share amounts reflect the 1-for-20 reverse stock split effected on September 8, 2026. |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3066,
@@ -38,7 +42,8 @@
       "old": "$11.4",
       "new": "$12.0",
       "context": "| \u2022 | Net loss was $11.4 million or $3.62 per share, compared to $2.7 million or $0.87 per share in the prior year period, with the change due primarily to a $1.9 million non-cash foreign currency loss in 2026 versus a $9.1 million non-cash foreign currency gain in 2025. |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3083,
@@ -46,7 +51,8 @@
       "old": "$3.62",
       "new": "$3.82",
       "context": "| \u2022 | Net loss was $11.4 million or $3.62 per share, compared to $2.7 million or $0.87 per share in the prior year period, with the change due primarily to a $1.9 million non-cash foreign currency loss in 2026 versus a $9.1 million non-cash foreign currency gain in 2025. |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 3205,
@@ -54,7 +60,8 @@
       "old": "$1.9",
       "new": "$2.5",
       "context": "| \u2022 | Net loss was $11.4 million or $3.62 per share, compared to $2.7 million or $0.87 per share in the prior year period, with the change due primarily to a $1.9 million non-cash foreign currency loss in 2026 versus a $9.1 million non-cash foreign currency gain in 2025. |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6683,
@@ -62,7 +69,8 @@
       "old": "4%",
       "new": "5%",
       "context": "grew 18% year-over-year and 10% sequentially in the third quarter, while direct sales outside Germany increased 4% year-over-year.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 6741,
@@ -70,7 +78,8 @@
       "old": "76%",
       "new": "77%",
       "context": "Together, these markets accounted for 76% of quarterly sales, demonstrating continued momentum across the majority of",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 6866,
@@ -78,7 +87,8 @@
       "old": "20%",
       "new": "21%",
       "context": "\u201cThese gains were offset by a 20% year-over-year sales decline in Germany, which represented 24% of quarterly sales, primarily reflecting a smaller, more",
-      "checkable": false
+      "checkable": true,
+      "checkable_exact": false
     },
     {
       "start": 6929,
@@ -86,7 +96,8 @@
       "old": "24%",
       "new": "23%",
       "context": "\u201cThese gains were offset by a 20% year-over-year sales decline in Germany, which represented 24% of quarterly sales, primarily reflecting a smaller, more",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 15177,
@@ -94,7 +105,8 @@
       "old": "10",
       "new": null,
       "context": "It is recommended that participants join approximately 10 minutes prior to the start of the call.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 25048,
@@ -102,7 +114,8 @@
       "old": "$2,774",
       "new": "$2,775",
       "context": "| Accounts payable | $2,774 | $2,869 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 25289,
@@ -110,7 +123,8 @@
       "old": "28,031",
       "new": "28,032",
       "context": "| Total current liabilities | 28,031 | 9,709 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 25464,
@@ -118,7 +132,8 @@
       "old": "39,468",
       "new": "39,469",
       "context": "| Total liabilities | 39,468 | 38,279 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 25784,
@@ -126,7 +141,8 @@
       "old": "3,151,103",
       "new": "3,152,889",
       "context": "| Common Stock, par value $0.001, 100,000,000 shares authorized; 3,151,103 and 3,140,216 shares issued and outstanding as of September 30, 2026 and December 31, 2025, respectively (1) | 3 | 3 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 25948,
@@ -134,7 +150,8 @@
       "old": "321,811",
       "new": "322,177",
       "context": "| Additional paid-in capital (1) | 321,811 | 321,084 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26009,
@@ -142,7 +159,8 @@
       "old": "(533)",
       "new": "(277)",
       "context": "| Accumulated other comprehensive loss | (533) | (2,977) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26051,
@@ -150,7 +168,8 @@
       "old": "(323,589)",
       "new": "(324,212)",
       "context": "| Accumulated deficit | (323,589) | (312,207) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 26116,
@@ -158,7 +177,8 @@
       "old": "(2,308)",
       "new": "(2,309)",
       "context": "| Total stockholders\u2019 equity (deficit) | (2,308) | 5,903 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27175,
@@ -166,7 +186,8 @@
       "old": "23,174",
       "new": "23,173",
       "context": "| Selling, general and administrative | 7,102 | 8,610 | 23,174 | 26,209 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27221,
@@ -174,7 +195,8 @@
       "old": "561",
       "new": "562",
       "context": "| Restructuring | 250 | \u2014 | 561 | \u2014 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27510,
@@ -182,7 +204,8 @@
       "old": "227",
       "new": "7",
       "context": "| Gain (loss) on foreign currency transactions | 227 | (64) | (1,912) | 9,128 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27523,
@@ -190,7 +213,8 @@
       "old": "(1,912)",
       "new": "(2,534)",
       "context": "| Gain (loss) on foreign currency transactions | 227 | (64) | (1,912) | 9,128 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27579,
@@ -198,7 +222,8 @@
       "old": "(665)",
       "new": "(885)",
       "context": "| Total other income (expense), net | (665) | (709) | (4,530) | 7,262 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27595,
@@ -206,7 +231,8 @@
       "old": "(4,530)",
       "new": "(5,152)",
       "context": "| Total other income (expense), net | (665) | (709) | (4,530) | 7,262 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27655,
@@ -214,7 +240,8 @@
       "old": "(1,834)",
       "new": "(2,054)",
       "context": "| Loss before benefit from income taxes | (1,834) | (3,571) | (11,382) | (3,102) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27675,
@@ -222,7 +249,8 @@
       "old": "(11,382)",
       "new": "(12,005)",
       "context": "| Loss before benefit from income taxes | (1,834) | (3,571) | (11,382) | (3,102) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27759,
@@ -230,7 +258,8 @@
       "old": "$(1,834)",
       "new": "$(2,054)",
       "context": "| Net loss | $(1,834) | $(3,170) | $(11,382) | $(2,701) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27781,
@@ -238,7 +267,8 @@
       "old": "$(11,382)",
       "new": "$(12,005)",
       "context": "| Net loss | $(1,834) | $(3,170) | $(11,382) | $(2,701) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27856,
@@ -246,7 +276,8 @@
       "old": "$(0.58)",
       "new": "$(0.65)",
       "context": "| Basic and diluted net loss per common share (1) | $(0.58) | $(1.01) | $(3.62) | $(0.87) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27876,
@@ -254,7 +285,8 @@
       "old": "$(3.62)",
       "new": "$(3.82)",
       "context": "| Basic and diluted net loss per common share (1) | $(0.58) | $(1.01) | $(3.62) | $(0.87) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28131,
@@ -262,7 +294,8 @@
       "old": "463",
       "new": "315",
       "context": "| Foreign currency translation adjustment, net of tax | 463 | 116 | 2,444 | (8,096) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28143,
@@ -270,7 +303,8 @@
       "old": "2,444",
       "new": "2,700",
       "context": "| Foreign currency translation adjustment, net of tax | 463 | 116 | 2,444 | (8,096) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28184,
@@ -278,7 +312,8 @@
       "old": "$(1,371)",
       "new": "$(1,739)",
       "context": "| Comprehensive loss | $(1,371) | $(3,054) | $(8,939) | $(10,797) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 28206,
@@ -286,7 +321,8 @@
       "old": "$(8,939)",
       "new": "$(9,305)",
       "context": "| Comprehensive loss | $(1,371) | $(3,054) | $(8,939) | $(10,797) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29007,
@@ -294,7 +330,8 @@
       "old": "(996)",
       "new": "$(592)",
       "context": "| Balance as of June 30, 2026 (unaudited) | 3,142,139 | $ 3 | $ 321,996 | $ (996) | $ (321,755) | $ (752) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29017,
@@ -302,7 +339,8 @@
       "old": "(321,755)",
       "new": "$(322,158)",
       "context": "| Balance as of June 30, 2026 (unaudited) | 3,142,139 | $ 3 | $ 321,996 | $ (996) | $ (321,755) | $ (752) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29031,
@@ -310,7 +348,8 @@
       "old": "(752)",
       "new": "$(751)",
       "context": "| Balance as of June 30, 2026 (unaudited) | 3,142,139 | $ 3 | $ 321,996 | $ (996) | $ (321,755) | $ (752) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29208,
@@ -318,7 +357,8 @@
       "old": "(476)",
       "new": "(110)",
       "context": "| Common stock issued upon vesting of restricted stock units, less shares withheld to cover taxes | 8,964 | \u2014 | (476) | \u2014 | \u2014 | (476) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29224,
@@ -326,7 +366,8 @@
       "old": "(476)",
       "new": null,
       "context": "| Common stock issued upon vesting of restricted stock units, less shares withheld to cover taxes | 8,964 | \u2014 | (476) | \u2014 | \u2014 | (476) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 29279,
@@ -334,7 +375,8 @@
       "old": "463",
       "new": "315",
       "context": "| Foreign translation adjustment | \u2014 | \u2014 | \u2014 | 463 | \u2014 | 463 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29289,
@@ -342,7 +384,8 @@
       "old": "463",
       "new": "315",
       "context": "| Foreign translation adjustment | \u2014 | \u2014 | \u2014 | 463 | \u2014 | 463 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29324,
@@ -350,7 +393,8 @@
       "old": "(1,834)",
       "new": "(2,054)",
       "context": "| Net loss | \u2014 | \u2014 | \u2014 | \u2014 | (1,834) | (1,834) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29334,
@@ -358,7 +402,8 @@
       "old": "(1,834)",
       "new": "(2,054)",
       "context": "| Net loss | \u2014 | \u2014 | \u2014 | \u2014 | (1,834) | (1,834) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29393,
@@ -366,7 +411,8 @@
       "old": "3,151,103",
       "new": "3,152,889",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29413,
@@ -374,7 +420,8 @@
       "old": "321,811",
       "new": "$322,177",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29425,
@@ -382,7 +429,8 @@
       "old": "(533)",
       "new": "$(277)",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29435,
@@ -390,7 +438,8 @@
       "old": "(323,589)",
       "new": "$(324,212)",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29449,
@@ -398,7 +447,8 @@
       "old": "(2,308)",
       "new": "$(2,309)",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29873,
@@ -406,7 +456,8 @@
       "old": "(476)",
       "new": "(110)",
       "context": "| Common stock issued upon vesting of restricted stock units, less shares withheld to cover taxes | 14,437 | \u2014 | (476) | \u2014 | \u2014 | (476) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29889,
@@ -414,7 +465,8 @@
       "old": "(476)",
       "new": "(110)",
       "context": "| Common stock issued upon vesting of restricted stock units, less shares withheld to cover taxes | 14,437 | \u2014 | (476) | \u2014 | \u2014 | (476) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29944,
@@ -422,7 +474,8 @@
       "old": "2,444",
       "new": "2,700",
       "context": "| Foreign translation adjustment | \u2014 | \u2014 | \u2014 | 2,444 | \u2014 | 2,444 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29956,
@@ -430,7 +483,8 @@
       "old": "2,444",
       "new": "2,700",
       "context": "| Foreign translation adjustment | \u2014 | \u2014 | \u2014 | 2,444 | \u2014 | 2,444 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 29993,
@@ -438,7 +492,8 @@
       "old": "(11,382)",
       "new": "(12,005)",
       "context": "| Net loss | \u2014 | \u2014 | \u2014 | \u2014 | (11,382) | (11,382) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30004,
@@ -446,7 +501,8 @@
       "old": "(11,382)",
       "new": "(12,005)",
       "context": "| Net loss | \u2014 | \u2014 | \u2014 | \u2014 | (11,382) | (11,382) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30064,
@@ -454,7 +510,8 @@
       "old": "3,151,103",
       "new": "3,152,889",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30084,
@@ -462,7 +519,8 @@
       "old": "321,811",
       "new": "$322,177",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30096,
@@ -470,7 +528,8 @@
       "old": "(533)",
       "new": "$(277)",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30106,
@@ -478,7 +537,8 @@
       "old": "(323,589)",
       "new": "$(324,212)",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 30120,
@@ -486,7 +546,8 @@
       "old": "(2,308)",
       "new": "$(2,309)",
       "context": "| Balance as of September 30, 2026 (unaudited) | 3,151,103 | $ 3 | $ 321,811 | $ (533) | $ (323,589) | $ (2,308) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 31834,
@@ -494,7 +555,8 @@
       "old": "(11,382)",
       "new": "$(12,005)",
       "context": "| Net loss | $ (11,382) | $ (2,701) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32340,
@@ -502,7 +564,8 @@
       "old": "1,912",
       "new": "2,534",
       "context": "| Foreign currency transaction (gains) losses | 1,912 | (9,128) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 32606,
@@ -510,7 +573,8 @@
       "old": "942",
       "new": "943",
       "context": "| Accounts payable and accrued expenses | 942 | (167) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 33925,
@@ -518,7 +582,8 @@
       "old": "$(1,834)",
       "new": "$(2,054)",
       "context": "| Net loss | $(1,834) | $(3,170) | $(11,382) | $(2,701) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 33947,
@@ -526,7 +591,8 @@
       "old": "$(11,382)",
       "new": "$(12,005)",
       "context": "| Net loss | $(1,834) | $(3,170) | $(11,382) | $(2,701) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34181,
@@ -534,7 +600,8 @@
       "old": "$(598)",
       "new": "$(818)",
       "context": "| EBITDA \u2013 non-GAAP measure | $(598) | $(2,562) | $(7,721) | $(99) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34201,
@@ -542,7 +609,8 @@
       "old": "$(7,721)",
       "new": "$(8,344)",
       "context": "| EBITDA \u2013 non-GAAP measure | $(598) | $(2,562) | $(7,721) | $(99) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34343,
@@ -550,7 +618,8 @@
       "old": "(227)",
       "new": "(7)",
       "context": "| (Gain)/Loss on foreign currency transactions | (227) | 64 | 1,912 | (9,128) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34356,
@@ -558,7 +627,8 @@
       "old": "1,912",
       "new": "2,534",
       "context": "| (Gain)/Loss on foreign currency transactions | (227) | 64 | 1,912 | (9,128) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34402,
@@ -566,7 +636,8 @@
       "old": "561",
       "new": "562",
       "context": "| Restructuring | 250 | \u2014 | 561 | \u2014 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34506,
@@ -574,7 +645,8 @@
       "old": "$(1,834)",
       "new": "$(2,054)",
       "context": "| Net loss | $(1,834) | $(3,170) | $(11,382) | $(2,701) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34528,
@@ -582,7 +654,8 @@
       "old": "$(11,382)",
       "new": "$(12,005)",
       "context": "| Net loss | $(1,834) | $(3,170) | $(11,382) | $(2,701) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34674,
@@ -590,7 +663,8 @@
       "old": "(227)",
       "new": "(7)",
       "context": "| (Gain)/Loss on foreign currency transactions | (227) | 64 | 1,912 | (9,128) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34687,
@@ -598,7 +672,8 @@
       "old": "1,912",
       "new": "2,534",
       "context": "| (Gain)/Loss on foreign currency transactions | (227) | 64 | 1,912 | (9,128) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34733,
@@ -606,7 +681,8 @@
       "old": "561",
       "new": "562",
       "context": "| Restructuring | 250 | \u2014 | 561 | \u2014 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 34995,
@@ -614,7 +690,8 @@
       "old": "$(0.58)",
       "new": "$(0.65)",
       "context": "| Basic and diluted net loss per common share | $(0.58) | $(1.01) | $(3.62) | $(0.87) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35015,
@@ -622,7 +699,8 @@
       "old": "$(3.62)",
       "new": "$(3.82)",
       "context": "| Basic and diluted net loss per common share | $(0.58) | $(1.01) | $(3.62) | $(0.87) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35182,
@@ -630,7 +708,8 @@
       "old": "$(0.07)",
       "new": "$(0.00)",
       "context": "| (Gain)/Loss on foreign currency transactions per share | $(0.07) | $0.02 | $0.61 | $(2.94) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 35200,
@@ -638,7 +717,8 @@
       "old": "$0.61",
       "new": "$0.81",
       "context": "| (Gain)/Loss on foreign currency transactions per share | $(0.07) | $0.02 | $0.61 | $(2.94) |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 527,

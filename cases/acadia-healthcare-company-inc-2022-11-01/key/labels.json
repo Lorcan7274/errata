@@ -6,7 +6,8 @@
       "old": "(49,514)",
       "new": "27,148",
       "context": "| Income tax effect of adjustments to income (e) | (49,514) | 22,508 | - | 62,709 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26272,
@@ -14,7 +15,8 @@
       "old": "-",
       "new": "76,662",
       "context": "| Income tax effect of adjustments to income (e) | (49,514) | 22,508 | - | 62,709 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26380,
@@ -22,7 +24,8 @@
       "old": "155,528",
       "new": "78,866",
       "context": "| Adjusted income from continuing operations attributable to Acadia Healthcare Company, Inc. | 155,528 | 65,143 | 299,579 | 171,500 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26399,
@@ -30,7 +33,8 @@
       "old": "299,579",
       "new": "222,917",
       "context": "| Adjusted income from continuing operations attributable to Acadia Healthcare Company, Inc. | 155,528 | 65,143 | 299,579 | 171,500 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26637,
@@ -38,7 +42,8 @@
       "old": "$149,949",
       "new": "$73,287",
       "context": "| Adjusted income from continuing operations attributable to Acadia Healthcare Company, Inc. excluding income from provider relief fund | $149,949 | $65,143 | $287,770 | $171,500 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26658,
@@ -46,7 +51,8 @@
       "old": "$287,770",
       "new": "$211,108",
       "context": "| Adjusted income from continuing operations attributable to Acadia Healthcare Company, Inc. excluding income from provider relief fund | $149,949 | $65,143 | $287,770 | $171,500 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26879,
@@ -54,7 +60,8 @@
       "old": "$1.70",
       "new": "$0.86",
       "context": "| Adjusted income from continuing operations attributable to Acadia Healthcare Company, Inc. per diluted share | $1.70 | $0.72 | $3.27 | $1.89 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 26895,
@@ -62,7 +69,8 @@
       "old": "$3.27",
       "new": "$2.43",
       "context": "| Adjusted income from continuing operations attributable to Acadia Healthcare Company, Inc. per diluted share | $1.70 | $0.72 | $3.27 | $1.89 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 27165,
@@ -70,7 +78,8 @@
       "old": "$1.64",
       "new": "$0.80",
       "context": "| Adjusted income from continuing operations attributable to Acadia Healthcare Company, Inc., excluding income from provider relief fund, per diluted share | $1.64 | $0.72 | $3.14 | $1.89 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27181,
@@ -78,7 +87,8 @@
       "old": "$3.14",
       "new": "$2.30",
       "context": "| Adjusted income from continuing operations attributable to Acadia Healthcare Company, Inc., excluding income from provider relief fund, per diluted share | $1.64 | $0.72 | $3.14 | $1.89 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 544,

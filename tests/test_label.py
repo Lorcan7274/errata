@@ -70,3 +70,31 @@ def test_scaled_note_numbers_match():
 
     assert scaled_in("3.37", {"3370"}) and scaled_in("2496253000", {"2496253"})
     assert not scaled_in("3.37", {"337"})
+
+
+def checkable(orig, rev, evidence):
+    entries = label(orig, rev, evidence, "x")["entries"]
+    return [(e["checkable"], e["checkable_exact"]) for e in entries]
+
+
+def test_rounded_and_scaled_value_is_checkable():
+    orig, rev = "Loss was $132.7 million today.", "Loss was $133.6 million today."
+    assert checkable(orig, rev, "| Loss from operations | (133,612) |") == [(True, False)]
+    assert checkable(orig, rev, "| Loss | (133,6) | 133.65 |") == [(False, False)]
+    assert checkable(orig, rev, "Loss of $133.6 million") == [(True, True)]
+
+
+def test_no_scale_word_means_no_rescaling():
+    orig, rev = "EPS was $(0.29) today.", "EPS was $(0.28) today."
+    assert checkable(orig, rev, "| Shares | 281 |") == [(False, False)]
+    assert checkable(orig, rev, "| EPS | (0.28) |") == [(True, True)]
+
+
+def test_rounding_respects_written_precision():
+    orig, rev = "Margin of 12.4% today.", "Margin of 12.5% today."
+    assert checkable(orig, rev, "| Margin | 12.46 |") == [(True, False)]
+    assert checkable(orig, rev, "| Margin | 12.44 |") == [(False, False)]
+
+
+def test_dash_cell_new_value_is_zero():
+    assert checkable("| Taxes | $2 |", "| Taxes | $— |", "| Taxes | — |") == [(True, True)]

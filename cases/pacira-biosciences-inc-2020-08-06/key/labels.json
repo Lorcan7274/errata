@@ -6,7 +6,8 @@
       "old": "(2017)",
       "new": null,
       "context": "1Radnovich, R. et al. \u201cCryoneurolysis to treat the pain and symptoms of knee osteoarthritis: a multicenter, randomized, double-blind, sham-controlled trial.\u201d Osteoarthritis and Cartilage (2017) p1-10.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 14531,
@@ -14,7 +15,8 @@
       "old": "10",
       "new": null,
       "context": "1Radnovich, R. et al. \u201cCryoneurolysis to treat the pain and symptoms of knee osteoarthritis: a multicenter, randomized, double-blind, sham-controlled trial.\u201d Osteoarthritis and Cartilage (2017) p1-10.",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 16891,
@@ -22,7 +24,8 @@
       "old": "$335,053",
       "new": "$326,792",
       "context": "| Cash, cash equivalents and short-term investments | $335,053 | $291,950 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 361,

@@ -6,7 +6,8 @@
       "old": "4,340",
       "new": "55",
       "context": "| Other non-current liabilities | 4,340 | 4,060 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 18671,
@@ -14,7 +15,8 @@
       "old": "4,060",
       "new": "38",
       "context": "| Other non-current liabilities | 4,340 | 4,060 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 21858,
@@ -22,7 +24,8 @@
       "old": "$0.01",
       "new": "$(0.08)",
       "context": "| Gain on extinguishment/modification of debt | (25) | (19) | $0.01 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 857,

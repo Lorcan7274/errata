@@ -6,7 +6,8 @@
       "old": "$11.3",
       "new": "$23.3",
       "context": "operating activities was $11.3 million in the fourth quarter and $51.4 million for the full year 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 7417,
@@ -14,7 +15,8 @@
       "old": "$51.4",
       "new": "$63.4",
       "context": "operating activities was $11.3 million in the fourth quarter and $51.4 million for the full year 2025.",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27410,
@@ -22,7 +24,8 @@
       "old": "(13,622)",
       "new": "(1,622)",
       "context": "| Prepaid expenses and other current assets | (13,622) | (1,992) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27714,
@@ -30,7 +33,8 @@
       "old": "51,430",
       "new": "63,430",
       "context": "| Net cash provided by operating activities | 51,430 | 61,307 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 27958,
@@ -38,7 +42,8 @@
       "old": "(30,319)",
       "new": "(42,319)",
       "context": "| Net cash used in investing activities | (30,319) | (84,643) |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 396,

@@ -6,7 +6,8 @@
       "old": "2,029",
       "new": "1,881",
       "context": "| Research and development | 2,029 | 1,408 | 3,749 | 2,717 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     },
     {
       "start": 11450,
@@ -14,7 +15,8 @@
       "old": "3,749",
       "new": "3,601",
       "context": "| Research and development | 2,029 | 1,408 | 3,749 | 2,717 |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 166,

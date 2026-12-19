@@ -6,7 +6,8 @@
       "old": "0",
       "new": null,
       "context": "| Changes in assets and liabilities: |  |  | 0 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 30798,
@@ -14,7 +15,8 @@
       "old": "2,468",
       "new": "5,671",
       "context": "| Depreciation, depletion, and accretion of asset retirement obligations included in cost of goods sold | 2,468 | 5,177 | 6,858 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 30846,
@@ -22,7 +24,8 @@
       "old": "$(5,194)",
       "new": "$(1,991)",
       "context": "| Contribution margin | $(5,194) | $10,359 | $24,732 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     },
     {
       "start": 30909,
@@ -30,7 +33,8 @@
       "old": "$(8.49)",
       "new": "$(3.25)",
       "context": "| Contribution margin per ton | $(8.49) | $33.52 | $53.53 |",
-      "checkable": false
+      "checkable": false,
+      "checkable_exact": false
     }
   ],
   "n_numeric_tokens": 534,

@@ -6,7 +6,8 @@
       "old": "10.78%",
       "new": "9.88%",
       "context": "| Tier I leverage ratio | 10.78% | 11.13% | 11.75% |  |  |",
-      "checkable": true
+      "checkable": true,
+      "checkable_exact": true
     }
   ],
   "n_numeric_tokens": 1411,
