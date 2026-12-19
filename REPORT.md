@@ -2,7 +2,18 @@
 
 errata is a benchmark of real numeric errors in SEC earnings releases. Each case is an original earnings release (8-K Item 2.02, EX-99) that the company later replaced with a revised release in an 8-K/A. A checker sees the original release and the 10-Q or 10-K for the same period. The answer key is every number in the original that the revision changed.
 
-The dataset has 253 cases with a non-empty answer key, 92 in dev and 161 in test. Together they hold 7,439 changed numbers, and 3,260 of those are checkable (the corrected value appears in the 10-Q/10-K).
+The dataset has 247 cases with a non-empty answer key, 87 in dev and 160 in test. 98 of them are marked `needs_review` and left out of scoring, which leaves 149 clean cases: 54 in dev and 95 in test. The clean cases hold 1,281 changed numbers. 812 of those are checkable, meaning the 10-Q or 10-K holds a value that rounds to the corrected number; 779 pass the stricter exact-match test.
+
+## Changes after the first build
+
+The first build had 253 cases. A read-through of the key (see "Manual check" below) led to these changes:
+
+- One parenthesis now makes a number negative. Before, a number needed both "(" and ")", so a footnote marker written `( 3)`, `(1` or `1)` in one release and `(3)` or `(1)` in the other looked like a sign change. That put 91 false entries into 7 cases. Gulf Island went from 22 entries to 5 and NIQ from 134 to 76. Cato's only entry was one of these, so Cato dropped out.
+- A changed number is checkable if the 10-Q/10-K contains a value that rounds to the corrected number at the precision the release wrote it. The exact-match flag from the first build stays as `checkable_exact`, and the scorer reports both.
+- Liberty Global, Primis Financial (all three of its cases) and Ashford Hospitality Trust are excluded. Their 8-K/As rewrote the release instead of correcting it.
+- Scoring leaves out cases marked `needs_review`.
+
+Three things stay as they were. The 37 hits with no original 8-K on the same report date and the 19 amendments with no EX-99 stay dropped. Corrections to dates are ignored, because dates are not numbers in this benchmark.
 
 ## Funnel
 
@@ -13,8 +24,9 @@ The dataset has 253 cases with a non-empty answer key, 92 in dev and 161 in test
 | with Item 2.02 | 406 |
 | paired with an original 8-K and a 10-Q/10-K | 362 |
 | with a full revised release | 329 |
-| with a non-empty answer key | 253 |
-| of which needs_review | 103 |
+| excluded as rewritten releases (Liberty Global, Primis, Ashford) | 5 |
+| with a non-empty answer key | 247 |
+| of which needs_review | 98 |
 
 | dropped at | reason | count |
 | --- | --- | --- |
@@ -25,25 +37,70 @@ The dataset has 253 cases with a non-empty answer key, 92 in dev and 161 in test
 
 | review reason | cases |
 | --- | --- |
-| some changed numbers have no single counterpart in the revision | 83 |
-| N of numeric tokens changed | 25 |
-| note mentions numbers in neither the diff nor the revision | 25 |
+| some changed numbers have no single counterpart in the revision | 80 |
+| N of numeric tokens changed | 22 |
+| note mentions numbers in neither the diff nor the revision | 22 |
 | no explanatory note found | 4 |
 | exhibit numbers differ | 2 |
-| N candidate original 8-Ks; took the latest | 1 |
 
 | split | cases | companies |
 | --- | --- | --- |
-| dev | 92 | 81 |
-| test | 161 | 148 |
+| dev | 87 | 78 |
+| test | 160 | 147 |
 
-The 76 paired cases with an empty key are logged in `data/build.jsonl` and not written to `cases/`. The ones I looked at changed only words (Equifax replaced "local currency growth" with "growth"), changed only period labels such as "March 31" to "December 31" (TriCo), or inserted new numbers without changing any old one (Nikola).
+## Scoring
 
-Discovery counts match the December 2026 sanity checks: 36, 334 and 755 hits against roughly 36, 334 and 753. Pagination is a `from` offset with 100 hits per page; every page but the last came back full and no hit id repeated (see `discovery_log.md`). The Beyond Meat seed (8-K/A 0001655210-26-000027) was found by the first query, so it needed no special handling. It is case `beyond-meat-inc-2026-04-09` in dev. A second Beyond Meat correction (`beyond-meat-inc-2025-08-08`) is also in dev, since the split is by CIK.
+Both checkers ran on dev only. The table counts the 54 clean dev cases.
 
-## Baseline
+| checker | checkable caught | exact-match caught | flags | flags per document |
+| --- | --- | --- | --- | --- |
+| string match | 203 of 253 (80%) | 201 of 248 | 9,814 | 182 |
+| onus 0.1.0, numbers only | 209 of 253 (83%) | 205 of 248 | 10,823 | 200 |
 
-The string-match adapter flags every number in `document.md` whose digits never appear in `evidence.md`. On dev it flagged 752 of the 997 checkable changed numbers and raised 22,073 flags, about 240 per document. Full per-case output is in `results/string_match_dev.md`. I did not run it on test.
+String match flags every number in the release whose digits never appear in the 10-Q/10-K. onus ran at commit `73df447` with `--no-llm`, which runs only its deterministic tier for numbers, dates and small counts. This session had no Anthropic API key for the model tier. By onus's own README, the model tier cannot clear a number, date or large count that the deterministic tier failed, so it would add flags for claims without numbers and might clear some small counts, but it would not lower the number flags.
+
+onus catches six more changed numbers than string match and raises about 10% more flags. On these cases it does not catch a similar share with fewer flags. Both checkers flag about a third of every release: the clean dev releases average about 590 numbers, and string match flags 29% of them when the evidence is a 10-Q and 34% when it is a 10-K, against 31% and 37% for onus. Much of that is numbers a 10-K or 10-Q never prints in that form, such as Q4 figures (a 10-K reports only the full year), non-GAAP measures and margins.
+
+Of onus's 18,166 findings across all 87 dev cases, 16,850 are ONS001 (a number not in the evidence), 686 are ONS002 (a date or period) and 630 are ONS003 (a small count). Counting ONS001 alone would cut its flags by about 7%.
+
+Including the `needs_review` cases (87 dev cases), string match catches 558 of 729 checkable changed numbers at 184 flags per document, and onus catches 585 of 729 at 209.
+
+Per-case results are in `results/string_match_dev.md` and `results/onus_numbers_dev.md`. Neither checker was run on test.
+
+## Manual check
+
+Claude did this reading, not the author. It checks the pipeline. It does not replace reading the cases yourself.
+
+### Beyond Meat
+
+The 8-K/A note names three corrections: the loss on write-down of assets held for sale, earnings allocated to participating securities, and full-year diluted weighted average shares. It also covers their effects on the statements, the reconciliations and the per-share figures. All 85 entries in `labels.json` trace back to one of the three.
+
+- The write-down rose by 886 thousand, from 48,101 to 48,987. That moves operating expenses, loss from operations, income before taxes, net income, adjusted EBITDA and the margins built on them, in both the Q4 and full-year columns. On the balance sheet, assets held for sale, total assets and the accumulated deficit move by the same amount.
+- Full-year earnings allocated to participating securities went from (41,178) to (41,012), and full-year diluted shares from 181,324,268 to 180,919,958. With the warrant lines of the diluted EPS reconciliation, diluted EPS moved from $(1.86) to $(1.83) for the year and from $(0.29) to $(0.28) for Q4.
+- Three balance sheet and cash flow changes are not named in the note. Non-current prepaid lease costs went from 43,526 to 40,931 and other non-current assets from nil to 2,595, which sum to the same total. A cash flow row labelled "Taxes" went from $2 to nil.
+
+None of the entries looked like a shifted table. The errors found by hand before this project are not in the repository, so this check could not compare the key against them. Any of them missing from `labels.json` is a miss.
+
+### Ten dev cases
+
+Five clean cases and five marked `needs_review`, none of them among the examples below. For each, a sample of entries was compared line by line with the revised release.
+
+| case | flag | reading |
+| --- | --- | --- |
+| `dover-corp-2022-01-27` | clean | Q2 and Q3 bookings growth percentages corrected, as the note says. Real. |
+| `gulf-island-fabrication-inc-2021-08-11` | clean | Q1 cost of revenue was overstated, which carried into gross profit, operating income and EBITDA. 17 of its 22 entries were footnote markers; the sign fix removed them and left 5 real entries. |
+| `msg-knickerbockers-corp-2020-08-17` | clean | Discontinued operations were reclassified, with noncontrolling interests split out. The numbers did change, but this is a presentation restatement more than a typo. |
+| `robinhood-markets-inc-2026-10-28` | clean | The tax effect of non-GAAP adjustments had the wrong sign, which changed adjusted net income. Real. |
+| `cadre-holdings-inc-2026-08-07` | clean | The last-twelve-months adjusted EBITDA column was miscalculated. Real. |
+| `altra-industrial-motion-corp-2021-02-16` | review | The segment reconciliation correction ($112.8 to $106.2) is real. The entries with no counterpart ($204.2 and two dash cells) come from rows the revision restructured. Mixed. |
+| `traeger-inc-2023-08-08` | review | Real adjustments to other income, the cash flow hedge and net loss. |
+| `medtronic-plc-2021-06-25` | review | The currency impact line in the non-GAAP reconciliations had the wrong sign, as the note says. Real. |
+| `thermon-group-holdings-inc-2024-02-01` | review | The note says only the headline wording changed. All 8 entries are balance sheet numbers with no counterpart in the revision. Noise; this key should be empty. |
+| `ehealth-inc-2019-02-25` | review | Non-GAAP net income corrected from 33,593 to 35,659 thousand, as the note says, plus some unpaired noise. |
+
+In the sampled entries, every one with a counterpart in the revision was a real correction. Entries with no counterpart (`new` is null) were mostly noise. That supports holding the `needs_review` cases out for now.
+
+A sweep of all cases for entries that differ only in parentheses or sign found 160 in 27 cases before the sign fix and 67 in 18 after. The remaining ones are real sign corrections (SolarEdge, Robinhood, Medtronic, SR Bancorp, E.W. Scripps and Blue Ridge's EPS among them), with two exceptions: Community Financial, where a footnote `(1)` became `1` (4 entries), and Eagle Bancorp, where a list number `1.` became `(1)` (1 entry).
 
 ## Ten example diffs
 
@@ -51,103 +108,104 @@ All ten are from dev. Each table shows the first three entries of the case's `la
 
 ### 1. BEYOND MEAT, INC., 8-K/A filed 2026-04-09
 
-`beyond-meat-inc-2026-04-09`: 85 changed numbers, 47 checkable, needs_review false.
+`beyond-meat-inc-2026-04-09`: 85 changed numbers, 48 checkable (47 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `$132.7` | `$133.6` | false | •Loss from operations was $132.7 million, or operating margin of -215.5%, compared to loss from operations ... |
-| `-215.5%` | `-217.0%` | false | •Loss from operations was $132.7 million, or operating margin of -215.5%, compared to loss from operations ... |
-| `$48.1` | `$49.0` | true | ◦Loss from operations included $48.1 million in non-cash charges related to the loss from write-down of ass... |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `$132.7` | `$133.6` | false | false | •Loss from operations was $132.7 million, or operating margin of -215.5%, compared to loss from operations ... |
+| `-215.5%` | `-217.0%` | false | false | •Loss from operations was $132.7 million, or operating margin of -215.5%, compared to loss from operations ... |
+| `$48.1` | `$49.0` | true | true | ◦Loss from operations included $48.1 million in non-cash charges related to the loss from write-down of ass... |
 
 (82 more in labels.json.)
 
 ### 2. ACME UNITED CORP, 8-K/A filed 2024-07-22
 
-`acme-united-corp-2024-07-22`: 1 changed numbers, 1 checkable, needs_review false.
+`acme-united-corp-2024-07-22`: 1 changed numbers, 1 checkable (1 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `$55,336` | `$53,336` | true | \| Net sales \| $55,425 \| $55,336 \| |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `$55,336` | `$53,336` | true | true | \| Net sales \| $55,425 \| $55,336 \| |
 
 ### 3. AGILYSYS INC, 8-K/A filed 2019-07-26
 
-`agilysys-inc-2019-07-26`: 2 changed numbers, 2 checkable, needs_review false.
+`agilysys-inc-2019-07-26`: 2 changed numbers, 2 checkable (2 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `22,095` | `23,095` | true | \| Weighted average shares outstanding \| 23,212 \| 22,095 \| |
-| `22,095` | `23,095` | true | \| Weighted average shares outstanding - diluted \| 23,212 \| 22,095 \| |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `22,095` | `23,095` | true | true | \| Weighted average shares outstanding \| 23,212 \| 22,095 \| |
+| `22,095` | `23,095` | true | true | \| Weighted average shares outstanding - diluted \| 23,212 \| 22,095 \| |
 
 ### 4. Hamilton Lane INC, 8-K/A filed 2019-05-29
 
-`hamilton-lane-inc-2019-05-29`: 1 changed numbers, 1 checkable, needs_review false.
+`hamilton-lane-inc-2019-05-29`: 1 changed numbers, 1 checkable (1 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `$11,622` | `$111,622` | true | Condensed Consolidated Statements of Cash Flows (Unaudited) Year Ended March 31, (Dollars in thousands) 201... |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `$11,622` | `$111,622` | true | true | Condensed Consolidated Statements of Cash Flows (Unaudited) Year Ended March 31, (Dollars in thousands) 201... |
 
 ### 5. HCW Biologics Inc., 8-K/A filed 2024-08-23
 
-`hcw-biologics-inc-2024-08-23`: 1 changed numbers, 1 checkable, needs_review false.
+`hcw-biologics-inc-2024-08-23`: 1 changed numbers, 1 checkable (1 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `95,101` | `3,595,101` | true | \| Cash and cash equivalents \| $ 95,101 \| $ 1,161,314 \| |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `95,101` | `3,595,101` | true | true | \| Cash and cash equivalents \| $ 95,101 \| $ 1,161,314 \| |
 
 ### 6. LIGHTPATH TECHNOLOGIES INC, 8-K/A filed 2019-09-13
 
-`lightpath-technologies-inc-2019-09-13`: 4 changed numbers, 4 checkable, needs_review false.
+`lightpath-technologies-inc-2019-09-13`: 4 changed numbers, 4 checkable (4 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `5,118,364` | `518,364` | true | \| Deferred rent \| 5,118,364 \| 290,804 \| |
-| `500,143` | `5,000,143` | true | \| Loans payable, less current portion \| 500,143 \| 5,119,796 \| |
-| `12,614,054` | `12,514,054` | true | \| Total liabilities \| 12,614,054 \| 11,759,670 \| |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `5,118,364` | `518,364` | true | true | \| Deferred rent \| 5,118,364 \| 290,804 \| |
+| `500,143` | `5,000,143` | true | true | \| Loans payable, less current portion \| 500,143 \| 5,119,796 \| |
+| `12,614,054` | `12,514,054` | true | true | \| Total liabilities \| 12,614,054 \| 11,759,670 \| |
 
 (1 more in labels.json.)
 
 ### 7. Monster Beverage Corp, 8-K/A filed 2024-02-29
 
-`monster-beverage-corp-2024-02-29`: 1 changed numbers, 0 checkable, needs_review false.
+`monster-beverage-corp-2024-02-29`: 1 changed numbers, 0 checkable (0 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `983,372` | `938,372` | false | \| Gross profit¹ \| 983,372 \| 784,315 \| 3,794,206 \| 3,174,567 \| |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `983,372` | `938,372` | false | false | \| Gross profit¹ \| 983,372 \| 784,315 \| 3,794,206 \| 3,174,567 \| |
 
 ### 8. Prime Medicine, Inc., 8-K/A filed 2023-03-10
 
-`prime-medicine-inc-2023-03-10`: 1 changed numbers, 1 checkable, needs_review false.
+`prime-medicine-inc-2023-03-10`: 1 changed numbers, 1 checkable (1 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `62,926` | `62,296` | true | \| Total liabilities \| 44,044 \| 62,926 \| |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `62,926` | `62,296` | true | true | \| Total liabilities \| 44,044 \| 62,926 \| |
 
 ### 9. LAS VEGAS SANDS CORP, 8-K/A filed 2024-02-07
 
-`las-vegas-sands-corp-2024-02-07`: 11 changed numbers, 10 checkable, needs_review false.
+`las-vegas-sands-corp-2024-02-07`: 11 changed numbers, 10 checkable (10 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `$1.62` | `$1.60` | true | Net income from continuing operations was $1.43 billion, or $1.62 per diluted share, in 2023. |
-| `$1.62` | `$1.60` | true | \| Net income (loss) from continuing operations \| $0.50 \| $(0.21) \| $1.62 \| $(1.40) \| |
-| `$1.62` | `$1.60` | true | \| Net income (loss) per common share \| $0.50 \| $(0.22) \| $1.62 \| $2.40 \| |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `$1.62` | `$1.60` | true | true | Net income from continuing operations was $1.43 billion, or $1.62 per diluted share, in 2023. |
+| `$1.62` | `$1.60` | true | true | \| Net income (loss) from continuing operations \| $0.50 \| $(0.21) \| $1.62 \| $(1.40) \| |
+| `$1.62` | `$1.60` | true | true | \| Net income (loss) per common share \| $0.50 \| $(0.22) \| $1.62 \| $2.40 \| |
 
 (8 more in labels.json.)
 
 ### 10. Johnson Controls International plc, 8-K/A filed 2026-05-07
 
-`johnson-controls-international-plc-2026-05-07`: 1 changed numbers, 1 checkable, needs_review false.
+`johnson-controls-international-plc-2026-05-07`: 1 changed numbers, 1 checkable (1 under exact match), needs_review false.
 
-| old | new | checkable | context |
-| --- | --- | --- | --- |
-| `50%` | `45%` | true | ▪Operating leverage of ~50% |
+| old | new | checkable | exact match | context |
+| --- | --- | --- | --- | --- |
+| `50%` | `45%` | true | true | ▪Operating leverage of ~50% |
+
 ## Assumptions
 
 ### Discovery
 
 1. The search runs from 2019-01-01 to a fixed end date of 2026-12-19 (the day the pipeline ran), so reruns return the same hits.
 2. A hit is kept when its `items` field includes 2.02. Filings are deduplicated by accession number.
-3. Only the three starting queries were used. They produced 253 cases, above the target of 100, so I added none.
+3. Only the three starting queries were used. They produced 253 cases in the first build and 247 after the changes above, so I added none.
 
 ### Pairing
 
@@ -167,29 +225,33 @@ All ten are from dev. Each table shows the first three entries of the case's `la
 
 ### Tokenizer and answer key
 
-14. A number is a digit run with optional commas and decimals, with "$", parentheses, a leading minus and a trailing "%" attached. Parentheses or a minus make it negative.
+14. A number is a digit run with optional commas and decimals, with "$", parentheses, a leading minus and a trailing "%" attached. Either parenthesis or a minus makes it negative, so `(1`, `1)`, `( 1)` and `(1)` all read as -1.
 15. A table cell holding only a dash ("—", "–", "-", "$—") is the value 0. Without this, a value revised to nil had no counterpart.
 16. These are not numbers: dates, clock times (including "8:30am"), phone numbers, lines holding only a page number, references such as "Exhibit 99.1", "Item 2.02", "Rule 424" and "Note 5", and bare four-digit years from 1980 to 2049 without "$", "%", commas or parentheses. Identifiers like 10-K, Q4 and COVID-19 are skipped too.
 17. The diff aligns tokens of both releases with `difflib.SequenceMatcher` and runs a second, numbers-only alignment inside each changed block. A changed number with a single counterpart gets that as `new`. Otherwise `new` is null and the case is flagged. Formatting-only changes, such as "$1,000" to "1,000", count as unchanged because the canonical values match.
-18. `checkable` is true when the absolute value of `new` equals some number in the evidence after commas, "$", "%", sign and scale words are stripped. It does not rescale, so "$133.6 million" in a release does not match 133,612 in a 10-K reported in thousands. Q4 figures are rarely checkable against a 10-K, which reports only the full year.
+18. `checkable` is true when some number in the 10-Q/10-K rounds half-up to `new` at the number of decimals the release wrote. When the release puts a scale word after the number, evidence values are also tried at that scale, so "$133.6 million" is matched by 133.6, 133,612 (in thousands) or 133,612,000. Without a scale word nothing is rescaled, so a per-share "$(0.28)" is matched only by a value from 0.275 up to 0.285. Sign is ignored. `checkable_exact` keeps the first build's rule: the absolute value of `new` equals a number in the evidence once commas, "$", "%" and sign are stripped. Q4 figures are rarely checkable against a 10-K, which reports only the full year.
 19. The explanatory note is the text after an "Explanatory Note" heading up to the next Item heading. Without that heading, the pipeline takes the body of Item 2.02.
 20. A case is flagged `needs_review` when more than 15% of its numeric tokens changed, when no note was found, when a changed number has no single counterpart, or when the note mentions a number that is in neither the diff nor the revised release. Before comparing, the note loses dates, years, and item, exhibit, rule, section, page, slide and note references. Note numbers may match at a scale of a thousand, a million or a billion, so "$3.37 million" matches 3,370.
 
 ### Layout and split
 
 21. The case id is the company name slugged plus the 8-K/A filing date, with "-b" appended on a clash.
-22. The split is by CIK. Beyond Meat (CIK 1655210) is always dev. Any other CIK is dev when sha256 of its decimal string, modulo 10, is below 3. The result is 92 dev cases (81 companies) and 161 test cases (148 companies).
+22. The split is by CIK. Beyond Meat (CIK 1655210) is always dev. Any other CIK is dev when sha256 of its decimal string, modulo 10, is below 3. The result is 87 dev cases (78 companies) and 160 test cases (147 companies).
 23. `key/note.md` holds the extracted note next to `key/revised.md` and `key/labels.json`.
+24. Liberty Global (CIK 1570585), Primis Financial (CIK 1325670, all three of its cases) and Ashford Hospitality Trust (CIK 1232582) are excluded by CIK in `errata/build.py`. Their 8-K/As rewrote the release instead of correcting it.
+25. `errata/relabel.py` recomputes every key from the files in `cases/`, with no network access. The changes above were applied that way, so the 76 pairs whose key was empty in the first build were not re-checked. A rebuild with `errata.build` needs the SEC cache.
+26. `score.py` leaves out `needs_review` cases unless given `--include-review`. A changed number counts as caught when any flag overlaps its span.
+27. The onus adapter calls the `onus` command as an outside program and reads its JSON findings; errata imports no onus code. A number finding becomes the span of that number's text in the line onus names. When the text is not found in that line, the whole line is the span (127 of 18,166 findings on dev); a finding with no line becomes an empty span that counts as a flag but can catch nothing (none on dev).
 
-## For your review
+## Open questions
 
-- The 37 hits dropped for "no earlier 8-K with the same report date". In the cases I looked at, the 8-K/A's report date is the original's filing date while the original used the period end, or the original was tagged with another item (for example 2.01). A looser match, such as an Item 2.02 8-K filed within a few days before, would recover some of them. I kept the spec's rule.
-- The 19 8-K/As with no EX-99. Several put the whole revised release in the 8-K/A body itself. They could be used, but the cover page and note would then show up in the diff.
-- Whether `checkable` should allow rescaling with rounding, so that "$133.6 million" matches 133,612 thousand. I kept exact matching as the spec says. Only 3,260 of 7,439 changed numbers are checkable.
-- Date-label corrections are invisible to the key, because dates are not numbers (TriCo: "March 31, 2020" to "December 31, 2019" in a column header).
-- Footnote markers written as "(1)" after a label read as the number -1. They are identical in both releases, so they almost never enter the key, but the string-match baseline flags them.
-- A few needs_review cases hold most of the null counterparts: Liberty Global (912 of 950 entries), Primis Financial (431), Ashford Hospitality Trust (190). These look like restructured releases rather than corrections and may need to go.
-- The 25 cases where more than 15% of numeric tokens changed.
+- The `checkable` rule is the rule onus's deterministic tier uses to match numbers ("at the precision the claim was written with"), so the scored subset is defined by onus's own standard of support. The exact-match column does not depend on rounding, and onus leads string match by about the same margin there (205 against 201 of 248).
+- Most noise in the `needs_review` cases is entries with `new` null. Dropping those entries could bring many of the 98 cases back into scoring. Not done.
+- The two leftover artifacts above (Community Financial, Eagle Bancorp) are still in the key.
+- Some corrections are presentation restatements, such as MSG Sports reclassifying discontinued operations. They count as corrections here.
+- Footnote markers written "(1)" after a label read as the number -1. Both releases usually have them, so they rarely enter the key, but both checkers flag them.
+- The 76 pairs with an empty key in the first build were not re-checked after the sign fix (assumption 25).
+- 22 cases have more than 15% of their numbers changed.
 
 ## Reproducing
 
@@ -198,9 +260,13 @@ uv sync
 uv run python -m errata.discover
 uv run python -m errata.pair
 uv run python -m errata.build
+uv run python -m errata.relabel
 uv run python -m errata.funnel
 uv run python -m adapters.string_match --split dev > results/string_match_dev.json
 uv run python score.py results/string_match_dev.json --split dev
+uv tool install git+https://github.com/scale-venture-partners/onus@73df447
+uv run python -m adapters.onus --split dev > results/onus_numbers_dev.json
+uv run python score.py results/onus_numbers_dev.json --split dev
 ```
 
-Every SEC request goes through `errata/sec.py`, which sends the identifying User-Agent header, waits at least 0.25 seconds between requests, backs off on errors and caches each response under `data/raw/`. Once the cache is warm, every step reruns without network access.
+Every SEC request goes through `errata/sec.py`, which sends the identifying User-Agent header, waits at least 0.25 seconds between requests, backs off on errors and caches each response under `data/raw/`. Once the cache is warm, every step reruns without network access. `errata.relabel` needs only the files in `cases/`.
