@@ -1,0 +1,55 @@
+from errata.label import changed_numbers, context, explanatory_note, label, note_numbers
+
+ORIG = """Revenue was $70.2 million. Net loss was $(25.5) million.
+
+| Net revenues | $70,212 | $76,668 |
+| Net loss | $(25,456) | $(44,947) |
+| Shares | 76,123 | 68,000 |
+"""
+REV = ORIG.replace("$(25,456)", "$(52,456)").replace("76,123", "76,312")
+
+
+def test_changed_numbers_pairs_positions():
+    pairs = changed_numbers(ORIG, REV)
+    assert [(a.text, b.text) for a, b in pairs] == [
+        ("$(25,456)", "$(52,456)"),
+        ("76,123", "76,312"),
+    ]
+    a, _ = pairs[0]
+    assert ORIG[a.start : a.end] == "$(25,456)"
+
+
+def test_formatting_only_change_is_not_a_change():
+    assert changed_numbers("Loss of $(1.50) today", "Loss of (1.5) today") == []
+
+
+def test_deleted_number_has_no_counterpart():
+    pairs = changed_numbers("Sales 10 and 20 and 30 units", "Sales 10 and 30 units")
+    assert [(a.text, b) for a, b in pairs] == [("20", None)]
+
+
+def test_context_row_and_sentence():
+    i = ORIG.index("76,123")
+    assert context(ORIG, i) == "| Shares | 76,123 | 68,000 |"
+    j = ORIG.index("$(25.5)")
+    assert context(ORIG, j) == "Net loss was $(25.5) million."
+
+
+def test_label_checkable_and_review():
+    evidence = "Net loss (52,456) and 76,000 shares"
+    out = label(ORIG, REV, evidence, note="Corrects net loss to $(52,456) thousand.")
+    assert [(e["old"], e["new"], e["checkable"]) for e in out["entries"]] == [
+        ("$(25,456)", "$(52,456)", True),
+        ("76,123", "76,312", False),
+    ]
+    assert out["review_reasons"] == ["25% of numeric tokens changed"]
+
+
+def test_note_numbers_ignore_dates_and_items():
+    note = "On March 31, 2026, under Item 2.02 and Exhibit 99.1, EPS should be $(0.21) not $(0.12)."
+    assert note_numbers(note) == {"0.21", "0.12"}
+
+
+def test_explanatory_note():
+    md = "# 8-K/A\n\n**EXPLANATORY NOTE**\n\nThis amends the release.\n\n**Item 2.02** Results"
+    assert explanatory_note(md) == "This amends the release."

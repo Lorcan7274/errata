@@ -1,0 +1,99 @@
+"""Answer key: numeric tokens of the original release that the revised release changed."""
+
+import re
+from difflib import SequenceMatcher
+
+from errata.numbers import Token, magnitude, numbers, tokens
+
+REVIEW_SHARE = 0.15
+DATE = re.compile(
+    r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+    r"\s+\d{1,2},?\s+\d{4}"
+)
+FORM_REF = re.compile(r"(Item|Exhibit|Rule|Section|No\.)\s+[\d.]+|\b(19|20)\d\d\b", re.I)
+
+
+def context(text: str, start: int) -> str:
+    """The table row a token sits in, or its sentence when it is in prose."""
+    ls = text.rfind("\n", 0, start) + 1
+    le = text.find("\n", start)
+    line = text[ls : le if le != -1 else len(text)]
+    if line.lstrip().startswith("|"):
+        return line.strip()
+    pos = start - ls
+    bounds = [0] + [m.end() for m in re.finditer(r"[.!?]\s+(?=[A-Z(\"$])", line)] + [len(line)]
+    s = max(b for b in bounds if b <= pos)
+    e = min(b for b in bounds if b > pos)
+    return line[s:e].strip()
+
+
+def changed_numbers(orig: str, rev: str) -> list[tuple[Token, Token | None]]:
+    """Pairs (original number, revised number or None when no single counterpart exists)."""
+    a, b = tokens(orig), tokens(rev)
+    sm = SequenceMatcher(None, [t.key for t in a], [t.key for t in b], autojunk=False)
+    out = []
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            continue
+        na = [t for t in a[i1:i2] if t.kind == "num"]
+        nb = [t for t in b[j1:j2] if t.kind == "num"]
+        inner = SequenceMatcher(None, [t.key for t in na], [t.key for t in nb], autojunk=False)
+        for tag2, k1, k2, l1, l2 in inner.get_opcodes():
+            if tag2 == "equal":
+                continue
+            if tag2 == "replace" and k2 - k1 == l2 - l1:
+                out += list(zip(na[k1:k2], nb[l1:l2], strict=True))
+            else:
+                out += [(t, None) for t in na[k1:k2]]
+    return out
+
+
+def note_numbers(note: str) -> set[str]:
+    """Magnitudes the explanatory note mentions, minus dates, years and form references."""
+    note = FORM_REF.sub(" ", DATE.sub(" ", note))
+    return {magnitude(t.key) for t in numbers(note)}
+
+
+def label(orig: str, rev: str, evidence: str, note: str) -> dict:
+    evidence_values = {magnitude(t.key) for t in numbers(evidence)}
+    entries = []
+    for old, new in changed_numbers(orig, rev):
+        entries.append(
+            {
+                "start": old.start,
+                "end": old.end,
+                "old": old.text,
+                "new": new.text if new else None,
+                "context": context(orig, old.start),
+                "checkable": bool(new) and magnitude(new.key) in evidence_values,
+            }
+        )
+    n_numeric = len(numbers(orig))
+    share = len(entries) / n_numeric if n_numeric else 0.0
+    seen = {magnitude(t.key) for e in entries for t in numbers(e["old"] + " " + (e["new"] or ""))}
+    unexplained = sorted(note_numbers(note) - seen)
+    reasons = []
+    if share > REVIEW_SHARE:
+        reasons.append(f"{share:.0%} of numeric tokens changed")
+    if not note.strip():
+        reasons.append("no explanatory note found")
+    if unexplained:
+        reasons.append("note mentions numbers absent from the diff: " + ", ".join(unexplained))
+    if any(e["new"] is None for e in entries):
+        reasons.append("some changed numbers have no single counterpart in the revision")
+    return {
+        "entries": entries,
+        "n_numeric_tokens": n_numeric,
+        "share_changed": round(share, 4),
+        "review_reasons": reasons,
+    }
+
+
+def explanatory_note(main_md: str) -> str:
+    """Text after an "Explanatory Note" heading up to the next Item heading."""
+    m = re.search(r"explanatory\s+note", main_md, re.I)
+    if not m:
+        return ""
+    rest = main_md[m.end() :]
+    stop = re.search(r"^\W*Item\s+\d", rest, re.I | re.M)
+    return rest[: stop.start() if stop else len(rest)].strip(" :*#\n")
