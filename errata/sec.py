@@ -20,9 +20,9 @@ _last = 0.0
 
 
 def user_agent() -> str:
-    email = os.environ.get("EMAIL", "").strip()
+    email = os.environ.get("email", "").strip()
     if not email:
-        sys.exit("Set EMAIL in the environment before fetching from SEC.")
+        sys.exit("Set email in the environment before fetching from SEC.")
     name = subprocess.run(
         ["git", "config", "user.name"], capture_output=True, text=True, check=True
     ).stdout.strip()
