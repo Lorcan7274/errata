@@ -49,9 +49,9 @@ def decode(body: bytes) -> str:
         return body.decode("cp1252", errors="replace")
 
 
-def documents(cik: int, adsh: str) -> list[dict]:
+def documents(cik: int, adsh: str, backoff: list[int] = sec.BACKOFF) -> list[dict]:
     """Documents of a full submission: type, filename and the text inside <TEXT>."""
-    txt = decode(sec.get(filing_url(cik, adsh)) or b"")
+    txt = decode(sec.get(filing_url(cik, adsh), backoff) or b"")
     out = []
     for block in re.findall(r"<DOCUMENT>(.*?)</DOCUMENT>", txt, re.S):
         typ = re.search(r"<TYPE>([^\n<]*)", block)
@@ -59,12 +59,27 @@ def documents(cik: int, adsh: str) -> list[dict]:
         text = re.search(r"<TEXT>(.*?)</TEXT>", block, re.S)
         out.append(
             {
-                "type": re.sub(r"\.0+(\d)", r".\1", typ.group(1).strip().upper()) if typ else "",
+                "type": exhibit_type(typ.group(1)) if typ else "",
                 "filename": name.group(1).strip() if name else "",
                 "text": text.group(1).strip() if text else "",
             }
         )
     return out
+
+
+def exhibit_type(raw: str) -> str:
+    """Normalise EX-99.01, EX-99..1 and a bare EX-99 to EX-99.1."""
+    t = re.sub(r"\.+0*(\d)", r".\1", raw.strip().upper())
+    return "EX-99.1" if t == "EX-99" else t
+
+
+def evidence_documents(cik: int, adsh: str, primary: str, form: str) -> list[dict]:
+    """Full submission of a 10-Q/10-K, or only its primary document when that fails to download."""
+    try:
+        return documents(cik, adsh, sec.BACKOFF[:2])
+    except RuntimeError:
+        body = sec.get(doc_url(cik, adsh, primary))
+        return [{"type": form, "filename": primary, "text": decode(body or b"")}]
 
 
 def readable(doc: dict) -> bool:
@@ -131,7 +146,7 @@ def pair(hit: dict) -> tuple[dict | None, str, str]:
             "no 10-Q/10-K filed on/after release for a period in the prior 120 days",
         )
 
-    edocs = documents(cik, ev["accessionNumber"])
+    edocs = evidence_documents(cik, ev["accessionNumber"], ev["primaryDocument"], ev["form"])
     main = next((d for d in edocs if d["filename"] == ev["primaryDocument"]), None)
     main = main or next((d for d in edocs if d["type"] == ev["form"]), None)
     if main is None or not readable(main):
@@ -139,20 +154,29 @@ def pair(hit: dict) -> tuple[dict | None, str, str]:
     ex13 = [d for d in edocs if d["type"].startswith("EX-13") and readable(d)]
 
     adocs, odocs = documents(cik, adsh), documents(cik, orig["accessionNumber"])
-    otypes = {d["type"]: d for d in odocs if d["type"].startswith("EX-99") and readable(d)}
-    pairs = sorted(
-        ((d, otypes[d["type"]]) for d in adocs if d["type"] in otypes and readable(d)),
-        key=lambda p: exhibit_order(p[0]["type"]),
+    flags = []
+    aex = sorted(
+        (d for d in adocs if d["type"].startswith("EX-99") and readable(d)),
+        key=lambda d: exhibit_order(d["type"]),
     )
+    oex = sorted(
+        (d for d in odocs if d["type"].startswith("EX-99") and readable(d)),
+        key=lambda d: exhibit_order(d["type"]),
+    )
+    if not aex or not oex:
+        side = "8-K/A" if not aex else "8-K"
+        return None, "paired", f"{side} has no HTML or text EX-99"
+    otypes = {d["type"]: d for d in oex}
+    pairs = [(d, otypes[d["type"]]) for d in aex if d["type"] in otypes]
     if not pairs:
-        return None, "paired", "8-K/A has no HTML or text EX-99 matching an exhibit of the 8-K"
+        pairs = [(aex[0], oex[0])]
+        flags.append(f"exhibit numbers differ: {aex[0]['type']} paired with {oex[0]['type']}")
     rev_doc, orig_doc = pairs[0]
     ratio = len(tokens(to_md(rev_doc))) / max(1, len(tokens(to_md(orig_doc))))
     if not FULL_RATIO[0] <= ratio <= FULL_RATIO[1]:
         return None, "paired", f"revised exhibit is {ratio:.2f}x the original's length"
     amain = next((d for d in adocs if d["type"] == "8-K/A"), None)
 
-    flags = []
     if len(origs) > 1:
         flags.append(f"{len(origs)} candidate original 8-Ks; took the latest")
     row = {
@@ -201,7 +225,10 @@ def main() -> None:
     hits = [json.loads(line) for line in open(ROOT / "data" / "hits.jsonl")]
     manifest, drops = [], []
     for i, hit in enumerate(hits, 1):
-        row, stage, reason = pair(hit)
+        try:
+            row, stage, reason = pair(hit)
+        except RuntimeError as e:
+            row, stage, reason = None, "item_202", f"fetch failed: {e}"
         name = (hit.get("display_names") or ["?"])[0]
         print(f"[{i}/{len(hits)}] {hit['adsh']} {name[:40]}: {reason or 'kept'}", flush=True)
         if row:

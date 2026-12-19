@@ -39,7 +39,7 @@ def cached(url: str) -> bool:
     return p.with_suffix(".gz").exists() or p.with_suffix(".404").exists()
 
 
-def get(url: str) -> bytes | None:
+def get(url: str, backoff: list[int] = BACKOFF) -> bytes | None:
     """Return the response body, or None on 404. Every response is cached."""
     global _last
     p = _path(url)
@@ -48,7 +48,7 @@ def get(url: str) -> bytes | None:
     if p.with_suffix(".404").exists():
         return None
     headers = {"User-Agent": user_agent(), "Accept-Encoding": "gzip, deflate"}
-    for wait in [*BACKOFF, None]:
+    for wait in [*backoff, None]:
         time.sleep(max(0.0, _last + MIN_INTERVAL - time.monotonic()))
         _last = time.monotonic()
         try:

@@ -7,7 +7,7 @@ import shutil
 from pathlib import Path
 
 from errata.label import explanatory_note, label
-from errata.pair import documents, to_md
+from errata.pair import documents, evidence_documents, to_md
 
 ROOT = Path(__file__).resolve().parent.parent
 CASES = ROOT / "cases"
@@ -29,7 +29,7 @@ def find(docs: list[dict], filename: str | None) -> dict | None:
 def build(row: dict) -> tuple[dict, dict]:
     cik, a, o, e = row["cik"], row["amendment"], row["original"], row["evidence"]
     adocs = documents(cik, a["adsh"])
-    edocs = documents(cik, e["adsh"])
+    edocs = evidence_documents(cik, e["adsh"], e["filename"], e["form"])
     document = to_md(find(documents(cik, o["adsh"]), o["filename"]))
     revised = to_md(find(adocs, a["filename"]))
     evidence = "\n\n".join(to_md(find(edocs, f)) for f in [e["filename"], *e["ex13"]])
