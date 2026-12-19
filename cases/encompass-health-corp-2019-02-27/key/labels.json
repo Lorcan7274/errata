@@ -33,14 +33,6 @@
       "checkable": false
     },
     {
-      "start": 2586,
-      "end": 2590,
-      "old": "99.1",
-      "new": null,
-      "context": "Exhibit 99.1",
-      "checkable": false
-    },
-    {
       "start": 5804,
       "end": 5805,
       "old": "2",
@@ -753,8 +745,8 @@
       "checkable": true
     }
   ],
-  "n_numeric_tokens": 1066,
-  "share_changed": 0.0882,
+  "n_numeric_tokens": 1063,
+  "share_changed": 0.0875,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"
   ]

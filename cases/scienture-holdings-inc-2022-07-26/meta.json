@@ -39,6 +39,6 @@
   "split": "test",
   "needs_review": true,
   "review_reasons": [
-    "note mentions numbers in neither the diff nor the revision: 10728, 99.2"
+    "note mentions numbers in neither the diff nor the revision: 10728, 99.1, 99.2"
   ]
 }

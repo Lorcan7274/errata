@@ -321,10 +321,10 @@
       "checkable": true
     }
   ],
-  "n_numeric_tokens": 187,
-  "share_changed": 0.2139,
+  "n_numeric_tokens": 185,
+  "share_changed": 0.2162,
   "review_reasons": [
-    "21% of numeric tokens changed",
+    "22% of numeric tokens changed",
     "note mentions numbers in neither the diff nor the revision: 606"
   ]
 }

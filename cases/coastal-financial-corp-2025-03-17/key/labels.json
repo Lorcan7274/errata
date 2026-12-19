@@ -4313,8 +4313,8 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 2501,
-  "share_changed": 0.2155,
+  "n_numeric_tokens": 2500,
+  "share_changed": 0.2156,
   "review_reasons": [
     "22% of numeric tokens changed",
     "some changed numbers have no single counterpart in the revision"

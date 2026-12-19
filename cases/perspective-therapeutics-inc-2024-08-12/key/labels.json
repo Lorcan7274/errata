@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "start": 8,
-      "end": 12,
-      "old": "99.1",
-      "new": null,
-      "context": "Exhibit 99.1",
-      "checkable": false
-    },
-    {
       "start": 421,
       "end": 427,
       "old": "$177.2",
@@ -425,8 +417,8 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 154,
-  "share_changed": 0.3442,
+  "n_numeric_tokens": 152,
+  "share_changed": 0.3421,
   "review_reasons": [
     "34% of numeric tokens changed",
     "some changed numbers have no single counterpart in the revision"

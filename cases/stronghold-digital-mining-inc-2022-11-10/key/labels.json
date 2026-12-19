@@ -777,8 +777,8 @@
       "checkable": true
     }
   ],
-  "n_numeric_tokens": 534,
-  "share_changed": 0.1816,
+  "n_numeric_tokens": 533,
+  "share_changed": 0.182,
   "review_reasons": [
     "18% of numeric tokens changed",
     "note mentions numbers in neither the diff nor the revision: 8",

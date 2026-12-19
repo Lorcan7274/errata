@@ -121,8 +121,8 @@
       "checkable": true
     }
   ],
-  "n_numeric_tokens": 657,
-  "share_changed": 0.0228,
+  "n_numeric_tokens": 656,
+  "share_changed": 0.0229,
   "review_reasons": [
     "note mentions numbers in neither the diff nor the revision: 17210, 3991"
   ]

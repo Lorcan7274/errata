@@ -489,10 +489,10 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 200,
-  "share_changed": 0.305,
+  "n_numeric_tokens": 199,
+  "share_changed": 0.3065,
   "review_reasons": [
-    "30% of numeric tokens changed",
+    "31% of numeric tokens changed",
     "some changed numbers have no single counterpart in the revision"
   ]
 }

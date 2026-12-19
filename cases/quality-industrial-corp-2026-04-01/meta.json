@@ -40,7 +40,7 @@
   "needs_review": true,
   "review_reasons": [
     "exhibit numbers differ: EX-99.2 paired with EX-99.1",
-    "51% of numeric tokens changed",
+    "50% of numeric tokens changed",
     "some changed numbers have no single counterpart in the revision"
   ]
 }

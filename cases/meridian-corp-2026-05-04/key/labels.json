@@ -1025,8 +1025,8 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 1128,
-  "share_changed": 0.1135,
+  "n_numeric_tokens": 1118,
+  "share_changed": 0.1145,
   "review_reasons": [
     "note mentions numbers in neither the diff nor the revision: 190000, 2.7",
     "some changed numbers have no single counterpart in the revision"

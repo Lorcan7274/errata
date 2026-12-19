@@ -433,7 +433,7 @@
       "checkable": true
     }
   ],
-  "n_numeric_tokens": 1588,
+  "n_numeric_tokens": 1587,
   "share_changed": 0.034,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"

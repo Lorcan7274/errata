@@ -201,6 +201,14 @@
       "checkable": false
     },
     {
+      "start": 28507,
+      "end": 28511,
+      "old": "5.9%",
+      "new": null,
+      "context": "| Operating margin excluding special items | 5.9% | 11.8% | (4.2)% | 9.7% |",
+      "checkable": false
+    },
+    {
       "start": 28639,
       "end": 28640,
       "old": "\u2014",
@@ -322,7 +330,7 @@
     }
   ],
   "n_numeric_tokens": 501,
-  "share_changed": 0.0798,
+  "share_changed": 0.0818,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"
   ]

@@ -9,8 +9,8 @@
       "checkable": true
     }
   ],
-  "n_numeric_tokens": 50,
-  "share_changed": 0.02,
+  "n_numeric_tokens": 49,
+  "share_changed": 0.0204,
   "review_reasons": [
     "note mentions numbers in neither the diff nor the revision: 8"
   ]

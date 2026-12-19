@@ -1519,17 +1519,9 @@
       "new": null,
       "context": "(2)    The above information does not reflect the operations of Orlando WorldQuest Resort.",
       "checkable": false
-    },
-    {
-      "start": 88144,
-      "end": 88145,
-      "old": "1",
-      "new": null,
-      "context": "Exhibit 1",
-      "checkable": false
     }
   ],
-  "n_numeric_tokens": 5508,
+  "n_numeric_tokens": 5482,
   "share_changed": 0.0347,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"

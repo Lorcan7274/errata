@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "start": 1524,
-      "end": 1528,
-      "old": "99.1",
-      "new": null,
-      "context": "|  | Exhibit 99.1 |",
-      "checkable": false
-    },
-    {
       "start": 3145,
       "end": 3150,
       "old": "$7.90",
@@ -23,14 +15,6 @@
       "new": "3.90)",
       "context": "| \u2022 | Average cannabis net selling price per gram (exluding bulk sales) increased to $7.90 (C$10.28) compared to $6.63 (C$8.63) in the prior year. |",
       "checkable": true
-    },
-    {
-      "start": 4061,
-      "end": 4065,
-      "old": "99.1",
-      "new": null,
-      "context": "|  | Exhibit 99.1 |",
-      "checkable": false
     },
     {
       "start": 4956,
@@ -54,62 +38,6 @@
       "old": "9.79)",
       "new": "10.05)",
       "context": "| \u2022 | Average cannabis net selling price per gram (excluding bulk sales) increased to $8.78 (C$11.43) compared to $7.52 (C$9.79) in the prior year period. The average net selling price excluding excise taxes for adult-use was $3.19 (C$4.16) per gram for the fourth quarter of 2019. The increase was due to a shift in product and channel mix. |",
-      "checkable": false
-    },
-    {
-      "start": 6651,
-      "end": 6655,
-      "old": "99.1",
-      "new": null,
-      "context": "|  | Exhibit 99.1 |",
-      "checkable": false
-    },
-    {
-      "start": 9731,
-      "end": 9735,
-      "old": "99.1",
-      "new": null,
-      "context": "|  | Exhibit 99.1 |",
-      "checkable": false
-    },
-    {
-      "start": 10109,
-      "end": 10113,
-      "old": "99.1",
-      "new": null,
-      "context": "|  | Exhibit 99.1 |",
-      "checkable": false
-    },
-    {
-      "start": 13078,
-      "end": 13082,
-      "old": "99.1",
-      "new": null,
-      "context": "|  | Exhibit 99.1 |",
-      "checkable": false
-    },
-    {
-      "start": 15112,
-      "end": 15116,
-      "old": "99.1",
-      "new": null,
-      "context": "|  | Exhibit 99.1 |",
-      "checkable": false
-    },
-    {
-      "start": 17836,
-      "end": 17840,
-      "old": "99.1",
-      "new": null,
-      "context": "|  | Exhibit 99.1 |",
-      "checkable": false
-    },
-    {
-      "start": 20430,
-      "end": 20434,
-      "old": "99.1",
-      "new": null,
-      "context": "|  | Exhibit 99.1 |",
       "checkable": false
     },
     {
@@ -657,10 +585,10 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 459,
-  "share_changed": 0.1786,
+  "n_numeric_tokens": 449,
+  "share_changed": 0.1626,
   "review_reasons": [
-    "18% of numeric tokens changed",
+    "16% of numeric tokens changed",
     "some changed numbers have no single counterpart in the revision"
   ]
 }

@@ -49,8 +49,8 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 345,
-  "share_changed": 0.0174,
+  "n_numeric_tokens": 343,
+  "share_changed": 0.0175,
   "review_reasons": [
     "note mentions numbers in neither the diff nor the revision: 2.3, 2.4, 2.5"
   ]

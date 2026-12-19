@@ -897,8 +897,8 @@
       "checkable": true
     }
   ],
-  "n_numeric_tokens": 1198,
-  "share_changed": 0.0935,
+  "n_numeric_tokens": 1197,
+  "share_changed": 0.0936,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"
   ]

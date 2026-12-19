@@ -33,7 +33,7 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 541,
+  "n_numeric_tokens": 539,
   "share_changed": 0.0074,
   "review_reasons": [
     "note mentions numbers in neither the diff nor the revision: 126, 260.1, 343.8, 383.3, 429.4, 467, 513.1, 79.9"

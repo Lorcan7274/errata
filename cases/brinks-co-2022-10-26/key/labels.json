@@ -9,7 +9,7 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 674,
+  "n_numeric_tokens": 673,
   "share_changed": 0.0015,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"

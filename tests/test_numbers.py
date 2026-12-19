@@ -29,7 +29,7 @@ def test_dates_times_phones_years_are_not_values():
 
 def test_signs_and_zero():
     assert texts("down -5% to (0) and 0.0") == [("-5%", "-5"), ("(0)", "0"), ("0.0", "0")]
-    assert texts("(see Note 5)") == [("5)", "5")]
+    assert texts("(see page 5)") == [("5)", "5")]
 
 
 def test_sentence_end_and_offsets():
@@ -64,3 +64,7 @@ def test_dash_cell_is_zero():
 def test_page_number_lines_and_am_times_are_not_values():
     assert texts("Call at 8:30am ET.\n\n- 2 -\n\n3\n\nPage 4\n\n| 5 |") == [("5", "5")]
     assert texts("• 12%\n$7") == [("12%", "12"), ("$7", "7")]
+
+
+def test_document_references_are_not_values():
+    assert texts("Exhibit 99.1, Items 2.02, Rule 424, Note 5 and footnote 1 of $5") == [("$5", "5")]

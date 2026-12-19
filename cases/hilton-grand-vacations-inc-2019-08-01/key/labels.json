@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "start": 8,
-      "end": 12,
-      "old": "99.1",
-      "new": "99.2",
-      "context": "Exhibit 99.1",
-      "checkable": false
-    },
-    {
       "start": 47175,
       "end": 47181,
       "old": "(0.3%)",
@@ -17,7 +9,7 @@
       "checkable": true
     }
   ],
-  "n_numeric_tokens": 1057,
-  "share_changed": 0.0019,
+  "n_numeric_tokens": 1055,
+  "share_changed": 0.0009,
   "review_reasons": []
 }

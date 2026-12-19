@@ -129,8 +129,8 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 181,
-  "share_changed": 0.0884,
+  "n_numeric_tokens": 180,
+  "share_changed": 0.0889,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"
   ]

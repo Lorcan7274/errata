@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "start": 10,
-      "end": 14,
-      "old": "99.1",
-      "new": null,
-      "context": "99.1**",
-      "checkable": false
-    },
-    {
       "start": 998,
       "end": 1009,
       "old": "$11,177,567",
@@ -217,10 +209,10 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 53,
-  "share_changed": 0.5094,
+  "n_numeric_tokens": 52,
+  "share_changed": 0.5,
   "review_reasons": [
-    "51% of numeric tokens changed",
+    "50% of numeric tokens changed",
     "some changed numbers have no single counterpart in the revision"
   ]
 }

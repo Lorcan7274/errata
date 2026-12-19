@@ -7345,14 +7345,6 @@
       "checkable": false
     },
     {
-      "start": 50087,
-      "end": 50088,
-      "old": "1",
-      "new": null,
-      "context": "In addition, for purposes of calculating the percentage change in ARPU on a rebased basis, we adjust the prior-year subscription revenue, fixed-line customer relationships, mobile subscribers and RGUs, as applicable, to reflect acquisitions, dispositions, FX and the new revenue recognition accounting standards on a comparable basis with the current year, consistent with how we calculate our rebased growth for revenue and OCF, as further described in footnote 1 above.",
-      "checkable": false
-    },
-    {
       "start": 60238,
       "end": 60241,
       "old": "(1)",
@@ -7609,8 +7601,8 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 1019,
-  "share_changed": 0.9333,
+  "n_numeric_tokens": 1017,
+  "share_changed": 0.9341,
   "review_reasons": [
     "93% of numeric tokens changed",
     "note mentions numbers in neither the diff nor the revision: 7.01",

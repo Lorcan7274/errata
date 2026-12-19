@@ -39,7 +39,7 @@
   "split": "dev",
   "needs_review": true,
   "review_reasons": [
-    "21% of numeric tokens changed",
+    "22% of numeric tokens changed",
     "note mentions numbers in neither the diff nor the revision: 606"
   ]
 }

@@ -73,22 +73,6 @@
       "checkable": true
     },
     {
-      "start": 23959,
-      "end": 23963,
-      "old": "99.1",
-      "new": null,
-      "context": "Exhibit 99.1",
-      "checkable": false
-    },
-    {
-      "start": 28025,
-      "end": 28029,
-      "old": "99.1",
-      "new": null,
-      "context": "Exhibit 99.1",
-      "checkable": false
-    },
-    {
       "start": 41896,
       "end": 41901,
       "old": "6,698",
@@ -177,9 +161,7 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 746,
-  "share_changed": 0.0295,
-  "review_reasons": [
-    "some changed numbers have no single counterpart in the revision"
-  ]
+  "n_numeric_tokens": 728,
+  "share_changed": 0.0275,
+  "review_reasons": []
 }

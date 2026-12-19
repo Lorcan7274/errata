@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "start": 8,
-      "end": 12,
-      "old": "99.1",
-      "new": null,
-      "context": "Exhibit 99.1",
-      "checkable": false
-    },
-    {
       "start": 337,
       "end": 342,
       "old": "12.2%",
@@ -1481,8 +1473,8 @@
       "checkable": false
     }
   ],
-  "n_numeric_tokens": 550,
-  "share_changed": 0.3364,
+  "n_numeric_tokens": 549,
+  "share_changed": 0.3352,
   "review_reasons": [
     "34% of numeric tokens changed",
     "some changed numbers have no single counterpart in the revision"
