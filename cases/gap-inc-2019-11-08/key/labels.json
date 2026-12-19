@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 259,
-      "end": 260,
-      "old": "7",
-      "new": null,
-      "context": "SAN FRANCISCO - NOVEMBER 7, 2019 - The Gap Inc.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 3183,
       "end": 3188,
       "old": "$0.50",
@@ -46,9 +37,8 @@
       "checkable_exact": false
     }
   ],
-  "n_numeric_tokens": 50,
-  "share_changed": 0.1,
-  "review_reasons": [
-    "some changed numbers have no single counterpart in the revision"
-  ]
+  "unpaired": [],
+  "n_numeric_tokens": 49,
+  "share_changed": 0.0816,
+  "review_reasons": []
 }

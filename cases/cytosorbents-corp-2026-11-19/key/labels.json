@@ -100,15 +100,6 @@
       "checkable_exact": true
     },
     {
-      "start": 15177,
-      "end": 15179,
-      "old": "10",
-      "new": null,
-      "context": "It is recommended that participants join approximately 10 minutes prior to the start of the call.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 25048,
       "end": 25054,
       "old": "$2,774",
@@ -359,15 +350,6 @@
       "context": "| Common stock issued upon vesting of restricted stock units, less shares withheld to cover taxes | 8,964 | \u2014 | (476) | \u2014 | \u2014 | (476) |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 29224,
-      "end": 29229,
-      "old": "(476)",
-      "new": null,
-      "context": "| Common stock issued upon vesting of restricted stock units, less shares withheld to cover taxes | 8,964 | \u2014 | (476) | \u2014 | \u2014 | (476) |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 29279,
@@ -719,6 +701,20 @@
       "context": "| (Gain)/Loss on foreign currency transactions per share | $(0.07) | $0.02 | $0.61 | $(2.94) |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 15177,
+      "end": 15179,
+      "old": "10",
+      "context": "It is recommended that participants join approximately 10 minutes prior to the start of the call."
+    },
+    {
+      "start": 29224,
+      "end": 29229,
+      "old": "(476)",
+      "context": "| Common stock issued upon vesting of restricted stock units, less shares withheld to cover taxes | 8,964 | \u2014 | (476) | \u2014 | \u2014 | (476) |"
     }
   ],
   "n_numeric_tokens": 527,

@@ -163,15 +163,6 @@
       "checkable_exact": true
     },
     {
-      "start": 10122,
-      "end": 10130,
-      "old": "$206,000",
-      "new": null,
-      "context": "Noninterest expense increased $216,000, or 3.3%, to $6.8 million for the three months ended June 30, 2025 from $6.6 million for the three months ended June 30, 2024, due to a $576,000, or 18.9%, increase in salaries and employee benefits expense and a $206,000 increase in professional fees, offset by a $158,000, or 22.3% decrease in data processing fees resulting from the one-time cost related to the Merger in 2024.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 10346,
       "end": 10354,
       "old": "$255,000",
@@ -269,15 +260,6 @@
       "context": "Noninterest income increased $4.7 million to $2.2 million for the year ended June 30, 2025 from a loss of $2.5 million for the year ended June 30, 2024, primarily as a result of a $4.4 million loss on the sale of available-for-sale securities incurred during the fourth quarter of fiscal 2024 as part of the balance sheet restructuring strategy, as well as an increase of $136,000 in the cash surrender value of bank owned life insurance, resulting from an increase in the average balance of the related assets.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 16292,
-      "end": 16300,
-      "old": "$136,000",
-      "new": null,
-      "context": "Noninterest income increased $4.7 million to $2.2 million for the year ended June 30, 2025 from a loss of $2.5 million for the year ended June 30, 2024, primarily as a result of a $4.4 million loss on the sale of available-for-sale securities incurred during the fourth quarter of fiscal 2024 as part of the balance sheet restructuring strategy, as well as an increase of $136,000 in the cash surrender value of bank owned life insurance, resulting from an increase in the average balance of the related assets.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 17149,
@@ -802,15 +784,6 @@
       "checkable_exact": false
     },
     {
-      "start": 33122,
-      "end": 33128,
-      "old": "$4,446",
-      "new": null,
-      "context": "| Sale of AFS securities | $\u2014 | $4,446 | $\u2014 | $4,446 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 33171,
       "end": 33177,
       "old": "$(428)",
@@ -982,11 +955,31 @@
       "checkable_exact": false
     }
   ],
+  "unpaired": [
+    {
+      "start": 10122,
+      "end": 10130,
+      "old": "$206,000",
+      "context": "Noninterest expense increased $216,000, or 3.3%, to $6.8 million for the three months ended June 30, 2025 from $6.6 million for the three months ended June 30, 2024, due to a $576,000, or 18.9%, increase in salaries and employee benefits expense and a $206,000 increase in professional fees, offset by a $158,000, or 22.3% decrease in data processing fees resulting from the one-time cost related to the Merger in 2024."
+    },
+    {
+      "start": 16292,
+      "end": 16300,
+      "old": "$136,000",
+      "context": "Noninterest income increased $4.7 million to $2.2 million for the year ended June 30, 2025 from a loss of $2.5 million for the year ended June 30, 2024, primarily as a result of a $4.4 million loss on the sale of available-for-sale securities incurred during the fourth quarter of fiscal 2024 as part of the balance sheet restructuring strategy, as well as an increase of $136,000 in the cash surrender value of bank owned life insurance, resulting from an increase in the average balance of the related assets."
+    },
+    {
+      "start": 33122,
+      "end": 33128,
+      "old": "$4,446",
+      "context": "| Sale of AFS securities | $\u2014 | $4,446 | $\u2014 | $4,446 |"
+    }
+  ],
   "n_numeric_tokens": 572,
   "share_changed": 0.1906,
   "review_reasons": [
     "19% of numeric tokens changed",
-    "no explanatory note found",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "no explanatory note found"
   ]
 }

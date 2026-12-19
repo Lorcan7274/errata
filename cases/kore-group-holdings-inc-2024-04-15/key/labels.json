@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "start": 2881,
-      "end": 2882,
-      "old": "1",
-      "new": null,
-      "context": "1 See \u201cNon-GAAP Financial Measures\u201d and \u201cReconciliation of Net Loss to EBITDA to Adjusted EBITDA\u201d below for more information.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 3008,
-      "end": 3009,
-      "old": "2",
-      "new": null,
-      "context": "2 See \u201cKey Metrics\u201d below for definitions.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 6746,
       "end": 6750,
       "old": "14.2",
@@ -62,24 +44,6 @@
       "context": "| Average Total Connections for the Period | 17.2 million |  | 14.2 million |  |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 9312,
-      "end": 9313,
-      "old": "3",
-      "new": null,
-      "context": "3 See \u201cKey Metrics\u201d below for definitions.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 9356,
-      "end": 9357,
-      "old": "4",
-      "new": null,
-      "context": "4 See \u201cKey Metrics\u201d below for definitions.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 26579,
@@ -143,6 +107,32 @@
       "context": "| Adjusted EBITDA | $15,411 | $15,657 | $55,550 | $62,835 |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 2881,
+      "end": 2882,
+      "old": "1",
+      "context": "1 See \u201cNon-GAAP Financial Measures\u201d and \u201cReconciliation of Net Loss to EBITDA to Adjusted EBITDA\u201d below for more information."
+    },
+    {
+      "start": 3008,
+      "end": 3009,
+      "old": "2",
+      "context": "2 See \u201cKey Metrics\u201d below for definitions."
+    },
+    {
+      "start": 9312,
+      "end": 9313,
+      "old": "3",
+      "context": "3 See \u201cKey Metrics\u201d below for definitions."
+    },
+    {
+      "start": 9356,
+      "end": 9357,
+      "old": "4",
+      "context": "4 See \u201cKey Metrics\u201d below for definitions."
     }
   ],
   "n_numeric_tokens": 180,

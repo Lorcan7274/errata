@@ -20,6 +20,7 @@ def test_skips_identifiers():
 def test_dates_times_phones_years_are_not_values():
     s = "On March 31, 2026 at 5:00 p.m., dial 412-902-4255 or (800) 555-1212; Dec. 2025, 2025-2026"
     assert texts(s) == []
+    assert texts("FOR IMMEDIATE RELEASE JULY 24, 2024") == []
     assert texts("fiscal 2025 revenue of $2,025 and 2025% and (2025)") == [
         ("$2,025", "2025"),
         ("2025%", "2025"),

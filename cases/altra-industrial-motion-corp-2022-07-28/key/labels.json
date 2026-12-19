@@ -109,42 +109,6 @@
       "checkable_exact": true
     },
     {
-      "start": 17419,
-      "end": 17422,
-      "old": "(1)",
-      "new": null,
-      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17423,
-      "end": 17426,
-      "old": "(2)",
-      "new": null,
-      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17429,
-      "end": 17435,
-      "old": "(15.3)",
-      "new": null,
-      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17438,
-      "end": 17444,
-      "old": "(16.5)",
-      "new": null,
-      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 18058,
       "end": 18064,
       "old": "$164.6",
@@ -179,6 +143,32 @@
       "context": "| Tax expense | 49.1 - 48.0 |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 17419,
+      "end": 17422,
+      "old": "(1)",
+      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |"
+    },
+    {
+      "start": 17423,
+      "end": 17426,
+      "old": "(2)",
+      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |"
+    },
+    {
+      "start": 17429,
+      "end": 17435,
+      "old": "(15.3)",
+      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |"
+    },
+    {
+      "start": 17438,
+      "end": 17444,
+      "old": "(16.5)",
+      "context": "| Tax impact of above adjustments (1) (2) | (15.3) - (16.5) |  |"
     }
   ],
   "n_numeric_tokens": 1190,

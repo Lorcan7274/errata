@@ -19,7 +19,8 @@
       "checkable_exact": true
     }
   ],
-  "n_numeric_tokens": 197,
-  "share_changed": 0.0102,
+  "unpaired": [],
+  "n_numeric_tokens": 191,
+  "share_changed": 0.0105,
   "review_reasons": []
 }

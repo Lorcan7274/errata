@@ -40,7 +40,7 @@
   "needs_review": true,
   "review_reasons": [
     "19% of numeric tokens changed",
-    "no explanatory note found",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "no explanatory note found"
   ]
 }

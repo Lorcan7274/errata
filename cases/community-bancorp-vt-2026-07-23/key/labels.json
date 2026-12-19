@@ -73,15 +73,6 @@
       "checkable_exact": true
     },
     {
-      "start": 1911,
-      "end": 1916,
-      "old": "$1.34",
-      "new": null,
-      "context": "| Earnings per common share | $1.62 | $0.84 | $0.72 | $1.34 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 5279,
       "end": 5283,
       "old": "$2.6",
@@ -107,30 +98,32 @@
       "context": "Total non-interest income for the second quarter ended June 30, 2026, of $2.6 million increased $247,125, or 10.71%, compared to $2.3 million for the same period in 2025.",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 1911,
+      "end": 1916,
+      "old": "$1.34",
+      "context": "| Earnings per common share | $1.62 | $0.84 | $0.72 | $1.34 |"
     },
     {
       "start": 5335,
       "end": 5339,
       "old": "$2.3",
-      "new": null,
-      "context": "Total non-interest income for the second quarter ended June 30, 2026, of $2.6 million increased $247,125, or 10.71%, compared to $2.3 million for the same period in 2025.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Total non-interest income for the second quarter ended June 30, 2026, of $2.6 million increased $247,125, or 10.71%, compared to $2.3 million for the same period in 2025."
     },
     {
       "start": 7977,
       "end": 7978,
       "old": "2",
-      "new": null,
-      "context": "| 2 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| 2 |"
     }
   ],
   "n_numeric_tokens": 438,
   "share_changed": 0.032,
   "review_reasons": [
-    "note mentions numbers in neither the diff nor the revision: 2.1",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "note mentions numbers in neither the diff nor the revision: 2.1"
   ]
 }

@@ -145,15 +145,6 @@
       "checkable_exact": true
     },
     {
-      "start": 19291,
-      "end": 19292,
-      "old": "2",
-      "new": null,
-      "context": "| TABLE 2 |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 20143,
       "end": 20149,
       "old": "50,169",
@@ -298,10 +289,18 @@
       "checkable_exact": true
     }
   ],
+  "unpaired": [
+    {
+      "start": 19291,
+      "end": 19292,
+      "old": "2",
+      "context": "| TABLE 2 |  |  |"
+    }
+  ],
   "n_numeric_tokens": 852,
   "share_changed": 0.0387,
   "review_reasons": [
-    "note mentions numbers in neither the diff nor the revision: 0.06, 1272",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "note mentions numbers in neither the diff nor the revision: 0.06, 1272"
   ]
 }

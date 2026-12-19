@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 110,
-      "end": 112,
-      "old": "21",
-      "new": null,
-      "context": "**Statera Biopharma Announces Preliminary Revenue and Financial Results of Fiscal Year** \u2018**21**",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 2208,
       "end": 2218,
       "old": "$4,328,823",
@@ -35,51 +26,44 @@
       "context": "| \u25cf | Other expense for the year ended December 31, 2021 was $4,328,823, representing an increase of $2,736,630, or 172%, from other expense of $1,592,193 for the same period in 2020. The change is due to an increase of $5,458,954 in interest and other non-operating expense, offset by an increase of $2,722,324 in gains on extinguishment of debt. |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 110,
+      "end": 112,
+      "old": "21",
+      "context": "**Statera Biopharma Announces Preliminary Revenue and Financial Results of Fiscal Year** \u2018**21**"
     },
     {
       "start": 2594,
       "end": 2605,
       "old": "$34,892,762",
-      "new": null,
-      "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |"
     },
     {
       "start": 2635,
       "end": 2646,
       "old": "$22,798,701",
-      "new": null,
-      "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |"
     },
     {
       "start": 2651,
       "end": 2655,
       "old": "189%",
-      "new": null,
-      "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |"
     },
     {
       "start": 2662,
       "end": 2673,
       "old": "$12,093,861",
-      "new": null,
-      "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| \u25cf | Net loss attributed to the Company for the year ended December 31, 2021 was $34,892,762, representing an increase of $22,798,701, or 189%, from $12,093,861 for the same period in 2020. The increase in net loss is principally due to the increase in operating expense for the reasons described above. |"
     },
     {
       "start": 3093,
       "end": 3094,
       "old": "3",
-      "new": null,
-      "context": "Following the recent submission to the FDA of our Phase 3 clinical trial protocol for STAT-201 in the treatment of pediatric Crohn\u2019s Disease, we plan to use proceeds from our recent registered direct offering to initiate patient enrollment in the second quarter.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Following the recent submission to the FDA of our Phase 3 clinical trial protocol for STAT-201 in the treatment of pediatric Crohn\u2019s Disease, we plan to use proceeds from our recent registered direct offering to initiate patient enrollment in the second quarter."
     }
   ],
   "n_numeric_tokens": 26,

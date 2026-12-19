@@ -127,15 +127,6 @@
       "checkable_exact": true
     },
     {
-      "start": 3240,
-      "end": 3245,
-      "old": "$0.02",
-      "new": null,
-      "context": "| \u2022 | Major variances in second quarter 2020 FFO per share compared with the prior year period included $0.24 per share of lower property NOI, which includes an estimate for uncollectable revenues and rent abatements; $0.02 per share lower consolidated interest expense primarily due to a decline in variable interest rates and $0.02 per share lower net G&A expense resulting from Company furloughs, reductions in force and company-wide temporary salary reductions. FFO per share for the second quarter included $2.5 million ($0.01 per share) related to rent abatements on past due rents and $41.5 million ($0.21 per share) in the estimate for uncollectable revenues for past due rents related to tenants that are in bankruptcy or struggling financially, primarily as a result of mandated property closures. FFO was also impacted by a $0.08 full valuation allowance established on the deferred tax asset during the quarter. |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 9298,
       "end": 9303,
       "old": "$69.8",
@@ -1009,42 +1000,6 @@
       "checkable_exact": true
     },
     {
-      "start": 58355,
-      "end": 58365,
-      "old": "$3,788,381",
-      "new": null,
-      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 58368,
-      "end": 58371,
-      "old": "(2)",
-      "new": null,
-      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 58374,
-      "end": 58384,
-      "old": "$2,596,241",
-      "new": null,
-      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 58387,
-      "end": 58397,
-      "old": "$1,192,140",
-      "new": null,
-      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 69012,
       "end": 69015,
       "old": "2.5",
@@ -1052,6 +1007,38 @@
       "context": "| Consolidated income available for debt service to annual debt service charge | > 1.5x | 2.5 | x |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 3240,
+      "end": 3245,
+      "old": "$0.02",
+      "context": "| \u2022 | Major variances in second quarter 2020 FFO per share compared with the prior year period included $0.24 per share of lower property NOI, which includes an estimate for uncollectable revenues and rent abatements; $0.02 per share lower consolidated interest expense primarily due to a decline in variable interest rates and $0.02 per share lower net G&A expense resulting from Company furloughs, reductions in force and company-wide temporary salary reductions. FFO per share for the second quarter included $2.5 million ($0.01 per share) related to rent abatements on past due rents and $41.5 million ($0.21 per share) in the estimate for uncollectable revenues for past due rents related to tenants that are in bankruptcy or struggling financially, primarily as a result of mandated property closures. FFO was also impacted by a $0.08 full valuation allowance established on the deferred tax asset during the quarter. |"
+    },
+    {
+      "start": 58355,
+      "end": 58365,
+      "old": "$3,788,381",
+      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |"
+    },
+    {
+      "start": 58368,
+      "end": 58371,
+      "old": "(2)",
+      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |"
+    },
+    {
+      "start": 58374,
+      "end": 58384,
+      "old": "$2,596,241",
+      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |"
+    },
+    {
+      "start": 58387,
+      "end": 58397,
+      "old": "$1,192,140",
+      "context": "| Total Consolidated Debt |  |  |  |  |  | $3,788,381 | (2) | $2,596,241 | $1,192,140 |"
     }
   ],
   "n_numeric_tokens": 2240,

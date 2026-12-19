@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 649,
-      "end": 655,
-      "old": "$610.8",
-      "new": null,
-      "context": "| \u2022 | Gross orders of $87.4 million, ending backlog of $610.8 million, an increase of 7 percent from March 31, 2020 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 680,
       "end": 681,
       "old": "7",
@@ -26,33 +17,6 @@
       "context": "| \u2022 | GAAP operating income of $4.4 million and GAAP net loss of $0.4 million compared to GAAP operating income of $8.0 million and GAAP net income of $2.6 million in the prior year third quarter |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 878,
-      "end": 882,
-      "old": "$2.6",
-      "new": null,
-      "context": "| \u2022 | GAAP operating income of $4.4 million and GAAP net loss of $0.4 million compared to GAAP operating income of $8.0 million and GAAP net income of $2.6 million in the prior year third quarter |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 955,
-      "end": 958,
-      "old": "510",
-      "new": null,
-      "context": "| \u2022 | Received 510(k) FDA clearance for ClearRT\u2122 Helical kVCT Imaging for the Radixact\u00ae System |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1430,
-      "end": 1433,
-      "old": "510",
-      "new": null,
-      "context": "\u201cOur second quarter performance continues to reflect the positive momentum our business is making despite the headwinds created by the COVID-19 environment, said Josh Levine, President and CEO of Accuray. \u201cHighlights from our second quarter performance include the beginning of system revenue conversion related to the Type A radiotherapy licenses in China as well as receiving 510(k) FDA clearance of our ClearRT Helical kVCT Imaging platform for the Radixact System.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 3423,
@@ -143,6 +107,32 @@
       "context": "| Adjusted EBITDA | $8,788 | $11,308 | $22,877 | $17,442 |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 649,
+      "end": 655,
+      "old": "$610.8",
+      "context": "| \u2022 | Gross orders of $87.4 million, ending backlog of $610.8 million, an increase of 7 percent from March 31, 2020 |"
+    },
+    {
+      "start": 878,
+      "end": 882,
+      "old": "$2.6",
+      "context": "| \u2022 | GAAP operating income of $4.4 million and GAAP net loss of $0.4 million compared to GAAP operating income of $8.0 million and GAAP net income of $2.6 million in the prior year third quarter |"
+    },
+    {
+      "start": 955,
+      "end": 958,
+      "old": "510",
+      "context": "| \u2022 | Received 510(k) FDA clearance for ClearRT\u2122 Helical kVCT Imaging for the Radixact\u00ae System |"
+    },
+    {
+      "start": 1430,
+      "end": 1433,
+      "old": "510",
+      "context": "\u201cOur second quarter performance continues to reflect the positive momentum our business is making despite the headwinds created by the COVID-19 environment, said Josh Levine, President and CEO of Accuray. \u201cHighlights from our second quarter performance include the beginning of system revenue conversion related to the Type A radiotherapy licenses in China as well as receiving 510(k) FDA clearance of our ClearRT Helical kVCT Imaging platform for the Radixact System."
     }
   ],
   "n_numeric_tokens": 260,

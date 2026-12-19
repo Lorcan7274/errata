@@ -1,164 +1,11 @@
 {
   "entries": [
     {
-      "start": 998,
-      "end": 1009,
-      "old": "$11,177,567",
-      "new": null,
-      "context": "| Revenue | $16,307,787 | $11,177,567 | +45.9% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1051,
-      "end": 1061,
-      "old": "$3,963,263",
-      "new": null,
-      "context": "| Gross Profit | $4,788,780 | $3,963,263 | +20.8% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 1098,
       "end": 1103,
       "old": "35.5%",
       "new": "-17.2%",
       "context": "| Gross Margin | 29.4% | 35.5% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1145,
-      "end": 1155,
-      "old": "$3,265,008",
-      "new": null,
-      "context": "| Operating Expenses | $5,245,558 | $3,265,008 | +60.7% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1202,
-      "end": 1214,
-      "old": "$(4,603,645)",
-      "new": null,
-      "context": "| Net Loss / (Income) \u2014 Reported | $(4,603,645) | $266,780 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1217,
-      "end": 1225,
-      "old": "$266,780",
-      "new": null,
-      "context": "| Net Loss / (Income) \u2014 Reported | $(4,603,645) | $266,780 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1315,
-      "end": 1325,
-      "old": "$1,380,000",
-      "new": null,
-      "context": "| (+) Historic mgmt. compensation | $1,380,000 | \u2014 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1328,
-      "end": 1329,
-      "old": "\u2014",
-      "new": null,
-      "context": "| (+) Historic mgmt. compensation | $1,380,000 | \u2014 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1376,
-      "end": 1384,
-      "old": "$606,816",
-      "new": null,
-      "context": "| (+) Exit payments to former officers | $606,816 | \u2014 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1387,
-      "end": 1388,
-      "old": "\u2014",
-      "new": null,
-      "context": "| (+) Exit payments to former officers | $606,816 | \u2014 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1437,
-      "end": 1447,
-      "old": "$2,002,388",
-      "new": null,
-      "context": "| (+) Write-off: Buyback Reserve & other | $2,002,388 | \u2014 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1450,
-      "end": 1451,
-      "old": "\u2014",
-      "new": null,
-      "context": "| (+) Write-off: Buyback Reserve & other | $2,002,388 | \u2014 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1501,
-      "end": 1511,
-      "old": "$1,500,000",
-      "new": null,
-      "context": "| (+) Write-off: Related-Party Receivable | $1,500,000 | \u2014 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1514,
-      "end": 1515,
-      "old": "\u2014",
-      "new": null,
-      "context": "| (+) Write-off: Related-Party Receivable | $1,500,000 | \u2014 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1552,
-      "end": 1561,
-      "old": "(318,706)",
-      "new": null,
-      "context": "| (-) Non operational income | (318,706) | (427,554) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1564,
-      "end": 1573,
-      "old": "(427,554)",
-      "new": null,
-      "context": "| (-) Non operational income | (318,706) | (427,554) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1601,
-      "end": 1611,
-      "old": "$5,170,498",
-      "new": null,
-      "context": "| Total Adjustments | $5,170,498 | (427,554) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1614,
-      "end": 1623,
-      "old": "(427,554)",
-      "new": null,
-      "context": "| Total Adjustments | $5,170,498 | (427,554) |  |",
       "checkable": false,
       "checkable_exact": false
     },
@@ -188,51 +35,140 @@
       "context": "| Net Income (Loss) \u2014 Adjusted | $566,853 | $160,774 | +452% |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 998,
+      "end": 1009,
+      "old": "$11,177,567",
+      "context": "| Revenue | $16,307,787 | $11,177,567 | +45.9% |"
+    },
+    {
+      "start": 1051,
+      "end": 1061,
+      "old": "$3,963,263",
+      "context": "| Gross Profit | $4,788,780 | $3,963,263 | +20.8% |"
+    },
+    {
+      "start": 1145,
+      "end": 1155,
+      "old": "$3,265,008",
+      "context": "| Operating Expenses | $5,245,558 | $3,265,008 | +60.7% |"
+    },
+    {
+      "start": 1202,
+      "end": 1214,
+      "old": "$(4,603,645)",
+      "context": "| Net Loss / (Income) \u2014 Reported | $(4,603,645) | $266,780 |  |"
+    },
+    {
+      "start": 1217,
+      "end": 1225,
+      "old": "$266,780",
+      "context": "| Net Loss / (Income) \u2014 Reported | $(4,603,645) | $266,780 |  |"
+    },
+    {
+      "start": 1315,
+      "end": 1325,
+      "old": "$1,380,000",
+      "context": "| (+) Historic mgmt. compensation | $1,380,000 | \u2014 |  |"
+    },
+    {
+      "start": 1328,
+      "end": 1329,
+      "old": "\u2014",
+      "context": "| (+) Historic mgmt. compensation | $1,380,000 | \u2014 |  |"
+    },
+    {
+      "start": 1376,
+      "end": 1384,
+      "old": "$606,816",
+      "context": "| (+) Exit payments to former officers | $606,816 | \u2014 |  |"
+    },
+    {
+      "start": 1387,
+      "end": 1388,
+      "old": "\u2014",
+      "context": "| (+) Exit payments to former officers | $606,816 | \u2014 |  |"
+    },
+    {
+      "start": 1437,
+      "end": 1447,
+      "old": "$2,002,388",
+      "context": "| (+) Write-off: Buyback Reserve & other | $2,002,388 | \u2014 |  |"
+    },
+    {
+      "start": 1450,
+      "end": 1451,
+      "old": "\u2014",
+      "context": "| (+) Write-off: Buyback Reserve & other | $2,002,388 | \u2014 |  |"
+    },
+    {
+      "start": 1501,
+      "end": 1511,
+      "old": "$1,500,000",
+      "context": "| (+) Write-off: Related-Party Receivable | $1,500,000 | \u2014 |  |"
+    },
+    {
+      "start": 1514,
+      "end": 1515,
+      "old": "\u2014",
+      "context": "| (+) Write-off: Related-Party Receivable | $1,500,000 | \u2014 |  |"
+    },
+    {
+      "start": 1552,
+      "end": 1561,
+      "old": "(318,706)",
+      "context": "| (-) Non operational income | (318,706) | (427,554) |  |"
+    },
+    {
+      "start": 1564,
+      "end": 1573,
+      "old": "(427,554)",
+      "context": "| (-) Non operational income | (318,706) | (427,554) |  |"
+    },
+    {
+      "start": 1601,
+      "end": 1611,
+      "old": "$5,170,498",
+      "context": "| Total Adjustments | $5,170,498 | (427,554) |  |"
+    },
+    {
+      "start": 1614,
+      "end": 1623,
+      "old": "(427,554)",
+      "context": "| Total Adjustments | $5,170,498 | (427,554) |  |"
     },
     {
       "start": 2686,
       "end": 2689,
       "old": "73%",
-      "new": null,
-      "context": "Professional fees cut 73% year-on-year ($850K to $226K).",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Professional fees cut 73% year-on-year ($850K to $226K)."
     },
     {
       "start": 4069,
       "end": 4074,
       "old": "31.6%",
-      "new": null,
-      "context": "On a standalone basis, Al Shola Gas revenue grew 31.6% from $10.8M",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "On a standalone basis, Al Shola Gas revenue grew 31.6% from $10.8M"
     },
     {
       "start": 4091,
       "end": 4096,
       "old": "2023)",
-      "new": null,
-      "context": "(FY 2023) to $14.3M (FY 2024), with net income of $2.1M despite the introduction of UAE corporate tax at 9%.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "(FY 2023) to $14.3M (FY 2024), with net income of $2.1M despite the introduction of UAE corporate tax at 9%."
     },
     {
       "start": 4111,
       "end": 4116,
       "old": "2024)",
-      "new": null,
-      "context": "(FY 2023) to $14.3M (FY 2024), with net income of $2.1M despite the introduction of UAE corporate tax at 9%.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "(FY 2023) to $14.3M (FY 2024), with net income of $2.1M despite the introduction of UAE corporate tax at 9%."
     },
     {
       "start": 4192,
       "end": 4194,
       "old": "9%",
-      "new": null,
-      "context": "(FY 2023) to $14.3M (FY 2024), with net income of $2.1M despite the introduction of UAE corporate tax at 9%.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "(FY 2023) to $14.3M (FY 2024), with net income of $2.1M despite the introduction of UAE corporate tax at 9%."
     }
   ],
   "n_numeric_tokens": 52,

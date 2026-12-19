@@ -19,24 +19,6 @@
       "checkable_exact": true
     },
     {
-      "start": 649,
-      "end": 653,
-      "old": "$9.8",
-      "new": null,
-      "context": "(NASDAQ GS: KRNY) (the \u201cCompany\u201d), the holding company of Kearny Bank (the \u201cBank\u201d), reported a net loss for the quarter ended December 31, 2023 of $9.0 million, or $0.14 per diluted share, compared to net income of $9.8 million, or $0.16 per diluted share, for the quarter ended September 30, 2023.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 666,
-      "end": 671,
-      "old": "$0.16",
-      "new": null,
-      "context": "(NASDAQ GS: KRNY) (the \u201cCompany\u201d), the holding company of Kearny Bank (the \u201cBank\u201d), reported a net loss for the quarter ended December 31, 2023 of $9.0 million, or $0.14 per diluted share, compared to net income of $9.8 million, or $0.16 per diluted share, for the quarter ended September 30, 2023.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 2413,
       "end": 2417,
       "old": "4.1%",
@@ -44,15 +26,6 @@
       "context": "The Company initiated a restructuring of its BOLI portfolio in which $103.4 million of policies yielding 2.1% were exchanged or surrendered and replaced with policies yielding 4.1%.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 2614,
-      "end": 2618,
-      "old": "$4.8",
-      "new": null,
-      "context": "As a result of this restructure, the Company recognized tax expense of $5.7 million and exchange charges of $573 thousand, partially offset by a non-recurring increase in cash surrender value of $4.8 million.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 3961,
@@ -1268,6 +1241,26 @@
       "context": "| Adjusted efficiency ratio (non-GAAP) | 77.24% | 68.97% | 65.60% | 67.14% | 65.62% |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 649,
+      "end": 653,
+      "old": "$9.8",
+      "context": "(NASDAQ GS: KRNY) (the \u201cCompany\u201d), the holding company of Kearny Bank (the \u201cBank\u201d), reported a net loss for the quarter ended December 31, 2023 of $9.0 million, or $0.14 per diluted share, compared to net income of $9.8 million, or $0.16 per diluted share, for the quarter ended September 30, 2023."
+    },
+    {
+      "start": 666,
+      "end": 671,
+      "old": "$0.16",
+      "context": "(NASDAQ GS: KRNY) (the \u201cCompany\u201d), the holding company of Kearny Bank (the \u201cBank\u201d), reported a net loss for the quarter ended December 31, 2023 of $9.0 million, or $0.14 per diluted share, compared to net income of $9.8 million, or $0.16 per diluted share, for the quarter ended September 30, 2023."
+    },
+    {
+      "start": 2614,
+      "end": 2618,
+      "old": "$4.8",
+      "context": "As a result of this restructure, the Company recognized tax expense of $5.7 million and exchange charges of $573 thousand, partially offset by a non-recurring increase in cash surrender value of $4.8 million."
     }
   ],
   "n_numeric_tokens": 1597,

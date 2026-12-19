@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 1530,
-      "end": 1537,
-      "old": "7396120",
-      "new": null,
-      "context": "To participate in the Company\u2019s live conference call and webcast, please dial (866) 211-4557 (or (647) 689-6750 for international participants) using conference code number 7396120 or visit the \u201cEvents & Presentations\u201d section of ir.phreesia.com.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 6868,
       "end": 6878,
       "old": "37,523,966",
@@ -26,6 +17,14 @@
       "context": "| Weighted-average common shares outstanding, basic and diluted | 37,523,966 | 6,793,363 | 37,735,155 | 4,443,155 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 1530,
+      "end": 1537,
+      "old": "7396120",
+      "context": "To participate in the Company\u2019s live conference call and webcast, please dial (866) 211-4557 (or (647) 689-6750 for international participants) using conference code number 7396120 or visit the \u201cEvents & Presentations\u201d section of ir.phreesia.com."
     }
   ],
   "n_numeric_tokens": 408,

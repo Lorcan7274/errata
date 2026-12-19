@@ -91,24 +91,6 @@
       "checkable_exact": true
     },
     {
-      "start": 20808,
-      "end": 20820,
-      "old": "$(4,282,548)",
-      "new": null,
-      "context": "|  | $(4,282,548) |  | $(1,799,293) |  | $(4,282,548) |  | $(2,635,987) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20826,
-      "end": 20838,
-      "old": "$(2,635,987)",
-      "new": null,
-      "context": "|  | $(4,282,548) |  | $(1,799,293) |  | $(4,282,548) |  | $(2,635,987) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 20911,
       "end": 20921,
       "old": "$2,393,766",
@@ -127,24 +109,6 @@
       "checkable_exact": true
     },
     {
-      "start": 20943,
-      "end": 20953,
-      "old": "$5,289,584",
-      "new": null,
-      "context": "| Adjusted Net Income (related to one-time expenses); (Non-GAAP) | $2,393,766 |  | $4,329,066 |  | $5,289,584 |  | $6,736,720 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20959,
-      "end": 20969,
-      "old": "$6,736,720",
-      "new": null,
-      "context": "| Adjusted Net Income (related to one-time expenses); (Non-GAAP) | $2,393,766 |  | $4,329,066 |  | $5,289,584 |  | $6,736,720 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 21084,
       "end": 21089,
       "old": "$0.38",
@@ -161,312 +125,236 @@
       "context": "| Basic | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 20808,
+      "end": 20820,
+      "old": "$(4,282,548)",
+      "context": "|  | $(4,282,548) |  | $(1,799,293) |  | $(4,282,548) |  | $(2,635,987) |  |"
+    },
+    {
+      "start": 20826,
+      "end": 20838,
+      "old": "$(2,635,987)",
+      "context": "|  | $(4,282,548) |  | $(1,799,293) |  | $(4,282,548) |  | $(2,635,987) |  |"
+    },
+    {
+      "start": 20943,
+      "end": 20953,
+      "old": "$5,289,584",
+      "context": "| Adjusted Net Income (related to one-time expenses); (Non-GAAP) | $2,393,766 |  | $4,329,066 |  | $5,289,584 |  | $6,736,720 |  |"
+    },
+    {
+      "start": 20959,
+      "end": 20969,
+      "old": "$6,736,720",
+      "context": "| Adjusted Net Income (related to one-time expenses); (Non-GAAP) | $2,393,766 |  | $4,329,066 |  | $5,289,584 |  | $6,736,720 |  |"
     },
     {
       "start": 21106,
       "end": 21111,
       "old": "$0.85",
-      "new": null,
-      "context": "| Basic | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Basic | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |"
     },
     {
       "start": 21117,
       "end": 21122,
       "old": "$1.08",
-      "new": null,
-      "context": "| Basic | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Basic | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |"
     },
     {
       "start": 21140,
       "end": 21145,
       "old": "$0.38",
-      "new": null,
-      "context": "| Diluted | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Diluted | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |"
     },
     {
       "start": 21151,
       "end": 21156,
       "old": "$0.69",
-      "new": null,
-      "context": "| Diluted | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Diluted | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |"
     },
     {
       "start": 21162,
       "end": 21167,
       "old": "$0.85",
-      "new": null,
-      "context": "| Diluted | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Diluted | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |"
     },
     {
       "start": 21173,
       "end": 21178,
       "old": "$1.08",
-      "new": null,
-      "context": "| Diluted | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Diluted | $0.38 |  | $0.69 |  | $0.85 |  | $1.08 |  |"
     },
     {
       "start": 21828,
       "end": 21838,
       "old": "(1,888,782",
-      "new": null,
-      "context": "| Net Income(loss) as reported per generally accepted accounting principles (GAAP) | $ (1,888,782 ) |  | $ 2,529,773 |  | $ 1,007,036 | $ 4,100,733 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Net Income(loss) as reported per generally accepted accounting principles (GAAP) | $ (1,888,782 ) |  | $ 2,529,773 |  | $ 1,007,036 | $ 4,100,733 |  |"
     },
     {
       "start": 21848,
       "end": 21857,
       "old": "2,529,773",
-      "new": null,
-      "context": "| Net Income(loss) as reported per generally accepted accounting principles (GAAP) | $ (1,888,782 ) |  | $ 2,529,773 |  | $ 1,007,036 | $ 4,100,733 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Net Income(loss) as reported per generally accepted accounting principles (GAAP) | $ (1,888,782 ) |  | $ 2,529,773 |  | $ 1,007,036 | $ 4,100,733 |  |"
     },
     {
       "start": 21865,
       "end": 21874,
       "old": "1,007,036",
-      "new": null,
-      "context": "| Net Income(loss) as reported per generally accepted accounting principles (GAAP) | $ (1,888,782 ) |  | $ 2,529,773 |  | $ 1,007,036 | $ 4,100,733 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Net Income(loss) as reported per generally accepted accounting principles (GAAP) | $ (1,888,782 ) |  | $ 2,529,773 |  | $ 1,007,036 | $ 4,100,733 |  |"
     },
     {
       "start": 21879,
       "end": 21888,
       "old": "4,100,733",
-      "new": null,
-      "context": "| Net Income(loss) as reported per generally accepted accounting principles (GAAP) | $ (1,888,782 ) |  | $ 2,529,773 |  | $ 1,007,036 | $ 4,100,733 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Net Income(loss) as reported per generally accepted accounting principles (GAAP) | $ (1,888,782 ) |  | $ 2,529,773 |  | $ 1,007,036 | $ 4,100,733 |  |"
     },
     {
       "start": 21915,
       "end": 21922,
       "old": "606,553",
-      "new": null,
-      "context": "| Interest expense | 606,553 |  | 261,618 |  | 1,434,217 | 554,158 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Interest expense | 606,553 |  | 261,618 |  | 1,434,217 | 554,158 |  |"
     },
     {
       "start": 21928,
       "end": 21935,
       "old": "261,618",
-      "new": null,
-      "context": "| Interest expense | 606,553 |  | 261,618 |  | 1,434,217 | 554,158 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Interest expense | 606,553 |  | 261,618 |  | 1,434,217 | 554,158 |  |"
     },
     {
       "start": 21941,
       "end": 21950,
       "old": "1,434,217",
-      "new": null,
-      "context": "| Interest expense | 606,553 |  | 261,618 |  | 1,434,217 | 554,158 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Interest expense | 606,553 |  | 261,618 |  | 1,434,217 | 554,158 |  |"
     },
     {
       "start": 21953,
       "end": 21960,
       "old": "554,158",
-      "new": null,
-      "context": "| Interest expense | 606,553 |  | 261,618 |  | 1,434,217 | 554,158 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Interest expense | 606,553 |  | 261,618 |  | 1,434,217 | 554,158 |  |"
     },
     {
       "start": 22012,
       "end": 22020,
       "old": "(543,061",
-      "new": null,
-      "context": "| Provision for (benefit from) income taxes | (543,061 ) |  | 754,725 |  | 339,521 | 1,239,458 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Provision for (benefit from) income taxes | (543,061 ) |  | 754,725 |  | 339,521 | 1,239,458 |  |"
     },
     {
       "start": 22028,
       "end": 22035,
       "old": "754,725",
-      "new": null,
-      "context": "| Provision for (benefit from) income taxes | (543,061 ) |  | 754,725 |  | 339,521 | 1,239,458 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Provision for (benefit from) income taxes | (543,061 ) |  | 754,725 |  | 339,521 | 1,239,458 |  |"
     },
     {
       "start": 22041,
       "end": 22048,
       "old": "339,521",
-      "new": null,
-      "context": "| Provision for (benefit from) income taxes | (543,061 ) |  | 754,725 |  | 339,521 | 1,239,458 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Provision for (benefit from) income taxes | (543,061 ) |  | 754,725 |  | 339,521 | 1,239,458 |  |"
     },
     {
       "start": 22051,
       "end": 22060,
       "old": "1,239,458",
-      "new": null,
-      "context": "| Provision for (benefit from) income taxes | (543,061 ) |  | 754,725 |  | 339,521 | 1,239,458 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Provision for (benefit from) income taxes | (543,061 ) |  | 754,725 |  | 339,521 | 1,239,458 |  |"
     },
     {
       "start": 22100,
       "end": 22109,
       "old": "1,994,468",
-      "new": null,
-      "context": "| Depreciation and amortization | 1,994,468 |  | 952,515 |  | 4,050,250 | 2,391,314 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Depreciation and amortization | 1,994,468 |  | 952,515 |  | 4,050,250 | 2,391,314 |  |"
     },
     {
       "start": 22115,
       "end": 22122,
       "old": "952,515",
-      "new": null,
-      "context": "| Depreciation and amortization | 1,994,468 |  | 952,515 |  | 4,050,250 | 2,391,314 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Depreciation and amortization | 1,994,468 |  | 952,515 |  | 4,050,250 | 2,391,314 |  |"
     },
     {
       "start": 22128,
       "end": 22137,
       "old": "4,050,250",
-      "new": null,
-      "context": "| Depreciation and amortization | 1,994,468 |  | 952,515 |  | 4,050,250 | 2,391,314 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Depreciation and amortization | 1,994,468 |  | 952,515 |  | 4,050,250 | 2,391,314 |  |"
     },
     {
       "start": 22140,
       "end": 22149,
       "old": "2,391,314",
-      "new": null,
-      "context": "| Depreciation and amortization | 1,994,468 |  | 952,515 |  | 4,050,250 | 2,391,314 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Depreciation and amortization | 1,994,468 |  | 952,515 |  | 4,050,250 | 2,391,314 |  |"
     },
     {
       "start": 22184,
       "end": 22193,
       "old": "4,002,548",
-      "new": null,
-      "context": "| Goodwill impairment loss | 4,002,548 | A |  |  | 4,002,548 |  |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Goodwill impairment loss | 4,002,548 | A |  |  | 4,002,548 |  |  |"
     },
     {
       "start": 22206,
       "end": 22215,
       "old": "4,002,548",
-      "new": null,
-      "context": "| Goodwill impairment loss | 4,002,548 | A |  |  | 4,002,548 |  |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Goodwill impairment loss | 4,002,548 | A |  |  | 4,002,548 |  |  |"
     },
     {
       "start": 22248,
       "end": 22255,
       "old": "280,000",
-      "new": null,
-      "context": "| Restructuring costs | 280,000 | B | 1,799,293 | C | 280,000 | 2,635,987 | C,D |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Restructuring costs | 280,000 | B | 1,799,293 | C | 280,000 | 2,635,987 | C,D |"
     },
     {
       "start": 22262,
       "end": 22271,
       "old": "1,799,293",
-      "new": null,
-      "context": "| Restructuring costs | 280,000 | B | 1,799,293 | C | 280,000 | 2,635,987 | C,D |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Restructuring costs | 280,000 | B | 1,799,293 | C | 280,000 | 2,635,987 | C,D |"
     },
     {
       "start": 22278,
       "end": 22285,
       "old": "280,000",
-      "new": null,
-      "context": "| Restructuring costs | 280,000 | B | 1,799,293 | C | 280,000 | 2,635,987 | C,D |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Restructuring costs | 280,000 | B | 1,799,293 | C | 280,000 | 2,635,987 | C,D |"
     },
     {
       "start": 22288,
       "end": 22297,
       "old": "2,635,987",
-      "new": null,
-      "context": "| Restructuring costs | 280,000 | B | 1,799,293 | C | 280,000 | 2,635,987 | C,D |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Restructuring costs | 280,000 | B | 1,799,293 | C | 280,000 | 2,635,987 | C,D |"
     },
     {
       "start": 22328,
       "end": 22334,
       "old": "17,182",
-      "new": null,
-      "context": "| Transaction costs | 17,182 |  |  |  | 17,182 |  |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Transaction costs | 17,182 |  |  |  | 17,182 |  |  |"
     },
     {
       "start": 22346,
       "end": 22352,
       "old": "17,182",
-      "new": null,
-      "context": "| Transaction costs | 17,182 |  |  |  | 17,182 |  |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Transaction costs | 17,182 |  |  |  | 17,182 |  |  |"
     },
     {
       "start": 22383,
       "end": 22392,
       "old": "4,468,908",
-      "new": null,
-      "context": "| Adjusted EBITDA | $ 4,468,908 |  | $ 6,297,924 |  | $ 11,130,754 | $ 10,921,650 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Adjusted EBITDA | $ 4,468,908 |  | $ 6,297,924 |  | $ 11,130,754 | $ 10,921,650 |  |"
     },
     {
       "start": 22400,
       "end": 22409,
       "old": "6,297,924",
-      "new": null,
-      "context": "| Adjusted EBITDA | $ 4,468,908 |  | $ 6,297,924 |  | $ 11,130,754 | $ 10,921,650 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Adjusted EBITDA | $ 4,468,908 |  | $ 6,297,924 |  | $ 11,130,754 | $ 10,921,650 |  |"
     },
     {
       "start": 22417,
       "end": 22427,
       "old": "11,130,754",
-      "new": null,
-      "context": "| Adjusted EBITDA | $ 4,468,908 |  | $ 6,297,924 |  | $ 11,130,754 | $ 10,921,650 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Adjusted EBITDA | $ 4,468,908 |  | $ 6,297,924 |  | $ 11,130,754 | $ 10,921,650 |  |"
     },
     {
       "start": 22432,
       "end": 22442,
       "old": "10,921,650",
-      "new": null,
-      "context": "| Adjusted EBITDA | $ 4,468,908 |  | $ 6,297,924 |  | $ 11,130,754 | $ 10,921,650 |  |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Adjusted EBITDA | $ 4,468,908 |  | $ 6,297,924 |  | $ 11,130,754 | $ 10,921,650 |  |"
     }
   ],
   "n_numeric_tokens": 319,

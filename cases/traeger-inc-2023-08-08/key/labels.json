@@ -28,24 +28,6 @@
       "checkable_exact": true
     },
     {
-      "start": 6476,
-      "end": 6482,
-      "old": "583097",
-      "new": null,
-      "context": "To participate, please dial (833) 470-1428 or +1 (404) 975-4839 for international callers, conference ID 583097.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 6780,
-      "end": 6786,
-      "old": "475764",
-      "new": null,
-      "context": "To access the replay, please dial (866) 813-9403 or +1 (929) 458-6194 for international callers, conference ID 475764.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 12181,
       "end": 12190,
       "old": "(595,392)",
@@ -332,6 +314,20 @@
       "context": "| Net loss per diluted share | $(0.27) | $(1.13) | $(0.20) | $(1.20) |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 6476,
+      "end": 6482,
+      "old": "583097",
+      "context": "To participate, please dial (833) 470-1428 or +1 (404) 975-4839 for international callers, conference ID 583097."
+    },
+    {
+      "start": 6780,
+      "end": 6786,
+      "old": "475764",
+      "context": "To access the replay, please dial (866) 813-9403 or +1 (929) 458-6194 for international callers, conference ID 475764."
     }
   ],
   "n_numeric_tokens": 413,

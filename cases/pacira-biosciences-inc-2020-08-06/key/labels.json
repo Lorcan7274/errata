@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "start": 14521,
-      "end": 14527,
-      "old": "(2017)",
-      "new": null,
-      "context": "1Radnovich, R. et al. \u201cCryoneurolysis to treat the pain and symptoms of knee osteoarthritis: a multicenter, randomized, double-blind, sham-controlled trial.\u201d Osteoarthritis and Cartilage (2017) p1-10.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 14531,
-      "end": 14533,
-      "old": "10",
-      "new": null,
-      "context": "1Radnovich, R. et al. \u201cCryoneurolysis to treat the pain and symptoms of knee osteoarthritis: a multicenter, randomized, double-blind, sham-controlled trial.\u201d Osteoarthritis and Cartilage (2017) p1-10.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 16891,
       "end": 16899,
       "old": "$335,053",
@@ -28,10 +10,24 @@
       "checkable_exact": false
     }
   ],
+  "unpaired": [
+    {
+      "start": 14521,
+      "end": 14527,
+      "old": "(2017)",
+      "context": "1Radnovich, R. et al. \u201cCryoneurolysis to treat the pain and symptoms of knee osteoarthritis: a multicenter, randomized, double-blind, sham-controlled trial.\u201d Osteoarthritis and Cartilage (2017) p1-10."
+    },
+    {
+      "start": 14531,
+      "end": 14533,
+      "old": "10",
+      "context": "1Radnovich, R. et al. \u201cCryoneurolysis to treat the pain and symptoms of knee osteoarthritis: a multicenter, randomized, double-blind, sham-controlled trial.\u201d Osteoarthritis and Cartilage (2017) p1-10."
+    }
+  ],
   "n_numeric_tokens": 361,
   "share_changed": 0.0083,
   "review_reasons": [
-    "note mentions numbers in neither the diff nor the revision: 8.2",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "note mentions numbers in neither the diff nor the revision: 8.2"
   ]
 }

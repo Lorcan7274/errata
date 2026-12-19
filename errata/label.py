@@ -93,39 +93,43 @@ def rounds_to(new: Token, rev: str, evidence_sorted: list[Decimal]) -> bool:
 
 
 def label(orig: str, rev: str, evidence: str, note: str) -> dict:
+    """The key holds changed numbers with a single counterpart; the rest are kept as unpaired."""
     evidence_values = {magnitude(t.key) for t in numbers(evidence)}
     evidence_sorted = sorted(Decimal(v) for v in evidence_values)
-    entries = []
+    entries, unpaired = [], []
+    seen = {magnitude(t.key) for t in numbers(rev)}
     for old, new in changed_numbers(orig, rev):
+        seen |= {magnitude(t.key) for t in (old, new) if t}
+        where = {"start": old.start, "end": old.end, "old": old.text}
+        if new is None:
+            unpaired.append({**where, "context": context(orig, old.start)})
+            continue
         entries.append(
             {
-                "start": old.start,
-                "end": old.end,
-                "old": old.text,
-                "new": new.text if new else None,
+                **where,
+                "new": new.text,
                 "context": context(orig, old.start),
-                "checkable": bool(new) and rounds_to(new, rev, evidence_sorted),
-                "checkable_exact": bool(new) and magnitude(new.key) in evidence_values,
+                "checkable": rounds_to(new, rev, evidence_sorted),
+                "checkable_exact": magnitude(new.key) in evidence_values,
             }
         )
     n_numeric = len(numbers(orig))
-    share = len(entries) / n_numeric if n_numeric else 0.0
-    seen = {magnitude(t.key) for e in entries for t in numbers(e["old"] + " " + (e["new"] or ""))}
-    seen |= {magnitude(t.key) for t in numbers(rev)}
+    share = (len(entries) + len(unpaired)) / n_numeric if n_numeric else 0.0
     unexplained = sorted(n for n in note_numbers(note) if not scaled_in(n, seen))
     reasons = []
     if share > REVIEW_SHARE:
         reasons.append(f"{share:.0%} of numeric tokens changed")
+    if unpaired:
+        reasons.append("some changed numbers have no single counterpart in the revision")
     if not note.strip():
         reasons.append("no explanatory note found")
     if unexplained:
         reasons.append(
             "note mentions numbers in neither the diff nor the revision: " + ", ".join(unexplained)
         )
-    if any(e["new"] is None for e in entries):
-        reasons.append("some changed numbers have no single counterpart in the revision")
     return {
         "entries": entries,
+        "unpaired": unpaired,
         "n_numeric_tokens": n_numeric,
         "share_changed": round(share, 4),
         "review_reasons": reasons,

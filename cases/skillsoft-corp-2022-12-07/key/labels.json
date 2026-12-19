@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 6983,
-      "end": 6984,
-      "old": "3",
-      "new": null,
-      "context": "**PRO FORMA ADJUSTED NET LOSS AND EBITDA**3",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 28242,
       "end": 28249,
       "old": "164,467",
@@ -53,6 +44,14 @@
       "context": "| Ordinary \u2013 Basic and Diluted (Successor) | 153,523 | 133,116 | * |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 6983,
+      "end": 6984,
+      "old": "3",
+      "context": "**PRO FORMA ADJUSTED NET LOSS AND EBITDA**3"
     }
   ],
   "n_numeric_tokens": 712,

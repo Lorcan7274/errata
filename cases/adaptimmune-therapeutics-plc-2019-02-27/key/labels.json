@@ -17,33 +17,26 @@
       "context": "Since the opening of the Navy Yard facility in January 2018, Adaptimmune can now manufacture cells for up to 10 patients per month, and this is scalable to 100 patients per month without significant capital expenditure.",
       "checkable": true,
       "checkable_exact": true
-    },
+    }
+  ],
+  "unpaired": [
     {
       "start": 6748,
       "end": 6751,
       "old": "(1)",
-      "new": null,
-      "context": "(1)  Total liquidity is a non-GAAP financial measure, which is explained and reconciled to the most directly comparable financial measures prepared in accordance with GAAP below.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "(1)  Total liquidity is a non-GAAP financial measure, which is explained and reconciled to the most directly comparable financial measures prepared in accordance with GAAP below."
     },
     {
       "start": 9274,
       "end": 9277,
       "old": "100",
-      "new": null,
-      "context": "\u00b7                  Navy Yard facility now capable of manufacturing cell product for up to 10 patients per month (scalable to 100 patients per year) with capacity for an additional 10 patients per month at a third-party supplier HCATs",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "\u00b7                  Navy Yard facility now capable of manufacturing cell product for up to 10 patients per month (scalable to 100 patients per year) with capacity for an additional 10 patients per month at a third-party supplier HCATs"
     },
     {
       "start": 14800,
       "end": 14803,
       "old": "(1)",
-      "new": null,
-      "context": "(1) Total liquidity is a non-GAAP financial measure, which is explained and reconciled to the most directly comparable financial measures prepared in accordance with GAAP below.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "(1) Total liquidity is a non-GAAP financial measure, which is explained and reconciled to the most directly comparable financial measures prepared in accordance with GAAP below."
     }
   ],
   "n_numeric_tokens": 240,

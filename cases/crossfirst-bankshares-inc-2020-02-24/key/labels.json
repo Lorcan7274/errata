@@ -10,15 +10,6 @@
       "checkable_exact": true
     },
     {
-      "start": 1582,
-      "end": 1585,
-      "old": "10%",
-      "new": null,
-      "context": "| \u2022 | Record quarterly net income of $11.4 million , an increase of 10% from the fourth quarter of 2018 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 1672,
       "end": 1677,
       "old": "$40.6",
@@ -181,15 +172,6 @@
       "checkable_exact": true
     },
     {
-      "start": 8389,
-      "end": 8394,
-      "old": "19.4%",
-      "new": null,
-      "context": "The effective tax rate for the fourth quarter of 2019 was 19.4% compared to (16.8)% for the fourth quarter of 2018.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 8728,
       "end": 8732,
       "old": "$292",
@@ -350,51 +332,6 @@
       "context": "| Leverage ratio | 12.43 | 11.15 | 10.87 | 12.57 | 12.08 |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 16625,
-      "end": 16626,
-      "old": "4",
-      "new": null,
-      "context": "CrossFirst will hold a conference call and webcast to discuss fourth quarter 2019 and year end results on Thursday, January 23, 2020 at 4 p.m.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 16638,
-      "end": 16639,
-      "old": "5",
-      "new": null,
-      "context": "CDT / 5 p.m.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17119,
-      "end": 17126,
-      "old": "5624769",
-      "new": null,
-      "context": "Participants may dial into the call toll-free at (877) 621-5851 from anywhere in the U.S. or (470) 495-9492 internationally, using conference ID no. 5624769.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17214,
-      "end": 17216,
-      "old": "10",
-      "new": null,
-      "context": "Participants are encouraged to dial into the call or access the webcast approximately 10 minutes prior to the start time.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17487,
-      "end": 17494,
-      "old": "5624769",
-      "new": null,
-      "context": "A replay of the conference call will be available two hours following the close of the call until January 30, 2020, accessible at (855) 859-2056 with conference ID no. 5624769.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 21231,
@@ -1106,6 +1043,50 @@
       "context": "| Tangible book value per share | $10.04 | $10.46 | $10.83 | $11.44 | $11.66 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 1582,
+      "end": 1585,
+      "old": "10%",
+      "context": "| \u2022 | Record quarterly net income of $11.4 million , an increase of 10% from the fourth quarter of 2018 |"
+    },
+    {
+      "start": 8389,
+      "end": 8394,
+      "old": "19.4%",
+      "context": "The effective tax rate for the fourth quarter of 2019 was 19.4% compared to (16.8)% for the fourth quarter of 2018."
+    },
+    {
+      "start": 16625,
+      "end": 16626,
+      "old": "4",
+      "context": "CrossFirst will hold a conference call and webcast to discuss fourth quarter 2019 and year end results on Thursday, January 23, 2020 at 4 p.m."
+    },
+    {
+      "start": 16638,
+      "end": 16639,
+      "old": "5",
+      "context": "CDT / 5 p.m."
+    },
+    {
+      "start": 17119,
+      "end": 17126,
+      "old": "5624769",
+      "context": "Participants may dial into the call toll-free at (877) 621-5851 from anywhere in the U.S. or (470) 495-9492 internationally, using conference ID no. 5624769."
+    },
+    {
+      "start": 17214,
+      "end": 17216,
+      "old": "10",
+      "context": "Participants are encouraged to dial into the call or access the webcast approximately 10 minutes prior to the start time."
+    },
+    {
+      "start": 17487,
+      "end": 17494,
+      "old": "5624769",
+      "context": "A replay of the conference call will be available two hours following the close of the call until January 30, 2020, accessible at (855) 859-2056 with conference ID no. 5624769."
     }
   ],
   "n_numeric_tokens": 1434,

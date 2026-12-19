@@ -685,15 +685,6 @@
       "checkable_exact": true
     },
     {
-      "start": 45951,
-      "end": 45955,
-      "old": "$838",
-      "new": null,
-      "context": "| Other, net of allowance for doubtful accounts of $838 in 2018 | 10,793 | 7,511 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 45966,
       "end": 45972,
       "old": "10,793",
@@ -1034,6 +1025,14 @@
       "context": "| Total rental revenues | $180,464 | $201,907 | $737,453 | $829,113 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 45951,
+      "end": 45955,
+      "old": "$838",
+      "context": "| Other, net of allowance for doubtful accounts of $838 in 2018 | 10,793 | 7,511 |"
     }
   ],
   "n_numeric_tokens": 2420,

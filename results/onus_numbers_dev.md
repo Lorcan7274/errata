@@ -22,6 +22,7 @@
 | esperion-therapeutics-inc-2025-08-11 | 16/18 | 16/18 | 51 |
 | evergy-inc-2021-02-26 | 0/0 | 0/0 | 33 |
 | forescout-technologies-inc-2019-08-08 | 1/1 | 1/1 | 91 |
+| gap-inc-2019-11-08 | 1/1 | 1/1 | 50 |
 | grove-collaborative-holdings-inc-2022-08-22 | 0/0 | 0/0 | 35 |
 | gulf-island-fabrication-inc-2021-08-11 | 0/0 | 0/0 | 167 |
 | ha-sustainable-infrastructure-capital-inc-2025-02-21 | 1/1 | 1/1 | 114 |
@@ -55,4 +56,4 @@
 | twilio-inc-2019-11-04 | 0/0 | 0/0 | 120 |
 | uniti-group-llc-2023-05-04 | 0/0 | 0/0 | 106 |
 
-54 clean dev cases: flagged 209 of 253 checkable changed numbers (205 of 248 under exact match); 10823 flags, 200.43 per document.
+55 clean dev cases: flagged 210 of 254 checkable changed numbers (206 of 249 under exact match); 10873 flags, 197.69 per document.

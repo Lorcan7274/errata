@@ -98,3 +98,13 @@ def test_rounding_respects_written_precision():
 
 def test_dash_cell_new_value_is_zero():
     assert checkable("| Taxes | $2 |", "| Taxes | $— |", "| Taxes | — |") == [(True, True)]
+
+
+def test_unpaired_numbers_leave_the_key_but_flag_the_case():
+    out = label("Sales 10 and 20 and 30 units", "Sales 10 and 30 units", "10 30", "Removes 20.")
+    assert out["entries"] == []
+    assert [u["old"] for u in out["unpaired"]] == ["20"]
+    assert out["review_reasons"] == [
+        "33% of numeric tokens changed",
+        "some changed numbers have no single counterpart in the revision",
+    ]

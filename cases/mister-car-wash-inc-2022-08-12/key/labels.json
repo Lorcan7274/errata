@@ -19,15 +19,6 @@
       "checkable_exact": false
     },
     {
-      "start": 2474,
-      "end": 2479,
-      "old": "$0.14",
-      "new": null,
-      "context": "Adjusted net income per share(1) decreased to $0.11 from $0.14 for the same respective periods.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 28994,
       "end": 28999,
       "old": "(360)",
@@ -53,6 +44,14 @@
       "context": "| Diluted Adjusted Net Income per Share | $0.11 | $0.14 | $0.23 | $0.21 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 2474,
+      "end": 2479,
+      "old": "$0.14",
+      "context": "Adjusted net income per share(1) decreased to $0.11 from $0.14 for the same respective periods."
     }
   ],
   "n_numeric_tokens": 464,

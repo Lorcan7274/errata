@@ -100,24 +100,6 @@
       "checkable_exact": true
     },
     {
-      "start": 1289,
-      "end": 1294,
-      "old": "0.47%",
-      "new": null,
-      "context": "\u2022Credit quality remained stable with non-performing assets to total loans of 0.47% compared to 0.21% in the prior year quarter",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1307,
-      "end": 1312,
-      "old": "0.21%",
-      "new": null,
-      "context": "\u2022Credit quality remained stable with non-performing assets to total loans of 0.47% compared to 0.21% in the prior year quarter",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 1402,
       "end": 1408,
       "old": "15.91%",
@@ -250,15 +232,6 @@
       "new": "6.7%",
       "context": "Net income for the first quarter 2026 was $6.8 million, an increase of $0.59 million, or 9.6%, from the prior quarter, and an increase of $1.4 million, or 25.9%, from the prior year quarter.",
       "checkable": true,
-      "checkable_exact": false
-    },
-    {
-      "start": 2499,
-      "end": 2504,
-      "old": "$0.98",
-      "new": null,
-      "context": "EPS improved to $0.98 for the first quarter 2026 compared to $0.90 for the prior quarter and $0.77 for the prior year quarter.",
-      "checkable": false,
       "checkable_exact": false
     },
     {
@@ -512,6 +485,26 @@
       "context": "| Tier 1 leverage ratio | 12.40 | 12.12 | 11.64 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 1289,
+      "end": 1294,
+      "old": "0.47%",
+      "context": "\u2022Credit quality remained stable with non-performing assets to total loans of 0.47% compared to 0.21% in the prior year quarter"
+    },
+    {
+      "start": 1307,
+      "end": 1312,
+      "old": "0.21%",
+      "context": "\u2022Credit quality remained stable with non-performing assets to total loans of 0.47% compared to 0.21% in the prior year quarter"
+    },
+    {
+      "start": 2499,
+      "end": 2504,
+      "old": "$0.98",
+      "context": "EPS improved to $0.98 for the first quarter 2026 compared to $0.90 for the prior quarter and $0.77 for the prior year quarter."
     }
   ],
   "n_numeric_tokens": 245,

@@ -17,15 +17,14 @@
       "context": "| Total |  | $702,000 | $18,298,000 |",
       "checkable": false,
       "checkable_exact": false
-    },
+    }
+  ],
+  "unpaired": [
     {
       "start": 2874,
       "end": 2875,
       "old": "1",
-      "new": null,
-      "context": "| 1 | Estimated |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| 1 | Estimated |"
     }
   ],
   "n_numeric_tokens": 33,

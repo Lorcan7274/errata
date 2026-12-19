@@ -17,27 +17,23 @@
       "context": "nine months ended September 30, 2021, respectively, compared to net income of $3.1 million and $8.9 million, or $0.26 and $0.74 per basic",
       "checkable": true,
       "checkable_exact": true
-    },
+    }
+  ],
+  "unpaired": [
     {
       "start": 32605,
       "end": 32608,
       "old": "(1)",
-      "new": null,
-      "context": "| (1) | Includes Federal Home Loan Bank of New York stock. |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| (1) | Includes Federal Home Loan Bank of New York stock. |"
     },
     {
       "start": 34683,
       "end": 34686,
       "old": "(1)",
-      "new": null,
-      "context": "| (1) | Includes Federal Home Loan Bank of New York stock. |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| (1) | Includes Federal Home Loan Bank of New York stock. |"
     }
   ],
-  "n_numeric_tokens": 722,
+  "n_numeric_tokens": 721,
   "share_changed": 0.0055,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"

@@ -1,51 +1,6 @@
 {
   "entries": [
     {
-      "start": 15418,
-      "end": 15421,
-      "old": "135",
-      "new": null,
-      "context": "| Avg. power output (MW) | 135 - 140 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 15424,
-      "end": 15427,
-      "old": "140",
-      "new": null,
-      "context": "| Avg. power output (MW) | 135 - 140 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 15466,
-      "end": 15469,
-      "old": "3.0",
-      "new": null,
-      "context": "| Avg. hash rate capacity (EH/s) | ~3.0 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 15525,
-      "end": 15528,
-      "old": "90%",
-      "new": null,
-      "context": "| Avg. miner uptime, without miner curtailment (%) | 90% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 15595,
-      "end": 15598,
-      "old": "2.4",
-      "new": null,
-      "context": "| Avg. hash rate, with miners curtailed to sell power (EH/s) | ~2.4 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 17198,
       "end": 17202,
       "old": "423%",
@@ -163,15 +118,6 @@
       "checkable_exact": true
     },
     {
-      "start": 25567,
-      "end": 25577,
-      "old": "$5,000,000",
-      "new": null,
-      "context": "| Non-controlling Series A redeemable and convertible preferred stock, $0.0001 par value, aggregate liquidation value $5,000,000 . 1,152,000 and 1,152,000 issued and outstanding, respectively | 34,751,437 | 37,670,161 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 25643,
       "end": 25653,
       "old": "34,751,437",
@@ -179,24 +125,6 @@
       "context": "| Non-controlling Series A redeemable and convertible preferred stock, $0.0001 par value, aggregate liquidation value $5,000,000 . 1,152,000 and 1,152,000 issued and outstanding, respectively | 34,751,437 | 37,670,161 |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 25873,
-      "end": 25882,
-      "old": "9,679,162",
-      "new": null,
-      "context": "| Warrants issued and outstanding | 9,679,162 | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 25885,
-      "end": 25886,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Warrants issued and outstanding | 9,679,162 | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 25914,
@@ -370,78 +298,6 @@
       "checkable_exact": true
     },
     {
-      "start": 28430,
-      "end": 28439,
-      "old": "(461,940)",
-      "new": null,
-      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28442,
-      "end": 28443,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28446,
-      "end": 28457,
-      "old": "(2,231,540)",
-      "new": null,
-      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28460,
-      "end": 28461,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28506,
-      "end": 28507,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28510,
-      "end": 28511,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28514,
-      "end": 28525,
-      "old": "(8,012,248)",
-      "new": null,
-      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28528,
-      "end": 28529,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 28830,
       "end": 28842,
       "old": "(22,259,743)",
@@ -514,15 +370,6 @@
       "checkable_exact": true
     },
     {
-      "start": 29258,
-      "end": 29261,
-      "old": "(1)",
-      "new": null,
-      "context": "| NET LOSS per share attributable to Class A common shareholders (1) |  |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 29286,
       "end": 29293,
       "old": "$(0.85)",
@@ -557,15 +404,6 @@
       "context": "| Diluted | $(0.85) | $(6.05) | $(2.35) | $(17.05) |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 29443,
-      "end": 29446,
-      "old": "(1)",
-      "new": null,
-      "context": "| Weighted average number of Class A common shares outstanding (1) |  |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 29471,
@@ -638,15 +476,6 @@
       "context": "| Stock-based compensation | 9,073,124 | 269,932 |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 30313,
-      "end": 30320,
-      "old": "269,932",
-      "new": null,
-      "context": "| Stock-based compensation | 9,073,124 | 269,932 |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 30409,
@@ -838,15 +667,6 @@
       "checkable_exact": true
     },
     {
-      "start": 32251,
-      "end": 32261,
-      "old": "39,100,000",
-      "new": null,
-      "context": "| Proceeds from promissory note | \u2014 | 39,100,000 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 32595,
       "end": 32606,
       "old": "132,643,570",
@@ -874,11 +694,133 @@
       "checkable_exact": true
     }
   ],
+  "unpaired": [
+    {
+      "start": 15418,
+      "end": 15421,
+      "old": "135",
+      "context": "| Avg. power output (MW) | 135 - 140 |"
+    },
+    {
+      "start": 15424,
+      "end": 15427,
+      "old": "140",
+      "context": "| Avg. power output (MW) | 135 - 140 |"
+    },
+    {
+      "start": 15466,
+      "end": 15469,
+      "old": "3.0",
+      "context": "| Avg. hash rate capacity (EH/s) | ~3.0 |"
+    },
+    {
+      "start": 15525,
+      "end": 15528,
+      "old": "90%",
+      "context": "| Avg. miner uptime, without miner curtailment (%) | 90% |"
+    },
+    {
+      "start": 15595,
+      "end": 15598,
+      "old": "2.4",
+      "context": "| Avg. hash rate, with miners curtailed to sell power (EH/s) | ~2.4 |"
+    },
+    {
+      "start": 25567,
+      "end": 25577,
+      "old": "$5,000,000",
+      "context": "| Non-controlling Series A redeemable and convertible preferred stock, $0.0001 par value, aggregate liquidation value $5,000,000 . 1,152,000 and 1,152,000 issued and outstanding, respectively | 34,751,437 | 37,670,161 |"
+    },
+    {
+      "start": 25873,
+      "end": 25882,
+      "old": "9,679,162",
+      "context": "| Warrants issued and outstanding | 9,679,162 | \u2014 |"
+    },
+    {
+      "start": 25885,
+      "end": 25886,
+      "old": "\u2014",
+      "context": "| Warrants issued and outstanding | 9,679,162 | \u2014 |"
+    },
+    {
+      "start": 28430,
+      "end": 28439,
+      "old": "(461,940)",
+      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |"
+    },
+    {
+      "start": 28442,
+      "end": 28443,
+      "old": "\u2014",
+      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |"
+    },
+    {
+      "start": 28446,
+      "end": 28457,
+      "old": "(2,231,540)",
+      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |"
+    },
+    {
+      "start": 28460,
+      "end": 28461,
+      "old": "\u2014",
+      "context": "| Loss on disposal of fixed assets | (461,940) | \u2014 | (2,231,540) | \u2014 |"
+    },
+    {
+      "start": 28506,
+      "end": 28507,
+      "old": "\u2014",
+      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |"
+    },
+    {
+      "start": 28510,
+      "end": 28511,
+      "old": "\u2014",
+      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |"
+    },
+    {
+      "start": 28514,
+      "end": 28525,
+      "old": "(8,012,248)",
+      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |"
+    },
+    {
+      "start": 28528,
+      "end": 28529,
+      "old": "\u2014",
+      "context": "| Realized loss on sale of miner assets | \u2014 | \u2014 | (8,012,248) | \u2014 |"
+    },
+    {
+      "start": 29258,
+      "end": 29261,
+      "old": "(1)",
+      "context": "| NET LOSS per share attributable to Class A common shareholders (1) |  |  |  |  |"
+    },
+    {
+      "start": 29443,
+      "end": 29446,
+      "old": "(1)",
+      "context": "| Weighted average number of Class A common shares outstanding (1) |  |  |  |  |"
+    },
+    {
+      "start": 30313,
+      "end": 30320,
+      "old": "269,932",
+      "context": "| Stock-based compensation | 9,073,124 | 269,932 |"
+    },
+    {
+      "start": 32251,
+      "end": 32261,
+      "old": "39,100,000",
+      "context": "| Proceeds from promissory note | \u2014 | 39,100,000 |"
+    }
+  ],
   "n_numeric_tokens": 533,
   "share_changed": 0.182,
   "review_reasons": [
     "18% of numeric tokens changed",
-    "note mentions numbers in neither the diff nor the revision: 8",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "note mentions numbers in neither the diff nor the revision: 8"
   ]
 }

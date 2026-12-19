@@ -181,24 +181,6 @@
       "checkable_exact": false
     },
     {
-      "start": 7994,
-      "end": 7995,
-      "old": "6",
-      "new": null,
-      "context": "Page 6",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 9382,
-      "end": 9383,
-      "old": "7",
-      "new": null,
-      "context": "Page 7",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 11013,
       "end": 11014,
       "old": "8",
@@ -341,6 +323,20 @@
       "context": "| Net income (loss) from continuing operations | $0.04 | $0.10 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 7994,
+      "end": 7995,
+      "old": "6",
+      "context": "Page 6"
+    },
+    {
+      "start": 9382,
+      "end": 9383,
+      "old": "7",
+      "context": "Page 7"
     }
   ],
   "n_numeric_tokens": 258,

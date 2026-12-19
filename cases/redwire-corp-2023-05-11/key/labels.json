@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 2749,
-      "end": 2750,
-      "old": "2",
-      "new": null,
-      "context": "2 Contracted Backlog is a key business measure.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 3130,
       "end": 3134,
       "old": "1.60",
@@ -53,6 +44,14 @@
       "context": "Our book-to-bill ratio was 1.60 for the LTM ended March 31, 2023, as compared to 0.85 for the LTM ended March 31, 2022.",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 2749,
+      "end": 2750,
+      "old": "2",
+      "context": "2 Contracted Backlog is a key business measure."
     }
   ],
   "n_numeric_tokens": 302,

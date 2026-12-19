@@ -802,15 +802,6 @@
       "checkable_exact": true
     },
     {
-      "start": 12557,
-      "end": 12562,
-      "old": "6.23%",
-      "new": null,
-      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 12573,
       "end": 12578,
       "old": "6.14%",
@@ -842,15 +833,6 @@
       "end": 12602,
       "old": "6.24%",
       "new": "5.13%",
-      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 12605,
-      "end": 12610,
-      "old": "5.90%",
-      "new": null,
       "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |",
       "checkable": false,
       "checkable_exact": false
@@ -1106,15 +1088,6 @@
       "context": "| Credit cards | 528,554 | 33.0 | 633,691 | 41.6 | 505,837 | 42.3 |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 17673,
-      "end": 17680,
-      "old": "664,780",
-      "new": null,
-      "context": "| Other consumer and other loans | 664,780 | 41.4 | 482,228 | 31.7 | 310,574 | 26.0 |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 17690,
@@ -2008,15 +1981,6 @@
       "checkable_exact": true
     },
     {
-      "start": 35988,
-      "end": 35992,
-      "old": "$1.4",
-      "new": null,
-      "context": "Other variances that partially offset the net decrease in noninterest expense include an increase of $1.4 million in point of sale expenses as a result of increased partner transaction activity, an increase of $893,000 in salaries and employee benefits and an increase of $1.0 million in legal and professional fees as part of our continued investments in technology and risk management.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 36435,
       "end": 36439,
       "old": "$4.8",
@@ -2033,15 +1997,6 @@
       "context": "The increase in noninterest expenses for the quarter ended December 31, 2024 compared to the quarter ended December 31, 2023 was largely due to an increase of $4.8 million in BaaS partner expense primarily from a $4.3 million increase in BaaS fraud expense, a $549,000 increase in BaaS loan expense, a $2.0 million increase in legal and professional expenses, a $1.8 million increase in point of sale expenses, a $1.5 million increase in salary and employee benefits, and a $1.2 million increase in data processing and software licenses due to enhancements in technology.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 36638,
-      "end": 36642,
-      "old": "$1.8",
-      "new": null,
-      "context": "The increase in noninterest expenses for the quarter ended December 31, 2024 compared to the quarter ended December 31, 2023 was largely due to an increase of $4.8 million in BaaS partner expense primarily from a $4.3 million increase in BaaS fraud expense, a $549,000 increase in BaaS loan expense, a $2.0 million increase in legal and professional expenses, a $1.8 million increase in point of sale expenses, a $1.5 million increase in salary and employee benefits, and a $1.2 million increase in data processing and software licenses due to enhancements in technology.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 37521,
@@ -3763,119 +3718,11 @@
       "checkable_exact": true
     },
     {
-      "start": 75576,
-      "end": 75582,
-      "old": "15.28%",
-      "new": null,
-      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75585,
-      "end": 75591,
-      "old": "17.35%",
-      "new": null,
-      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75594,
-      "end": 75600,
-      "old": "17.36%",
-      "new": null,
-      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75603,
-      "end": 75609,
-      "old": "16.89%",
-      "new": null,
-      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75615,
-      "end": 75621,
-      "old": "16.89%",
-      "new": null,
-      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75794,
-      "end": 75800,
-      "old": "58,671",
-      "new": null,
-      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75803,
-      "end": 75809,
-      "old": "67,692",
-      "new": null,
-      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75812,
-      "end": 75818,
-      "old": "52,327",
-      "new": null,
-      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75821,
-      "end": 75828,
-      "old": "241,134",
-      "new": null,
-      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 75834,
       "end": 75841,
       "old": "204,458",
       "new": "67,778",
       "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75869,
-      "end": 75877,
-      "old": "(24,859)",
-      "new": null,
-      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75880,
-      "end": 75888,
-      "old": "(32,612)",
-      "new": null,
-      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 75891,
-      "end": 75899,
-      "old": "(24,310)",
-      "new": null,
-      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
       "checkable": false,
       "checkable_exact": false
     },
@@ -3889,92 +3736,11 @@
       "checkable_exact": true
     },
     {
-      "start": 75920,
-      "end": 75928,
-      "old": "(86,900)",
-      "new": null,
-      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 76089,
       "end": 76094,
       "old": "9.30%",
       "new": "9.29%",
       "context": "| Net BaaS loan income divided by average CCBX loans (1) | 8.81% | 8.99% | 9.30% | 9.09% |  | 9.71% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76229,
-      "end": 76234,
-      "old": "8.19%",
-      "new": null,
-      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76237,
-      "end": 76242,
-      "old": "9.64%",
-      "new": null,
-      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76245,
-      "end": 76250,
-      "old": "8.62%",
-      "new": null,
-      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76253,
-      "end": 76258,
-      "old": "8.87%",
-      "new": null,
-      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76396,
-      "end": 76402,
-      "old": "43,435",
-      "new": null,
-      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76405,
-      "end": 76411,
-      "old": "49,637",
-      "new": null,
-      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76414,
-      "end": 76420,
-      "old": "38,338",
-      "new": null,
-      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76423,
-      "end": 76430,
-      "old": "177,320",
-      "new": null,
-      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |",
       "checkable": false,
       "checkable_exact": false
     },
@@ -3988,33 +3754,6 @@
       "checkable_exact": false
     },
     {
-      "start": 76477,
-      "end": 76485,
-      "old": "(24,859)",
-      "new": null,
-      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76488,
-      "end": 76496,
-      "old": "(32,612)",
-      "new": null,
-      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 76499,
-      "end": 76507,
-      "old": "(24,310)",
-      "new": null,
-      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 76513,
       "end": 76522,
       "old": "(111,384)",
@@ -4022,42 +3761,6 @@
       "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 76528,
-      "end": 76536,
-      "old": "(86,900)",
-      "new": null,
-      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77167,
-      "end": 77172,
-      "old": "6.65%",
-      "new": null,
-      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77175,
-      "end": 77180,
-      "old": "7.41%",
-      "new": null,
-      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77183,
-      "end": 77188,
-      "old": "6.61%",
-      "new": null,
-      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 77194,
@@ -4069,42 +3772,6 @@
       "checkable_exact": false
     },
     {
-      "start": 77205,
-      "end": 77210,
-      "old": "7.10%",
-      "new": null,
-      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77335,
-      "end": 77341,
-      "old": "66,516",
-      "new": null,
-      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77344,
-      "end": 77350,
-      "old": "72,187",
-      "new": null,
-      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77353,
-      "end": 77359,
-      "old": "59,657",
-      "new": null,
-      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 77365,
       "end": 77372,
       "old": "265,876",
@@ -4112,24 +3779,6 @@
       "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 77378,
-      "end": 77385,
-      "old": "238,727",
-      "new": null,
-      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77419,
-      "end": 77427,
-      "old": "(24,859)",
-      "new": null,
-      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 77430,
@@ -4159,42 +3808,6 @@
       "checkable_exact": false
     },
     {
-      "start": 77473,
-      "end": 77481,
-      "old": "(86,900)",
-      "new": null,
-      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77815,
-      "end": 77821,
-      "old": "10.44%",
-      "new": null,
-      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77824,
-      "end": 77830,
-      "old": "11.43%",
-      "new": null,
-      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 77833,
-      "end": 77839,
-      "old": "10.71%",
-      "new": null,
-      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 77845,
       "end": 77851,
       "old": "10.99%",
@@ -4202,42 +3815,6 @@
       "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 77857,
-      "end": 77863,
-      "old": "10.60%",
-      "new": null,
-      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 78029,
-      "end": 78035,
-      "old": "89,714",
-      "new": null,
-      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 78038,
-      "end": 78044,
-      "old": "99,590",
-      "new": null,
-      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 78047,
-      "end": 78053,
-      "old": "81,159",
-      "new": null,
-      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 78059,
@@ -4249,37 +3826,10 @@
       "checkable_exact": true
     },
     {
-      "start": 78072,
-      "end": 78079,
-      "old": "311,441",
-      "new": null,
-      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 78107,
-      "end": 78115,
-      "old": "(24,859)",
-      "new": null,
-      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 78118,
       "end": 78126,
       "old": "(32,612)",
       "new": "(30,720)",
-      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 78129,
-      "end": 78137,
-      "old": "(24,310)",
-      "new": null,
       "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |",
       "checkable": false,
       "checkable_exact": false
@@ -4384,114 +3934,6 @@
       "checkable_exact": false
     },
     {
-      "start": 86079,
-      "end": 86085,
-      "old": "28,533",
-      "new": null,
-      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86088,
-      "end": 86093,
-      "old": "5,664",
-      "new": null,
-      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86096,
-      "end": 86102,
-      "old": "34,197",
-      "new": null,
-      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86105,
-      "end": 86108,
-      "old": "0.6",
-      "new": null,
-      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86111,
-      "end": 86113,
-      "old": "14",
-      "new": null,
-      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86116,
-      "end": 86121,
-      "old": "2,052",
-      "new": null,
-      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86142,
-      "end": 86147,
-      "old": "5,604",
-      "new": null,
-      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86150,
-      "end": 86155,
-      "old": "4,581",
-      "new": null,
-      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86158,
-      "end": 86164,
-      "old": "10,185",
-      "new": null,
-      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86167,
-      "end": 86170,
-      "old": "0.2",
-      "new": null,
-      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86173,
-      "end": 86176,
-      "old": "147",
-      "new": null,
-      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 86179,
-      "end": 86181,
-      "old": "38",
-      "new": null,
-      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 86287,
       "end": 86293,
       "old": "70,130",
@@ -4519,15 +3961,6 @@
       "checkable_exact": true
     },
     {
-      "start": 86315,
-      "end": 86318,
-      "old": "2.1",
-      "new": null,
-      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 86321,
       "end": 86323,
       "old": "55",
@@ -4535,15 +3968,6 @@
       "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 86326,
-      "end": 86331,
-      "old": "1,275",
-      "new": null,
-      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 90444,
@@ -4850,6 +4274,392 @@
       "context": "| Total BaaS loan and fraud expense | $29,902 | $34,696 | $25,089 |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 12557,
+      "end": 12562,
+      "old": "6.23%",
+      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |"
+    },
+    {
+      "start": 12605,
+      "end": 12610,
+      "old": "5.90%",
+      "context": "| Noninterest expense to average assets (1) | 6.23% | 6.54% | 6.14% | 6.04% | 5.56% | 6.24% | 5.90% |"
+    },
+    {
+      "start": 17673,
+      "end": 17680,
+      "old": "664,780",
+      "context": "| Other consumer and other loans | 664,780 | 41.4 | 482,228 | 31.7 | 310,574 | 26.0 |"
+    },
+    {
+      "start": 35988,
+      "end": 35992,
+      "old": "$1.4",
+      "context": "Other variances that partially offset the net decrease in noninterest expense include an increase of $1.4 million in point of sale expenses as a result of increased partner transaction activity, an increase of $893,000 in salaries and employee benefits and an increase of $1.0 million in legal and professional fees as part of our continued investments in technology and risk management."
+    },
+    {
+      "start": 36638,
+      "end": 36642,
+      "old": "$1.8",
+      "context": "The increase in noninterest expenses for the quarter ended December 31, 2024 compared to the quarter ended December 31, 2023 was largely due to an increase of $4.8 million in BaaS partner expense primarily from a $4.3 million increase in BaaS fraud expense, a $549,000 increase in BaaS loan expense, a $2.0 million increase in legal and professional expenses, a $1.8 million increase in point of sale expenses, a $1.5 million increase in salary and employee benefits, and a $1.2 million increase in data processing and software licenses due to enhancements in technology."
+    },
+    {
+      "start": 75576,
+      "end": 75582,
+      "old": "15.28%",
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |"
+    },
+    {
+      "start": 75585,
+      "end": 75591,
+      "old": "17.35%",
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |"
+    },
+    {
+      "start": 75594,
+      "end": 75600,
+      "old": "17.36%",
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |"
+    },
+    {
+      "start": 75603,
+      "end": 75609,
+      "old": "16.89%",
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |"
+    },
+    {
+      "start": 75615,
+      "end": 75621,
+      "old": "16.89%",
+      "context": "| CCBX loan yield (GAAP) (1) | 15.28% | 17.35% | 17.36% | 16.89% |  | 16.89% |  |"
+    },
+    {
+      "start": 75794,
+      "end": 75800,
+      "old": "58,671",
+      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |"
+    },
+    {
+      "start": 75803,
+      "end": 75809,
+      "old": "67,692",
+      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |"
+    },
+    {
+      "start": 75812,
+      "end": 75818,
+      "old": "52,327",
+      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |"
+    },
+    {
+      "start": 75821,
+      "end": 75828,
+      "old": "241,134",
+      "context": "| Interest and earned fee income on CCBX loans (GAAP) | 58,671 | 67,692 | 52,327 | 241,134 |  | 204,458 |  |"
+    },
+    {
+      "start": 75869,
+      "end": 75877,
+      "old": "(24,859)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 75880,
+      "end": 75888,
+      "old": "(32,612)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 75891,
+      "end": 75899,
+      "old": "(24,310)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 75920,
+      "end": 75928,
+      "old": "(86,900)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 76229,
+      "end": 76234,
+      "old": "8.19%",
+      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |"
+    },
+    {
+      "start": 76237,
+      "end": 76242,
+      "old": "9.64%",
+      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |"
+    },
+    {
+      "start": 76245,
+      "end": 76250,
+      "old": "8.62%",
+      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |"
+    },
+    {
+      "start": 76253,
+      "end": 76258,
+      "old": "8.87%",
+      "context": "| CCBX net interest margin (1) | 8.19% | 9.64% | 8.62% | 8.87% |  | 9.65% |  |"
+    },
+    {
+      "start": 76396,
+      "end": 76402,
+      "old": "43,435",
+      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |"
+    },
+    {
+      "start": 76405,
+      "end": 76411,
+      "old": "49,637",
+      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |"
+    },
+    {
+      "start": 76414,
+      "end": 76420,
+      "old": "38,338",
+      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |"
+    },
+    {
+      "start": 76423,
+      "end": 76430,
+      "old": "177,320",
+      "context": "| Net interest income (GAAP) | 43,435 | 49,637 | 38,338 | 177,320 |  | 151,883 |  |"
+    },
+    {
+      "start": 76477,
+      "end": 76485,
+      "old": "(24,859)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 76488,
+      "end": 76496,
+      "old": "(32,612)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 76499,
+      "end": 76507,
+      "old": "(24,310)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 76528,
+      "end": 76536,
+      "old": "(86,900)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 77167,
+      "end": 77172,
+      "old": "6.65%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |"
+    },
+    {
+      "start": 77175,
+      "end": 77180,
+      "old": "7.41%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |"
+    },
+    {
+      "start": 77183,
+      "end": 77188,
+      "old": "6.61%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |"
+    },
+    {
+      "start": 77205,
+      "end": 77210,
+      "old": "7.10%",
+      "context": "| Net interest margin (1) | 6.65% | 7.41% | 6.61% |  | 6.99% |  | 7.10% |  |"
+    },
+    {
+      "start": 77335,
+      "end": 77341,
+      "old": "66,516",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |"
+    },
+    {
+      "start": 77344,
+      "end": 77350,
+      "old": "72,187",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |"
+    },
+    {
+      "start": 77353,
+      "end": 77359,
+      "old": "59,657",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |"
+    },
+    {
+      "start": 77378,
+      "end": 77385,
+      "old": "238,727",
+      "context": "| Net interest income (GAAP) | 66,516 | 72,187 | 59,657 |  | 265,876 |  | 238,727 |  |"
+    },
+    {
+      "start": 77419,
+      "end": 77427,
+      "old": "(24,859)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 77473,
+      "end": 77481,
+      "old": "(86,900)",
+      "context": "| Less: BaaS loan expense | (24,859) | (32,612) |  | (24,310) |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 77815,
+      "end": 77821,
+      "old": "10.44%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |"
+    },
+    {
+      "start": 77824,
+      "end": 77830,
+      "old": "11.43%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |"
+    },
+    {
+      "start": 77833,
+      "end": 77839,
+      "old": "10.71%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |"
+    },
+    {
+      "start": 77857,
+      "end": 77863,
+      "old": "10.60%",
+      "context": "| Loan yield (GAAP) (1) | 10.44% | 11.43% | 10.71% |  | 10.99% |  | 10.60% |  |"
+    },
+    {
+      "start": 78029,
+      "end": 78035,
+      "old": "89,714",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |"
+    },
+    {
+      "start": 78038,
+      "end": 78044,
+      "old": "99,590",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |"
+    },
+    {
+      "start": 78047,
+      "end": 78053,
+      "old": "81,159",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |"
+    },
+    {
+      "start": 78072,
+      "end": 78079,
+      "old": "311,441",
+      "context": "| Interest and earned fee income on loans (GAAP) | 89,714 | 99,590 | 81,159 |  | 364,869 |  | 311,441 |  |"
+    },
+    {
+      "start": 78107,
+      "end": 78115,
+      "old": "(24,859)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 78129,
+      "end": 78137,
+      "old": "(24,310)",
+      "context": "| BaaS loan expense | (24,859) | (32,612) | (24,310) |  |  | (111,384) |  | (86,900) |"
+    },
+    {
+      "start": 86079,
+      "end": 86085,
+      "old": "28,533",
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |"
+    },
+    {
+      "start": 86088,
+      "end": 86093,
+      "old": "5,664",
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |"
+    },
+    {
+      "start": 86096,
+      "end": 86102,
+      "old": "34,197",
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |"
+    },
+    {
+      "start": 86105,
+      "end": 86108,
+      "old": "0.6",
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |"
+    },
+    {
+      "start": 86111,
+      "end": 86113,
+      "old": "14",
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |"
+    },
+    {
+      "start": 86116,
+      "end": 86121,
+      "old": "2,052",
+      "context": "| Retail | 28,533 | 5,664 | 34,197 | 0.6 | 14 | 2,052 |"
+    },
+    {
+      "start": 86142,
+      "end": 86147,
+      "old": "5,604",
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |"
+    },
+    {
+      "start": 86150,
+      "end": 86155,
+      "old": "4,581",
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |"
+    },
+    {
+      "start": 86158,
+      "end": 86164,
+      "old": "10,185",
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |"
+    },
+    {
+      "start": 86167,
+      "end": 86170,
+      "old": "0.2",
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |"
+    },
+    {
+      "start": 86173,
+      "end": 86176,
+      "old": "147",
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |"
+    },
+    {
+      "start": 86179,
+      "end": 86181,
+      "old": "38",
+      "context": "| Manufacturing | 5,604 | 4,581 | 10,185 | 0.2 | 147 | 38 |"
+    },
+    {
+      "start": 86315,
+      "end": 86318,
+      "old": "2.1",
+      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |"
+    },
+    {
+      "start": 86326,
+      "end": 86331,
+      "old": "1,275",
+      "context": "| Groups < 0.20% of total | 70,130 | 45,360 | 115,490 | 2.1 | 55 | 1,275 |"
     }
   ],
   "n_numeric_tokens": 2500,

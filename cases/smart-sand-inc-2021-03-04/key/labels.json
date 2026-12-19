@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 21521,
-      "end": 21522,
-      "old": "0",
-      "new": null,
-      "context": "| Changes in assets and liabilities: |  |  | 0 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 30798,
       "end": 30803,
       "old": "2,468",
@@ -35,6 +26,14 @@
       "context": "| Contribution margin per ton | $(8.49) | $33.52 | $53.53 |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 21521,
+      "end": 21522,
+      "old": "0",
+      "context": "| Changes in assets and liabilities: |  |  | 0 |"
     }
   ],
   "n_numeric_tokens": 534,

@@ -1,5 +1,5 @@
 {"adsh": "0001171843-19-000694", "company": "Spirit of Texas Bancshares, Inc.", "case_id": null}
-{"adsh": "0001104659-19-009590", "company": "Venator Materials PLC", "case_id": "venator-materials-plc-2019-02-20"}
+{"adsh": "0001104659-19-009590", "company": "Venator Materials PLC", "case_id": null}
 {"adsh": "0001140361-19-003578", "company": "KKR Real Estate Finance Trust Inc.", "case_id": "kkr-real-estate-finance-trust-inc-2019-02-21"}
 {"adsh": "0000911177-19-000011", "company": "CASELLA WASTE SYSTEMS INC", "case_id": "casella-waste-systems-inc-2019-02-22"}
 {"adsh": "0001628280-19-001801", "company": "eHealth, Inc.", "case_id": "ehealth-inc-2019-02-25"}
@@ -59,7 +59,7 @@
 {"adsh": "0000792987-20-000013", "company": "ASTEC INDUSTRIES INC", "case_id": "astec-industries-inc-2020-03-17"}
 {"adsh": "0001639225-20-000011", "company": "Livongo Health, Inc.", "case_id": "livongo-health-inc-2020-04-07"}
 {"adsh": "0000356171-20-000039", "company": "TRICO BANCSHARES /", "case_id": null}
-{"adsh": "0001193125-20-136475", "company": "Energous Corp", "case_id": "energous-corp-2020-05-07"}
+{"adsh": "0001193125-20-136475", "company": "Energous Corp", "case_id": null}
 {"adsh": "0001710155-20-000034", "company": "National Vision Holdings, Inc.", "case_id": null}
 {"adsh": "0000059440-20-000014", "company": "VECTOR GROUP LTD", "case_id": "vector-group-ltd-2020-05-08"}
 {"adsh": "0001104659-20-058776", "company": "Cryoport, Inc.", "case_id": "cryoport-inc-2020-05-08"}
@@ -98,11 +98,11 @@
 {"adsh": "0001529628-21-000073", "company": "Smart Sand, Inc.", "case_id": "smart-sand-inc-2021-03-04"}
 {"adsh": "0001654954-21-002406", "company": "ACCESS Newswire Inc.", "case_id": "access-newswire-inc-2021-03-05"}
 {"adsh": "0001104659-21-037159", "company": "COGENT COMMUNICATIONS HOLDINGS, INC.", "case_id": "cogent-communications-holdings-inc-2021-03-16"}
-{"adsh": "0001437749-21-007256", "company": "Panbela Therapeutics, Inc.", "case_id": "panbela-therapeutics-inc-2021-03-26"}
+{"adsh": "0001437749-21-007256", "company": "Panbela Therapeutics, Inc.", "case_id": null}
 {"adsh": "0001213900-21-021543", "company": "Augmedix, Inc.", "case_id": "augmedix-inc-2021-04-14"}
 {"adsh": "0001564590-21-020975", "company": "ACCURAY INC", "case_id": "accuray-inc-2021-04-27"}
 {"adsh": "0000021665-21-000012", "company": "COLGATE PALMOLIVE CO", "case_id": null}
-{"adsh": "0001157523-21-000600", "company": "KOPIN CORP", "case_id": "kopin-corp-2021-05-05"}
+{"adsh": "0001157523-21-000600", "company": "KOPIN CORP", "case_id": null}
 {"adsh": "0001628280-21-008954", "company": "Firy Inc.", "case_id": "firy-inc-2021-05-05"}
 {"adsh": "0001023731-21-000085", "company": "8X8 INC /DE/", "case_id": null}
 {"adsh": "0001193125-21-157083", "company": "Organogenesis Holdings Inc.", "case_id": "organogenesis-holdings-inc-2021-05-11"}
@@ -112,7 +112,7 @@
 {"adsh": "0000105132-21-000021", "company": "WD 40 CO", "case_id": null}
 {"adsh": "0001407623-21-000067", "company": "RETAIL OPPORTUNITY INVESTMENTS CORP", "case_id": null}
 {"adsh": "0001558370-21-009952", "company": "Neuronetics, Inc.", "case_id": "neuronetics-inc-2021-08-03"}
-{"adsh": "0001606366-21-000052", "company": "El Pollo Loco Holdings, Inc.", "case_id": "el-pollo-loco-holdings-inc-2021-08-06"}
+{"adsh": "0001606366-21-000052", "company": "El Pollo Loco Holdings, Inc.", "case_id": null}
 {"adsh": "0001104659-21-102467", "company": "ELUTIA INC.", "case_id": "elutia-inc-2021-08-10"}
 {"adsh": "0001564590-21-043492", "company": "GULF ISLAND FABRICATION INC", "case_id": "gulf-island-fabrication-inc-2021-08-11"}
 {"adsh": "0000950170-21-001629", "company": "Confluent, Inc.", "case_id": "confluent-inc-2021-09-02"}
@@ -128,13 +128,13 @@
 {"adsh": "0001665918-22-000011", "company": "US Foods Holding Corp.", "case_id": "us-foods-holding-corp-2022-02-18"}
 {"adsh": "0001243786-22-000019", "company": "MOSAIC CO", "case_id": null}
 {"adsh": "0001127537-22-000009", "company": "Pulmonx Corp", "case_id": "pulmonx-corp-2022-02-25"}
-{"adsh": "0001171843-22-001345", "company": "JOINT Corp", "case_id": "joint-corp-2022-02-25"}
+{"adsh": "0001171843-22-001345", "company": "JOINT Corp", "case_id": null}
 {"adsh": "0001746473-22-000012", "company": "PLIANT THERAPEUTICS, INC.", "case_id": "pliant-therapeutics-inc-2022-03-01"}
 {"adsh": "0001333493-22-000028", "company": "eHealth, Inc.", "case_id": "ehealth-inc-2022-03-02"}
 {"adsh": "0001437749-22-005570", "company": "Statera Biopharma, Inc.", "case_id": "statera-biopharma-inc-2022-03-08"}
 {"adsh": "0001564590-22-010970", "company": "Acorda Therapeutics, Inc.", "case_id": "acorda-therapeutics-inc-2022-03-18"}
 {"adsh": "0001558370-22-004025", "company": "Vyome Holdings, Inc", "case_id": "vyome-holdings-inc-2022-03-22"}
-{"adsh": "0001193125-22-093622", "company": "POWER SOLUTIONS INTERNATIONAL, INC.", "case_id": "power-solutions-international-inc-2022-04-01"}
+{"adsh": "0001193125-22-093622", "company": "POWER SOLUTIONS INTERNATIONAL, INC.", "case_id": null}
 {"adsh": "0000950170-22-006333", "company": "GARMIN LTD", "case_id": null}
 {"adsh": "0000071691-22-000021", "company": "NEW YORK TIMES CO", "case_id": "new-york-times-co-2022-05-05"}
 {"adsh": "0000950123-22-004550", "company": "Broadstone Net Lease, Inc.", "case_id": "broadstone-net-lease-inc-2022-05-05"}
@@ -158,7 +158,7 @@
 {"adsh": "0001841761-22-000019", "company": "Grove Collaborative Holdings, Inc.", "case_id": "grove-collaborative-holdings-inc-2022-08-22"}
 {"adsh": "0000947871-22-001100", "company": "JETBLUE AIRWAYS CORP", "case_id": "jetblue-airways-corp-2022-10-25"}
 {"adsh": "0001193125-22-268261", "company": "ADTRAN Holdings, Inc.", "case_id": null}
-{"adsh": "0000078890-22-000430", "company": "BRINKS CO", "case_id": "brinks-co-2022-10-26"}
+{"adsh": "0000078890-22-000430", "company": "BRINKS CO", "case_id": null}
 {"adsh": "0000950170-22-020363", "company": "AWARE INC /MA/", "case_id": "aware-inc-ma-2022-10-28"}
 {"adsh": "0001654954-22-014365", "company": "Federal Home Loan Bank of New York", "case_id": "federal-home-loan-bank-of-new-york-2022-10-28"}
 {"adsh": "0001157523-22-001454", "company": "Acadia Healthcare Company, Inc.", "case_id": "acadia-healthcare-company-inc-2022-11-01"}
@@ -170,7 +170,7 @@
 {"adsh": "0001671284-22-000064", "company": "NeueHealth, Inc.", "case_id": "neuehealth-inc-2022-11-09"}
 {"adsh": "0001140361-22-040983", "company": "Stronghold Digital Mining, Inc.", "case_id": "stronghold-digital-mining-inc-2022-11-10"}
 {"adsh": "0001628280-22-029721", "company": "Verano Holdings Corp.", "case_id": "verano-holdings-corp-2022-11-14"}
-{"adsh": "0001842279-22-000044", "company": "OPAL Fuels Inc.", "case_id": "opal-fuels-inc-2022-11-16"}
+{"adsh": "0001842279-22-000044", "company": "OPAL Fuels Inc.", "case_id": null}
 {"adsh": "0001558370-22-018459", "company": "Skillsoft Corp.", "case_id": "skillsoft-corp-2022-12-07"}
 {"adsh": "0001467373-22-000373", "company": "Accenture plc", "case_id": null}
 {"adsh": "0001866581-23-000016", "company": "Dutch Bros Inc.", "case_id": "dutch-bros-inc-2023-01-12"}
@@ -215,7 +215,7 @@
 {"adsh": "0001575872-23-001814", "company": "Toughbuilt Industries, Inc", "case_id": "toughbuilt-industries-inc-2023-11-21"}
 {"adsh": "0000939057-24-000022", "company": "First Financial Northwest, Inc.", "case_id": "first-financial-northwest-inc-2024-01-29"}
 {"adsh": "0001617242-24-000010", "company": "Kearny Financial Corp.", "case_id": "kearny-financial-corp-2024-01-31"}
-{"adsh": "0001489096-24-000023", "company": "Thermon Group Holdings, Inc.", "case_id": "thermon-group-holdings-inc-2024-02-01"}
+{"adsh": "0001489096-24-000023", "company": "Thermon Group Holdings, Inc.", "case_id": null}
 {"adsh": "0001300514-24-000047", "company": "LAS VEGAS SANDS CORP", "case_id": "las-vegas-sands-corp-2024-02-07"}
 {"adsh": "0000064040-24-000067", "company": "S&P Global Inc.", "case_id": "s-p-global-inc-2024-02-08"}
 {"adsh": "0001759509-24-000015", "company": "Lyft, Inc.", "case_id": "lyft-inc-2024-02-14"}
@@ -235,7 +235,7 @@
 {"adsh": "0000807863-24-000047", "company": "MITEK SYSTEMS INC", "case_id": null}
 {"adsh": "0000006845-24-000054", "company": "APOGEE ENTERPRISES, INC.", "case_id": null}
 {"adsh": "0001193125-24-111390", "company": "Navient LLC", "case_id": "navient-llc-2024-04-25"}
-{"adsh": "0001822479-24-000017", "company": "Sotera Health Co", "case_id": "sotera-health-co-2024-05-02"}
+{"adsh": "0001822479-24-000017", "company": "Sotera Health Co", "case_id": null}
 {"adsh": "0001628280-24-020613", "company": "National Storage Affiliates Trust", "case_id": "national-storage-affiliates-trust-2024-05-06"}
 {"adsh": "0001193125-24-135310", "company": "WW INTERNATIONAL, INC.", "case_id": "ww-international-inc-2024-05-09"}
 {"adsh": "0000950170-24-085000", "company": "ACME UNITED CORP", "case_id": "acme-united-corp-2024-07-22"}
@@ -325,5 +325,5 @@
 {"adsh": "0001590976-26-000042", "company": "MALIBU BOATS, INC.", "case_id": "malibu-boats-inc-2026-08-31"}
 {"adsh": "0001783879-26-000170", "company": "Robinhood Markets, Inc.", "case_id": "robinhood-markets-inc-2026-10-28"}
 {"adsh": "0001628280-26-072463", "company": "Securitize Corp.", "case_id": null}
-{"adsh": "0002054696-26-000030", "company": "NIQ Global Intelligence plc", "case_id": "niq-global-intelligence-plc-2026-11-13"}
+{"adsh": "0002054696-26-000030", "company": "NIQ Global Intelligence plc", "case_id": null}
 {"adsh": "0001104659-26-129936", "company": "Cytosorbents Corp", "case_id": "cytosorbents-corp-2026-11-19"}

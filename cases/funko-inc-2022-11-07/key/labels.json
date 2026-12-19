@@ -1,150 +1,6 @@
 {
   "entries": [
     {
-      "start": 2520,
-      "end": 2528,
-      "old": "$281,536",
-      "new": null,
-      "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2531,
-      "end": 2539,
-      "old": "$210,645",
-      "new": null,
-      "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2542,
-      "end": 2549,
-      "old": "$70,891",
-      "new": null,
-      "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2552,
-      "end": 2557,
-      "old": "33.7%",
-      "new": null,
-      "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2580,
-      "end": 2586,
-      "old": "62,246",
-      "new": null,
-      "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2589,
-      "end": 2595,
-      "old": "39,575",
-      "new": null,
-      "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2598,
-      "end": 2604,
-      "old": "22,671",
-      "new": null,
-      "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2607,
-      "end": 2612,
-      "old": "57.3%",
-      "new": null,
-      "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2632,
-      "end": 2638,
-      "old": "21,825",
-      "new": null,
-      "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2641,
-      "end": 2647,
-      "old": "17,513",
-      "new": null,
-      "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2650,
-      "end": 2655,
-      "old": "4,312",
-      "new": null,
-      "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2658,
-      "end": 2663,
-      "old": "24.6%",
-      "new": null,
-      "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2686,
-      "end": 2694,
-      "old": "$365,607",
-      "new": null,
-      "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2697,
-      "end": 2705,
-      "old": "$267,733",
-      "new": null,
-      "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2708,
-      "end": 2715,
-      "old": "$97,874",
-      "new": null,
-      "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2718,
-      "end": 2723,
-      "old": "36.6%",
-      "new": null,
-      "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 5489,
       "end": 5492,
       "old": "$47",
@@ -179,6 +35,104 @@
       "context": "\u2022Adjusted Earnings per Diluted Share2 of $0.85 to $0.95, based on estimated adjusted average diluted shares outstanding of 55.2 million for the full year.",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 2520,
+      "end": 2528,
+      "old": "$281,536",
+      "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |"
+    },
+    {
+      "start": 2531,
+      "end": 2539,
+      "old": "$210,645",
+      "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |"
+    },
+    {
+      "start": 2542,
+      "end": 2549,
+      "old": "$70,891",
+      "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |"
+    },
+    {
+      "start": 2552,
+      "end": 2557,
+      "old": "33.7%",
+      "context": "| Core Collectible Brands | $281,536 | $210,645 | $70,891 | 33.7% |"
+    },
+    {
+      "start": 2580,
+      "end": 2586,
+      "old": "62,246",
+      "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |"
+    },
+    {
+      "start": 2589,
+      "end": 2595,
+      "old": "39,575",
+      "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |"
+    },
+    {
+      "start": 2598,
+      "end": 2604,
+      "old": "22,671",
+      "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |"
+    },
+    {
+      "start": 2607,
+      "end": 2612,
+      "old": "57.3%",
+      "context": "| Loungefly Brand | 62,246 | 39,575 | 22,671 | 57.3% |"
+    },
+    {
+      "start": 2632,
+      "end": 2638,
+      "old": "21,825",
+      "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |"
+    },
+    {
+      "start": 2641,
+      "end": 2647,
+      "old": "17,513",
+      "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |"
+    },
+    {
+      "start": 2650,
+      "end": 2655,
+      "old": "4,312",
+      "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |"
+    },
+    {
+      "start": 2658,
+      "end": 2663,
+      "old": "24.6%",
+      "context": "| Other Brands | 21,825 | 17,513 | 4,312 | 24.6% |"
+    },
+    {
+      "start": 2686,
+      "end": 2694,
+      "old": "$365,607",
+      "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |"
+    },
+    {
+      "start": 2697,
+      "end": 2705,
+      "old": "$267,733",
+      "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |"
+    },
+    {
+      "start": 2708,
+      "end": 2715,
+      "old": "$97,874",
+      "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |"
+    },
+    {
+      "start": 2718,
+      "end": 2723,
+      "old": "36.6%",
+      "context": "| Total net sales | $365,607 | $267,733 | $97,874 | 36.6% |"
     }
   ],
   "n_numeric_tokens": 435,

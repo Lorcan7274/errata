@@ -15,10 +15,11 @@ NUM = re.compile(
 # A table cell holding only a dash is a nil value.
 DASH_CELL = re.compile(r"(?<=\| )\$? ?[\u2014\u2013-](?= \|)")
 OTHER = re.compile(r"\w+|[^\w\s]+")
-MONTH = (
-    r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?"
-    r"|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?"
+MONTHS = (
+    r"Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?"
+    r"|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?"
 )
+MONTH = rf"(?:{MONTHS}|{MONTHS.upper()})\.?"
 # Dates, times, phones, page numbers, document references and bare years are not values.
 NOT_VALUE = re.compile(
     rf"\b{MONTH}\s+\d{{1,2}}(?:st|nd|rd|th)?(?:,?\s+\d{{4}})?\b"

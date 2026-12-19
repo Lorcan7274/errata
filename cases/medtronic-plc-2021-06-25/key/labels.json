@@ -361,15 +361,6 @@
       "checkable_exact": true
     },
     {
-      "start": 44540,
-      "end": 44542,
-      "old": "90",
-      "new": null,
-      "context": "| Currency impact | 331 | 90 | \u2014 | 10 | (0.1) | 336 | 1.1 | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 44549,
       "end": 44551,
       "old": "10",
@@ -386,33 +377,6 @@
       "context": "| Currency impact | 331 | 90 | \u2014 | 10 | (0.1) | 336 | 1.1 | \u2014 |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 44562,
-      "end": 44565,
-      "old": "336",
-      "new": null,
-      "context": "| Currency impact | 331 | 90 | \u2014 | 10 | (0.1) | 336 | 1.1 | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 44568,
-      "end": 44571,
-      "old": "1.1",
-      "new": null,
-      "context": "| Currency impact | 331 | 90 | \u2014 | 10 | (0.1) | 336 | 1.1 | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 44574,
-      "end": 44575,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Currency impact | 331 | 90 | \u2014 | 10 | (0.1) | 336 | 1.1 | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 44600,
@@ -485,6 +449,32 @@
       "context": "| Currency Adjusted | $30,448 | $10,037 | 33.0% | $2,468 | 8.1% | $577 | 1.9% | $(275) |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 44540,
+      "end": 44542,
+      "old": "90",
+      "context": "| Currency impact | 331 | 90 | \u2014 | 10 | (0.1) | 336 | 1.1 | \u2014 |"
+    },
+    {
+      "start": 44562,
+      "end": 44565,
+      "old": "336",
+      "context": "| Currency impact | 331 | 90 | \u2014 | 10 | (0.1) | 336 | 1.1 | \u2014 |"
+    },
+    {
+      "start": 44568,
+      "end": 44571,
+      "old": "1.1",
+      "context": "| Currency impact | 331 | 90 | \u2014 | 10 | (0.1) | 336 | 1.1 | \u2014 |"
+    },
+    {
+      "start": 44574,
+      "end": 44575,
+      "old": "\u2014",
+      "context": "| Currency impact | 331 | 90 | \u2014 | 10 | (0.1) | 336 | 1.1 | \u2014 |"
     }
   ],
   "n_numeric_tokens": 1587,

@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 3095,
-      "end": 3096,
-      "old": "2",
-      "new": null,
-      "context": "**Page** 2",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 3715,
       "end": 3718,
       "old": "$70",
@@ -17,15 +8,20 @@
       "context": "The company\u2019s long-term credit facilities and cash currently provide more than $70 million in available liquidity.",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 3095,
+      "end": 3096,
+      "old": "2",
+      "context": "**Page** 2"
     },
     {
       "start": 6416,
       "end": 6417,
       "old": "3",
-      "new": null,
-      "context": "**Page** 3",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "**Page** 3"
     }
   ],
   "n_numeric_tokens": 440,

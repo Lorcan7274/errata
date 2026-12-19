@@ -1,42 +1,6 @@
 {
   "entries": [
     {
-      "start": 13115,
-      "end": 13122,
-      "old": "$29,837",
-      "new": null,
-      "context": "| Net income | $29,837 | $32,370 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 13125,
-      "end": 13132,
-      "old": "$32,370",
-      "new": null,
-      "context": "| Net income | $29,837 | $32,370 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 13277,
-      "end": 13282,
-      "old": "4,411",
-      "new": null,
-      "context": "| Depreciation and amortization | 4,411 | 2,205 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 13285,
-      "end": 13290,
-      "old": "2,205",
-      "new": null,
-      "context": "| Depreciation and amortization | 4,411 | 2,205 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 13337,
       "end": 13344,
       "old": "(2,429)",
@@ -44,33 +8,6 @@
       "context": "| Amortization of discount on investments | (2,429) | (31) |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 13347,
-      "end": 13351,
-      "old": "(31)",
-      "new": null,
-      "context": "| Amortization of discount on investments | (2,429) | (31) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 13383,
-      "end": 13388,
-      "old": "2,504",
-      "new": null,
-      "context": "| Stock-based compensation | 2,504 | 1,647 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 13391,
-      "end": 13396,
-      "old": "1,647",
-      "new": null,
-      "context": "| Stock-based compensation | 2,504 | 1,647 |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 13477,
@@ -116,15 +53,6 @@
       "context": "| Other assets | (3,525) | (187) |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 13567,
-      "end": 13572,
-      "old": "(187)",
-      "new": null,
-      "context": "| Other assets | (3,525) | (187) |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 13617,
@@ -233,258 +161,224 @@
       "context": "| Net cash (used in) provided by investing activities | (112,375) | 10,374 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 13115,
+      "end": 13122,
+      "old": "$29,837",
+      "context": "| Net income | $29,837 | $32,370 |"
+    },
+    {
+      "start": 13125,
+      "end": 13132,
+      "old": "$32,370",
+      "context": "| Net income | $29,837 | $32,370 |"
+    },
+    {
+      "start": 13277,
+      "end": 13282,
+      "old": "4,411",
+      "context": "| Depreciation and amortization | 4,411 | 2,205 |"
+    },
+    {
+      "start": 13285,
+      "end": 13290,
+      "old": "2,205",
+      "context": "| Depreciation and amortization | 4,411 | 2,205 |"
+    },
+    {
+      "start": 13347,
+      "end": 13351,
+      "old": "(31)",
+      "context": "| Amortization of discount on investments | (2,429) | (31) |"
+    },
+    {
+      "start": 13383,
+      "end": 13388,
+      "old": "2,504",
+      "context": "| Stock-based compensation | 2,504 | 1,647 |"
+    },
+    {
+      "start": 13391,
+      "end": 13396,
+      "old": "1,647",
+      "context": "| Stock-based compensation | 2,504 | 1,647 |"
+    },
+    {
+      "start": 13567,
+      "end": 13572,
+      "old": "(187)",
+      "context": "| Other assets | (3,525) | (187) |"
     },
     {
       "start": 14136,
       "end": 14144,
       "old": "(16,700)",
-      "new": null,
-      "context": "| Repayment of long-term debt | (16,700) | - |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Repayment of long-term debt | (16,700) | - |"
     },
     {
       "start": 14147,
       "end": 14148,
       "old": "-",
-      "new": null,
-      "context": "| Repayment of long-term debt | (16,700) | - |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Repayment of long-term debt | (16,700) | - |"
     },
     {
       "start": 14200,
       "end": 14203,
       "old": "611",
-      "new": null,
-      "context": "| Proceeds from issuance of common stock under | 611 | 544 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Proceeds from issuance of common stock under | 611 | 544 |"
     },
     {
       "start": 14206,
       "end": 14209,
       "old": "544",
-      "new": null,
-      "context": "| Proceeds from issuance of common stock under | 611 | 544 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Proceeds from issuance of common stock under | 611 | 544 |"
     },
     {
       "start": 14309,
       "end": 14314,
       "old": "(954)",
-      "new": null,
-      "context": "| Repurchase of shares for payment of withholding taxes | (954) | (274) |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Repurchase of shares for payment of withholding taxes | (954) | (274) |"
     },
     {
       "start": 14317,
       "end": 14322,
       "old": "(274)",
-      "new": null,
-      "context": "| Repurchase of shares for payment of withholding taxes | (954) | (274) |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Repurchase of shares for payment of withholding taxes | (954) | (274) |"
     },
     {
       "start": 14440,
       "end": 14445,
       "old": "(491)",
-      "new": null,
-      "context": "| Tax withholding and proceeds related to exercise of stock options | (491) | (379) |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Tax withholding and proceeds related to exercise of stock options | (491) | (379) |"
     },
     {
       "start": 14448,
       "end": 14453,
       "old": "(379)",
-      "new": null,
-      "context": "| Tax withholding and proceeds related to exercise of stock options | (491) | (379) |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Tax withholding and proceeds related to exercise of stock options | (491) | (379) |"
     },
     {
       "start": 14510,
       "end": 14513,
       "old": "954",
-      "new": null,
-      "context": "| Issuance of stock under equity compensation plans | 954 | - |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Issuance of stock under equity compensation plans | 954 | - |"
     },
     {
       "start": 14516,
       "end": 14517,
       "old": "-",
-      "new": null,
-      "context": "| Issuance of stock under equity compensation plans | 954 | - |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Issuance of stock under equity compensation plans | 954 | - |"
     },
     {
       "start": 14567,
       "end": 14574,
       "old": "130,262",
-      "new": null,
-      "context": "| Net proceeds from issuance of common stock | 130,262 | - |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Net proceeds from issuance of common stock | 130,262 | - |"
     },
     {
       "start": 14577,
       "end": 14578,
       "old": "-",
-      "new": null,
-      "context": "| Net proceeds from issuance of common stock | 130,262 | - |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Net proceeds from issuance of common stock | 130,262 | - |"
     },
     {
       "start": 14637,
       "end": 14644,
       "old": "113,682",
-      "new": null,
-      "context": "| Net cash provided by (used in) financing activities | 113,682 | (109) |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Net cash provided by (used in) financing activities | 113,682 | (109) |"
     },
     {
       "start": 14647,
       "end": 14652,
       "old": "(109)",
-      "new": null,
-      "context": "| Net cash provided by (used in) financing activities | 113,682 | (109) |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Net cash provided by (used in) financing activities | 113,682 | (109) |"
     },
     {
       "start": 14692,
       "end": 14696,
       "old": "(54)",
-      "new": null,
-      "context": "| Effect of exchange rates on cash | (54) | - |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Effect of exchange rates on cash | (54) | - |"
     },
     {
       "start": 14699,
       "end": 14700,
       "old": "-",
-      "new": null,
-      "context": "| Effect of exchange rates on cash | (54) | - |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Effect of exchange rates on cash | (54) | - |"
     },
     {
       "start": 14745,
       "end": 14751,
       "old": "14,734",
-      "new": null,
-      "context": "| Increase in cash and cash equivalents | 14,734 | 976 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Increase in cash and cash equivalents | 14,734 | 976 |"
     },
     {
       "start": 14754,
       "end": 14757,
       "old": "976",
-      "new": null,
-      "context": "| Increase in cash and cash equivalents | 14,734 | 976 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Increase in cash and cash equivalents | 14,734 | 976 |"
     },
     {
       "start": 14811,
       "end": 14817,
       "old": "16,650",
-      "new": null,
-      "context": "| Cash and cash equivalents, beginning of period | 16,650 | 13,216 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cash and cash equivalents, beginning of period | 16,650 | 13,216 |"
     },
     {
       "start": 14820,
       "end": 14826,
       "old": "13,216",
-      "new": null,
-      "context": "| Cash and cash equivalents, beginning of period | 16,650 | 13,216 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cash and cash equivalents, beginning of period | 16,650 | 13,216 |"
     },
     {
       "start": 14874,
       "end": 14881,
       "old": "$31,385",
-      "new": null,
-      "context": "| Cash and cash equivalents, end of period | $31,385 | $14,192 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cash and cash equivalents, end of period | $31,385 | $14,192 |"
     },
     {
       "start": 14884,
       "end": 14891,
       "old": "$14,192",
-      "new": null,
-      "context": "| Cash and cash equivalents, end of period | $31,385 | $14,192 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cash and cash equivalents, end of period | $31,385 | $14,192 |"
     },
     {
       "start": 14986,
       "end": 14993,
       "old": "$12,589",
-      "new": null,
-      "context": "| Cash paid for income taxes | $12,589 | $9,913 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cash paid for income taxes | $12,589 | $9,913 |"
     },
     {
       "start": 14996,
       "end": 15002,
       "old": "$9,913",
-      "new": null,
-      "context": "| Cash paid for income taxes | $12,589 | $9,913 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cash paid for income taxes | $12,589 | $9,913 |"
     },
     {
       "start": 15032,
       "end": 15036,
       "old": "$360",
-      "new": null,
-      "context": "| Cash paid for interest | $360 | $- |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cash paid for interest | $360 | $- |"
     },
     {
       "start": 15039,
       "end": 15041,
       "old": "$-",
-      "new": null,
-      "context": "| Cash paid for interest | $360 | $- |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cash paid for interest | $360 | $- |"
     },
     {
       "start": 15123,
       "end": 15127,
       "old": "$566",
-      "new": null,
-      "context": "| Cashless exercise of stock options | $566 | $276 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cashless exercise of stock options | $566 | $276 |"
     },
     {
       "start": 15130,
       "end": 15134,
       "old": "$276",
-      "new": null,
-      "context": "| Cashless exercise of stock options | $566 | $276 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Cashless exercise of stock options | $566 | $276 |"
     }
   ],
   "n_numeric_tokens": 254,

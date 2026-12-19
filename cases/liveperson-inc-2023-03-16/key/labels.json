@@ -305,24 +305,20 @@
       "context": "| Adjusted EBITDA margin (%) | 5.1% - 9.3% |",
       "checkable": true,
       "checkable_exact": true
-    },
+    }
+  ],
+  "unpaired": [
     {
       "start": 27396,
       "end": 27399,
       "old": "(4)",
-      "new": null,
-      "context": "| Adjusted EBITDA (loss) | $(5,214) | $(4,434) | $(16,179) | (4) | $29,142 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Adjusted EBITDA (loss) | $(5,214) | $(4,434) | $(16,179) | (4) | $29,142 |"
     },
     {
       "start": 28283,
       "end": 28286,
       "old": "(5)",
-      "new": null,
-      "context": "| Adjusted operating income (loss) | $(16,084) | $(11,386) | $(48,463) | (5) | $1,719 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Adjusted operating income (loss) | $(16,084) | $(11,386) | $(48,463) | (5) | $1,719 |"
     }
   ],
   "n_numeric_tokens": 475,

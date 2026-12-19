@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 47,
-      "end": 49,
-      "old": "24",
-      "new": "30",
-      "context": "| FOR IMMEDIATE RELEASE JULY 24, 2024 | FOR FURTHER INFORMATION CONTACT SHAREHOLDER SERVICES (219) 853-7575 |",
-      "checkable": true,
-      "checkable_exact": true
-    },
-    {
       "start": 5742,
       "end": 5747,
       "old": "2.39%",
@@ -71,879 +62,6 @@
       "context": "| Total capital to risk-weighted assets | 12.27% | 11.92% | 11.36% | 11.12% | 10.96% | 12.27% | 10.96% |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 22729,
-      "end": 22736,
-      "old": "$60,378",
-      "new": null,
-      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22742,
-      "end": 22746,
-      "old": "$799",
-      "new": null,
-      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22749,
-      "end": 22753,
-      "old": "5.29",
-      "new": null,
-      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22756,
-      "end": 22763,
-      "old": "$68,935",
-      "new": null,
-      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22769,
-      "end": 22773,
-      "old": "$853",
-      "new": null,
-      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22776,
-      "end": 22780,
-      "old": "4.95",
-      "new": null,
-      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22806,
-      "end": 22811,
-      "old": "1,263",
-      "new": null,
-      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22817,
-      "end": 22819,
-      "old": "10",
-      "new": null,
-      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22822,
-      "end": 22826,
-      "old": "3.17",
-      "new": null,
-      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22829,
-      "end": 22832,
-      "old": "814",
-      "new": null,
-      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22838,
-      "end": 22840,
-      "old": "10",
-      "new": null,
-      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22843,
-      "end": 22847,
-      "old": "4.91",
-      "new": null,
-      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22884,
-      "end": 22891,
-      "old": "337,226",
-      "new": null,
-      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22897,
-      "end": 22902,
-      "old": "2,047",
-      "new": null,
-      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22905,
-      "end": 22909,
-      "old": "2.43",
-      "new": null,
-      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22912,
-      "end": 22919,
-      "old": "365,194",
-      "new": null,
-      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22925,
-      "end": 22930,
-      "old": "2,161",
-      "new": null,
-      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22933,
-      "end": 22937,
-      "old": "2.37",
-      "new": null,
-      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22961,
-      "end": 22970,
-      "old": "1,501,584",
-      "new": null,
-      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22976,
-      "end": 22982,
-      "old": "19,174",
-      "new": null,
-      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22985,
-      "end": 22989,
-      "old": "5.11",
-      "new": null,
-      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 22992,
-      "end": 23001,
-      "old": "1,504,011",
-      "new": null,
-      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23007,
-      "end": 23013,
-      "old": "18,879",
-      "new": null,
-      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23016,
-      "end": 23020,
-      "old": "5.02",
-      "new": null,
-      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23056,
-      "end": 23061,
-      "old": "6,547",
-      "new": null,
-      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23067,
-      "end": 23069,
-      "old": "96",
-      "new": null,
-      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23072,
-      "end": 23076,
-      "old": "5.87",
-      "new": null,
-      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23079,
-      "end": 23084,
-      "old": "6,547",
-      "new": null,
-      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23090,
-      "end": 23092,
-      "old": "82",
-      "new": null,
-      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23095,
-      "end": 23099,
-      "old": "5.01",
-      "new": null,
-      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23136,
-      "end": 23145,
-      "old": "1,906,998",
-      "new": null,
-      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23151,
-      "end": 23158,
-      "old": "$22,126",
-      "new": null,
-      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23161,
-      "end": 23165,
-      "old": "4.64",
-      "new": null,
-      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23168,
-      "end": 23177,
-      "old": "1,945,501",
-      "new": null,
-      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23183,
-      "end": 23190,
-      "old": "$21,985",
-      "new": null,
-      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23193,
-      "end": 23197,
-      "old": "4.52",
-      "new": null,
-      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23275,
-      "end": 23281,
-      "old": "18,054",
-      "new": null,
-      "context": "| Cash and non-interest bearing deposits in other financial institutions | 18,054 |  |  |  | 18,230 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23293,
-      "end": 23299,
-      "old": "18,230",
-      "new": null,
-      "context": "| Cash and non-interest bearing deposits in other financial institutions | 18,054 |  |  |  | 18,230 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23343,
-      "end": 23351,
-      "old": "(18,788)",
-      "new": null,
-      "context": "| Allowance for credit losses | (18,788) |  |  |  | (18,743) |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23363,
-      "end": 23371,
-      "old": "(18,743)",
-      "new": null,
-      "context": "| Allowance for credit losses | (18,788) |  |  |  | (18,743) |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23420,
-      "end": 23427,
-      "old": "158,358",
-      "new": null,
-      "context": "| Other noninterest bearing assets | 158,358 |  |  |  | 151,945 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23439,
-      "end": 23446,
-      "old": "151,945",
-      "new": null,
-      "context": "| Other noninterest bearing assets | 158,358 |  |  |  | 151,945 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23475,
-      "end": 23485,
-      "old": "$2,064,622",
-      "new": null,
-      "context": "| Total assets | $2,064,622 |  |  |  | $2,096,933 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23497,
-      "end": 23507,
-      "old": "$2,096,933",
-      "new": null,
-      "context": "| Total assets | $2,064,622 |  |  |  | $2,096,933 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23614,
-      "end": 23624,
-      "old": "$1,455,007",
-      "new": null,
-      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23630,
-      "end": 23636,
-      "old": "$8,610",
-      "new": null,
-      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23639,
-      "end": 23643,
-      "old": "2.37",
-      "new": null,
-      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23646,
-      "end": 23656,
-      "old": "$1,487,771",
-      "new": null,
-      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23662,
-      "end": 23668,
-      "old": "$8,794",
-      "new": null,
-      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23671,
-      "end": 23675,
-      "old": "2.36",
-      "new": null,
-      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23704,
-      "end": 23710,
-      "old": "41,388",
-      "new": null,
-      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23716,
-      "end": 23719,
-      "old": "399",
-      "new": null,
-      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23722,
-      "end": 23726,
-      "old": "3.86",
-      "new": null,
-      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23729,
-      "end": 23735,
-      "old": "38,151",
-      "new": null,
-      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23741,
-      "end": 23744,
-      "old": "370",
-      "new": null,
-      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23747,
-      "end": 23751,
-      "old": "3.88",
-      "new": null,
-      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23773,
-      "end": 23779,
-      "old": "85,940",
-      "new": null,
-      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23785,
-      "end": 23790,
-      "old": "1,022",
-      "new": null,
-      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23793,
-      "end": 23797,
-      "old": "4.76",
-      "new": null,
-      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23800,
-      "end": 23806,
-      "old": "90,053",
-      "new": null,
-      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23812,
-      "end": 23817,
-      "old": "1,040",
-      "new": null,
-      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23820,
-      "end": 23824,
-      "old": "4.62",
-      "new": null,
-      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23866,
-      "end": 23875,
-      "old": "1,582,335",
-      "new": null,
-      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23881,
-      "end": 23888,
-      "old": "$10,031",
-      "new": null,
-      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23891,
-      "end": 23895,
-      "old": "2.54",
-      "new": null,
-      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23898,
-      "end": 23907,
-      "old": "1,615,975",
-      "new": null,
-      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23913,
-      "end": 23920,
-      "old": "$10,204",
-      "new": null,
-      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23923,
-      "end": 23927,
-      "old": "2.53",
-      "new": null,
-      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23964,
-      "end": 23971,
-      "old": "291,618",
-      "new": null,
-      "context": "| Non-interest bearing deposits | 291,618 |  |  |  | 294,398 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 23983,
-      "end": 23990,
-      "old": "294,398",
-      "new": null,
-      "context": "| Non-interest bearing deposits | 291,618 |  |  |  | 294,398 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24044,
-      "end": 24050,
-      "old": "45,029",
-      "new": null,
-      "context": "| Other noninterest bearing liabilities | 45,029 |  |  |  | 37,897 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24062,
-      "end": 24068,
-      "old": "37,897",
-      "new": null,
-      "context": "| Other noninterest bearing liabilities | 45,029 |  |  |  | 37,897 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24102,
-      "end": 24111,
-      "old": "1,918,982",
-      "new": null,
-      "context": "| Total liabilities | 1,918,982 |  |  |  | 1,948,270 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24123,
-      "end": 24132,
-      "old": "1,948,270",
-      "new": null,
-      "context": "| Total liabilities | 1,918,982 |  |  |  | 1,948,270 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24175,
-      "end": 24182,
-      "old": "145,640",
-      "new": null,
-      "context": "| Total stockholders' equity | 145,640 |  |  |  | 148,663 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24194,
-      "end": 24201,
-      "old": "148,663",
-      "new": null,
-      "context": "| Total stockholders' equity | 145,640 |  |  |  | 148,663 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24260,
-      "end": 24270,
-      "old": "$2,064,622",
-      "new": null,
-      "context": "| Total liabilities and stockholders' equity | $2,064,622 |  |  |  | $2,096,933 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24282,
-      "end": 24292,
-      "old": "$2,096,933",
-      "new": null,
-      "context": "| Total liabilities and stockholders' equity | $2,064,622 |  |  |  | $2,096,933 |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24333,
-      "end": 24338,
-      "old": "0.03%",
-      "new": null,
-      "context": "| Return on average assets | 0.03% |  |  |  | 1.77% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24350,
-      "end": 24355,
-      "old": "1.77%",
-      "new": null,
-      "context": "| Return on average assets | 0.03% |  |  |  | 1.77% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24396,
-      "end": 24401,
-      "old": "0.39%",
-      "new": null,
-      "context": "| Return on average equity | 0.39% |  |  |  | 24.97% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24413,
-      "end": 24419,
-      "old": "24.97%",
-      "new": null,
-      "context": "| Return on average equity | 0.39% |  |  |  | 24.97% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24480,
-      "end": 24485,
-      "old": "2.54%",
-      "new": null,
-      "context": "| Net interest margin (average earning assets) | 2.54% |  |  |  | 2.42% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24497,
-      "end": 24502,
-      "old": "2.42%",
-      "new": null,
-      "context": "| Net interest margin (average earning assets) | 2.54% |  |  |  | 2.42% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24580,
-      "end": 24585,
-      "old": "2.67%",
-      "new": null,
-      "context": "| Net interest margin (average earning assets) - tax equivalent | 2.67% |  |  |  | 2.57% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24597,
-      "end": 24602,
-      "old": "2.57%",
-      "new": null,
-      "context": "| Net interest margin (average earning assets) - tax equivalent | 2.67% |  |  |  | 2.57% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24638,
-      "end": 24643,
-      "old": "2.11%",
-      "new": null,
-      "context": "| Net interest spread | 2.11% |  |  |  | 1.99% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24655,
-      "end": 24660,
-      "old": "1.99%",
-      "new": null,
-      "context": "| Net interest spread | 2.11% |  |  |  | 1.99% |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24741,
-      "end": 24745,
-      "old": "1.21",
-      "new": null,
-      "context": "| Ratio of interest-earning assets to interest-bearing liabilities | 1.21 | x |  |  | 1.20 | x |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 24758,
-      "end": 24762,
-      "old": "1.20",
-      "new": null,
-      "context": "| Ratio of interest-earning assets to interest-bearing liabilities | 1.21 | x |  |  | 1.20 | x |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 27340,
-      "end": 27344,
-      "old": "1.20",
-      "new": null,
-      "context": "| Ratio of interest-earning assets to interest-bearing liabilities | 1.20 | x |  |  | 1.01 | x |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 27357,
-      "end": 27361,
-      "old": "1.01",
-      "new": null,
-      "context": "| Ratio of interest-earning assets to interest-bearing liabilities | 1.20 | x |  |  | 1.01 | x |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28158,
-      "end": 28159,
-      "old": "-",
-      "new": null,
-      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28162,
-      "end": 28163,
-      "old": "-",
-      "new": null,
-      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28166,
-      "end": 28167,
-      "old": "-",
-      "new": null,
-      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28170,
-      "end": 28171,
-      "old": "-",
-      "new": null,
-      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28174,
-      "end": 28175,
-      "old": "-",
-      "new": null,
-      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 34905,
@@ -1009,8 +127,592 @@
       "checkable_exact": true
     }
   ],
-  "n_numeric_tokens": 1197,
-  "share_changed": 0.0936,
+  "unpaired": [
+    {
+      "start": 22729,
+      "end": 22736,
+      "old": "$60,378",
+      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |"
+    },
+    {
+      "start": 22742,
+      "end": 22746,
+      "old": "$799",
+      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |"
+    },
+    {
+      "start": 22749,
+      "end": 22753,
+      "old": "5.29",
+      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |"
+    },
+    {
+      "start": 22756,
+      "end": 22763,
+      "old": "$68,935",
+      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |"
+    },
+    {
+      "start": 22769,
+      "end": 22773,
+      "old": "$853",
+      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |"
+    },
+    {
+      "start": 22776,
+      "end": 22780,
+      "old": "4.95",
+      "context": "| Interest bearing deposits in other financial institutions | $60,378 |  | $799 | 5.29 | $68,935 |  | $853 | 4.95 |"
+    },
+    {
+      "start": 22806,
+      "end": 22811,
+      "old": "1,263",
+      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |"
+    },
+    {
+      "start": 22817,
+      "end": 22819,
+      "old": "10",
+      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |"
+    },
+    {
+      "start": 22822,
+      "end": 22826,
+      "old": "3.17",
+      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |"
+    },
+    {
+      "start": 22829,
+      "end": 22832,
+      "old": "814",
+      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |"
+    },
+    {
+      "start": 22838,
+      "end": 22840,
+      "old": "10",
+      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |"
+    },
+    {
+      "start": 22843,
+      "end": 22847,
+      "old": "4.91",
+      "context": "| Federal funds sold | 1,263 |  | 10 | 3.17 | 814 |  | 10 | 4.91 |"
+    },
+    {
+      "start": 22884,
+      "end": 22891,
+      "old": "337,226",
+      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |"
+    },
+    {
+      "start": 22897,
+      "end": 22902,
+      "old": "2,047",
+      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |"
+    },
+    {
+      "start": 22905,
+      "end": 22909,
+      "old": "2.43",
+      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |"
+    },
+    {
+      "start": 22912,
+      "end": 22919,
+      "old": "365,194",
+      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |"
+    },
+    {
+      "start": 22925,
+      "end": 22930,
+      "old": "2,161",
+      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |"
+    },
+    {
+      "start": 22933,
+      "end": 22937,
+      "old": "2.37",
+      "context": "| Securities available-for-sale | 337,226 |  | 2,047 | 2.43 | 365,194 |  | 2,161 | 2.37 |"
+    },
+    {
+      "start": 22961,
+      "end": 22970,
+      "old": "1,501,584",
+      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |"
+    },
+    {
+      "start": 22976,
+      "end": 22982,
+      "old": "19,174",
+      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |"
+    },
+    {
+      "start": 22985,
+      "end": 22989,
+      "old": "5.11",
+      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |"
+    },
+    {
+      "start": 22992,
+      "end": 23001,
+      "old": "1,504,011",
+      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |"
+    },
+    {
+      "start": 23007,
+      "end": 23013,
+      "old": "18,879",
+      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |"
+    },
+    {
+      "start": 23016,
+      "end": 23020,
+      "old": "5.02",
+      "context": "| Loans receivable | 1,501,584 |  | 19,174 | 5.11 | 1,504,011 |  | 18,879 | 5.02 |"
+    },
+    {
+      "start": 23056,
+      "end": 23061,
+      "old": "6,547",
+      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |"
+    },
+    {
+      "start": 23067,
+      "end": 23069,
+      "old": "96",
+      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |"
+    },
+    {
+      "start": 23072,
+      "end": 23076,
+      "old": "5.87",
+      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |"
+    },
+    {
+      "start": 23079,
+      "end": 23084,
+      "old": "6,547",
+      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |"
+    },
+    {
+      "start": 23090,
+      "end": 23092,
+      "old": "82",
+      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |"
+    },
+    {
+      "start": 23095,
+      "end": 23099,
+      "old": "5.01",
+      "context": "| Federal Home Loan Bank stock | 6,547 |  | 96 | 5.87 | 6,547 |  | 82 | 5.01 |"
+    },
+    {
+      "start": 23136,
+      "end": 23145,
+      "old": "1,906,998",
+      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |"
+    },
+    {
+      "start": 23151,
+      "end": 23158,
+      "old": "$22,126",
+      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |"
+    },
+    {
+      "start": 23161,
+      "end": 23165,
+      "old": "4.64",
+      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |"
+    },
+    {
+      "start": 23168,
+      "end": 23177,
+      "old": "1,945,501",
+      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |"
+    },
+    {
+      "start": 23183,
+      "end": 23190,
+      "old": "$21,985",
+      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |"
+    },
+    {
+      "start": 23193,
+      "end": 23197,
+      "old": "4.52",
+      "context": "| Total interest earning assets | 1,906,998 |  | $22,126 | 4.64 | 1,945,501 |  | $21,985 | 4.52 |"
+    },
+    {
+      "start": 23275,
+      "end": 23281,
+      "old": "18,054",
+      "context": "| Cash and non-interest bearing deposits in other financial institutions | 18,054 |  |  |  | 18,230 |  |  |  |"
+    },
+    {
+      "start": 23293,
+      "end": 23299,
+      "old": "18,230",
+      "context": "| Cash and non-interest bearing deposits in other financial institutions | 18,054 |  |  |  | 18,230 |  |  |  |"
+    },
+    {
+      "start": 23343,
+      "end": 23351,
+      "old": "(18,788)",
+      "context": "| Allowance for credit losses | (18,788) |  |  |  | (18,743) |  |  |  |"
+    },
+    {
+      "start": 23363,
+      "end": 23371,
+      "old": "(18,743)",
+      "context": "| Allowance for credit losses | (18,788) |  |  |  | (18,743) |  |  |  |"
+    },
+    {
+      "start": 23420,
+      "end": 23427,
+      "old": "158,358",
+      "context": "| Other noninterest bearing assets | 158,358 |  |  |  | 151,945 |  |  |  |"
+    },
+    {
+      "start": 23439,
+      "end": 23446,
+      "old": "151,945",
+      "context": "| Other noninterest bearing assets | 158,358 |  |  |  | 151,945 |  |  |  |"
+    },
+    {
+      "start": 23475,
+      "end": 23485,
+      "old": "$2,064,622",
+      "context": "| Total assets | $2,064,622 |  |  |  | $2,096,933 |  |  |  |"
+    },
+    {
+      "start": 23497,
+      "end": 23507,
+      "old": "$2,096,933",
+      "context": "| Total assets | $2,064,622 |  |  |  | $2,096,933 |  |  |  |"
+    },
+    {
+      "start": 23614,
+      "end": 23624,
+      "old": "$1,455,007",
+      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |"
+    },
+    {
+      "start": 23630,
+      "end": 23636,
+      "old": "$8,610",
+      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |"
+    },
+    {
+      "start": 23639,
+      "end": 23643,
+      "old": "2.37",
+      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |"
+    },
+    {
+      "start": 23646,
+      "end": 23656,
+      "old": "$1,487,771",
+      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |"
+    },
+    {
+      "start": 23662,
+      "end": 23668,
+      "old": "$8,794",
+      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |"
+    },
+    {
+      "start": 23671,
+      "end": 23675,
+      "old": "2.36",
+      "context": "| Interest-bearing deposits | $1,455,007 |  | $8,610 | 2.37 | $1,487,771 |  | $8,794 | 2.36 |"
+    },
+    {
+      "start": 23704,
+      "end": 23710,
+      "old": "41,388",
+      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |"
+    },
+    {
+      "start": 23716,
+      "end": 23719,
+      "old": "399",
+      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |"
+    },
+    {
+      "start": 23722,
+      "end": 23726,
+      "old": "3.86",
+      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |"
+    },
+    {
+      "start": 23729,
+      "end": 23735,
+      "old": "38,151",
+      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |"
+    },
+    {
+      "start": 23741,
+      "end": 23744,
+      "old": "370",
+      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |"
+    },
+    {
+      "start": 23747,
+      "end": 23751,
+      "old": "3.88",
+      "context": "| Repurchase agreements | 41,388 |  | 399 | 3.86 | 38,151 |  | 370 | 3.88 |"
+    },
+    {
+      "start": 23773,
+      "end": 23779,
+      "old": "85,940",
+      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |"
+    },
+    {
+      "start": 23785,
+      "end": 23790,
+      "old": "1,022",
+      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |"
+    },
+    {
+      "start": 23793,
+      "end": 23797,
+      "old": "4.76",
+      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |"
+    },
+    {
+      "start": 23800,
+      "end": 23806,
+      "old": "90,053",
+      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |"
+    },
+    {
+      "start": 23812,
+      "end": 23817,
+      "old": "1,040",
+      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |"
+    },
+    {
+      "start": 23820,
+      "end": 23824,
+      "old": "4.62",
+      "context": "| Borrowed funds | 85,940 |  | 1,022 | 4.76 | 90,053 |  | 1,040 | 4.62 |"
+    },
+    {
+      "start": 23866,
+      "end": 23875,
+      "old": "1,582,335",
+      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |"
+    },
+    {
+      "start": 23881,
+      "end": 23888,
+      "old": "$10,031",
+      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |"
+    },
+    {
+      "start": 23891,
+      "end": 23895,
+      "old": "2.54",
+      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |"
+    },
+    {
+      "start": 23898,
+      "end": 23907,
+      "old": "1,615,975",
+      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |"
+    },
+    {
+      "start": 23913,
+      "end": 23920,
+      "old": "$10,204",
+      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |"
+    },
+    {
+      "start": 23923,
+      "end": 23927,
+      "old": "2.53",
+      "context": "| Total interest bearing liabilities | 1,582,335 |  | $10,031 | 2.54 | 1,615,975 |  | $10,204 | 2.53 |"
+    },
+    {
+      "start": 23964,
+      "end": 23971,
+      "old": "291,618",
+      "context": "| Non-interest bearing deposits | 291,618 |  |  |  | 294,398 |  |  |  |"
+    },
+    {
+      "start": 23983,
+      "end": 23990,
+      "old": "294,398",
+      "context": "| Non-interest bearing deposits | 291,618 |  |  |  | 294,398 |  |  |  |"
+    },
+    {
+      "start": 24044,
+      "end": 24050,
+      "old": "45,029",
+      "context": "| Other noninterest bearing liabilities | 45,029 |  |  |  | 37,897 |  |  |  |"
+    },
+    {
+      "start": 24062,
+      "end": 24068,
+      "old": "37,897",
+      "context": "| Other noninterest bearing liabilities | 45,029 |  |  |  | 37,897 |  |  |  |"
+    },
+    {
+      "start": 24102,
+      "end": 24111,
+      "old": "1,918,982",
+      "context": "| Total liabilities | 1,918,982 |  |  |  | 1,948,270 |  |  |  |"
+    },
+    {
+      "start": 24123,
+      "end": 24132,
+      "old": "1,948,270",
+      "context": "| Total liabilities | 1,918,982 |  |  |  | 1,948,270 |  |  |  |"
+    },
+    {
+      "start": 24175,
+      "end": 24182,
+      "old": "145,640",
+      "context": "| Total stockholders' equity | 145,640 |  |  |  | 148,663 |  |  |  |"
+    },
+    {
+      "start": 24194,
+      "end": 24201,
+      "old": "148,663",
+      "context": "| Total stockholders' equity | 145,640 |  |  |  | 148,663 |  |  |  |"
+    },
+    {
+      "start": 24260,
+      "end": 24270,
+      "old": "$2,064,622",
+      "context": "| Total liabilities and stockholders' equity | $2,064,622 |  |  |  | $2,096,933 |  |  |  |"
+    },
+    {
+      "start": 24282,
+      "end": 24292,
+      "old": "$2,096,933",
+      "context": "| Total liabilities and stockholders' equity | $2,064,622 |  |  |  | $2,096,933 |  |  |  |"
+    },
+    {
+      "start": 24333,
+      "end": 24338,
+      "old": "0.03%",
+      "context": "| Return on average assets | 0.03% |  |  |  | 1.77% |  |  |  |"
+    },
+    {
+      "start": 24350,
+      "end": 24355,
+      "old": "1.77%",
+      "context": "| Return on average assets | 0.03% |  |  |  | 1.77% |  |  |  |"
+    },
+    {
+      "start": 24396,
+      "end": 24401,
+      "old": "0.39%",
+      "context": "| Return on average equity | 0.39% |  |  |  | 24.97% |  |  |  |"
+    },
+    {
+      "start": 24413,
+      "end": 24419,
+      "old": "24.97%",
+      "context": "| Return on average equity | 0.39% |  |  |  | 24.97% |  |  |  |"
+    },
+    {
+      "start": 24480,
+      "end": 24485,
+      "old": "2.54%",
+      "context": "| Net interest margin (average earning assets) | 2.54% |  |  |  | 2.42% |  |  |  |"
+    },
+    {
+      "start": 24497,
+      "end": 24502,
+      "old": "2.42%",
+      "context": "| Net interest margin (average earning assets) | 2.54% |  |  |  | 2.42% |  |  |  |"
+    },
+    {
+      "start": 24580,
+      "end": 24585,
+      "old": "2.67%",
+      "context": "| Net interest margin (average earning assets) - tax equivalent | 2.67% |  |  |  | 2.57% |  |  |  |"
+    },
+    {
+      "start": 24597,
+      "end": 24602,
+      "old": "2.57%",
+      "context": "| Net interest margin (average earning assets) - tax equivalent | 2.67% |  |  |  | 2.57% |  |  |  |"
+    },
+    {
+      "start": 24638,
+      "end": 24643,
+      "old": "2.11%",
+      "context": "| Net interest spread | 2.11% |  |  |  | 1.99% |  |  |  |"
+    },
+    {
+      "start": 24655,
+      "end": 24660,
+      "old": "1.99%",
+      "context": "| Net interest spread | 2.11% |  |  |  | 1.99% |  |  |  |"
+    },
+    {
+      "start": 24741,
+      "end": 24745,
+      "old": "1.21",
+      "context": "| Ratio of interest-earning assets to interest-bearing liabilities | 1.21 | x |  |  | 1.20 | x |  |  |"
+    },
+    {
+      "start": 24758,
+      "end": 24762,
+      "old": "1.20",
+      "context": "| Ratio of interest-earning assets to interest-bearing liabilities | 1.21 | x |  |  | 1.20 | x |  |  |"
+    },
+    {
+      "start": 27340,
+      "end": 27344,
+      "old": "1.20",
+      "context": "| Ratio of interest-earning assets to interest-bearing liabilities | 1.20 | x |  |  | 1.01 | x |  |  |"
+    },
+    {
+      "start": 27357,
+      "end": 27361,
+      "old": "1.01",
+      "context": "| Ratio of interest-earning assets to interest-bearing liabilities | 1.20 | x |  |  | 1.01 | x |  |  |"
+    },
+    {
+      "start": 28158,
+      "end": 28159,
+      "old": "-",
+      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |"
+    },
+    {
+      "start": 28162,
+      "end": 28163,
+      "old": "-",
+      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |"
+    },
+    {
+      "start": 28166,
+      "end": 28167,
+      "old": "-",
+      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |"
+    },
+    {
+      "start": 28170,
+      "end": 28171,
+      "old": "-",
+      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |"
+    },
+    {
+      "start": 28174,
+      "end": 28175,
+      "old": "-",
+      "context": "| Certificates of deposit in other financial institutions | - | - | - | - | - |"
+    }
+  ],
+  "n_numeric_tokens": 1195,
+  "share_changed": 0.0929,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"
   ]

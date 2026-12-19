@@ -154,15 +154,6 @@
       "checkable_exact": false
     },
     {
-      "start": 2498,
-      "end": 2504,
-      "old": "(3.9)%",
-      "new": null,
-      "context": "| Gross margin | 51.5% |  | 141.8 | 53.5% |  | 147.6 | (3.9)% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 2545,
       "end": 2550,
       "old": "37.0%",
@@ -258,15 +249,6 @@
       "old": "(45.8)%",
       "new": "(71.2)%",
       "context": "| Adjusted EPS |  | $0.32 |  |  | $0.59 |  | (45.8)% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 3070,
-      "end": 3073,
-      "old": "$11",
-      "new": null,
-      "context": "The continued shift to more non-episodic patients in home health and the resumption of sequestration combined to decrease consolidated revenue approximately $11 million.",
       "checkable": false,
       "checkable_exact": false
     },
@@ -757,15 +739,6 @@
       "checkable_exact": true
     },
     {
-      "start": 15059,
-      "end": 15063,
-      "old": "36.9",
-      "new": null,
-      "context": "| Depreciation and amortization and amortization of debt related costs | 33.6 | 36.9 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 15259,
       "end": 15262,
       "old": "9.7",
@@ -847,24 +820,6 @@
       "checkable_exact": false
     },
     {
-      "start": 17624,
-      "end": 17629,
-      "old": "$40.3",
-      "new": null,
-      "context": "| Adjusted EBITDA* | $40.3 | $\u2014 | $\u2014 | $40.3 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17913,
-      "end": 17917,
-      "old": "18.7",
-      "new": null,
-      "context": "| Income before income tax expense | 18.7 | 2.5 | \u2014 | 21.2 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 17930,
       "end": 17934,
       "old": "21.2",
@@ -892,29 +847,11 @@
       "checkable_exact": true
     },
     {
-      "start": 18044,
-      "end": 18048,
-      "old": "$7.7",
-      "new": null,
-      "context": "| Net income attributable to Enhabit | $7.7 | $1.9 | $6.2 | $15.8 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 18065,
       "end": 18070,
       "old": "$15.8",
       "new": "$8.2",
       "context": "| Net income attributable to Enhabit | $7.7 | $1.9 | $6.2 | $15.8 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 18106,
-      "end": 18111,
-      "old": "$0.15",
-      "new": null,
-      "context": "| Diluted earnings per share** | $0.15 | $0.05 | $0.12 | $0.32 |",
       "checkable": false,
       "checkable_exact": false
     },
@@ -937,38 +874,11 @@
       "checkable_exact": true
     },
     {
-      "start": 19898,
-      "end": 19904,
-      "old": "$159.3",
-      "new": null,
-      "context": "| Adjusted EBITDA* | $159.3 | $\u2014 | $\u2014 | $159.3 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20346,
-      "end": 20350,
-      "old": "91.4",
-      "new": null,
-      "context": "| Income before income tax expense | 91.4 | 9.5 | \u2014 | 100.9 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 20363,
       "end": 20368,
       "old": "100.9",
       "new": "90.9",
       "context": "| Income before income tax expense | 91.4 | 9.5 | \u2014 | 100.9 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20408,
-      "end": 20414,
-      "old": "(28.9)",
-      "new": null,
-      "context": "| Provision for income tax expense | (28.9) | (2.4) | 6.2 | (25.1) |",
       "checkable": false,
       "checkable_exact": false
     },
@@ -982,29 +892,11 @@
       "checkable_exact": false
     },
     {
-      "start": 20479,
-      "end": 20484,
-      "old": "$62.5",
-      "new": null,
-      "context": "| Net income attributable to Enhabit | $62.5 | $7.1 | $6.2 | $75.8 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 20501,
       "end": 20506,
       "old": "$75.8",
       "new": "$68.2",
       "context": "| Net income attributable to Enhabit | $62.5 | $7.1 | $6.2 | $75.8 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20542,
-      "end": 20547,
-      "old": "$1.26",
-      "new": null,
-      "context": "| Diluted earnings per share** | $1.26 | $0.14 | $0.12 | $1.52 |",
       "checkable": false,
       "checkable_exact": false
     },
@@ -1124,6 +1016,80 @@
       "context": "| Adjusted EBITDA | $40.3 | $49.0 | $159.3 | $197.2 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 2498,
+      "end": 2504,
+      "old": "(3.9)%",
+      "context": "| Gross margin | 51.5% |  | 141.8 | 53.5% |  | 147.6 | (3.9)% |"
+    },
+    {
+      "start": 3070,
+      "end": 3073,
+      "old": "$11",
+      "context": "The continued shift to more non-episodic patients in home health and the resumption of sequestration combined to decrease consolidated revenue approximately $11 million."
+    },
+    {
+      "start": 15059,
+      "end": 15063,
+      "old": "36.9",
+      "context": "| Depreciation and amortization and amortization of debt related costs | 33.6 | 36.9 |"
+    },
+    {
+      "start": 17624,
+      "end": 17629,
+      "old": "$40.3",
+      "context": "| Adjusted EBITDA* | $40.3 | $\u2014 | $\u2014 | $40.3 |"
+    },
+    {
+      "start": 17913,
+      "end": 17917,
+      "old": "18.7",
+      "context": "| Income before income tax expense | 18.7 | 2.5 | \u2014 | 21.2 |"
+    },
+    {
+      "start": 18044,
+      "end": 18048,
+      "old": "$7.7",
+      "context": "| Net income attributable to Enhabit | $7.7 | $1.9 | $6.2 | $15.8 |"
+    },
+    {
+      "start": 18106,
+      "end": 18111,
+      "old": "$0.15",
+      "context": "| Diluted earnings per share** | $0.15 | $0.05 | $0.12 | $0.32 |"
+    },
+    {
+      "start": 19898,
+      "end": 19904,
+      "old": "$159.3",
+      "context": "| Adjusted EBITDA* | $159.3 | $\u2014 | $\u2014 | $159.3 |"
+    },
+    {
+      "start": 20346,
+      "end": 20350,
+      "old": "91.4",
+      "context": "| Income before income tax expense | 91.4 | 9.5 | \u2014 | 100.9 |"
+    },
+    {
+      "start": 20408,
+      "end": 20414,
+      "old": "(28.9)",
+      "context": "| Provision for income tax expense | (28.9) | (2.4) | 6.2 | (25.1) |"
+    },
+    {
+      "start": 20479,
+      "end": 20484,
+      "old": "$62.5",
+      "context": "| Net income attributable to Enhabit | $62.5 | $7.1 | $6.2 | $75.8 |"
+    },
+    {
+      "start": 20542,
+      "end": 20547,
+      "old": "$1.26",
+      "context": "| Diluted earnings per share** | $1.26 | $0.14 | $0.12 | $1.52 |"
     }
   ],
   "n_numeric_tokens": 658,

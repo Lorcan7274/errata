@@ -152,15 +152,14 @@
       "context": "Stockholders\u2019 equity increased $7,748,000 or 7.3% mainly due to an improvement of $6,177,000 in accumulated other comprehensive loss as a result of market value improvement in the current interest rate environment and a $649,000 increase in retained earnings.",
       "checkable": false,
       "checkable_exact": false
-    },
+    }
+  ],
+  "unpaired": [
     {
       "start": 4796,
       "end": 4804,
       "old": "$649,000",
-      "new": null,
-      "context": "Stockholders\u2019 equity increased $7,748,000 or 7.3% mainly due to an improvement of $6,177,000 in accumulated other comprehensive loss as a result of market value improvement in the current interest rate environment and a $649,000 increase in retained earnings.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Stockholders\u2019 equity increased $7,748,000 or 7.3% mainly due to an improvement of $6,177,000 in accumulated other comprehensive loss as a result of market value improvement in the current interest rate environment and a $649,000 increase in retained earnings."
     }
   ],
   "n_numeric_tokens": 57,

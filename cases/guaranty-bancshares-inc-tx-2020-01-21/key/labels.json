@@ -37,15 +37,6 @@
       "checkable_exact": false
     },
     {
-      "start": 3143,
-      "end": 3145,
-      "old": "16",
-      "new": null,
-      "context": "During the period, loan yield increased from 5.25% for the fourth quarter of 2018 to 5.41% for the fourth quarter of 2019, a change of 16 basis points, while the cost of interest bearing deposits decreased from 1.44% to 1.33% during the same period, a change of eleven basis points.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 3228,
       "end": 3233,
       "old": "1.33%",
@@ -386,6 +377,14 @@
       "context": "| (3) Net interest margin is equal to net interest income divided by average interest-earning assets, annualized. Net interest margin on a taxable equivalent basis was 3.79% and 3.58% for the three months ended December 31, 2019 and 2018, respectively, using a marginal tax rate of 21%. |  |  |  |  |  |  |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 3143,
+      "end": 3145,
+      "old": "16",
+      "context": "During the period, loan yield increased from 5.25% for the fourth quarter of 2018 to 5.41% for the fourth quarter of 2019, a change of 16 basis points, while the cost of interest bearing deposits decreased from 1.44% to 1.33% during the same period, a change of eleven basis points."
     }
   ],
   "n_numeric_tokens": 911,

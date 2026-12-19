@@ -577,15 +577,6 @@
       "checkable_exact": true
     },
     {
-      "start": 31143,
-      "end": 31146,
-      "old": "(2)",
-      "new": null,
-      "context": "| Principal payments for finance lease obligations | (1) | (1) | (2) | (2) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 31199,
       "end": 31202,
       "old": "(4)",
@@ -746,6 +737,14 @@
       "context": "| Adjusted free cash flow-unrestricted | $(62) | $43 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 31143,
+      "end": 31146,
+      "old": "(2)",
+      "context": "| Principal payments for finance lease obligations | (1) | (1) | (2) | (2) |"
     }
   ],
   "n_numeric_tokens": 576,

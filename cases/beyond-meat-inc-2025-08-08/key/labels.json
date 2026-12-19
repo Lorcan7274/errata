@@ -19,69 +19,6 @@
       "checkable_exact": false
     },
     {
-      "start": 1023,
-      "end": 1027,
-      "old": "$4.5",
-      "new": null,
-      "context": "\u25e6Loss from operations included the following charges recorded in operating expenses: $4.5 million in certain non-routine SG&A expenses; $2.5 million in incremental legal expenses associated with arbitration proceedings related to a previously-disclosed contractual dispute with a former co-manufacturer; and $0.5 million in costs related to a partial lease termination of a portion of the Company\u2019s campus headquarters building in El Segundo, California (the \u201cCampus Headquarters\u201d).",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1246,
-      "end": 1250,
-      "old": "$0.5",
-      "new": null,
-      "context": "\u25e6Loss from operations included the following charges recorded in operating expenses: $4.5 million in certain non-routine SG&A expenses; $2.5 million in incremental legal expenses associated with arbitration proceedings related to a previously-disclosed contractual dispute with a former co-manufacturer; and $0.5 million in costs related to a partial lease termination of a portion of the Company\u2019s campus headquarters building in El Segundo, California (the \u201cCampus Headquarters\u201d).",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1436,
-      "end": 1441,
-      "old": "$33.2",
-      "new": null,
-      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1454,
-      "end": 1459,
-      "old": "$0.43",
-      "new": null,
-      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1502,
-      "end": 1507,
-      "old": "$34.5",
-      "new": null,
-      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1520,
-      "end": 1525,
-      "old": "$0.53",
-      "new": null,
-      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1601,
-      "end": 1605,
-      "old": "$9.2",
-      "new": null,
-      "context": "\u25e6Net loss in aggregate included $9.2 million in expenses related to the suspension and substantial cessation of the Company\u2019s operational activities in China, certain non-routine SG&A expenses, incremental arbitration-related legal expenses, and costs",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 2225,
       "end": 2230,
       "old": "$26.0",
@@ -109,15 +46,6 @@
       "checkable_exact": false
     },
     {
-      "start": 12332,
-      "end": 12336,
-      "old": "$4.5",
-      "new": null,
-      "context": "Operating expenses in the second quarter of 2025 included $4.5 million in certain non-routine SG&A expenses, $2.5 million in incremental legal expenses associated with arbitration proceedings related to a contractual dispute with a former co-manufacturer and $0.5 million in costs related to the partial lease termination of a portion of the Company\u2019s Campus Headquarters.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 12881,
       "end": 12886,
       "old": "$38.8",
@@ -125,15 +53,6 @@
       "context": "Loss from operations in the second quarter of 2025 was $38.8 million, compared to $33.9 million in the year-ago period.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 13572,
-      "end": 13578,
-      "old": "$4,478",
-      "new": null,
-      "context": "| Certain non-routine SG&A expenses | $4,478 |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 13889,
@@ -368,42 +287,6 @@
       "context": "| Prepaid expenses and other current assets | (4,553) | (2,450) |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 48303,
-      "end": 48305,
-      "old": "$\u2014",
-      "new": null,
-      "context": "| Interest | $\u2014 | $\u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 48308,
-      "end": 48310,
-      "old": "$\u2014",
-      "new": null,
-      "context": "| Interest | $\u2014 | $\u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 48323,
-      "end": 48325,
-      "old": "$2",
-      "new": null,
-      "context": "| Taxes | $2 | $16 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 48328,
-      "end": 48331,
-      "old": "$16",
-      "new": null,
-      "context": "| Taxes | $2 | $16 |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 53533,
@@ -676,10 +559,90 @@
       "checkable_exact": true
     }
   ],
+  "unpaired": [
+    {
+      "start": 1023,
+      "end": 1027,
+      "old": "$4.5",
+      "context": "\u25e6Loss from operations included the following charges recorded in operating expenses: $4.5 million in certain non-routine SG&A expenses; $2.5 million in incremental legal expenses associated with arbitration proceedings related to a previously-disclosed contractual dispute with a former co-manufacturer; and $0.5 million in costs related to a partial lease termination of a portion of the Company\u2019s campus headquarters building in El Segundo, California (the \u201cCampus Headquarters\u201d)."
+    },
+    {
+      "start": 1246,
+      "end": 1250,
+      "old": "$0.5",
+      "context": "\u25e6Loss from operations included the following charges recorded in operating expenses: $4.5 million in certain non-routine SG&A expenses; $2.5 million in incremental legal expenses associated with arbitration proceedings related to a previously-disclosed contractual dispute with a former co-manufacturer; and $0.5 million in costs related to a partial lease termination of a portion of the Company\u2019s campus headquarters building in El Segundo, California (the \u201cCampus Headquarters\u201d)."
+    },
+    {
+      "start": 1436,
+      "end": 1441,
+      "old": "$33.2",
+      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period."
+    },
+    {
+      "start": 1454,
+      "end": 1459,
+      "old": "$0.43",
+      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period."
+    },
+    {
+      "start": 1502,
+      "end": 1507,
+      "old": "$34.5",
+      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period."
+    },
+    {
+      "start": 1520,
+      "end": 1525,
+      "old": "$0.53",
+      "context": "\u2022Net loss was $33.2 million, or $0.43 per common share, compared to net loss of $34.5 million, or $0.53 per common share, in the year-ago period."
+    },
+    {
+      "start": 1601,
+      "end": 1605,
+      "old": "$9.2",
+      "context": "\u25e6Net loss in aggregate included $9.2 million in expenses related to the suspension and substantial cessation of the Company\u2019s operational activities in China, certain non-routine SG&A expenses, incremental arbitration-related legal expenses, and costs"
+    },
+    {
+      "start": 12332,
+      "end": 12336,
+      "old": "$4.5",
+      "context": "Operating expenses in the second quarter of 2025 included $4.5 million in certain non-routine SG&A expenses, $2.5 million in incremental legal expenses associated with arbitration proceedings related to a contractual dispute with a former co-manufacturer and $0.5 million in costs related to the partial lease termination of a portion of the Company\u2019s Campus Headquarters."
+    },
+    {
+      "start": 13572,
+      "end": 13578,
+      "old": "$4,478",
+      "context": "| Certain non-routine SG&A expenses | $4,478 |"
+    },
+    {
+      "start": 48303,
+      "end": 48305,
+      "old": "$\u2014",
+      "context": "| Interest | $\u2014 | $\u2014 |"
+    },
+    {
+      "start": 48308,
+      "end": 48310,
+      "old": "$\u2014",
+      "context": "| Interest | $\u2014 | $\u2014 |"
+    },
+    {
+      "start": 48323,
+      "end": 48325,
+      "old": "$2",
+      "context": "| Taxes | $2 | $16 |"
+    },
+    {
+      "start": 48328,
+      "end": 48331,
+      "old": "$16",
+      "context": "| Taxes | $2 | $16 |"
+    }
+  ],
   "n_numeric_tokens": 583,
   "share_changed": 0.1286,
   "review_reasons": [
-    "note mentions numbers in neither the diff nor the revision: 12, 24",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "note mentions numbers in neither the diff nor the revision: 12, 24"
   ]
 }

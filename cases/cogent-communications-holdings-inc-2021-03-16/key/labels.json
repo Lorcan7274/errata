@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 15658,
-      "end": 15661,
-      "old": "000",
-      "new": null,
-      "context": "| Metric ($ in 000\u2019s, except share and per share data) \u2013 unaudited |  |  |  |  |  |  |  |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 43568,
       "end": 43576,
       "old": "(34,460)",
@@ -19,7 +10,15 @@
       "checkable_exact": false
     }
   ],
-  "n_numeric_tokens": 1467,
+  "unpaired": [
+    {
+      "start": 15658,
+      "end": 15661,
+      "old": "000",
+      "context": "| Metric ($ in 000\u2019s, except share and per share data) \u2013 unaudited |  |  |  |  |  |  |  |  |"
+    }
+  ],
+  "n_numeric_tokens": 1460,
   "share_changed": 0.0014,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"

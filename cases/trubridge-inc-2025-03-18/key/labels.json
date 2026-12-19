@@ -613,15 +613,6 @@
       "checkable_exact": true
     },
     {
-      "start": 16611,
-      "end": 16619,
-      "old": "$434,422",
-      "new": null,
-      "context": "| Total liabilities and stockholders' equity | $394,432 | $434,422 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 16930,
       "end": 16939,
       "old": "$(23,084)",
@@ -773,15 +764,6 @@
       "context": "| Total | $17,240 | $11,984 | $53,090 | $47,576 |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 22331,
-      "end": 22338,
-      "old": "$47,576",
-      "new": null,
-      "context": "| Total | $17,240 | $11,984 | $53,090 | $47,576 |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 22618,
@@ -955,15 +937,6 @@
       "checkable_exact": true
     },
     {
-      "start": 23645,
-      "end": 23650,
-      "old": "14.0%",
-      "new": null,
-      "context": "| Adjusted EBITDA Margin | 19.7% | 14.0% | 15.7% | 14.0% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 24083,
       "end": 24091,
       "old": "$(5,710)",
@@ -1058,15 +1031,6 @@
       "end": 25047,
       "old": "$0.24",
       "new": "$0.43",
-      "context": "| Non-GAAP EPS | $0.05 | $0.36 | $0.24 | $1.79 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 25050,
-      "end": 25055,
-      "old": "$1.79",
-      "new": null,
       "context": "| Non-GAAP EPS | $0.05 | $0.36 | $0.24 | $1.79 |",
       "checkable": false,
       "checkable_exact": false
@@ -1169,15 +1133,38 @@
       "context": "| Total Patient Care revenues | $32,708 | $34,912 | $123,098 | $145,506 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 16611,
+      "end": 16619,
+      "old": "$434,422",
+      "context": "| Total liabilities and stockholders' equity | $394,432 | $434,422 |"
+    },
+    {
+      "start": 22331,
+      "end": 22338,
+      "old": "$47,576",
+      "context": "| Total | $17,240 | $11,984 | $53,090 | $47,576 |"
+    },
+    {
+      "start": 23645,
+      "end": 23650,
+      "old": "14.0%",
+      "context": "| Adjusted EBITDA Margin | 19.7% | 14.0% | 15.7% | 14.0% |"
+    },
+    {
+      "start": 25050,
+      "end": 25055,
+      "old": "$1.79",
+      "context": "| Non-GAAP EPS | $0.05 | $0.36 | $0.24 | $1.79 |"
     },
     {
       "start": 25807,
       "end": 25815,
       "old": "$145,506",
-      "new": null,
-      "context": "| Total Patient Care revenues | $32,708 | $34,912 | $123,098 | $145,506 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Total Patient Care revenues | $32,708 | $34,912 | $123,098 | $145,506 |"
     }
   ],
   "n_numeric_tokens": 513,

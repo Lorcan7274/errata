@@ -10,60 +10,6 @@
       "checkable_exact": true
     },
     {
-      "start": 35827,
-      "end": 35830,
-      "old": "158",
-      "new": null,
-      "context": "| Net increase (decrease) in cash, cash equivalents, and restricted cash | 158 | (100) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 35833,
-      "end": 35838,
-      "old": "(100)",
-      "new": null,
-      "context": "| Net increase (decrease) in cash, cash equivalents, and restricted cash | 158 | (100) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 35911,
-      "end": 35916,
-      "old": "3,082",
-      "new": null,
-      "context": "| Cash, cash equivalents and restricted cash at beginning of period | 3,082 | 2,096 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 35919,
-      "end": 35924,
-      "old": "2,096",
-      "new": null,
-      "context": "| Cash, cash equivalents and restricted cash at beginning of period | 3,082 | 2,096 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 35991,
-      "end": 35997,
-      "old": "$3,240",
-      "new": null,
-      "context": "| Cash, cash equivalents and restricted cash at end of period | $3,240 | $1,996 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 36000,
-      "end": 36006,
-      "old": "$1,996",
-      "new": null,
-      "context": "| Cash, cash equivalents and restricted cash at end of period | $3,240 | $1,996 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 36167,
       "end": 36175,
       "old": "$(1,057)",
@@ -116,6 +62,44 @@
       "context": "|  | Adjusted free cash flow (adjusted negative free cash flow) | $(776) | $210 |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 35827,
+      "end": 35830,
+      "old": "158",
+      "context": "| Net increase (decrease) in cash, cash equivalents, and restricted cash | 158 | (100) |"
+    },
+    {
+      "start": 35833,
+      "end": 35838,
+      "old": "(100)",
+      "context": "| Net increase (decrease) in cash, cash equivalents, and restricted cash | 158 | (100) |"
+    },
+    {
+      "start": 35911,
+      "end": 35916,
+      "old": "3,082",
+      "context": "| Cash, cash equivalents and restricted cash at beginning of period | 3,082 | 2,096 |"
+    },
+    {
+      "start": 35919,
+      "end": 35924,
+      "old": "2,096",
+      "context": "| Cash, cash equivalents and restricted cash at beginning of period | 3,082 | 2,096 |"
+    },
+    {
+      "start": 35991,
+      "end": 35997,
+      "old": "$3,240",
+      "context": "| Cash, cash equivalents and restricted cash at end of period | $3,240 | $1,996 |"
+    },
+    {
+      "start": 36000,
+      "end": 36006,
+      "old": "$1,996",
+      "context": "| Cash, cash equivalents and restricted cash at end of period | $3,240 | $1,996 |"
     }
   ],
   "n_numeric_tokens": 1142,

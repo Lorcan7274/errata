@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 108,
-      "end": 113,
-      "old": "$0.14",
-      "new": null,
-      "context": "Meridian Corporation Reports First Quarter 2026 Results and Announces a Quarterly Dividend of $0.14 per Common Share.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 426,
       "end": 432,
       "old": "$4,714",
@@ -89,42 +80,6 @@
       "context": "\u2022Commercial loans, excluding leases, increased $17.9 million, or 1% from prior quarter.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 1717,
-      "end": 1721,
-      "old": "$4.7",
-      "new": null,
-      "context": "\u201cMeridian\u2019s first quarter 2026 earnings totaled $4.7 million, nearly doubling from Q1'2025, resulting from continued improvement in the net interest margin to 3.82% for the first quarter 2026 from 3.46% in Q1'2025.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1828,
-      "end": 1833,
-      "old": "3.82%",
-      "new": null,
-      "context": "\u201cMeridian\u2019s first quarter 2026 earnings totaled $4.7 million, nearly doubling from Q1'2025, resulting from continued improvement in the net interest margin to 3.82% for the first quarter 2026 from 3.46% in Q1'2025.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1866,
-      "end": 1871,
-      "old": "3.46%",
-      "new": null,
-      "context": "\u201cMeridian\u2019s first quarter 2026 earnings totaled $4.7 million, nearly doubling from Q1'2025, resulting from continued improvement in the net interest margin to 3.82% for the first quarter 2026 from 3.46% in Q1'2025.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2306,
-      "end": 2309,
-      "old": "20%",
-      "new": null,
-      "context": "Pre\u2011provision net revenue increased nearly 20% year over year, underscoring the durability of our underlying operating performance.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 3672,
@@ -503,15 +458,6 @@
       "context": "Non-performing loans increased $656 thousand, to $55.7 million at March 31, 2026 compared to $55.1 million at December 31, 2025, with increases coming from commercial mortgage, land development, and commercial non-performing loans, partially offset by a decrease in non-performing SBA loans, residential mortgage loans, and construction loans.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 16228,
-      "end": 16233,
-      "old": "2.50%",
-      "new": null,
-      "context": "Despite these changes in non-performing loans, the ratio of non-performing loans to total loans as of March 31, 2026 was unchanged from December 31, 2025 at 2.50%.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 16343,
@@ -1153,10 +1099,48 @@
       "checkable_exact": false
     }
   ],
+  "unpaired": [
+    {
+      "start": 108,
+      "end": 113,
+      "old": "$0.14",
+      "context": "Meridian Corporation Reports First Quarter 2026 Results and Announces a Quarterly Dividend of $0.14 per Common Share."
+    },
+    {
+      "start": 1717,
+      "end": 1721,
+      "old": "$4.7",
+      "context": "\u201cMeridian\u2019s first quarter 2026 earnings totaled $4.7 million, nearly doubling from Q1'2025, resulting from continued improvement in the net interest margin to 3.82% for the first quarter 2026 from 3.46% in Q1'2025."
+    },
+    {
+      "start": 1828,
+      "end": 1833,
+      "old": "3.82%",
+      "context": "\u201cMeridian\u2019s first quarter 2026 earnings totaled $4.7 million, nearly doubling from Q1'2025, resulting from continued improvement in the net interest margin to 3.82% for the first quarter 2026 from 3.46% in Q1'2025."
+    },
+    {
+      "start": 1866,
+      "end": 1871,
+      "old": "3.46%",
+      "context": "\u201cMeridian\u2019s first quarter 2026 earnings totaled $4.7 million, nearly doubling from Q1'2025, resulting from continued improvement in the net interest margin to 3.82% for the first quarter 2026 from 3.46% in Q1'2025."
+    },
+    {
+      "start": 2306,
+      "end": 2309,
+      "old": "20%",
+      "context": "Pre\u2011provision net revenue increased nearly 20% year over year, underscoring the durability of our underlying operating performance."
+    },
+    {
+      "start": 16228,
+      "end": 16233,
+      "old": "2.50%",
+      "context": "Despite these changes in non-performing loans, the ratio of non-performing loans to total loans as of March 31, 2026 was unchanged from December 31, 2025 at 2.50%."
+    }
+  ],
   "n_numeric_tokens": 1118,
   "share_changed": 0.1145,
   "review_reasons": [
-    "note mentions numbers in neither the diff nor the revision: 190000, 2.7",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "note mentions numbers in neither the diff nor the revision: 190000, 2.7"
   ]
 }

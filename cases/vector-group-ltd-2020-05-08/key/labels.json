@@ -19,24 +19,6 @@
       "checkable_exact": true
     },
     {
-      "start": 10539,
-      "end": 10547,
-      "old": "(58,252)",
-      "new": null,
-      "context": "| Impairments of goodwill and intangible assets | (58,252) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 10550,
-      "end": 10551,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Impairments of goodwill and intangible assets | (58,252) | \u2014 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 15736,
       "end": 15744,
       "old": "$241,893",
@@ -71,6 +53,20 @@
       "context": "| Total adjustments | 990 | \u2014 | \u2014 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 10539,
+      "end": 10547,
+      "old": "(58,252)",
+      "context": "| Impairments of goodwill and intangible assets | (58,252) | \u2014 |"
+    },
+    {
+      "start": 10550,
+      "end": 10551,
+      "old": "\u2014",
+      "context": "| Impairments of goodwill and intangible assets | (58,252) | \u2014 |"
     }
   ],
   "n_numeric_tokens": 321,

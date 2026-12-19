@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "start": 87,
-      "end": 92,
-      "old": "$23.1",
-      "new": null,
-      "context": "Announces Net Income for First Quarter 2020 of $23.1 Million and Total Assets of $10.01 Billion**",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 121,
-      "end": 127,
-      "old": "$10.01",
-      "new": null,
-      "context": "Announces Net Income for First Quarter 2020 of $23.1 Million and Total Assets of $10.01 Billion**",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 1682,
       "end": 1688,
       "old": "$10.01",
@@ -703,10 +685,24 @@
       "checkable_exact": true
     }
   ],
+  "unpaired": [
+    {
+      "start": 87,
+      "end": 92,
+      "old": "$23.1",
+      "context": "Announces Net Income for First Quarter 2020 of $23.1 Million and Total Assets of $10.01 Billion**"
+    },
+    {
+      "start": 121,
+      "end": 127,
+      "old": "$10.01",
+      "context": "Announces Net Income for First Quarter 2020 of $23.1 Million and Total Assets of $10.01 Billion**"
+    }
+  ],
   "n_numeric_tokens": 1016,
   "share_changed": 0.0768,
   "review_reasons": [
-    "note mentions numbers in neither the diff nor the revision: 112.2, 705, 90.3",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "note mentions numbers in neither the diff nor the revision: 112.2, 705, 90.3"
   ]
 }

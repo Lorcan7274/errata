@@ -1,87 +1,6 @@
 {
   "entries": [
     {
-      "start": 18222,
-      "end": 18224,
-      "old": "13",
-      "new": null,
-      "context": "| Special items | 13 | (186) | (106.8) |  | 57 | (841) | 106.8 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 18716,
-      "end": 18717,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Gain on investments, net | \u2014 | 54 | (100.7) |  | (4) | 54 | (107.9) |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20381,
-      "end": 20382,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Aircraft utilization (hours per day) | 10.1 | 10.1 | \u2014 |  | 10.1 | 8.3 | 21.7 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20615,
-      "end": 20620,
-      "old": "14.89",
-      "new": null,
-      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20623,
-      "end": 20628,
-      "old": "11.48",
-      "new": null,
-      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20631,
-      "end": 20635,
-      "old": "29.7",
-      "new": null,
-      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20641,
-      "end": 20646,
-      "old": "13.17",
-      "new": null,
-      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20649,
-      "end": 20654,
-      "old": "10.06",
-      "new": null,
-      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 20657,
-      "end": 20661,
-      "old": "30.9",
-      "new": null,
-      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 20695,
       "end": 20700,
       "old": "15.80",
@@ -145,137 +64,11 @@
       "checkable_exact": false
     },
     {
-      "start": 26195,
-      "end": 26196,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Special items | 13 | 0.08 | \u2014 | \u2014 | 57 | 0.12 | 14 | 0.03 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 26199,
-      "end": 26200,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Special items | 13 | 0.08 | \u2014 | \u2014 | 57 | 0.12 | 14 | 0.03 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28172,
-      "end": 28173,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Less: Special items | 13 | \u2014 | 57 | 14 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 28257,
       "end": 28263,
       "old": "$7,027",
       "new": "7.027",
       "context": "| Total operating expenses excluding special items | $2,410 | $1,839 | $7,027 | $5,476 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28366,
-      "end": 28367,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Add back: Special items | 13 | \u2014 | 57 | 14 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28507,
-      "end": 28511,
-      "old": "5.9%",
-      "new": null,
-      "context": "| Operating margin excluding special items | 5.9% | 11.8% | (4.2)% | 9.7% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28639,
-      "end": 28640,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Add back: Special items | 13 | \u2014 | 57 | 14 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 28694,
-      "end": 28696,
-      "old": "$\u2014",
-      "new": null,
-      "context": "| Less: Net gain (loss) on investments | $\u2014 | 15 | $(4) | 15 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 29036,
-      "end": 29037,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Add back: Special items | 13 | \u2014 | 57 | 14 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 29118,
-      "end": 29119,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Less: Income tax (expense) benefit related to special items | 1 | \u2014 | 7 | 3 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 29171,
-      "end": 29172,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Less: Net gain (loss) on investments | \u2014 | 15 | $(4) | 15 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 29272,
-      "end": 29273,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Less: Income tax (expense) benefit related to net gain (loss) on investment | \u2014 | (4) | $\u2014 | (4) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 29282,
-      "end": 29284,
-      "old": "$\u2014",
-      "new": null,
-      "context": "| Less: Income tax (expense) benefit related to net gain (loss) on investment | \u2014 | (4) | $\u2014 | (4) |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 29544,
-      "end": 29545,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Add back: Special items, net of tax | 0.03 | \u2014 | 0.16 | 0.03 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 29615,
-      "end": 29617,
-      "old": "$\u2014",
-      "new": null,
-      "context": "| Less: Net gain (loss) on investments, net of tax | $\u2014 | 0.04 | $(0.01) | 0.04 |",
       "checkable": false,
       "checkable_exact": false
     },
@@ -298,24 +91,6 @@
       "checkable_exact": false
     },
     {
-      "start": 29840,
-      "end": 29841,
-      "old": "\u2014",
-      "new": null,
-      "context": "| Add back: Special items, net of tax | 0.03 | \u2014 | 0.16 | 0.03 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 29903,
-      "end": 29905,
-      "old": "$\u2014",
-      "new": null,
-      "context": "| Less: Net gain on investment, net of tax | $\u2014 | 0.04 | $(0.01) | 0.03 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 30909,
       "end": 30915,
       "old": "$3,652",
@@ -323,6 +98,158 @@
       "context": "| Long-term debt and finance leases | $3,235 | $3,652 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 18222,
+      "end": 18224,
+      "old": "13",
+      "context": "| Special items | 13 | (186) | (106.8) |  | 57 | (841) | 106.8 |  |"
+    },
+    {
+      "start": 18716,
+      "end": 18717,
+      "old": "\u2014",
+      "context": "| Gain on investments, net | \u2014 | 54 | (100.7) |  | (4) | 54 | (107.9) |  |"
+    },
+    {
+      "start": 20381,
+      "end": 20382,
+      "old": "\u2014",
+      "context": "| Aircraft utilization (hours per day) | 10.1 | 10.1 | \u2014 |  | 10.1 | 8.3 | 21.7 |  |"
+    },
+    {
+      "start": 20615,
+      "end": 20620,
+      "old": "14.89",
+      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |"
+    },
+    {
+      "start": 20623,
+      "end": 20628,
+      "old": "11.48",
+      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |"
+    },
+    {
+      "start": 20631,
+      "end": 20635,
+      "old": "29.7",
+      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |"
+    },
+    {
+      "start": 20641,
+      "end": 20646,
+      "old": "13.17",
+      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |"
+    },
+    {
+      "start": 20649,
+      "end": 20654,
+      "old": "10.06",
+      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |"
+    },
+    {
+      "start": 20657,
+      "end": 20661,
+      "old": "30.9",
+      "context": "| Passenger revenue per ASM (cents) | 14.89 | 11.48 | 29.7 |  | 13.17 | 10.06 | 30.9 |  |"
+    },
+    {
+      "start": 26195,
+      "end": 26196,
+      "old": "\u2014",
+      "context": "| Special items | 13 | 0.08 | \u2014 | \u2014 | 57 | 0.12 | 14 | 0.03 |"
+    },
+    {
+      "start": 26199,
+      "end": 26200,
+      "old": "\u2014",
+      "context": "| Special items | 13 | 0.08 | \u2014 | \u2014 | 57 | 0.12 | 14 | 0.03 |"
+    },
+    {
+      "start": 28172,
+      "end": 28173,
+      "old": "\u2014",
+      "context": "| Less: Special items | 13 | \u2014 | 57 | 14 |"
+    },
+    {
+      "start": 28366,
+      "end": 28367,
+      "old": "\u2014",
+      "context": "| Add back: Special items | 13 | \u2014 | 57 | 14 |"
+    },
+    {
+      "start": 28507,
+      "end": 28511,
+      "old": "5.9%",
+      "context": "| Operating margin excluding special items | 5.9% | 11.8% | (4.2)% | 9.7% |"
+    },
+    {
+      "start": 28639,
+      "end": 28640,
+      "old": "\u2014",
+      "context": "| Add back: Special items | 13 | \u2014 | 57 | 14 |"
+    },
+    {
+      "start": 28694,
+      "end": 28696,
+      "old": "$\u2014",
+      "context": "| Less: Net gain (loss) on investments | $\u2014 | 15 | $(4) | 15 |"
+    },
+    {
+      "start": 29036,
+      "end": 29037,
+      "old": "\u2014",
+      "context": "| Add back: Special items | 13 | \u2014 | 57 | 14 |"
+    },
+    {
+      "start": 29118,
+      "end": 29119,
+      "old": "\u2014",
+      "context": "| Less: Income tax (expense) benefit related to special items | 1 | \u2014 | 7 | 3 |"
+    },
+    {
+      "start": 29171,
+      "end": 29172,
+      "old": "\u2014",
+      "context": "| Less: Net gain (loss) on investments | \u2014 | 15 | $(4) | 15 |"
+    },
+    {
+      "start": 29272,
+      "end": 29273,
+      "old": "\u2014",
+      "context": "| Less: Income tax (expense) benefit related to net gain (loss) on investment | \u2014 | (4) | $\u2014 | (4) |"
+    },
+    {
+      "start": 29282,
+      "end": 29284,
+      "old": "$\u2014",
+      "context": "| Less: Income tax (expense) benefit related to net gain (loss) on investment | \u2014 | (4) | $\u2014 | (4) |"
+    },
+    {
+      "start": 29544,
+      "end": 29545,
+      "old": "\u2014",
+      "context": "| Add back: Special items, net of tax | 0.03 | \u2014 | 0.16 | 0.03 |"
+    },
+    {
+      "start": 29615,
+      "end": 29617,
+      "old": "$\u2014",
+      "context": "| Less: Net gain (loss) on investments, net of tax | $\u2014 | 0.04 | $(0.01) | 0.04 |"
+    },
+    {
+      "start": 29840,
+      "end": 29841,
+      "old": "\u2014",
+      "context": "| Add back: Special items, net of tax | 0.03 | \u2014 | 0.16 | 0.03 |"
+    },
+    {
+      "start": 29903,
+      "end": 29905,
+      "old": "$\u2014",
+      "context": "| Less: Net gain on investment, net of tax | $\u2014 | 0.04 | $(0.01) | 0.03 |"
     }
   ],
   "n_numeric_tokens": 501,

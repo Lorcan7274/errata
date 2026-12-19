@@ -109,24 +109,6 @@
       "checkable_exact": true
     },
     {
-      "start": 14716,
-      "end": 14719,
-      "old": "482",
-      "new": null,
-      "context": "| Interest income and other, net | 482 | 434 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 14722,
-      "end": 14725,
-      "old": "434",
-      "new": null,
-      "context": "| Interest income and other, net | 482 | 434 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 14756,
       "end": 14759,
       "old": "482",
@@ -197,6 +179,20 @@
       "context": "| Accrued liabilities | 26 | (565) |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 14716,
+      "end": 14719,
+      "old": "482",
+      "context": "| Interest income and other, net | 482 | 434 |"
+    },
+    {
+      "start": 14722,
+      "end": 14725,
+      "old": "434",
+      "context": "| Interest income and other, net | 482 | 434 |"
     }
   ],
   "n_numeric_tokens": 151,

@@ -442,51 +442,6 @@
       "checkable_exact": false
     },
     {
-      "start": 7481,
-      "end": 7483,
-      "old": "10",
-      "new": null,
-      "context": "The number to call for this interactive teleconference is (877) 407-9210 (at least 10 minutes prior to the scheduled time for the call).",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 7683,
-      "end": 7687,
-      "old": "2146",
-      "new": null,
-      "context": "live webcast of the call by visiting https//www.webcaster4.com/Webcast/Page/2146/33412.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 7688,
-      "end": 7693,
-      "old": "33412",
-      "new": null,
-      "context": "live webcast of the call by visiting https//www.webcaster4.com/Webcast/Page/2146/33412.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 8028,
-      "end": 8033,
-      "old": "33412",
-      "new": null,
-      "context": "ID #33412.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 8176,
-      "end": 8177,
-      "old": "5",
-      "new": null,
-      "context": "A transcript of the conference call will be made available under the Investor Relations section of the Astec Industries, Inc. website within 5 business days after the call.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 11137,
       "end": 11144,
       "old": "124,103",
@@ -1655,6 +1610,38 @@
       "context": "| Free Cash Flow | 90,287 | (7,413) | 82,874 |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 7481,
+      "end": 7483,
+      "old": "10",
+      "context": "The number to call for this interactive teleconference is (877) 407-9210 (at least 10 minutes prior to the scheduled time for the call)."
+    },
+    {
+      "start": 7683,
+      "end": 7687,
+      "old": "2146",
+      "context": "live webcast of the call by visiting https//www.webcaster4.com/Webcast/Page/2146/33412."
+    },
+    {
+      "start": 7688,
+      "end": 7693,
+      "old": "33412",
+      "context": "live webcast of the call by visiting https//www.webcaster4.com/Webcast/Page/2146/33412."
+    },
+    {
+      "start": 8028,
+      "end": 8033,
+      "old": "33412",
+      "context": "ID #33412."
+    },
+    {
+      "start": 8176,
+      "end": 8177,
+      "old": "5",
+      "context": "A transcript of the conference call will be made available under the Investor Relations section of the Astec Industries, Inc. website within 5 business days after the call."
     }
   ],
   "n_numeric_tokens": 549,

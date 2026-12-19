@@ -73,15 +73,6 @@
       "checkable_exact": true
     },
     {
-      "start": 1921,
-      "end": 1925,
-      "old": "$0.7",
-      "new": null,
-      "context": "These decreases were partially offset by a loss on a historic rehabilitation tax credit and a corresponding income tax reduction, resulting in a net benefit of $0.7 million in the fourth quarter of 2019.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 1995,
       "end": 2001,
       "old": "12.52%",
@@ -89,24 +80,6 @@
       "context": "Return on average equity was 12.52% for the fourth quarter of 2019, compared with 14.29% in the third quarter of 2019 and 13.86% in the fourth quarter of 2018.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 3669,
-      "end": 3670,
-      "old": "2",
-      "new": null,
-      "context": "Page 2 of 10",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 3674,
-      "end": 3676,
-      "old": "10",
-      "new": null,
-      "context": "Page 2 of 10",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 6869,
@@ -145,33 +118,6 @@
       "checkable_exact": true
     },
     {
-      "start": 7658,
-      "end": 7662,
-      "old": "$0.9",
-      "new": null,
-      "context": "The fourth quarter of 2019 included a $0.8 million loss on an investment in a historic rehabilitation tax credit compared with $0.9 million loss in the prior-year period.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 9361,
-      "end": 9362,
-      "old": "4",
-      "new": null,
-      "context": "Page 4 of 10",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 9366,
-      "end": 9368,
-      "old": "10",
-      "new": null,
-      "context": "Page 4 of 10",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 9776,
       "end": 9781,
       "old": "75.8%",
@@ -197,15 +143,6 @@
       "context": "During the fourth quarter 2019 the Company recognized an income tax benefit of $0.6 million, representing an effective tax rate of -15.2%, compared with $0.2 million, or -4.6%, in the prior year\u2019s fourth quarter.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 10541,
-      "end": 10546,
-      "old": "18.9%",
-      "new": null,
-      "context": "Excluding the impact of historic tax credit transactions, the fourth quarter 2019 effective tax rate was 18.9% compared with 23.1% in last year\u2019s comparative period.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 10835,
@@ -244,24 +181,6 @@
       "checkable_exact": true
     },
     {
-      "start": 13805,
-      "end": 13806,
-      "old": "5",
-      "new": null,
-      "context": "Page 5 of 10",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 13810,
-      "end": 13812,
-      "old": "10",
-      "new": null,
-      "context": "Page 5 of 10",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 14219,
       "end": 14224,
       "old": "68.9%",
@@ -289,15 +208,6 @@
       "checkable_exact": true
     },
     {
-      "start": 14612,
-      "end": 14617,
-      "old": "23.1%",
-      "new": null,
-      "context": "Excluding the impact of the 2019 and 2018 historic tax credit transactions, the effective tax rate was 23.1% and 18.8%, respectively.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 14820,
       "end": 14826,
       "old": "10.39%",
@@ -312,33 +222,6 @@
       "old": "$30.29",
       "new": "$30.11",
       "context": "Book value per share increased to $30.29 from $29.44 at September 30, 2019 and $27.13 at December 31, 2018.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17267,
-      "end": 17275,
-      "old": "13697526",
-      "new": null,
-      "context": "To listen to the archived call, dial (412) 317-6671 and enter conference ID number 13697526, or access the webcast replay at www.evansbancorp.com, where a transcript will be posted once available.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17460,
-      "end": 17461,
-      "old": "6",
-      "new": null,
-      "context": "Page 6 of 10",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 17465,
-      "end": 17467,
-      "old": "10",
-      "new": null,
-      "context": "Page 6 of 10",
       "checkable": false,
       "checkable_exact": false
     },
@@ -638,6 +521,86 @@
       "context": "| Return on average stockholders' equity | 12.70% | 13.20% |  |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 1921,
+      "end": 1925,
+      "old": "$0.7",
+      "context": "These decreases were partially offset by a loss on a historic rehabilitation tax credit and a corresponding income tax reduction, resulting in a net benefit of $0.7 million in the fourth quarter of 2019."
+    },
+    {
+      "start": 3669,
+      "end": 3670,
+      "old": "2",
+      "context": "Page 2 of 10"
+    },
+    {
+      "start": 3674,
+      "end": 3676,
+      "old": "10",
+      "context": "Page 2 of 10"
+    },
+    {
+      "start": 7658,
+      "end": 7662,
+      "old": "$0.9",
+      "context": "The fourth quarter of 2019 included a $0.8 million loss on an investment in a historic rehabilitation tax credit compared with $0.9 million loss in the prior-year period."
+    },
+    {
+      "start": 9361,
+      "end": 9362,
+      "old": "4",
+      "context": "Page 4 of 10"
+    },
+    {
+      "start": 9366,
+      "end": 9368,
+      "old": "10",
+      "context": "Page 4 of 10"
+    },
+    {
+      "start": 10541,
+      "end": 10546,
+      "old": "18.9%",
+      "context": "Excluding the impact of historic tax credit transactions, the fourth quarter 2019 effective tax rate was 18.9% compared with 23.1% in last year\u2019s comparative period."
+    },
+    {
+      "start": 13805,
+      "end": 13806,
+      "old": "5",
+      "context": "Page 5 of 10"
+    },
+    {
+      "start": 13810,
+      "end": 13812,
+      "old": "10",
+      "context": "Page 5 of 10"
+    },
+    {
+      "start": 14612,
+      "end": 14617,
+      "old": "23.1%",
+      "context": "Excluding the impact of the 2019 and 2018 historic tax credit transactions, the effective tax rate was 23.1% and 18.8%, respectively."
+    },
+    {
+      "start": 17267,
+      "end": 17275,
+      "old": "13697526",
+      "context": "To listen to the archived call, dial (412) 317-6671 and enter conference ID number 13697526, or access the webcast replay at www.evansbancorp.com, where a transcript will be posted once available."
+    },
+    {
+      "start": 17460,
+      "end": 17461,
+      "old": "6",
+      "context": "Page 6 of 10"
+    },
+    {
+      "start": 17465,
+      "end": 17467,
+      "old": "10",
+      "context": "Page 6 of 10"
     }
   ],
   "n_numeric_tokens": 748,

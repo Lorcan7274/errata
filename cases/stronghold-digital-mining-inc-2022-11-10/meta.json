@@ -38,7 +38,7 @@
   "needs_review": true,
   "review_reasons": [
     "18% of numeric tokens changed",
-    "note mentions numbers in neither the diff nor the revision: 8",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "note mentions numbers in neither the diff nor the revision: 8"
   ]
 }

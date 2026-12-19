@@ -37,15 +37,6 @@
       "checkable_exact": false
     },
     {
-      "start": 3858,
-      "end": 3862,
-      "old": "$7.7",
-      "new": null,
-      "context": "The decrease in SG&A expenses was primarily due to a $7.7 million gain in connection with the dissolution of a joint venture, partially offset by higher factory start-up costs.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 4008,
       "end": 4014,
       "old": "(2.6)%",
@@ -161,6 +152,14 @@
       "context": "| Total Adjustments | 7.3% |  | 4.8% |  | 4.2% |  | (8.7)% |  | 1.8% |  |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 3858,
+      "end": 3862,
+      "old": "$7.7",
+      "context": "The decrease in SG&A expenses was primarily due to a $7.7 million gain in connection with the dissolution of a joint venture, partially offset by higher factory start-up costs."
     }
   ],
   "n_numeric_tokens": 617,

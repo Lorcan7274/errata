@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 19,
-      "end": 21,
-      "old": "31",
-      "new": "18",
-      "context": "JULY 31, 2025",
-      "checkable": true,
-      "checkable_exact": true
-    },
-    {
       "start": 1315,
       "end": 1320,
       "old": "$14.7",
@@ -82,15 +73,6 @@
       "checkable_exact": true
     },
     {
-      "start": 4046,
-      "end": 4052,
-      "old": "181.0%",
-      "new": null,
-      "context": "\u2022Net (loss) income for the three months ended June 30, 2025 and 2024 was $(5.8) million and $7.2 million respectively, a decrease of $13.0 million or 181.0%.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 4124,
       "end": 4131,
       "old": "$(12.0)",
@@ -107,15 +89,6 @@
       "context": "Net (loss) income for the six months ended June 30, 2025 and 2024 was $(12.0) million and $9.5 million, respectively, a decrease of $21.5 million or 226.1%.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 4203,
-      "end": 4209,
-      "old": "226.1%",
-      "new": null,
-      "context": "Net (loss) income for the six months ended June 30, 2025 and 2024 was $(12.0) million and $9.5 million, respectively, a decrease of $21.5 million or 226.1%.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 4427,
@@ -595,8 +568,22 @@
       "checkable_exact": false
     }
   ],
-  "n_numeric_tokens": 1024,
-  "share_changed": 0.0645,
+  "unpaired": [
+    {
+      "start": 4046,
+      "end": 4052,
+      "old": "181.0%",
+      "context": "\u2022Net (loss) income for the three months ended June 30, 2025 and 2024 was $(5.8) million and $7.2 million respectively, a decrease of $13.0 million or 181.0%."
+    },
+    {
+      "start": 4203,
+      "end": 4209,
+      "old": "226.1%",
+      "context": "Net (loss) income for the six months ended June 30, 2025 and 2024 was $(12.0) million and $9.5 million, respectively, a decrease of $21.5 million or 226.1%."
+    }
+  ],
+  "n_numeric_tokens": 1023,
+  "share_changed": 0.0635,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"
   ]

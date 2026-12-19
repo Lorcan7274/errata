@@ -161,57 +161,44 @@
       "context": "| Segment Operating Profit (Loss) | $(3,967) | $(15,686) | $216 | $13,403 | $(2,067) | $11,502 | $10,087 | $2,494 | $642 | $13,223 |",
       "checkable": false,
       "checkable_exact": false
-    },
+    }
+  ],
+  "unpaired": [
     {
       "start": 33819,
       "end": 33827,
       "old": "$411,000",
-      "new": null,
-      "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months"
     },
     {
       "start": 33876,
       "end": 33886,
       "old": "$1,194,000",
-      "new": null,
-      "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months"
     },
     {
       "start": 33976,
       "end": 33987,
       "old": "$13,403,000",
-      "new": null,
-      "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months"
     },
     {
       "start": 34012,
       "end": 34020,
       "old": "$995,000",
-      "new": null,
-      "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Expenses of $411,000 for the three months ended January 31, 2025 and $1,194,000 for the twelve months ended January 31, 2025 results in an MTEX Operating Profit (net of $13,403,000 Goodwill Impairment) of $995,000 for the three months"
     },
     {
       "start": 34069,
       "end": 34079,
       "old": "$3,478,000",
-      "new": null,
-      "context": "ended January 31, 2025 and $3,478,000 for the twelve months ended January 31, 2025.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "ended January 31, 2025 and $3,478,000 for the twelve months ended January 31, 2025."
     }
   ],
   "n_numeric_tokens": 786,
   "share_changed": 0.0293,
   "review_reasons": [
-    "note mentions numbers in neither the diff nor the revision: 77000",
-    "some changed numbers have no single counterpart in the revision"
+    "some changed numbers have no single counterpart in the revision",
+    "note mentions numbers in neither the diff nor the revision: 77000"
   ]
 }

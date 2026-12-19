@@ -10,42 +10,6 @@
       "checkable_exact": true
     },
     {
-      "start": 1566,
-      "end": 1572,
-      "old": "(0.35)",
-      "new": null,
-      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 0.26 | 0.61 | (0.35) | (57.4)% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 1575,
-      "end": 1582,
-      "old": "(57.4)%",
-      "new": null,
-      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 0.26 | 0.61 | (0.35) | (57.4)% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2560,
-      "end": 2561,
-      "old": "1",
-      "new": null,
-      "context": "| 1 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 5804,
-      "end": 5805,
-      "old": "2",
-      "new": null,
-      "context": "| 2 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 8243,
       "end": 8244,
       "old": "3",
@@ -62,24 +26,6 @@
       "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 2.92 | 2.69 | 0.23 | 8.6% |",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 8617,
-      "end": 8621,
-      "old": "0.23",
-      "new": null,
-      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 2.92 | 2.69 | 0.23 | 8.6% |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 8624,
-      "end": 8628,
-      "old": "8.6%",
-      "new": null,
-      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 2.92 | 2.69 | 0.23 | 8.6% |",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 15989,
@@ -836,6 +782,44 @@
       "context": "| 19 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 1566,
+      "end": 1572,
+      "old": "(0.35)",
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 0.26 | 0.61 | (0.35) | (57.4)% |"
+    },
+    {
+      "start": 1575,
+      "end": 1582,
+      "old": "(57.4)%",
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 0.26 | 0.61 | (0.35) | (57.4)% |"
+    },
+    {
+      "start": 2560,
+      "end": 2561,
+      "old": "1",
+      "context": "| 1 |"
+    },
+    {
+      "start": 5804,
+      "end": 5805,
+      "old": "2",
+      "context": "| 2 |"
+    },
+    {
+      "start": 8617,
+      "end": 8621,
+      "old": "0.23",
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 2.92 | 2.69 | 0.23 | 8.6% |"
+    },
+    {
+      "start": 8624,
+      "end": 8628,
+      "old": "8.6%",
+      "context": "| Income from continuing operations attributable to Encompass Health per diluted share | 2.92 | 2.69 | 0.23 | 8.6% |"
     }
   ],
   "n_numeric_tokens": 1063,

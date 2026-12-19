@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "start": 11548,
-      "end": 11554,
-      "old": "$127.0",
-      "new": null,
-      "context": "| Income from continuing operations as reported | 33.5 | 26.4 | 87.2 | 61.5 | $127.0 to $132.0 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 11618,
       "end": 11622,
       "old": "39.0",
@@ -62,6 +53,14 @@
       "context": "| Depreciation and amortization | 17.2 | 15.3 | 47.5 | 43.1 | 69.0 to 70.0 |",
       "checkable": false,
       "checkable_exact": false
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 11548,
+      "end": 11554,
+      "old": "$127.0",
+      "context": "| Income from continuing operations as reported | 33.5 | 26.4 | 87.2 | 61.5 | $127.0 to $132.0 |"
     }
   ],
   "n_numeric_tokens": 802,

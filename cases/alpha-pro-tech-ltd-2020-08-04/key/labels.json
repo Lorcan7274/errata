@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "start": 132,
-      "end": 137,
-      "old": "$25.5",
-      "new": null,
-      "context": "***Net Sales of $25.5 Million, an Increase of 123.4% Year-over-Year***",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 162,
-      "end": 168,
-      "old": "123.4%",
-      "new": null,
-      "context": "***Net Sales of $25.5 Million, an Increase of 123.4% Year-over-Year***",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 4166,
       "end": 4169,
       "old": "$11",
@@ -28,7 +10,21 @@
       "checkable_exact": true
     }
   ],
-  "n_numeric_tokens": 271,
+  "unpaired": [
+    {
+      "start": 132,
+      "end": 137,
+      "old": "$25.5",
+      "context": "***Net Sales of $25.5 Million, an Increase of 123.4% Year-over-Year***"
+    },
+    {
+      "start": 162,
+      "end": 168,
+      "old": "123.4%",
+      "context": "***Net Sales of $25.5 Million, an Increase of 123.4% Year-over-Year***"
+    }
+  ],
+  "n_numeric_tokens": 270,
   "share_changed": 0.0111,
   "review_reasons": [
     "some changed numbers have no single counterpart in the revision"

@@ -8,15 +8,14 @@
       "context": "Net loan paydowns and net loan prepayments of $23.4 million for commercial and industrial loans, $3.5 million for consumer loans and $3.9 million of sold residential mortgage loans to the FHLB MPF program, offset net loan originations of $11.1 million in construction loans, $10.2 million in commercial real estate loans, $4.9 million in residential mortgage loans, and $423,000 in other loans.",
       "checkable": true,
       "checkable_exact": true
-    },
+    }
+  ],
+  "unpaired": [
     {
       "start": 18089,
       "end": 18094,
       "old": "$10.2",
-      "new": null,
-      "context": "Net loan paydowns and net loan prepayments of $23.4 million for commercial and industrial loans, $3.5 million for consumer loans and $3.9 million of sold residential mortgage loans to the FHLB MPF program, offset net loan originations of $11.1 million in construction loans, $10.2 million in commercial real estate loans, $4.9 million in residential mortgage loans, and $423,000 in other loans.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Net loan paydowns and net loan prepayments of $23.4 million for commercial and industrial loans, $3.5 million for consumer loans and $3.9 million of sold residential mortgage loans to the FHLB MPF program, offset net loan originations of $11.1 million in construction loans, $10.2 million in commercial real estate loans, $4.9 million in residential mortgage loans, and $423,000 in other loans."
     }
   ],
   "n_numeric_tokens": 520,

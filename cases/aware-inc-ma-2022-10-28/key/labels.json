@@ -280,15 +280,6 @@
       "checkable_exact": true
     },
     {
-      "start": 11113,
-      "end": 11118,
-      "old": "3,070",
-      "new": null,
-      "context": "| General and administrative | 1,626 | 1,634 | 3,086 | 3,070 |",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 11150,
       "end": 11155,
       "old": "5,591",
@@ -539,15 +530,20 @@
       "context": "| Weighted-average shares \u2013 diluted | 21,655 | 21,497 | 21,649 | 21,495 |",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 11113,
+      "end": 11118,
+      "old": "3,070",
+      "context": "| General and administrative | 1,626 | 1,634 | 3,086 | 3,070 |"
     },
     {
       "start": 11617,
       "end": 11623,
       "old": "21,495",
-      "new": null,
-      "context": "| Weighted-average shares \u2013 diluted | 21,655 | 21,497 | 21,649 | 21,495 |",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "| Weighted-average shares \u2013 diluted | 21,655 | 21,497 | 21,649 | 21,495 |"
     }
   ],
   "n_numeric_tokens": 199,

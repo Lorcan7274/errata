@@ -1,96 +1,6 @@
 {
   "entries": [
     {
-      "start": 421,
-      "end": 427,
-      "old": "$177.2",
-      "new": null,
-      "context": "Raised $177.2 million in gross proceeds through various financing transactions and raised an additional $49.5 million subsequent to March 31st under our ATM Agreement.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 518,
-      "end": 523,
-      "old": "$49.5",
-      "new": null,
-      "context": "Raised $177.2 million in gross proceeds through various financing transactions and raised an additional $49.5 million subsequent to March 31st under our ATM Agreement.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2203,
-      "end": 2204,
-      "old": "1",
-      "new": null,
-      "context": "As of May 15, 2024, the Company initiated dosing of nine patients in Cohorts 1 and 2 of its Phase 1/2a study of [212Pb]VMT-\u03b1-NET in patients with unresectable or metastatic SSTR2-expressing",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2209,
-      "end": 2210,
-      "old": "2",
-      "new": null,
-      "context": "As of May 15, 2024, the Company initiated dosing of nine patients in Cohorts 1 and 2 of its Phase 1/2a study of [212Pb]VMT-\u03b1-NET in patients with unresectable or metastatic SSTR2-expressing",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2224,
-      "end": 2225,
-      "old": "1",
-      "new": null,
-      "context": "As of May 15, 2024, the Company initiated dosing of nine patients in Cohorts 1 and 2 of its Phase 1/2a study of [212Pb]VMT-\u03b1-NET in patients with unresectable or metastatic SSTR2-expressing",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2377,
-      "end": 2380,
-      "old": "185",
-      "new": null,
-      "context": "A total of seven patients received activities of 185 MBq (5mCi) of [212Pb]VMT-\u03b1-NET in Cohort 2.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2422,
-      "end": 2423,
-      "old": "2",
-      "new": null,
-      "context": "A total of seven patients received activities of 185 MBq (5mCi) of [212Pb]VMT-\u03b1-NET in Cohort 2.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2893,
-      "end": 2894,
-      "old": "1",
-      "new": null,
-      "context": "Updated results from Cohorts 1 and 2 of the Phase 1/2a trial are expected in the second half of 2024.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2899,
-      "end": 2900,
-      "old": "2",
-      "new": null,
-      "context": "Updated results from Cohorts 1 and 2 of the Phase 1/2a trial are expected in the second half of 2024.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 2914,
-      "end": 2915,
-      "old": "1",
-      "new": null,
-      "context": "Updated results from Cohorts 1 and 2 of the Phase 1/2a trial are expected in the second half of 2024.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 3821,
       "end": 3823,
       "old": "12",
@@ -105,60 +15,6 @@
       "old": "11",
       "new": "19502",
       "context": "The Company was informed by the investigator that updated results from 12 patients have been accepted for presentation at the Society of Nuclear Medicine and Molecular Imaging (SNMMI) meeting taking place during June 8-11, 2024 in Toronto.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 6552,
-      "end": 6553,
-      "old": "1",
-      "new": null,
-      "context": "The combination arm of the study will be an amendment to the Company\u2019s ongoing Phase 1/2a study of [212Pb]VMT01 in patients with metastatic melanoma which the Company anticipates submitting in the second quarter of 2024.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 10207,
-      "end": 10208,
-      "old": "7",
-      "new": null,
-      "context": "In February 2024, the Company announced it entered into an exclusive license agreement with Stony Brook University for the rights to its Cuburbit[7]uril-admantane (\"CB7-Adma\") pre-targeting platform for the diagnosis and treatment of cancer.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 10562,
-      "end": 10570,
-      "old": "$400,000",
-      "new": null,
-      "context": "The Company has applied for the Phase I tranche of a 2.5-year Fastrack Small Business Innovation Research grant (Phase I $400,000; total $2.4 million) from the National Institutes of Health National Cancer Institute to support the development of the pre-targeting program.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 10578,
-      "end": 10582,
-      "old": "$2.4",
-      "new": null,
-      "context": "The Company has applied for the Phase I tranche of a 2.5-year Fastrack Small Business Innovation Research grant (Phase I $400,000; total $2.4 million) from the National Institutes of Health National Cancer Institute to support the development of the pre-targeting program.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 11878,
-      "end": 11883,
-      "old": "$69.0",
-      "new": null,
-      "context": "In January 2024, the Company announced the closing of a $69.0 million public offering and a $20.8 million private offering.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 11914,
-      "end": 11919,
-      "old": "$20.8",
-      "new": null,
-      "context": "In January 2024, the Company announced the closing of a $69.0 million public offering and a $20.8 million private offering.",
       "checkable": false,
       "checkable_exact": false
     },
@@ -181,15 +37,6 @@
       "checkable_exact": true
     },
     {
-      "start": 12072,
-      "end": 12082,
-      "old": "30,086,944",
-      "new": null,
-      "context": "The public offering included the issuance of 156,399,542 shares of common stock at $0.37 per share and pre-funded warrants of 30,086,944 shares at a price of $0.369 per pre-funded warrant.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 12104,
       "end": 12110,
       "old": "$0.369",
@@ -208,39 +55,12 @@
       "checkable_exact": true
     },
     {
-      "start": 12281,
-      "end": 12291,
-      "old": "56,342,355",
-      "new": null,
-      "context": "Concurrent with the public offering, the Company closed a private placement of 56,342,355 shares of common stock to Lantheus at a price of $0.37 per share.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 12341,
       "end": 12346,
       "old": "$0.37",
       "new": "67.4",
       "context": "Concurrent with the public offering, the Company closed a private placement of 56,342,355 shares of common stock to Lantheus at a price of $0.37 per share.",
       "checkable": true,
-      "checkable_exact": false
-    },
-    {
-      "start": 12419,
-      "end": 12424,
-      "old": "$87.4",
-      "new": null,
-      "context": "In March 2024, the Company announced a private placement of $87.4 million in which it sold 92,009,981 shares of its common stock at a price of $0.95 per share, representing the closing price per share of the Company's common stock on the NYSE American as of March 1, 2024.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
-      "start": 12450,
-      "end": 12460,
-      "old": "92,009,981",
-      "new": null,
-      "context": "In March 2024, the Company announced a private placement of $87.4 million in which it sold 92,009,981 shares of its common stock at a price of $0.95 per share, representing the closing price per share of the Company's common stock on the NYSE American as of March 1, 2024.",
-      "checkable": false,
       "checkable_exact": false
     },
     {
@@ -260,15 +80,6 @@
       "context": "Grant revenue for the three months ended March 31, 2024 was $0.3 million, compared to $0.2 million for the same period in 2023, an increase of approximately 50%.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 13107,
-      "end": 13111,
-      "old": "$0.2",
-      "new": null,
-      "context": "Grant revenue for the three months ended March 31, 2024 was $0.3 million, compared to $0.2 million for the same period in 2023, an increase of approximately 50%.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 13178,
@@ -298,15 +109,6 @@
       "checkable_exact": true
     },
     {
-      "start": 13437,
-      "end": 13441,
-      "old": "127%",
-      "new": null,
-      "context": "Research and development expenses were $7.5 million for the three months ended March 31, 2024, compared to $3.3 million for the same period in 2023, an increase of approximately 127%.",
-      "checkable": false,
-      "checkable_exact": false
-    },
-    {
       "start": 13747,
       "end": 13751,
       "old": "$5.9",
@@ -314,15 +116,6 @@
       "context": "General and administrative expenses were $5.9 million for the three months ended March 31, 2024, compared to $6.7 million for the same period in 2023, a decrease of approximately 12%.",
       "checkable": true,
       "checkable_exact": true
-    },
-    {
-      "start": 13815,
-      "end": 13819,
-      "old": "$6.7",
-      "new": null,
-      "context": "General and administrative expenses were $5.9 million for the three months ended March 31, 2024, compared to $6.7 million for the same period in 2023, a decrease of approximately 12%.",
-      "checkable": false,
-      "checkable_exact": false
     },
     {
       "start": 13885,
@@ -349,15 +142,6 @@
       "new": "$10.3",
       "context": "Total operating expenses for the quarter ended March 31, 2024 were $13.3 million, compared to $10.0 million for the same period in 2023, an increase of approximately 33%.",
       "checkable": true,
-      "checkable_exact": false
-    },
-    {
-      "start": 14241,
-      "end": 14244,
-      "old": "33%",
-      "new": null,
-      "context": "Total operating expenses for the quarter ended March 31, 2024 were $13.3 million, compared to $10.0 million for the same period in 2023, an increase of approximately 33%.",
-      "checkable": false,
       "checkable_exact": false
     },
     {
@@ -413,60 +197,188 @@
       "context": "Cash, cash equivalents and short-term investments as of March 31, 2024 was $180.6 million as compared to $9.2 million on December 31, 2023.",
       "checkable": true,
       "checkable_exact": true
+    }
+  ],
+  "unpaired": [
+    {
+      "start": 421,
+      "end": 427,
+      "old": "$177.2",
+      "context": "Raised $177.2 million in gross proceeds through various financing transactions and raised an additional $49.5 million subsequent to March 31st under our ATM Agreement."
+    },
+    {
+      "start": 518,
+      "end": 523,
+      "old": "$49.5",
+      "context": "Raised $177.2 million in gross proceeds through various financing transactions and raised an additional $49.5 million subsequent to March 31st under our ATM Agreement."
+    },
+    {
+      "start": 2203,
+      "end": 2204,
+      "old": "1",
+      "context": "As of May 15, 2024, the Company initiated dosing of nine patients in Cohorts 1 and 2 of its Phase 1/2a study of [212Pb]VMT-\u03b1-NET in patients with unresectable or metastatic SSTR2-expressing"
+    },
+    {
+      "start": 2209,
+      "end": 2210,
+      "old": "2",
+      "context": "As of May 15, 2024, the Company initiated dosing of nine patients in Cohorts 1 and 2 of its Phase 1/2a study of [212Pb]VMT-\u03b1-NET in patients with unresectable or metastatic SSTR2-expressing"
+    },
+    {
+      "start": 2224,
+      "end": 2225,
+      "old": "1",
+      "context": "As of May 15, 2024, the Company initiated dosing of nine patients in Cohorts 1 and 2 of its Phase 1/2a study of [212Pb]VMT-\u03b1-NET in patients with unresectable or metastatic SSTR2-expressing"
+    },
+    {
+      "start": 2377,
+      "end": 2380,
+      "old": "185",
+      "context": "A total of seven patients received activities of 185 MBq (5mCi) of [212Pb]VMT-\u03b1-NET in Cohort 2."
+    },
+    {
+      "start": 2422,
+      "end": 2423,
+      "old": "2",
+      "context": "A total of seven patients received activities of 185 MBq (5mCi) of [212Pb]VMT-\u03b1-NET in Cohort 2."
+    },
+    {
+      "start": 2893,
+      "end": 2894,
+      "old": "1",
+      "context": "Updated results from Cohorts 1 and 2 of the Phase 1/2a trial are expected in the second half of 2024."
+    },
+    {
+      "start": 2899,
+      "end": 2900,
+      "old": "2",
+      "context": "Updated results from Cohorts 1 and 2 of the Phase 1/2a trial are expected in the second half of 2024."
+    },
+    {
+      "start": 2914,
+      "end": 2915,
+      "old": "1",
+      "context": "Updated results from Cohorts 1 and 2 of the Phase 1/2a trial are expected in the second half of 2024."
+    },
+    {
+      "start": 6552,
+      "end": 6553,
+      "old": "1",
+      "context": "The combination arm of the study will be an amendment to the Company\u2019s ongoing Phase 1/2a study of [212Pb]VMT01 in patients with metastatic melanoma which the Company anticipates submitting in the second quarter of 2024."
+    },
+    {
+      "start": 10207,
+      "end": 10208,
+      "old": "7",
+      "context": "In February 2024, the Company announced it entered into an exclusive license agreement with Stony Brook University for the rights to its Cuburbit[7]uril-admantane (\"CB7-Adma\") pre-targeting platform for the diagnosis and treatment of cancer."
+    },
+    {
+      "start": 10562,
+      "end": 10570,
+      "old": "$400,000",
+      "context": "The Company has applied for the Phase I tranche of a 2.5-year Fastrack Small Business Innovation Research grant (Phase I $400,000; total $2.4 million) from the National Institutes of Health National Cancer Institute to support the development of the pre-targeting program."
+    },
+    {
+      "start": 10578,
+      "end": 10582,
+      "old": "$2.4",
+      "context": "The Company has applied for the Phase I tranche of a 2.5-year Fastrack Small Business Innovation Research grant (Phase I $400,000; total $2.4 million) from the National Institutes of Health National Cancer Institute to support the development of the pre-targeting program."
+    },
+    {
+      "start": 11878,
+      "end": 11883,
+      "old": "$69.0",
+      "context": "In January 2024, the Company announced the closing of a $69.0 million public offering and a $20.8 million private offering."
+    },
+    {
+      "start": 11914,
+      "end": 11919,
+      "old": "$20.8",
+      "context": "In January 2024, the Company announced the closing of a $69.0 million public offering and a $20.8 million private offering."
+    },
+    {
+      "start": 12072,
+      "end": 12082,
+      "old": "30,086,944",
+      "context": "The public offering included the issuance of 156,399,542 shares of common stock at $0.37 per share and pre-funded warrants of 30,086,944 shares at a price of $0.369 per pre-funded warrant."
+    },
+    {
+      "start": 12281,
+      "end": 12291,
+      "old": "56,342,355",
+      "context": "Concurrent with the public offering, the Company closed a private placement of 56,342,355 shares of common stock to Lantheus at a price of $0.37 per share."
+    },
+    {
+      "start": 12419,
+      "end": 12424,
+      "old": "$87.4",
+      "context": "In March 2024, the Company announced a private placement of $87.4 million in which it sold 92,009,981 shares of its common stock at a price of $0.95 per share, representing the closing price per share of the Company's common stock on the NYSE American as of March 1, 2024."
+    },
+    {
+      "start": 12450,
+      "end": 12460,
+      "old": "92,009,981",
+      "context": "In March 2024, the Company announced a private placement of $87.4 million in which it sold 92,009,981 shares of its common stock at a price of $0.95 per share, representing the closing price per share of the Company's common stock on the NYSE American as of March 1, 2024."
+    },
+    {
+      "start": 13107,
+      "end": 13111,
+      "old": "$0.2",
+      "context": "Grant revenue for the three months ended March 31, 2024 was $0.3 million, compared to $0.2 million for the same period in 2023, an increase of approximately 50%."
+    },
+    {
+      "start": 13437,
+      "end": 13441,
+      "old": "127%",
+      "context": "Research and development expenses were $7.5 million for the three months ended March 31, 2024, compared to $3.3 million for the same period in 2023, an increase of approximately 127%."
+    },
+    {
+      "start": 13815,
+      "end": 13819,
+      "old": "$6.7",
+      "context": "General and administrative expenses were $5.9 million for the three months ended March 31, 2024, compared to $6.7 million for the same period in 2023, a decrease of approximately 12%."
+    },
+    {
+      "start": 14241,
+      "end": 14244,
+      "old": "33%",
+      "context": "Total operating expenses for the quarter ended March 31, 2024 were $13.3 million, compared to $10.0 million for the same period in 2023, an increase of approximately 33%."
     },
     {
       "start": 14633,
       "end": 14643,
       "old": "35,352,461",
-      "new": null,
-      "context": "On April 11, 2024, we sold 35,352,461 shares of our common stock under the ATM Agreement at an average price of approximately $1.40 per common share, resulting in gross proceeds of approximately $49.5 million.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "On April 11, 2024, we sold 35,352,461 shares of our common stock under the ATM Agreement at an average price of approximately $1.40 per common share, resulting in gross proceeds of approximately $49.5 million."
     },
     {
       "start": 14732,
       "end": 14737,
       "old": "$1.40",
-      "new": null,
-      "context": "On April 11, 2024, we sold 35,352,461 shares of our common stock under the ATM Agreement at an average price of approximately $1.40 per common share, resulting in gross proceeds of approximately $49.5 million.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "On April 11, 2024, we sold 35,352,461 shares of our common stock under the ATM Agreement at an average price of approximately $1.40 per common share, resulting in gross proceeds of approximately $49.5 million."
     },
     {
       "start": 14801,
       "end": 14806,
       "old": "$49.5",
-      "new": null,
-      "context": "On April 11, 2024, we sold 35,352,461 shares of our common stock under the ATM Agreement at an average price of approximately $1.40 per common share, resulting in gross proceeds of approximately $49.5 million.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "On April 11, 2024, we sold 35,352,461 shares of our common stock under the ATM Agreement at an average price of approximately $1.40 per common share, resulting in gross proceeds of approximately $49.5 million."
     },
     {
       "start": 15036,
       "end": 15047,
       "old": "622,629,038",
-      "new": null,
-      "context": "As of May 10, 2024, the number of shares of common stock outstanding was 622,629,038.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "As of May 10, 2024, the number of shares of common stock outstanding was 622,629,038."
     },
     {
       "start": 18065,
       "end": 18067,
       "old": "12",
-      "new": null,
-      "context": "Forward-looking statements in this press release include statements concerning, among other things, the Company\u2019s ability to pioneer advanced treatment applications for cancers throughout the body; the Company's prediction that complementary imaging diagnostics that incorporate certain targeting peptides provide the opportunity to personalize treatment and optimize patient outcomes; the Company\u2019s belief that it will continue to make progress with its clinical-stage proprietary radiopharmaceuticals; the Company\u2019s discovery team\u2019s ability to continue to generate additional novel molecular entities for future clinical development, in keeping with the Company\u2019s goal of developing potential innovative precision medicines based on alpha-emitting isotopes and peptide optimization; the Company\u2019s expectation that it will provide multiple updates on its progress in building a fully integrated radiopharmaceuticals company in the coming months; the Company\u2019s expectation that data informing its Safety Monitoring Committee\u2019s recommendation and FDA consultation will be submitted to an upcoming scientific forum; the Company\u2019s expectation that the updated [212Pb]VMT-\u03b1-NET results from 12 patients will be presented at the Society of Nuclear Medicine and Molecular Imaging (SNMMI) meeting taking place during June 8-11, 2024 in Toronto; the Company\u2019s belief that if the VMT01 study proceeds with the amendment, the first combination cohort would open shortly thereafter; the Company\u2019s expectation that it will submit the VMT01 study amendment in the second quarter of 2024; the Company\u2019s belief that it has developed a novel pre-IND stage asset as well as a new enabling technology platform that broadens the scope of targets addressable by radiopharmaceuticals; the Company\u2019s belief that preclinical imaging and therapy as well as human imaging results suggests its proprietary targeting ligand has differential levels of target engagement in tumors and healthy tissues that may result in a desirable therapeutic index; the Company\u2019s expectation that it will continue working to file an IND in late 2024 for PSV359; the Company\u2019s belief that if the PSV359 study proceeds, the U.S.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Forward-looking statements in this press release include statements concerning, among other things, the Company\u2019s ability to pioneer advanced treatment applications for cancers throughout the body; the Company's prediction that complementary imaging diagnostics that incorporate certain targeting peptides provide the opportunity to personalize treatment and optimize patient outcomes; the Company\u2019s belief that it will continue to make progress with its clinical-stage proprietary radiopharmaceuticals; the Company\u2019s discovery team\u2019s ability to continue to generate additional novel molecular entities for future clinical development, in keeping with the Company\u2019s goal of developing potential innovative precision medicines based on alpha-emitting isotopes and peptide optimization; the Company\u2019s expectation that it will provide multiple updates on its progress in building a fully integrated radiopharmaceuticals company in the coming months; the Company\u2019s expectation that data informing its Safety Monitoring Committee\u2019s recommendation and FDA consultation will be submitted to an upcoming scientific forum; the Company\u2019s expectation that the updated [212Pb]VMT-\u03b1-NET results from 12 patients will be presented at the Society of Nuclear Medicine and Molecular Imaging (SNMMI) meeting taking place during June 8-11, 2024 in Toronto; the Company\u2019s belief that if the VMT01 study proceeds with the amendment, the first combination cohort would open shortly thereafter; the Company\u2019s expectation that it will submit the VMT01 study amendment in the second quarter of 2024; the Company\u2019s belief that it has developed a novel pre-IND stage asset as well as a new enabling technology platform that broadens the scope of targets addressable by radiopharmaceuticals; the Company\u2019s belief that preclinical imaging and therapy as well as human imaging results suggests its proprietary targeting ligand has differential levels of target engagement in tumors and healthy tissues that may result in a desirable therapeutic index; the Company\u2019s expectation that it will continue working to file an IND in late 2024 for PSV359; the Company\u2019s belief that if the PSV359 study proceeds, the U.S."
     },
     {
       "start": 18195,
       "end": 18197,
       "old": "11",
-      "new": null,
-      "context": "Forward-looking statements in this press release include statements concerning, among other things, the Company\u2019s ability to pioneer advanced treatment applications for cancers throughout the body; the Company's prediction that complementary imaging diagnostics that incorporate certain targeting peptides provide the opportunity to personalize treatment and optimize patient outcomes; the Company\u2019s belief that it will continue to make progress with its clinical-stage proprietary radiopharmaceuticals; the Company\u2019s discovery team\u2019s ability to continue to generate additional novel molecular entities for future clinical development, in keeping with the Company\u2019s goal of developing potential innovative precision medicines based on alpha-emitting isotopes and peptide optimization; the Company\u2019s expectation that it will provide multiple updates on its progress in building a fully integrated radiopharmaceuticals company in the coming months; the Company\u2019s expectation that data informing its Safety Monitoring Committee\u2019s recommendation and FDA consultation will be submitted to an upcoming scientific forum; the Company\u2019s expectation that the updated [212Pb]VMT-\u03b1-NET results from 12 patients will be presented at the Society of Nuclear Medicine and Molecular Imaging (SNMMI) meeting taking place during June 8-11, 2024 in Toronto; the Company\u2019s belief that if the VMT01 study proceeds with the amendment, the first combination cohort would open shortly thereafter; the Company\u2019s expectation that it will submit the VMT01 study amendment in the second quarter of 2024; the Company\u2019s belief that it has developed a novel pre-IND stage asset as well as a new enabling technology platform that broadens the scope of targets addressable by radiopharmaceuticals; the Company\u2019s belief that preclinical imaging and therapy as well as human imaging results suggests its proprietary targeting ligand has differential levels of target engagement in tumors and healthy tissues that may result in a desirable therapeutic index; the Company\u2019s expectation that it will continue working to file an IND in late 2024 for PSV359; the Company\u2019s belief that if the PSV359 study proceeds, the U.S.",
-      "checkable": false,
-      "checkable_exact": false
+      "context": "Forward-looking statements in this press release include statements concerning, among other things, the Company\u2019s ability to pioneer advanced treatment applications for cancers throughout the body; the Company's prediction that complementary imaging diagnostics that incorporate certain targeting peptides provide the opportunity to personalize treatment and optimize patient outcomes; the Company\u2019s belief that it will continue to make progress with its clinical-stage proprietary radiopharmaceuticals; the Company\u2019s discovery team\u2019s ability to continue to generate additional novel molecular entities for future clinical development, in keeping with the Company\u2019s goal of developing potential innovative precision medicines based on alpha-emitting isotopes and peptide optimization; the Company\u2019s expectation that it will provide multiple updates on its progress in building a fully integrated radiopharmaceuticals company in the coming months; the Company\u2019s expectation that data informing its Safety Monitoring Committee\u2019s recommendation and FDA consultation will be submitted to an upcoming scientific forum; the Company\u2019s expectation that the updated [212Pb]VMT-\u03b1-NET results from 12 patients will be presented at the Society of Nuclear Medicine and Molecular Imaging (SNMMI) meeting taking place during June 8-11, 2024 in Toronto; the Company\u2019s belief that if the VMT01 study proceeds with the amendment, the first combination cohort would open shortly thereafter; the Company\u2019s expectation that it will submit the VMT01 study amendment in the second quarter of 2024; the Company\u2019s belief that it has developed a novel pre-IND stage asset as well as a new enabling technology platform that broadens the scope of targets addressable by radiopharmaceuticals; the Company\u2019s belief that preclinical imaging and therapy as well as human imaging results suggests its proprietary targeting ligand has differential levels of target engagement in tumors and healthy tissues that may result in a desirable therapeutic index; the Company\u2019s expectation that it will continue working to file an IND in late 2024 for PSV359; the Company\u2019s belief that if the PSV359 study proceeds, the U.S."
     }
   ],
   "n_numeric_tokens": 152,
