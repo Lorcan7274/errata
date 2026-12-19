@@ -12,7 +12,22 @@ NUM = re.compile(
     r"\)?%?\)?"
     r"(?![A-Za-z0-9]|-[A-Za-z]|,\d|\.\d)"
 )
+# A table cell holding only a dash is a nil value.
+DASH_CELL = re.compile(r"(?<=\| )\$? ?[\u2014\u2013-](?= \|)")
 OTHER = re.compile(r"\w+|[^\w\s]+")
+MONTH = (
+    r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?"
+    r"|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?"
+)
+# Dates, clock times, phone numbers and bare years are not financial values.
+NOT_VALUE = re.compile(
+    rf"\b{MONTH}\s+\d{{1,2}}(?:st|nd|rd|th)?(?:,?\s+\d{{4}})?\b"
+    rf"|\b{MONTH},?\s+\d{{4}}\b"
+    r"|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}/\d{1,2}/\d{2,4}\b"
+    r"|\b\d{1,2}:\d{2}\b"
+    r"|(?:\+?1[-. ])?\(?\b\d{3}\)?[-. ]\d{3}[-.]\d{4}\b"
+    r"|(?<![$\d,.(\u2212])(?<![^\d]-)\b(?:19[89]\d|20[0-4]\d)\b(?![%\d]|[.,]\d|\))"
+)
 
 
 @dataclass(frozen=True)
@@ -33,10 +48,14 @@ def canonical(text: str, core: str) -> str:
 
 
 def numbers(text: str) -> list[Token]:
-    return [
+    skip = [(m.start(), m.end()) for m in NOT_VALUE.finditer(text)]
+    out = [
         Token(m.start(), m.end(), m.group(), "num", canonical(m.group(), m.group("core")))
         for m in NUM.finditer(text)
+        if not any(s < m.end() and m.start() < e for s, e in skip)
     ]
+    out += [Token(m.start(), m.end(), m.group(), "num", "0") for m in DASH_CELL.finditer(text)]
+    return sorted(out, key=lambda t: t.start)
 
 
 def tokens(text: str) -> list[Token]:

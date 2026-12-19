@@ -97,7 +97,7 @@ def originals(rows: list[dict], amend: dict, report_date: str) -> list[dict]:
 
 
 def evidence_filing(rows: list[dict], released: str) -> dict | None:
-    """The 10-Q/10-K whose period ends last within the window before the release date."""
+    """First 10-Q/10-K filed on or after the release for a period ending in the window before it."""
     hi = date.fromisoformat(released)
     lo = hi - EVIDENCE_WINDOW
     cands = [
@@ -105,9 +105,10 @@ def evidence_filing(rows: list[dict], released: str) -> dict | None:
         for r in rows
         if r["form"] in ("10-Q", "10-K")
         and r["reportDate"]
+        and r["filingDate"] >= released
         and lo <= date.fromisoformat(r["reportDate"]) < hi
     ]
-    return max(cands, key=lambda r: (r["reportDate"], r["filingDate"]), default=None)
+    return min(cands, key=lambda r: (r["filingDate"], r["acceptanceDateTime"]), default=None)
 
 
 def pair(hit: dict) -> tuple[dict | None, str, str]:
@@ -124,7 +125,11 @@ def pair(hit: dict) -> tuple[dict | None, str, str]:
     orig = max(origs, key=lambda r: r["acceptanceDateTime"])
     ev = evidence_filing(rows, orig["filingDate"])
     if ev is None:
-        return None, "item_202", "no 10-Q/10-K with a period ending in the 120 days before release"
+        return (
+            None,
+            "item_202",
+            "no 10-Q/10-K filed on/after release for a period in the prior 120 days",
+        )
 
     edocs = documents(cik, ev["accessionNumber"])
     main = next((d for d in edocs if d["filename"] == ev["primaryDocument"]), None)

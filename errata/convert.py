@@ -32,14 +32,25 @@ def merge_symbols(cells: list[list]) -> None:
                 cells[i][0] = ""
 
 
+def _int(value) -> int:
+    return int(value) if str(value).strip().isdigit() else 1
+
+
 def table_rows(table: Tag) -> list[list[str]]:
-    rows = []
+    rows, below = [], {}  # below: column -> rows still covered by a rowspan from above
     for tr in table.find_all("tr"):
         col, cells = 0, []
+        taken = {c for c, n in below.items() if n > 0}
+        below = {c: n - 1 for c, n in below.items() if n > 1}
         for td in tr.find_all(["td", "th"]):
-            span = int(td.get("colspan", "1")) if str(td.get("colspan", "1")).isdigit() else 1
-            cells.append([cell_text(td), col, max(span, 1)])
-            col += max(span, 1)
+            while col in taken:
+                col += 1
+            span = max(_int(td.get("colspan")), 1)
+            cells.append([cell_text(td), col, span])
+            for c in range(col, col + span):
+                if _int(td.get("rowspan")) > 1:
+                    below[c] = _int(td.get("rowspan")) - 1
+            col += span
         merge_symbols(cells)
         if any(c[0] for c in cells):
             rows.append(cells)

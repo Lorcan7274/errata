@@ -17,12 +17,13 @@ def test_skips_identifiers():
     assert texts("Form 8-K, Q4, FY2025, COVID-19, 10-K, 1st, version 1.2.3") == []
 
 
-def test_dates_and_ranges():
-    assert texts("March 31, 2026 and 2025-2026") == [
-        ("31", "31"),
-        ("2026", "2026"),
-        ("2025", "2025"),
-        ("2026", "2026"),
+def test_dates_times_phones_years_are_not_values():
+    s = "On March 31, 2026 at 5:00 p.m., dial 412-902-4255 or (800) 555-1212; Dec. 2025, 2025-2026"
+    assert texts(s) == []
+    assert texts("fiscal 2025 revenue of $2,025 and 2025% and (2025)") == [
+        ("$2,025", "2025"),
+        ("2025%", "2025"),
+        ("(2025)", "-2025"),
     ]
 
 
@@ -48,4 +49,13 @@ def test_tokens_cover_words_and_numbers():
         ("word", "-"),
         ("word", "K"),
         ("word", "."),
+    ]
+
+
+def test_dash_cell_is_zero():
+    assert texts("| --- | --- |\n| Taxes | $— | — | - | 6 |  — wait") == [
+        ("$—", "0"),
+        ("—", "0"),
+        ("-", "0"),
+        ("6", "6"),
     ]
