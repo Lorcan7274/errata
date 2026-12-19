@@ -1,0 +1,51 @@
+from errata.numbers import numbers, tokens
+
+
+def texts(s):
+    return [(t.text, t.key) for t in numbers(s)]
+
+
+def test_money_and_parentheses():
+    assert texts("Net loss of $(0.12) per share, or $1,234.50 total") == [
+        ("$(0.12)", "-0.12"),
+        ("$1,234.50", "1234.5"),
+    ]
+    assert texts("| Revenue | (1,234) | 12.5% |") == [("(1,234)", "-1234"), ("12.5%", "12.5")]
+
+
+def test_skips_identifiers():
+    assert texts("Form 8-K, Q4, FY2025, COVID-19, 10-K, 1st, version 1.2.3") == []
+
+
+def test_dates_and_ranges():
+    assert texts("March 31, 2026 and 2025-2026") == [
+        ("31", "31"),
+        ("2026", "2026"),
+        ("2025", "2025"),
+        ("2026", "2026"),
+    ]
+
+
+def test_signs_and_zero():
+    assert texts("down -5% to (0) and 0.0") == [("-5%", "-5"), ("(0)", "0"), ("0.0", "0")]
+    assert texts("(see Note 5)") == [("5)", "5")]
+
+
+def test_sentence_end_and_offsets():
+    s = "Revenue was $75.3 million."
+    [t] = numbers(s)
+    assert (t.text, s[t.start : t.end]) == ("$75.3", "$75.3")
+
+
+def test_tokens_cover_words_and_numbers():
+    ks = [(t.kind, t.text) for t in tokens("Loss was $(5) on 10-K.")]
+    assert ks == [
+        ("word", "Loss"),
+        ("word", "was"),
+        ("num", "$(5)"),
+        ("word", "on"),
+        ("word", "10"),
+        ("word", "-"),
+        ("word", "K"),
+        ("word", "."),
+    ]
