@@ -1,0 +1,30 @@
+{
+  "queries": [
+    {
+      "query": "\"revised earnings release\"",
+      "reported": 36,
+      "hits": 36,
+      "filings": 33,
+      "item_202": 32
+    },
+    {
+      "query": "\"corrected press release\" OR \"corrected earnings release\" OR \"revised press release\"",
+      "reported": 334,
+      "hits": 334,
+      "filings": 304,
+      "item_202": 243
+    },
+    {
+      "query": "\"typographical error\" OR \"clerical error\" OR \"inadvertent error\"",
+      "reported": 755,
+      "hits": 755,
+      "filings": 721,
+      "item_202": 197
+    }
+  ],
+  "union": {
+    "hits": 1125,
+    "filings": 976,
+    "item_202": 406
+  }
+}
