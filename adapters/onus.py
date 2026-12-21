@@ -1,8 +1,9 @@
 """Run onus, an external claim checker, on each case and turn its findings into spans.
 
 Needs the `onus` command on PATH (uv tool install git+https://github.com/scale-venture-partners/onus).
-Usage: uv run python -m adapters.onus [--split dev] [--llm] > flags.json
-Without --llm onus runs its deterministic number and date tier only.
+Usage: uv run python -m adapters.onus [--split dev] [--llm] [--jobs N] > flags.json
+Without --llm onus runs its deterministic number and date tier only. With --llm it needs
+ANTHROPIC_API_KEY, and each case's findings are kept under data/raw/onus-llm/ so a rerun resumes.
 """
 
 import argparse
@@ -10,18 +11,28 @@ import json
 import subprocess
 import sys
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-CASES = Path(__file__).resolve().parent.parent / "cases"
+ROOT = Path(__file__).resolve().parent.parent
+CASES = ROOT / "cases"
+LLM_CACHE = ROOT / "data" / "raw" / "onus-llm"
 
 
 def run_onus(case: Path, llm: bool) -> list[dict]:
+    cached = LLM_CACHE / f"{case.name}.json"
+    if llm and cached.exists():
+        return json.loads(cached.read_text())
     cmd = ["onus", str(case / "document.md"), "--evidence", str(case / "evidence.md")]
     cmd += ["--format", "json", "-q"] + ([] if llm else ["--no-llm"])
     p = subprocess.run(cmd, capture_output=True, text=True)
     if p.returncode not in (0, 1):
         raise RuntimeError(f"onus failed on {case.name}: {p.stderr.strip()}")
-    return json.loads(p.stdout)[0]["findings"]
+    findings = json.loads(p.stdout)[0]["findings"]
+    if llm:
+        cached.parent.mkdir(parents=True, exist_ok=True)
+        cached.write_text(json.dumps(findings))
+    return findings
 
 
 def to_spans(document: str, findings: list[dict], stats: Counter) -> list[list[int]]:
@@ -57,14 +68,20 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--split", default="dev", choices=["dev", "test", "all"])
     ap.add_argument("--llm", action="store_true")
+    ap.add_argument("--jobs", type=int, default=1)
     args = ap.parse_args()
-    flags, stats = {}, Counter()
-    for d in sorted(CASES.iterdir()):
-        if args.split not in ("all", json.loads((d / "meta.json").read_text())["split"]):
-            continue
+    split_of = {d: json.loads((d / "meta.json").read_text())["split"] for d in CASES.iterdir()}
+    cases = [d for d in sorted(split_of) if args.split in ("all", split_of[d])]
+
+    def one(d: Path) -> list[dict]:
         findings = run_onus(d, args.llm)
-        flags[d.name] = to_spans((d / "document.md").read_text(), findings, stats)
         print(f"{d.name}: {len(findings)} findings", file=sys.stderr, flush=True)
+        return findings
+
+    flags, stats = {}, Counter()
+    with ThreadPoolExecutor(args.jobs) as pool:
+        for d, findings in zip(cases, pool.map(one, cases), strict=True):
+            flags[d.name] = to_spans((d / "document.md").read_text(), findings, stats)
     print(dict(stats), file=sys.stderr)
     print(json.dumps(flags))
 

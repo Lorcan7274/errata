@@ -53,22 +53,25 @@ Three things stay as they were. The 37 hits with no original 8-K on the same rep
 
 ## Scoring
 
-Both checkers ran on dev only. The table counts the 65 clean dev cases.
+The checkers ran on dev only, onus twice. The table counts the 65 clean dev cases.
 
 | checker | checkable caught | exact-match caught | flags | flags per document |
 | --- | --- | --- | --- | --- |
 | string match | 232 of 292 (79%) | 229 of 286 | 12,168 | 187 |
-| onus 0.1.0, numbers only | 237 of 292 (81%) | 232 of 286 | 13,481 | 207 |
+| onus 0.1.0, `--no-llm` | 237 of 292 (81%) | 232 of 286 | 13,481 | 207 |
+| onus 0.1.0, with its model tier | 237 of 292 (81%) | 232 of 286 | 13,667 | 210 |
 
-String match flags every number in the release whose digits never appear in the 10-Q/10-K. onus ran at commit `73df447` with `--no-llm`, which runs only its deterministic tier for numbers, dates and small counts. This session had no Anthropic API key for the model tier. By onus's own README, the model tier cannot clear a number, date or large count that the deterministic tier failed, so it would add flags for claims without numbers and might clear some small counts, but it would not lower the number flags.
+String match flags every number in the release whose digits never appear in the 10-Q/10-K. onus ran at commit `73df447`, once with `--no-llm`, which runs only its deterministic tier for numbers, dates and small counts, and once with its model tier on its default model, Claude Sonnet 5.5. The model run used an API key the author supplied.
 
-onus catches five more changed numbers than string match and raises about 11% more flags. On these cases it does not catch a similar share with fewer flags. Both checkers flag about a third of every release: the clean dev releases average about 610 numbers, and string match flags 28% of them when the evidence is a 10-Q and 34% when it is a 10-K, against 31% and 38% for onus. Much of that is numbers a 10-K or 10-Q never prints in that form, such as Q4 figures (a 10-K reports only the full year), non-GAAP measures and margins.
+The model tier caught no extra changed numbers and added 186 flags on the clean dev cases. Across all 82 dev cases it raised 328 model findings (296 ONS101, a claim the evidence does not support, and 32 ONS102, a claim it contradicts) and cleared 36 small counts. Its claim extraction also changed which numbers count as claims, which removed 57 number findings. This matches onus's README: the model tier cannot clear a number that the deterministic tier failed. A model run is not deterministic, so a rerun can differ slightly.
 
-Of onus's 17,413 findings across all 82 dev cases, 16,164 are ONS001 (a number not in the evidence), 643 are ONS002 (a date or period) and 606 are ONS003 (a small count). Counting ONS001 alone would cut its flags by about 7%.
+onus catches five more changed numbers than string match and raises about 11% more flags, or 12% with the model tier. On these cases it does not catch a similar share with fewer flags. Both checkers flag about a third of every release: the clean dev releases average about 610 numbers, and string match flags 28% of them when the evidence is a 10-Q and 34% when it is a 10-K, against 31% and 38% for onus. Much of that is numbers a 10-K or 10-Q never prints in that form, such as Q4 figures (a 10-K reports only the full year), non-GAAP measures and margins.
 
-Including the `needs_review` cases (82 dev cases), string match catches 558 of 728 checkable changed numbers at 189 flags per document, and onus catches 584 of 728 at 212.
+Of the 17,413 findings onus raises with `--no-llm` across all 82 dev cases, 16,164 are ONS001 (a number not in the evidence), 643 are ONS002 (a date or period) and 606 are ONS003 (a small count). Counting ONS001 alone would cut its flags by about 7%.
 
-Per-case results are in `results/string_match_dev.md` and `results/onus_numbers_dev.md`. Neither checker was run on test.
+Including the `needs_review` cases (82 dev cases), string match catches 558 of 728 checkable changed numbers at 189 flags per document, and onus catches 584 of 728 at 212 (215 with the model tier).
+
+Per-case results are in `results/string_match_dev.md`, `results/onus_numbers_dev.md` and `results/onus_llm_dev.md`. No checker was run on test.
 
 ## Manual check
 
@@ -274,7 +277,7 @@ All ten are from dev. Each table shows the first three entries of the case's `la
 24. Liberty Global (CIK 1570585), Primis Financial (CIK 1325670, all three of its cases) and Ashford Hospitality Trust (CIK 1232582) are excluded by CIK in `errata/build.py`. Their 8-K/As rewrote the release instead of correcting it.
 25. `errata/relabel.py` recomputes every key from the files in `cases/`, with no network access. The changes above were applied that way, so the 76 pairs whose key was empty in the first build were not re-checked. A rebuild with `errata.build` needs the SEC cache.
 26. `score.py` leaves out `needs_review` cases unless given `--include-review`. A changed number counts as caught when any flag overlaps its span.
-27. The onus adapter calls the `onus` command as an outside program and reads its JSON findings; errata imports no onus code. A number finding becomes the span of that number's text in the line onus names. When the text is not found in that line, the whole line is the span (32 of 17,413 findings on dev); a finding with no line becomes an empty span that counts as a flag but can catch nothing (none on dev).
+27. The onus adapter calls the `onus` command as an outside program and reads its JSON findings; errata imports no onus code. A number finding becomes the span of that number's text in the line onus names. When the text is not found in that line, the whole line is the span (32 of 17,413 findings on dev); a finding with no line becomes an empty span that counts as a flag but can catch nothing (none on dev). A model finding (ONS101, ONS102) names no number, so its span is the snippet onus quotes, or the whole line. With `--llm` the adapter keeps each case's findings under `data/raw/onus-llm/`, so an interrupted run resumes without paying again.
 28. `data/read_by_hand.json` holds the verdict on each of the 42 cases read by hand, with the number of key entries and unpaired numbers each had when it was read. `review_reasons` in `errata/build.py` drops the unpaired reason for a clean verdict only while both counts still match, so a relabel that changes a key flags the case again.
 
 ## Open questions
@@ -302,6 +305,8 @@ uv run python score.py results/string_match_dev.json --split dev
 uv tool install git+https://github.com/scale-venture-partners/onus@73df447
 uv run python -m adapters.onus --split dev > results/onus_numbers_dev.json
 uv run python score.py results/onus_numbers_dev.json --split dev
+ANTHROPIC_API_KEY=<key> uv run python -m adapters.onus --split dev --llm --jobs 4 > results/onus_llm_dev.json
+uv run python score.py results/onus_llm_dev.json --split dev
 ```
 
 Every SEC request goes through `errata/sec.py`, which sends the identifying User-Agent header, waits at least 0.25 seconds between requests, backs off on errors and caches each response under `data/raw/`. Once the cache is warm, every step reruns without network access. `errata.relabel` needs only the files in `cases/`.
