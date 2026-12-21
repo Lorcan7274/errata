@@ -5,6 +5,8 @@
 | acme-united-corp-2024-07-22 | 1/1 | 1/1 | 47 |
 | adt-inc-2020-03-06 | 0/2 | 0/2 | 214 |
 | agilysys-inc-2019-07-26 | 2/2 | 2/2 | 27 |
+| alpha-pro-tech-ltd-2020-08-04 | 0/1 | 0/1 | 51 |
+| altra-industrial-motion-corp-2021-02-16 | 1/1 | 1/1 | 212 |
 | apogee-enterprises-inc-2022-06-23 | 0/0 | 0/0 | 42 |
 | astrana-health-inc-2023-08-09 | 16/16 | 16/16 | 49 |
 | baycom-corp-2020-01-31 | 9/14 | 9/14 | 275 |
@@ -12,15 +14,18 @@
 | bk-technologies-corp-2022-08-16 | 5/5 | 5/5 | 13 |
 | cadre-holdings-inc-2023-08-09 | 0/0 | 0/0 | 87 |
 | cadre-holdings-inc-2026-08-07 | 0/0 | 0/0 | 82 |
+| cogent-communications-holdings-inc-2021-03-16 | 0/0 | 0/0 | 743 |
 | commerce-bancshares-inc-mo-2020-07-31 | 1/1 | 1/1 | 499 |
 | confluent-inc-2021-09-02 | 1/1 | 1/1 | 153 |
 | dine-brands-global-inc-2026-05-06 | 0/2 | 0/2 | 37 |
 | direct-digital-holdings-inc-2023-03-23 | 4/4 | 4/4 | 120 |
 | dover-corp-2022-01-27 | 3/7 | 3/7 | 1070 |
+| ehealth-inc-2019-02-25 | 5/8 | 4/7 | 398 |
 | ehealth-inc-2022-03-02 | 8/8 | 8/8 | 554 |
 | enviri-llc-2019-10-29 | 1/1 | 1/1 | 462 |
 | esperion-therapeutics-inc-2025-08-11 | 16/18 | 16/18 | 43 |
 | evergy-inc-2021-02-26 | 0/0 | 0/0 | 22 |
+| finward-bancorp-2024-07-30 | 10/14 | 10/14 | 571 |
 | forescout-technologies-inc-2019-08-08 | 1/1 | 1/1 | 85 |
 | gap-inc-2019-11-08 | 1/1 | 1/1 | 36 |
 | grove-collaborative-holdings-inc-2022-08-22 | 0/0 | 0/0 | 19 |
@@ -28,6 +33,7 @@
 | ha-sustainable-infrastructure-capital-inc-2025-02-21 | 0/1 | 0/1 | 109 |
 | hamilton-lane-inc-2019-05-29 | 1/1 | 1/1 | 282 |
 | hcw-biologics-inc-2024-08-23 | 1/1 | 1/1 | 11 |
+| hcw-biologics-inc-2025-08-18 | 1/2 | 1/2 | 7 |
 | huckleberry-ai-inc-2019-12-06 | 0/0 | 0/0 | 114 |
 | hyperfine-inc-2023-03-22 | 0/0 | 0/0 | 90 |
 | hyzon-motors-inc-2022-05-12 | 16/23 | 16/22 | 22 |
@@ -42,18 +48,22 @@
 | msg-knickerbockers-corp-2020-08-17 | 6/8 | 6/8 | 86 |
 | myriad-genetics-inc-2020-02-07 | 2/5 | 2/5 | 78 |
 | myriad-genetics-inc-2025-11-04 | 0/0 | 0/0 | 103 |
+| northeast-community-bancorp-inc-md-2021-11-03 | 2/2 | 2/2 | 31 |
 | pliant-therapeutics-inc-2022-03-01 | 3/5 | 3/5 | 30 |
 | presidio-property-trust-inc-2025-04-08 | 1/1 | 0/0 | 172 |
 | prime-medicine-inc-2023-03-10 | 1/1 | 1/1 | 42 |
 | progress-software-corp-ma-2024-03-28 | 2/2 | 2/2 | 201 |
 | progyny-inc-2025-02-28 | 0/0 | 0/0 | 208 |
 | pulmonx-corp-2022-02-25 | 14/17 | 14/17 | 80 |
+| redwire-corp-2023-05-11 | 5/5 | 5/5 | 38 |
 | redwire-corp-2026-02-26 | 1/1 | 1/1 | 149 |
 | robinhood-markets-inc-2026-10-28 | 2/7 | 2/7 | 100 |
 | sila-realty-trust-inc-2025-05-09 | 20/22 | 20/20 | 74 |
 | site-centers-corp-2024-10-31 | 0/0 | 0/0 | 1828 |
+| skillsoft-corp-2022-12-07 | 4/5 | 4/5 | 139 |
+| smart-sand-inc-2021-03-04 | 0/0 | 0/0 | 128 |
 | thermon-group-holdings-inc-2024-11-08 | 0/0 | 0/0 | 218 |
 | twilio-inc-2019-11-04 | 0/0 | 0/0 | 92 |
 | uniti-group-llc-2023-05-04 | 0/0 | 0/0 | 78 |
 
-55 clean dev cases: flagged 204 of 254 checkable changed numbers (202 of 249 under exact match); 9850 flags, 179.09 per document.
+65 clean dev cases: flagged 232 of 292 checkable changed numbers (229 of 286 under exact match); 12168 flags, 187.2 per document.

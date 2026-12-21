@@ -1,0 +1,254 @@
+{
+  "abvc-biopharma-inc-2025-04-16": {
+    "clean": true,
+    "entries": 2,
+    "unpaired": 1,
+    "reading": "Both entries are the milestone totals the note corrects. The unpaired number is a footnote row the revision dropped."
+  },
+  "accuray-inc-2021-04-27": {
+    "clean": false,
+    "entries": 12,
+    "unpaired": 4,
+    "reading": "Wrong version of the release: 7% backlog growth pairs with 16% order growth, and prior-year operating income with adjusted EBITDA."
+  },
+  "adaptimmune-therapeutics-plc-2019-02-27": {
+    "clean": true,
+    "entries": 2,
+    "unpaired": 3,
+    "reading": "Target dose 1 to 5 billion cells and capacity 100 to 30 patients a month. Unpaired: footnote markers and a deleted \"100 patients per year\" clause."
+  },
+  "alpha-pro-tech-ltd-2020-08-04": {
+    "clean": true,
+    "entries": 1,
+    "unpaired": 2,
+    "reading": "Orders to be filled in 2021 corrected from $11 to $23 million. Unpaired: the headline, repeated under a \"correcting and replacing\" preamble."
+  },
+  "altra-industrial-motion-corp-2021-02-16": {
+    "clean": true,
+    "entries": 4,
+    "unpaired": 9,
+    "reading": "Segment reconciliation totals and margins, as the note says. Unpaired: a deleted acquisition expense row and a free cash flow figure the revision garbles."
+  },
+  "altra-industrial-motion-corp-2022-07-28": {
+    "clean": false,
+    "entries": 16,
+    "unpaired": 4,
+    "reading": "The key misses the tax impact correction from (15.3)-(16.5) to (13.3)-(14.5)."
+  },
+  "caesars-entertainment-inc-2021-02-26": {
+    "clean": false,
+    "entries": 8,
+    "unpaired": 16,
+    "reading": "Added footnote columns shift the pairing: weighted average shares 26 pair with 208 and a dash with 78."
+  },
+  "cb-financial-services-inc-2019-05-07": {
+    "clean": false,
+    "entries": 1,
+    "unpaired": 1,
+    "reading": "The key misses commercial real estate paydowns, $10.2 to $4.1 million."
+  },
+  "cbl-associates-properties-inc-2020-03-11": {
+    "clean": false,
+    "entries": 114,
+    "unpaired": 1,
+    "reading": "The key holds a table of contents page number, 23 to 22."
+  },
+  "cbl-associates-properties-inc-2020-08-18": {
+    "clean": false,
+    "entries": 112,
+    "unpaired": 5,
+    "reading": "The key holds five renumbered footnote markers."
+  },
+  "cogent-communications-holdings-inc-2021-03-16": {
+    "clean": true,
+    "entries": 1,
+    "unpaired": 1,
+    "reading": "Dividends paid (34,460) to (29,776), as the note says. Unpaired: \"000\" in a table caption."
+  },
+  "community-financial-corp-md-2020-07-31": {
+    "clean": false,
+    "entries": 14,
+    "unpaired": 1,
+    "reading": "The key holds four footnote markers, (1) to 1."
+  },
+  "crossfirst-bankshares-inc-2020-02-24": {
+    "clean": false,
+    "entries": 116,
+    "unpaired": 7,
+    "reading": "The headline pairs quarterly net income of $11.4 million with the prior year\"s $10.3 million."
+  },
+  "ehealth-inc-2019-02-25": {
+    "clean": true,
+    "entries": 16,
+    "unpaired": 4,
+    "reading": "Non-GAAP net income, tax and guidance lines, as the note says. Unpaired: depreciation rows deleted from the guidance reconciliation."
+  },
+  "encompass-health-corp-2019-02-27": {
+    "clean": false,
+    "entries": 87,
+    "unpaired": 6,
+    "reading": "The key holds slide page numbers and misses the per-share change, (0.35) to (0.50)."
+  },
+  "equinix-inc-2025-07-31": {
+    "clean": false,
+    "entries": 7,
+    "unpaired": 6,
+    "reading": "The key misses the net change in cash, 158 to 608, and ending cash, $3,240 to $3,690."
+  },
+  "evans-bancorp-inc-2020-02-18": {
+    "clean": false,
+    "entries": 58,
+    "unpaired": 13,
+    "reading": "A 2019 tax credit loss of $0.8 million pairs with the 2018 loss of $0.9 million."
+  },
+  "finward-bancorp-2024-07-30": {
+    "clean": true,
+    "entries": 14,
+    "unpaired": 97,
+    "reading": "Capital ratios, securities yield and well-capitalized thresholds. Unpaired: unchanged average balance rows shifted by a dropped empty column, and a deleted all-dash row."
+  },
+  "first-guaranty-bancshares-inc-2025-08-18": {
+    "clean": true,
+    "entries": 63,
+    "unpaired": 2,
+    "reading": "A larger credit loss provision carried through income, equity and per-share figures. Unpaired: two percentages the revision deleted."
+  },
+  "funko-inc-2022-11-07": {
+    "clean": true,
+    "entries": 4,
+    "unpaired": 16,
+    "reading": "Adjusted net income and EPS guidance, as the note says. Unpaired: a brand sales table the revision moved unchanged."
+  },
+  "guaranty-bancshares-inc-tx-2020-01-21": {
+    "clean": false,
+    "entries": 42,
+    "unpaired": 1,
+    "reading": "The key misses \"16 basis points\" corrected to \"seven basis points\"."
+  },
+  "hcw-biologics-inc-2025-08-18": {
+    "clean": true,
+    "entries": 2,
+    "unpaired": 3,
+    "reading": "Debt extinguished $6.9 to $7.7 million and the G&A increase. Unpaired: listing rule references."
+  },
+  "jbt-marel-corp-2019-10-29": {
+    "clean": false,
+    "entries": 6,
+    "unpaired": 1,
+    "reading": "The key misses income guidance $127.0-$132.0 corrected to $132.0-$137.0."
+  },
+  "jetblue-airways-corp-2022-10-25": {
+    "clean": false,
+    "entries": 11,
+    "unpaired": 25,
+    "reading": "The revision is plain text with new typos, and pairs shift, such as revenue per ASM pairing with passenger revenue per ASM."
+  },
+  "katapult-holdings-inc-2025-05-15": {
+    "clean": true,
+    "entries": 1,
+    "unpaired": 5,
+    "reading": "Q4 2024 originations $64.2 to $75.2 million, as the note says. Unpaired: \"Ex. 99.1\" page headers."
+  },
+  "kearny-financial-corp-2024-01-31": {
+    "clean": true,
+    "entries": 138,
+    "unpaired": 3,
+    "reading": "BOLI revision carried through income, balance sheet and ratios. Unpaired: a deleted offset and a rewritten opening sentence."
+  },
+  "kore-group-holdings-inc-2024-04-15": {
+    "clean": true,
+    "entries": 12,
+    "unpaired": 4,
+    "reading": "Connections, revenue mix, total revenue and swapped warrant and debt extinguishment rows. Unpaired: footnote lines."
+  },
+  "liveperson-inc-2023-03-16": {
+    "clean": false,
+    "entries": 34,
+    "unpaired": 2,
+    "reading": "Several entries only re-round the same value, such as (18.5%) to (19%)."
+  },
+  "medtronic-plc-2021-06-25": {
+    "clean": false,
+    "entries": 50,
+    "unpaired": 4,
+    "reading": "One currency impact row pairs the wrong columns, such as 10 with (336)."
+  },
+  "mister-car-wash-inc-2022-08-12": {
+    "clean": true,
+    "entries": 5,
+    "unpaired": 1,
+    "reading": "Tax impact of stock awards and the adjusted net income it drives, as the note says. Unpaired: a prior-year EPS rewritten as \"for each of the respective periods\"."
+  },
+  "monogram-technologies-inc-2025-03-13": {
+    "clean": true,
+    "entries": 20,
+    "unpaired": 2,
+    "reading": "Balance sheet, operating and cash flow corrections. Unpaired: an \"interest income and other\" row the revision split in two."
+  },
+  "ncr-atleos-corp-2024-03-26": {
+    "clean": false,
+    "entries": 82,
+    "unpaired": 1,
+    "reading": "The key misses finance lease payments (1) to nil and (2) to (1)."
+  },
+  "northeast-community-bancorp-inc-md-2021-11-03": {
+    "clean": true,
+    "entries": 2,
+    "unpaired": 2,
+    "reading": "Narrative EPS, as the note says. Unpaired: footnote markers."
+  },
+  "phreesia-inc-2020-09-10": {
+    "clean": true,
+    "entries": 2,
+    "unpaired": 1,
+    "reading": "Weighted average shares swapped between periods, as the note says. Unpaired: a conference ID."
+  },
+  "presurance-holdings-inc-2025-05-16": {
+    "clean": false,
+    "entries": 36,
+    "unpaired": 2,
+    "reading": "The key holds page numbers, 8 to 7 and 9 to 8."
+  },
+  "redwire-corp-2023-05-11": {
+    "clean": true,
+    "entries": 5,
+    "unpaired": 1,
+    "reading": "LTM contracts awarded and book-to-bill, as the note says. Unpaired: a footnote line."
+  },
+  "rogers-corp-2025-02-26": {
+    "clean": true,
+    "entries": 17,
+    "unpaired": 1,
+    "reading": "SG&A, operating income, other income and margins. Unpaired: a gain amount deleted from a rewritten sentence."
+  },
+  "skillsoft-corp-2022-12-07": {
+    "clean": true,
+    "entries": 5,
+    "unpaired": 1,
+    "reading": "Loss per share and share counts, as the note says. Unpaired: a heading footnote marker."
+  },
+  "smart-sand-inc-2021-03-04": {
+    "clean": true,
+    "entries": 3,
+    "unpaired": 1,
+    "reading": "Contribution margin and its inputs, as the note says. Unpaired: a stray zero."
+  },
+  "traeger-inc-2023-08-08": {
+    "clean": false,
+    "entries": 35,
+    "unpaired": 2,
+    "reading": "The key holds a renumbered footnote marker, (1) to (6)."
+  },
+  "ufp-industries-inc-2020-10-22": {
+    "clean": true,
+    "entries": 1,
+    "unpaired": 2,
+    "reading": "Available liquidity $70 to $700 million, as the note says. Unpaired: page headers."
+  },
+  "vector-group-ltd-2020-05-08": {
+    "clean": true,
+    "entries": 6,
+    "unpaired": 2,
+    "reading": "Operating income after moving the impairment, as the note says. Unpaired: the impairment row, moved unchanged."
+  }
+}

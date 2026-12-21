@@ -18,6 +18,7 @@ FORM_REF = re.compile(
     re.I,
 )
 SCALES = (1, 10**3, 10**6, 10**9)
+UNPAIRED = "some changed numbers have no single counterpart in the revision"
 SCALE_WORD = re.compile(r"\s*(thousand|million|billion)\b", re.I)
 SCALE_EXP = {"thousand": 3, "million": 6, "billion": 9}
 LITERAL = re.compile(r"\d[\d,]*(?:\.\d+)?|\.\d+")
@@ -120,7 +121,7 @@ def label(orig: str, rev: str, evidence: str, note: str) -> dict:
     if share > REVIEW_SHARE:
         reasons.append(f"{share:.0%} of numeric tokens changed")
     if unpaired:
-        reasons.append("some changed numbers have no single counterpart in the revision")
+        reasons.append(UNPAIRED)
     if not note.strip():
         reasons.append("no explanatory note found")
     if unexplained:

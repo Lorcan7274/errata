@@ -6,7 +6,7 @@ import re
 import shutil
 from pathlib import Path
 
-from errata.label import explanatory_note, label
+from errata.label import UNPAIRED, explanatory_note, label
 from errata.pair import documents, evidence_documents, to_md
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -15,6 +15,7 @@ DEV_CIKS = {1655210}
 DEV_SHARE = 3  # out of 10 buckets
 REWRITTEN = "rewritten release, not a correction"
 EXCLUDED = {1570585: REWRITTEN, 1325670: REWRITTEN, 1232582: REWRITTEN}
+READ_BY_HAND = json.loads((ROOT / "data" / "read_by_hand.json").read_text())
 
 
 def split(cik: int) -> str:
@@ -22,6 +23,20 @@ def split(cik: int) -> str:
         return "dev"
     bucket = int(hashlib.sha256(str(cik).encode()).hexdigest(), 16) % 10
     return "dev" if bucket < DEV_SHARE else "test"
+
+
+def review_reasons(case_id: str, flags: list[str], labels: dict) -> list[str]:
+    """A case read by hand and found clean loses the unpaired reason while its key is unchanged."""
+    reasons = flags + labels["review_reasons"]
+    read = READ_BY_HAND.get(case_id)
+    if (
+        read
+        and read["clean"]
+        and read["entries"] == len(labels["entries"])
+        and read["unpaired"] == len(labels["unpaired"])
+    ):
+        reasons = [r for r in reasons if r != UNPAIRED]
+    return reasons
 
 
 def find(docs: list[dict], filename: str | None) -> dict | None:
@@ -69,7 +84,7 @@ def main() -> None:
         while case_id in used:
             case_id += "-b"
         used.add(case_id)
-        reasons = row["flags"] + labels["review_reasons"]
+        reasons = review_reasons(case_id, row["flags"], labels)
         meta = {
             "case_id": case_id,
             "company": row["company"],

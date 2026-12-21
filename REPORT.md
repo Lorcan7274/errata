@@ -2,7 +2,7 @@
 
 errata is a benchmark of real numeric errors in SEC earnings releases. Each case is an original earnings release (8-K Item 2.02, EX-99) that the company later replaced with a revised release in an 8-K/A. A checker sees the original release and the 10-Q or 10-K for the same period. The answer key is every number in the original that the revision changed.
 
-The dataset has 235 cases with a non-empty answer key, 82 in dev and 153 in test. 85 of them are marked `needs_review` and left out of scoring, which leaves 150 clean cases: 55 in dev and 95 in test. The clean cases hold 1,285 changed numbers. 813 of those are checkable, meaning the 10-Q or 10-K holds a value that rounds to the corrected number; 780 pass the stricter exact-match test.
+The dataset has 235 cases with a non-empty answer key, 82 in dev and 153 in test. 62 of them are marked `needs_review` and left out of scoring, which leaves 173 clean cases: 65 in dev and 108 in test. The clean cases hold 1,611 changed numbers. 1,036 of those are checkable, meaning the 10-Q or 10-K holds a value that rounds to the corrected number; 998 pass the stricter exact-match test.
 
 ## Changes after the first build
 
@@ -14,6 +14,7 @@ The first build had 253 cases. A read-through of the key (see "Manual check" bel
 - Scoring leaves out cases marked `needs_review`.
 - A changed number with no single counterpart in the revision now goes to a separate `unpaired` list in `labels.json` instead of the key. The case stays flagged, and unpaired numbers still count toward the 15% threshold. Twelve flagged cases had only unpaired numbers, so their keys are now empty and they dropped out. NIQ, Kopin and Thermon are among them.
 - Month names in capitals now count as dates, so "JULY 24, 2024" is no longer a number. That took a release-date change out of Finward's key and the only unpaired number out of Gap's. Gap is now a clean case: its 8-K/A swaps two EPS ranges that the original had transposed.
+- The 42 cases flagged only for unpaired numbers were read by hand. The 23 whose key holds only real corrections are back in scoring (see "Cases flagged only for unpaired numbers").
 
 Three things stay as they were. The 37 hits with no original 8-K on the same report date and the 19 amendments with no EX-99 stay dropped. Corrections to dates are ignored, because dates are not numbers in this benchmark.
 
@@ -28,7 +29,7 @@ Three things stay as they were. The 37 hits with no original 8-K on the same rep
 | with a full revised release | 329 |
 | excluded as rewritten releases (Liberty Global, Primis, Ashford) | 5 |
 | with a non-empty answer key | 235 |
-| of which needs_review | 85 |
+| of which needs_review | 62 |
 
 | dropped at | reason | count |
 | --- | --- | --- |
@@ -39,7 +40,7 @@ Three things stay as they were. The 37 hits with no original 8-K on the same rep
 
 | review reason | cases |
 | --- | --- |
-| some changed numbers have no single counterpart in the revision | 67 |
+| some changed numbers have no single counterpart in the revision | 44 |
 | N of numeric tokens changed | 21 |
 | note mentions numbers in neither the diff nor the revision | 21 |
 | no explanatory note found | 4 |
@@ -52,16 +53,16 @@ Three things stay as they were. The 37 hits with no original 8-K on the same rep
 
 ## Scoring
 
-Both checkers ran on dev only. The table counts the 55 clean dev cases.
+Both checkers ran on dev only. The table counts the 65 clean dev cases.
 
 | checker | checkable caught | exact-match caught | flags | flags per document |
 | --- | --- | --- | --- | --- |
-| string match | 204 of 254 (80%) | 202 of 249 | 9,850 | 179 |
-| onus 0.1.0, numbers only | 210 of 254 (83%) | 206 of 249 | 10,873 | 198 |
+| string match | 232 of 292 (79%) | 229 of 286 | 12,168 | 187 |
+| onus 0.1.0, numbers only | 237 of 292 (81%) | 232 of 286 | 13,481 | 207 |
 
 String match flags every number in the release whose digits never appear in the 10-Q/10-K. onus ran at commit `73df447` with `--no-llm`, which runs only its deterministic tier for numbers, dates and small counts. This session had no Anthropic API key for the model tier. By onus's own README, the model tier cannot clear a number, date or large count that the deterministic tier failed, so it would add flags for claims without numbers and might clear some small counts, but it would not lower the number flags.
 
-onus catches six more changed numbers than string match and raises about 10% more flags. On these cases it does not catch a similar share with fewer flags. Both checkers flag about a third of every release: the clean dev releases average about 580 numbers, and string match flags 29% of them when the evidence is a 10-Q and 34% when it is a 10-K, against 32% and 37% for onus. Much of that is numbers a 10-K or 10-Q never prints in that form, such as Q4 figures (a 10-K reports only the full year), non-GAAP measures and margins.
+onus catches five more changed numbers than string match and raises about 11% more flags. On these cases it does not catch a similar share with fewer flags. Both checkers flag about a third of every release: the clean dev releases average about 610 numbers, and string match flags 28% of them when the evidence is a 10-Q and 34% when it is a 10-K, against 31% and 38% for onus. Much of that is numbers a 10-K or 10-Q never prints in that form, such as Q4 figures (a 10-K reports only the full year), non-GAAP measures and margins.
 
 Of onus's 17,413 findings across all 82 dev cases, 16,164 are ONS001 (a number not in the evidence), 643 are ONS002 (a date or period) and 606 are ONS003 (a small count). Counting ONS001 alone would cut its flags by about 7%.
 
@@ -94,17 +95,45 @@ Five clean cases and five marked `needs_review`, none of them among the examples
 | `msg-knickerbockers-corp-2020-08-17` | clean | Discontinued operations were reclassified, with noncontrolling interests split out. The numbers did change, but this is a presentation restatement more than a typo. |
 | `robinhood-markets-inc-2026-10-28` | clean | The tax effect of non-GAAP adjustments had the wrong sign, which changed adjusted net income. Real. |
 | `cadre-holdings-inc-2026-08-07` | clean | The last-twelve-months adjusted EBITDA column was miscalculated. Real. |
-| `altra-industrial-motion-corp-2021-02-16` | review | The segment reconciliation correction ($112.8 to $106.2) is real. The numbers with no counterpart, such as $204.2 and two dash cells, come from rows the revision restructured. Mixed. |
-| `traeger-inc-2023-08-08` | review | Real adjustments to other income, the cash flow hedge and net loss. |
-| `medtronic-plc-2021-06-25` | review | The currency impact line in the non-GAAP reconciliations had the wrong sign, as the note says. Real. |
+| `altra-industrial-motion-corp-2021-02-16` | review | The segment reconciliation correction ($112.8 to $106.2) is real. The numbers with no counterpart, such as $204.2 and two dash cells, come from rows the revision restructured. They are now outside the key, and the case is back in scoring. |
+| `traeger-inc-2023-08-08` | review | Real adjustments to other income, the cash flow hedge and net loss. The full read later found a renumbered footnote marker in the key, so it stays flagged. |
+| `medtronic-plc-2021-06-25` | review | The currency impact line in the non-GAAP reconciliations had the wrong sign, as the note says. Real, but the full read later found one row paired across the wrong columns, so it stays flagged. |
 | `thermon-group-holdings-inc-2024-02-01` | review | The note says only the headline wording changed. All 8 changed numbers are balance sheet numbers with no counterpart in the revision. Noise. Now that unpaired numbers are kept out of the key, its key is empty and the case is gone. |
-| `ehealth-inc-2019-02-25` | review | Non-GAAP net income corrected from 33,593 to 35,659 thousand, as the note says, plus some unpaired noise. |
+| `ehealth-inc-2019-02-25` | review | Non-GAAP net income corrected from 33,593 to 35,659 thousand, as the note says, plus some unpaired noise. Back in scoring. |
 
 In the sampled entries, every one with a counterpart in the revision was a real correction, and the numbers with no counterpart were mostly noise. Those numbers now sit in the `unpaired` list, outside the key.
 
-42 cases (17 in dev) are flagged only because they have unpaired numbers. Clearing that flag would bring them into scoring, so the paired entries of four dev cases were read first. Both Altra cases are real (the segment reconciliation above, and EPS and net income guidance in 2022), and so are Finward's capital ratios. Caesars is not: its revision added footnote columns, so the pairing matched weighted average basic shares of 26 to 208 and a dash to 78. With one of the four mispaired, all 42 stay flagged until each is read.
-
 A sweep of all cases for entries that differ only in parentheses or sign found 160 in 27 cases before the sign fix and 67 in 18 after. The remaining ones are real sign corrections (SolarEdge, Robinhood, Medtronic, SR Bancorp, E.W. Scripps and Blue Ridge's EPS among them), with two exceptions: Community Financial, where a footnote `(1)` became `1` (4 entries), and Eagle Bancorp, where a list number `1.` became `(1)` (1 entry).
+
+### Cases flagged only for unpaired numbers
+
+42 cases were flagged for one reason alone: some changed numbers had no single counterpart in the revision. All 42 were read against their revised release and note. A case went back into scoring when every entry in its key is a real correction paired with the right value, and no unpaired number is a correction to another number. Unpaired numbers that the revision deleted, moved, left unchanged or reformatted do not count against a case, because they have no corrected value to put in the key.
+
+23 cases passed and are back in scoring, 10 in dev and 13 in test. These 19 stay flagged:
+
+| case | split | reading |
+| --- | --- | --- |
+| `accuray-inc-2021-04-27` | test | Wrong version of the release: 7% backlog growth pairs with 16% order growth, and prior-year operating income with adjusted EBITDA. |
+| `altra-industrial-motion-corp-2022-07-28` | dev | The key misses the tax impact correction from (15.3)-(16.5) to (13.3)-(14.5). |
+| `caesars-entertainment-inc-2021-02-26` | dev | Added footnote columns shift the pairing: weighted average shares 26 pair with 208 and a dash with 78. |
+| `cb-financial-services-inc-2019-05-07` | dev | The key misses commercial real estate paydowns, $10.2 to $4.1 million. |
+| `cbl-associates-properties-inc-2020-03-11` | test | The key holds a table of contents page number, 23 to 22. |
+| `cbl-associates-properties-inc-2020-08-18` | test | The key holds five renumbered footnote markers. |
+| `community-financial-corp-md-2020-07-31` | dev | The key holds four footnote markers, (1) to 1. |
+| `crossfirst-bankshares-inc-2020-02-24` | test | The headline pairs quarterly net income of $11.4 million with the prior year's $10.3 million. |
+| `encompass-health-corp-2019-02-27` | test | The key holds slide page numbers and misses the per-share change, (0.35) to (0.50). |
+| `equinix-inc-2025-07-31` | test | The key misses the net change in cash, 158 to 608, and ending cash, $3,240 to $3,690. |
+| `evans-bancorp-inc-2020-02-18` | test | A 2019 tax credit loss of $0.8 million pairs with the 2018 loss of $0.9 million. |
+| `guaranty-bancshares-inc-tx-2020-01-21` | test | The key misses "16 basis points" corrected to "seven basis points". |
+| `jbt-marel-corp-2019-10-29` | dev | The key misses income guidance $127.0-$132.0 corrected to $132.0-$137.0. |
+| `jetblue-airways-corp-2022-10-25` | test | The revision is plain text with new typos, and pairs shift, such as revenue per ASM pairing with passenger revenue per ASM. |
+| `liveperson-inc-2023-03-16` | test | Several entries only re-round the same value, such as (18.5%) to (19%). |
+| `medtronic-plc-2021-06-25` | dev | One currency impact row pairs the wrong columns, such as 10 with (336). |
+| `ncr-atleos-corp-2024-03-26` | test | The key misses finance lease payments (1) to nil and (2) to (1). |
+| `presurance-holdings-inc-2025-05-16` | test | The key holds page numbers, 8 to 7 and 9 to 8. |
+| `traeger-inc-2023-08-08` | dev | The key holds a renumbered footnote marker, (1) to (6). |
+
+Six of the 19 hold page numbers or footnote markers in their key. The others pair entries with the wrong value, lose a correction from the key, or (LivePerson) re-round values that did not change. `data/read_by_hand.json` has a line on each of the 42 cases.
 
 ## Ten example diffs
 
@@ -235,7 +264,7 @@ All ten are from dev. Each table shows the first three entries of the case's `la
 17. The diff aligns tokens of both releases with `difflib.SequenceMatcher` and runs a second, numbers-only alignment inside each changed block. A changed number with a single counterpart gets that as `new`. Otherwise it goes to the `unpaired` list, which is not part of the key, and the case is flagged. Formatting-only changes, such as "$1,000" to "1,000", count as unchanged because the canonical values match.
 18. `checkable` is true when some number in the 10-Q/10-K rounds half-up to `new` at the number of decimals the release wrote. When the release puts a scale word after the number, evidence values are also tried at that scale, so "$133.6 million" is matched by 133.6, 133,612 (in thousands) or 133,612,000. Without a scale word nothing is rescaled, so a per-share "$(0.28)" is matched only by a value from 0.275 up to 0.285. Sign is ignored. `checkable_exact` keeps the first build's rule: the absolute value of `new` equals a number in the evidence once commas, "$", "%" and sign are stripped. Q4 figures are rarely checkable against a 10-K, which reports only the full year.
 19. The explanatory note is the text after an "Explanatory Note" heading up to the next Item heading. Without that heading, the pipeline takes the body of Item 2.02.
-20. A case is flagged `needs_review` when more than 15% of its numeric tokens changed (unpaired ones included), when no note was found, when a changed number has no single counterpart, or when the note mentions a number that is in neither the diff nor the revised release. Before comparing, the note loses dates, years, and item, exhibit, rule, section, page, slide and note references. Note numbers may match at a scale of a thousand, a million or a billion, so "$3.37 million" matches 3,370.
+20. A case is flagged `needs_review` when more than 15% of its numeric tokens changed (unpaired ones included), when no note was found, when a changed number has no single counterpart (unless the case was read by hand and found clean, see assumption 28), or when the note mentions a number that is in neither the diff nor the revised release. Before comparing, the note loses dates, years, and item, exhibit, rule, section, page, slide and note references. Note numbers may match at a scale of a thousand, a million or a billion, so "$3.37 million" matches 3,370.
 
 ### Layout and split
 
@@ -246,11 +275,13 @@ All ten are from dev. Each table shows the first three entries of the case's `la
 25. `errata/relabel.py` recomputes every key from the files in `cases/`, with no network access. The changes above were applied that way, so the 76 pairs whose key was empty in the first build were not re-checked. A rebuild with `errata.build` needs the SEC cache.
 26. `score.py` leaves out `needs_review` cases unless given `--include-review`. A changed number counts as caught when any flag overlaps its span.
 27. The onus adapter calls the `onus` command as an outside program and reads its JSON findings; errata imports no onus code. A number finding becomes the span of that number's text in the line onus names. When the text is not found in that line, the whole line is the span (32 of 17,413 findings on dev); a finding with no line becomes an empty span that counts as a flag but can catch nothing (none on dev).
+28. `data/read_by_hand.json` holds the verdict on each of the 42 cases read by hand, with the number of key entries and unpaired numbers each had when it was read. `review_reasons` in `errata/build.py` drops the unpaired reason for a clean verdict only while both counts still match, so a relabel that changes a key flags the case again.
 
 ## Open questions
 
-- The `checkable` rule is the rule onus's deterministic tier uses to match numbers ("at the precision the claim was written with"), so the scored subset is defined by onus's own standard of support. The exact-match column does not depend on rounding, and onus leads string match by about the same margin there (206 against 202 of 249).
-- 42 cases are flagged only for unpaired numbers. Each needs reading before its flag can go (see "Ten dev cases" above).
+- The `checkable` rule is the rule onus's deterministic tier uses to match numbers ("at the precision the claim was written with"), so the scored subset is defined by onus's own standard of support. The exact-match column does not depend on rounding, and onus leads string match by about the same margin there (232 against 229 of 286).
+- Six of the cases that stay flagged hold page numbers or footnote markers in their key (see "Cases flagged only for unpaired numbers"). A tokenizer rule for table-of-contents and slide page numbers would remove some of them. It is not written.
+- The clean cases that never had unpaired numbers were not read this way. Some may hold the same kind of noise, such as a renumbered footnote.
 - The two leftover artifacts above (Community Financial, Eagle Bancorp) are still in the key. Both cases are flagged, so neither is scored.
 - Some corrections are presentation restatements, such as MSG Sports reclassifying discontinued operations. They count as corrections here.
 - Footnote markers written "(1)" after a label read as the number -1. Both releases usually have them, so they rarely enter the key, but both checkers flag them.

@@ -35,8 +35,6 @@
     "ex13": []
   },
   "split": "dev",
-  "needs_review": true,
-  "review_reasons": [
-    "some changed numbers have no single counterpart in the revision"
-  ]
+  "needs_review": false,
+  "review_reasons": []
 }

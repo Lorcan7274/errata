@@ -3,7 +3,7 @@
 import json
 import shutil
 
-from errata.build import CASES, EXCLUDED, ROOT
+from errata.build import CASES, EXCLUDED, ROOT, review_reasons
 from errata.label import label
 
 
@@ -32,7 +32,7 @@ def main() -> None:
             shutil.rmtree(d)
             row["case_id"] = None
             continue
-        reasons = flags[meta["amendment"]["adsh"]] + labels["review_reasons"]
+        reasons = review_reasons(d.name, flags[meta["amendment"]["adsh"]], labels)
         meta.update(needs_review=bool(reasons), review_reasons=reasons)
         (d / "key" / "labels.json").write_text(json.dumps(labels, indent=2) + "\n")
         (d / "meta.json").write_text(json.dumps(meta, indent=2) + "\n")
